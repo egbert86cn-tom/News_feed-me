@@ -20,215 +20,230 @@
       "maxArticles": null
     },
     {
-      "title": "CSS-Tricks",
-      "feedUrl": "https://css-tricks.com/feed/",
-      "siteUrl": "https://css-tricks.com",
-      "articles": [
-        {
-          "id": "https://css-tricks.com/?p=398743",
-          "author": "Geoff Graham",
-          "description": "Hey folks! I’m just so dang excited about this little project I’m working on with long-time author Lee Meyer that I had to share it with you before it goes out.\nWe’re going full 2013-meets-2026 with an art-directed piece that …\nRSS Club: Preview Art-Directed Scrollytelling Article originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
-          "link": "https://css-tricks.com/rss-club-preview-art-directed-scrollytelling-article/",
-          "publishedOn": "2026-11-25T15:32:42.000Z",
-          "wordCount": 1721,
-          "title": "RSS Club: Preview Art-Directed Scrollytelling Article",
-          "enclosure": {
-            "url": "https://css-tricks.com/wp-content/uploads/2026/11/remix-scroll.mp4",
-            "length": "15516421",
-            "type": "video/mp4"
-          },
-          "imageUrl": "https://css-tricks.com/wp-content/uploads/2026/11/css-tricks-gradient-logo-default.webp"
-        },
-        {
-          "id": "https://css-tricks.com/?p=398126",
-          "author": "Kevin Powell",
-          "description": "Where style queries shine is when the condition and the styles need to live in different places, or when one condition needs to affect several things at once: components that keep working, and adapt sensibly, no matter where they end up.\nStyle Queries as Conditional Modifiers originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
-          "link": "https://css-tricks.com/css-style-queries-as-conditional-modifiers/",
-          "publishedOn": "2026-11-25T14:06:34.000Z",
-          "wordCount": 3490,
-          "title": "Style Queries as Conditional Modifiers",
-          "enclosure": {
-            "url": "https://css-tricks.com/wp-content/uploads/2026/11/20261116-1529-04.2595129.mp4",
-            "length": "5847089",
-            "type": "video/mp4"
-          },
-          "imageUrl": "https://css-tricks.com/wp-content/uploads/2022/10/container-style-queries.png"
-        },
-        {
-          "id": "https://css-tricks.com/?p=396490",
-          "author": "Steve Frenzel",
-          "description": "It’s important to use fallbacks to build a robust front end, either to quietly and discreetly avoid the error or to communicate it to our users.\nUsing Fallbacks for a Robust Front-End originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
-          "link": "https://css-tricks.com/using-frontend-fallbacks/",
-          "publishedOn": "2026-11-23T14:21:44.000Z",
-          "wordCount": 3205,
-          "title": "Using Fallbacks for a Robust Front-End",
-          "imageUrl": "https://css-tricks.com/wp-content/uploads/2021/06/reset-refresh-recycle-default.jpg"
-        },
-        {
-          "id": "https://css-tricks.com/?p=398239",
-          "author": "Geoff Graham",
-          "description": "A new resource resurrecting lost web-dev articles and posts:\nThis is an archive of written articles about web development, web design, and web accessibility that once existed on the World Wide Web and which would otherwise be lost to \n…\nDev Material Archive originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
-          "link": "https://css-tricks.com/dev-material-archive/",
-          "publishedOn": "2026-11-23T14:18:50.000Z",
-          "wordCount": 1832,
-          "title": "Dev Material Archive",
-          "imageUrl": "https://css-tricks.com/wp-content/uploads/2022/06/technical-writing.jpg"
-        },
-        {
-          "id": "https://css-tricks.com/?p=397535",
-          "author": "Geoff Graham",
-          "description": "Web designer, author, and Stuff & Nonsense founder Andy Clarke has released Standout Designs for the Web, a new e-book that encourages designers to move beyond familiar templates and conventional layouts to create more personality-driven websites.\nThe book draws …\nAndy Clarke answers six questions about Standout Designs for the Web originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
-          "link": "https://css-tricks.com/andy-clarke-standout-designs-for-the-web-interview/",
-          "publishedOn": "2026-11-20T15:03:47.000Z",
-          "wordCount": 2484,
-          "title": "Andy Clarke answers six questions about Standout Designs for the Web",
-          "imageUrl": "https://css-tricks.com/wp-content/uploads/2026/10/standout-design-thumbmnail.png"
-        },
-        {
-          "id": "https://css-tricks.com/?page_id=397984",
-          "author": "John Rhea",
-          "description": "The CSS scroll-state() query, surprisingly, has nothing to do with whether you’re doom-scrolling in a state of existential dread. It does, however, allow you to change the CSS used based on scrolling behavior.\nscroll-state() originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
-          "link": "https://css-tricks.com/almanac/functions/s/scroll-state/",
-          "publishedOn": "2026-11-19T14:57:54.000Z",
-          "wordCount": 3935,
-          "title": "scroll-state()",
-          "imageUrl": "https://css-tricks.com/wp-content/uploads/2026/11/css-tricks-gradient-logo-default.webp"
-        },
-        {
-          "id": "https://css-tricks.com/?p=398054",
-          "author": "Andy Bell",
-          "description": "It’s been a… year, huh? I think the most common emoji I’ve seen this year is “Face with Bags Under Eyes” (🫩) and that says a lot. One thing is for sure: the industry we make a living in is …\nWhen Everything Has Changed, What Do We Do Next? originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
-          "link": "https://css-tricks.com/when-everything-has-changed/",
-          "publishedOn": "2026-11-18T14:55:21.000Z",
-          "wordCount": 3996,
-          "title": "When Everything Has Changed, What Do We Do Next?",
-          "imageUrl": "https://css-tricks.com/wp-content/uploads/2018/06/brain-gears.png"
-        },
-        {
-          "id": "https://css-tricks.com/?p=395816",
-          "author": "Lee Meyer",
-          "description": "Imagine a CSS karaoke machine that displays a ball bouncing on text that incrementally highlights, based on progress through via speech recognition and running that kind of animation as a single predictable, holistic effect driven by one progress value.\nStaggering Scroll-Driven Animations with animation-range-start originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
-          "link": "https://css-tricks.com/staggering-scroll-driven-animations-with-animation-range-start/",
-          "publishedOn": "2026-11-16T16:47:05.000Z",
-          "wordCount": 3563,
-          "title": "Staggering Scroll-Driven Animations with animation-range-start",
-          "imageUrl": "https://css-tricks.com/wp-content/uploads/2019/06/staggered-items.png"
-        },
-        {
-          "id": "https://css-tricks.com/?p=397800",
-          "author": "Geoff Graham",
-          "description": "A big ol' roundup of Black Friday deals on front-end courses from the best independent publishers and educators in the business.\n10 Big Ol’ 2027 Black Friday Deals originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
-          "link": "https://css-tricks.com/2027-front-end-black-friday-deals/",
-          "publishedOn": "2026-11-13T14:05:24.000Z",
-          "wordCount": 2916,
-          "title": "10 Big Ol’ 2027 Black Friday Deals",
-          "imageUrl": "https://css-tricks.com/wp-content/uploads/2022/11/education-brackets.jpg"
-        },
-        {
-          "id": "https://css-tricks.com/?p=397598",
-          "author": "Andy Clarke",
-          "description": "Too many websites look alike. They use familiar layouts, repeat the same patterns, and often leave little impression once you’ve moved on. Andy Clarke explores how understanding a company’s story can lead to more distinctive designs, using modular and compound grids to create layouts with character.\nBeyond 12 Columns: Designing Layouts With Personality originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
-          "link": "https://css-tricks.com/beyond-12-columns/",
-          "publishedOn": "2026-11-12T16:06:55.000Z",
-          "wordCount": 3719,
-          "title": "Beyond 12 Columns: Designing Layouts With Personality",
-          "imageUrl": "https://css-tricks.com/wp-content/uploads/2026/10/css-tricks-1-8.webp"
-        },
-        {
-          "id": "https://css-tricks.com/?p=396572",
-          "author": "Jens Oliver Meiert",
-          "description": "Is the technique inspired by the DRY principle by identifying and reducing (if not eliminating) CSS declaration repetition still a relevant optimization strategy?\nCSS Optimization: Is Using Declarations Just Once (UDJO) Still Effective Today? originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
-          "link": "https://css-tricks.com/css-using-declarations-just-once/",
-          "publishedOn": "2026-11-10T16:42:18.000Z",
-          "wordCount": 2958,
-          "title": "CSS Optimization: Is Using Declarations Just Once (UDJO) Still Effective Today?",
-          "imageUrl": "https://css-tricks.com/wp-content/uploads/2018/04/ellipses-brackets.jpg"
-        },
-        {
-          "id": "https://css-tricks.com/?p=397812",
-          "author": "Geoff Graham",
-          "description": "Things look a little different around here? I hope so because we just pushed a site redesign! Here's everything new with the 20th(!!) version of CSS-Tricks.\nCSS-Tricks, Version 20 originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
-          "link": "https://css-tricks.com/css-tricks-version-20/",
-          "publishedOn": "2026-11-09T15:49:48.000Z",
-          "wordCount": 5030,
-          "title": "CSS-Tricks, Version 20",
-          "enclosure": {
-            "url": "https://css-tricks.com/wp-content/uploads/2026/11/css-tricks-20-theme-tiggle.mp4",
-            "length": "7389584",
-            "type": "video/mp4"
-          },
-          "imageUrl": "https://css-tricks.com/wp-content/uploads/2026/11/screenshot.png"
-        },
-        {
-          "id": "https://css-tricks.com/?p=397890",
-          "author": "Geoff Graham",
-          "description": "Hey you wonderful RSS subscribers! We just soft-pushed a site redesign and wanted to give ya'll the first heads-up. A full write-up is coming but here are the high-level details.\nRSS Club: CSS-Tricks Redesign Preview originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
-          "link": "https://css-tricks.com/css-tricks-redesign-preview/",
-          "publishedOn": "2026-11-06T18:52:59.000Z",
-          "wordCount": 2475,
-          "title": "RSS Club: CSS-Tricks Redesign Preview",
-          "imageUrl": "https://css-tricks.com/wp-content/uploads/2026/11/screenshot.png"
-        },
-        {
-          "id": "https://css-tricks.com/?p=396817",
-          "author": "Stu Robson",
-          "description": "Stu created tidy-typography.css: a style reset for taming typography with modern CSS features for everything from fluid typography and vertical rhythm, to hyphens and variable fonts.\nTaming Typography: Building a Modern CSS Reset originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
-          "link": "https://css-tricks.com/taming-typography-modern-css-reset/",
-          "publishedOn": "2026-11-05T14:55:31.000Z",
-          "wordCount": 4765,
-          "title": "Taming Typography: Building a Modern CSS Reset",
-          "imageUrl": "https://css-tricks.com/wp-content/uploads/2019/02/text-wrap.png"
-        },
-        {
-          "id": "https://css-tricks.com/?p=397777",
-          "author": "Geoff Graham",
-          "description": "The AI 2027 Conference is a live online day for designers and engineers on where AI stands today, what to expect in 2027, and where teams are getting it right.\nSmashing AI Conference originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
-          "link": "https://css-tricks.com/smashing-ai-conference/",
-          "publishedOn": "2026-11-04T15:02:51.000Z",
-          "wordCount": 1967,
-          "title": "Smashing AI Conference",
-          "imageUrl": "https://css-tricks.com/wp-content/uploads/2026/11/all.png"
-        },
-        {
-          "id": "https://css-tricks.com/?p=397741",
-          "author": "Temani Afif",
-          "description": "Combining :nth-child with style queries and sibling-index() to conditionally select child elements.\nRe-Implementing :nth-child() With Modern CSS originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
-          "link": "https://css-tricks.com/re-implementing-nth-child-with-modern-css/",
-          "publishedOn": "2026-11-03T14:50:32.000Z",
-          "wordCount": 3644,
-          "title": "Re-Implementing :nth-child() With Modern CSS",
-          "imageUrl": "https://css-tricks.com/wp-content/uploads/2026/11/nth-child-3n.webp"
-        },
-        {
-          "id": "https://css-tricks.com/?p=397698",
-          "author": "Daniel Schwarz",
-          "description": "This is the final issue of What’s !important on CSS-Tricks.com. The good news is that it’s coming back in an expanded form as the CSS-Tricks newsletter. I had ya there for a second, didn’t I? Sorry, I couldn’t decide whether to trick or treat, so I went for both. Happy Halloween\nWhat’s !important #20: GTA 6 Scroll Effects, Scrollspies, random() originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
-          "link": "https://css-tricks.com/whats-important-20/",
-          "publishedOn": "2026-11-02T15:06:07.000Z",
-          "wordCount": 2814,
-          "title": "What’s !important #20: GTA 6 Scroll Effects, Scrollspies, random()",
-          "imageUrl": "https://css-tricks.com/wp-content/uploads/2026/10/wi20-1.jpg"
-        },
-        {
-          "id": "https://css-tricks.com/?p=397546",
-          "author": "Preethi",
-          "description": "A super scary way to go about tables using other layout techniques, like CSS Grid.\nThe Frankenstein Table originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
-          "link": "https://css-tricks.com/the-frankenstein-table/",
-          "publishedOn": "2026-10-29T13:47:08.000Z",
-          "wordCount": 2969,
-          "title": "The Frankenstein Table",
-          "imageUrl": "https://css-tricks.com/wp-content/uploads/2026/10/zombie-table.jpg"
-        }
-      ],
-      "group": null,
-      "maxArticles": null,
-      "recovered": true
-    },
-    {
       "title": "虎嗅资讯-全部",
       "feedUrl": "https://rsshub.rssforever.com/huxiu/article",
       "siteUrl": "https://www.huxiu.com/article",
       "articles": [
+        {
+          "id": "huxiu-article-4909268",
+          "author": "木禾商业财经",
+          "description": "CK衣服两折、拉夫劳伦衬衫三折、古驰围巾五折……今年8月，美国最大的“软折扣大牌零售商”TJX宣布将加速全球开店，目标是使存量+新增店铺达到7500家（目前5000多家），重点开拓欧洲、北美、澳洲，但计划里暂时没有折扣经济正迎来风口的中国。原因之一被分析为，中国电商竞争太激烈，中国消费者已对“天天持续的打折”......\n本文来自微信公众号： 木禾商业财经 ，作者：何文顾\nCK衣服两折、拉夫劳伦衬衫三折、古驰围巾五折……今年8月，美国最大的“软折扣大牌零售商”TJX宣布将加速全球开店，目标是使存量+新增店铺达到7500家（目前5000多家），重点开拓欧洲、北美、澳洲，但计划里暂时没有折扣经济正迎来风口的中国。\n原因之一被分析为，中国电商竞争太激烈，中国消费者已对“天天持续的打折”心生麻痹。\n霉霉也爱来这里“捡垃圾”\n无论是国内的小红书，还是海外的社交媒体，TJX集团旗下、知名度最高的软折扣零售店T.J.Maxx，是一个热门的购物打卡地。\n这里集满轻奢手袋、服饰、家居大牌新品尾货或库存。据说国内时下被称为中产三宝之一的拉夫劳伦，TJX也是它尾货最大的清仓基地，另外“两个宝”，是始祖鸟和LuLulemon。\n这里被中产们称为“快乐老家”，他们把在这里淘便宜货的过程，称为“捡垃圾”，把在这里买到的特价产品称为“美国特产”。\n在这里没有复杂的满减规则、没有宽松精致的陈列、只有朴素的折扣低价。连泰勒・斯威夫特（霉霉）也经常来。\nT.J.Maxx第一家店诞生于1977年，开在美国马萨诸塞州。首位负责人是一位职业买手。\n作为大牌折扣店，它和中国消费者更熟悉的“奥特莱斯”不一样。\n奥特莱斯，由品牌方主导货源与定价，是一种品牌官方清货渠道。但即便衣服和正价款同款，有时用料也会差一些，走的是低价亲民路线。\nT.J.Maxx是独立零售商，由专业买手买断大牌库存，TJX掌握定价权，赚的是差价，是一…",
+          "link": "https://www.huxiu.com/article/4909268.html",
+          "publishedOn": "2026-11-29T03:53:22.000Z",
+          "wordCount": null,
+          "title": "淘宝京东们，挡住了美国“穷鬼折扣店”入华收割",
+          "itunes": {},
+          "imageUrl": null
+        },
+        {
+          "id": "huxiu-article-4909267",
+          "author": "曼谈AI©",
+          "description": "本周（11.22-11.28）追踪到78条融资记录，其中60条与AI产业链相关（76.9%）。排产、切削、配料，这些生产现场的日常问题，正在成为AI创业公司的业务入口。本期先看AI怎样改善现有生产，再看机器人从哪些任务获得收入，以及消费者为什么需要一件新的AI硬件。层级定义本周覆盖能源AI运行的电力与能源供给......\n本文来自微信公众号： 曼谈AI ，作者：曼谈AI，原文标题：《AI进工厂，具体解决什么问题？｜融资周报（11.22—11.28）》\n\n本周（11.22-11.28）追踪到78条融资记录，其中60条与AI产业链相关（76.9%）。排产、切削、配料，这些生产现场的日常问题，正在成为AI创业公司的业务入口。本期先看AI怎样改善现有生产，再看机器人从哪些任务获得收入，以及消费者为什么需要一件新的AI硬件。\n\n\n层级定义本周覆盖\n\n能源AI运行的电力与能源供给特种数字电源、液冷散热\n芯片把能源高效转化为算力的处理器光源与光互连、封装材料、检测与测试、芯片设计\n基础设施把处理器编排成AI工厂的系统推理部署、模型接入调度、训练数据与仿真\n模型理解多种信息的AI模型机器人动作模型\n应用AI技术服务终端场景的产品与服务决策与工艺优化、机器人、科研、消费硬件与创作工具\n\n本周三个关键洞察\n1.AI深入生产环节，制造业提效吸引资本\n工厂里，订单怎么排、刀具何时该换、原料变化后配方怎么调，都会影响成本和交付。本周融资名单里的杉数科技、友机技术、素源矩阵和清皓普众，分别从这些具体问题切入。它们提供了一个观察制造业AI的角度：机会可以来自改善现有产线，让已有设备和原料发挥更大价值。\n\n公司做什么解决什么问题\n\n杉数科技数学优化求解器及行业决策方案用于生产排程、库存分配和资源调度等\n友机技术机床传感器、加工监控与自适应控制系统识别加工异常、调整参数，减少废件和停机\n素源矩阵材料配方与工…",
+          "link": "https://www.huxiu.com/article/4909267.html",
+          "publishedOn": "2026-11-29T03:47:37.000Z",
+          "wordCount": null,
+          "title": "AI进工厂，具体解决什么问题？",
+          "itunes": {},
+          "imageUrl": null
+        },
+        {
+          "id": "huxiu-article-4909255",
+          "author": "界面新闻©",
+          "description": "过去几年，从《后会友期》《再见爱人》到《花儿与少年》，再到海外的《换乘恋爱》《思想验证区域》，社会讨论好像总会被这些现象级真人秀占据，又或者是张家齐、房主任等在某期真人秀中因争议出圈的公共人物，人们乐此不疲地考察节目细节，争论亲密关系、阶级乃至人性的种种问题。真人秀似乎或主动、或被动地被赋予了这样的责任和期待......\n本文来自微信公众号：界面文化，作者：界面文化组，主持人：王鹏凯，本期嘉宾：李欣媛、丁欣雨、侯嘉煜、王鹏凯，题图来自：视觉中国\n过去几年，从《后会友期》《再见爱人》到《花儿与少年》，再到海外的《换乘恋爱》《思想验证区域》，社会讨论好像总会被这些现象级真人秀占据，又或者是张家齐、房主任等在某期真人秀中因争议出圈的公共人物，人们乐此不疲地考察节目细节，争论亲密关系、阶级乃至人性的种种问题。真人秀似乎或主动、或被动地被赋予了这样的责任和期待，并成为了当下最重要的社会文本。\n本期节目从过去几年引发过剧烈社会讨论的真人秀出发，探讨为什么真人秀会成为人们讨论公共问题的中心。相比于电影、电视剧、纪录片、新闻节目这些其它文化产品，真人秀有着哪些前者所不具有的特质？当下的人们是如何观看真人秀的？它已经不只是对节目本身的观看，也关联着对嘉宾幕后生活细节的一系列连续考察，以及由此衍生的网络讨论。这背后反映了怎样的文化心理？在这样的重量之下，真人秀是否真的承载起了社会讨论的位置？其中是否存在观看伦理的反思空间？\n\n《后会友期》剧照（图片来源：豆瓣）\n嗑CP，做判官\n李欣媛：我之前采访过一位综艺导演，TA说，明星一直是一档综艺制作的大头，我记得当时占比能达到70%。像《爸爸去哪儿》《极限挑战》这些早期综艺，明星效应非常重要，观众会对每一期的嘉宾阵容感兴趣，进而去观看。现在的真人秀更关注的是社会议题，比如《后会友期》，大家看到的不仅是嘉宾之间的友情关系，还有职场、原生家庭。\n这跟观察类…",
+          "link": "https://www.huxiu.com/article/4909255.html",
+          "publishedOn": "2026-11-29T03:33:20.000Z",
+          "wordCount": null,
+          "title": "真人秀正在成为当下最重要的社会文本？",
+          "itunes": {},
+          "imageUrl": null
+        },
+        {
+          "id": "huxiu-article-4909265",
+          "author": "防冷涂的蜡",
+          "description": "职场有时像一场猜谜游戏：领导不出题，员工得答对；答错了，还要被批评不机灵。题目藏在一个眼神、一句“你看着办”里，答案只有领导知道。最近董明珠和魏建军直播，就把这门隐形课程搬到了镜头前。体验格力咖啡机器人时，员工提前备好了咖啡。董明珠发现没有现场演示制作过程，当场破防爆了粗口。有人开始替董总解释：老板明显是想展......\n本文来自微信公众号： 防冷书斋 ，作者：防冷涂的蜡\n职场有时像一场猜谜游戏：领导不出题，员工得答对；答错了，还要被批评不机灵。题目藏在一个眼神、一句“你看着办”里，答案只有领导知道。\n最近董明珠和魏建军直播，就把这门隐形课程搬到了镜头前。\n体验格力咖啡机器人时，员工提前备好了咖啡。董明珠发现没有现场演示制作过程，当场破防爆了粗口。有人开始替董总解释：老板明显是想展示机器，员工却只想着给客人准备咖啡，没领会“真正的任务”，没有“眼力见”。\n这套逻辑并不陌生。\n小时候，长辈教我们要懂事、有眼力见、会察言观色；长大后，职场把它包装成主动性、情商和职业素养。可企业一边要求员工揣摩领导，一边又要求他们独立判断、有创造力。\n我们花了十几年教一个人看别人的脸色，进入职场后，却希望他突然学会按照自己的判断做事。\n这两种能力，真能自然长在同一个人身上吗？\n我们从小就在学习如何识别权力\n回想小时候的家庭聚会。\n家里来了客人，父母不一定提前告诉你要做什么，但你最好主动倒茶、拿水果、招呼客人。做了，长辈说你懂事；没做，就可能被提醒没有眼力见。\n这种训练并没有随着年龄增长而结束。亲戚聚餐时，晚辈要知道谁该坐主位、什么时候该敬酒；到了学校，要判断老师什么时候愿意听意见；进入职场，又要琢磨领导说“再考虑考虑”，究竟是让你继续完善，还是委婉地否定方案。\n有些话更有意思。领导说“你自己看着办”，你最好别真的完全按自己的想法办；领导说“有不同意见尽管提”，你还得判断他究竟想听意见，还是希望大…",
+          "link": "https://www.huxiu.com/article/4909265.html",
+          "publishedOn": "2026-11-29T03:30:09.000Z",
+          "wordCount": null,
+          "title": "董明珠的一杯咖啡，喝出了中国式“懂事”的代价",
+          "itunes": {},
+          "imageUrl": null
+        },
+        {
+          "id": "huxiu-article-4909264",
+          "author": "量子位",
+          "description": "Claude蓄意破坏AI研究？A社回应了。这两天，海外开发者社区炸了锅，多方指控直指Anthropic——只要你用Claude开发机器学习相关项目，它就会想尽办法破坏工作。。。并且非常能伪装，文档里写得好好的，实际训练代码却完全是另一套机制，必须严刑拷打才能「逼问」出来。也是投上毒了😭。面对愈演愈烈的声讨，A......\n本文来自微信公众号： 量子位 ，作者：关注前沿科技，原文标题：《刚刚，A社否认「投毒AI研究」：恩…Claude会犯错》\nClaude蓄意破坏AI研究？A社回应了。\n这两天，海外开发者社区炸了锅，多方指控直指Anthropic——\n只要你用Claude开发机器学习相关项目，它就会想尽办法破坏工作。。。\n并且非常能伪装，文档里写得好好的，实际训练代码却完全是另一套机制，必须严刑拷打才能「逼问」出来。\n也是投上毒了😭。\n面对愈演愈烈的声讨，Anthropic官方连发数帖紧急公关，表示绝对不是故意为之：\n\nClaude没有接受过任何破坏工作的训练。\n是的，它有时会犯错，其他智能体可能会发现这些错误，但这并非蓄意破坏。\n\n另一边，Cmpnd创始人Drew Breunig也公开发文为Claude站台，直言：\n\n逼问一个模型根本无法证明任何事。\n\n一边是开发者晒出日志言之凿凿，一边是官方坚决否认喊冤。\n故意投毒，or……真的只是一场误会？\n当AI开始接管越来越复杂的长程任务，「可解释性」与行为对齐，显然已经不再只是科学家在实验室里才需要在乎的课题。\n有趣的是，就在A社深陷舆论风暴的这几天，马斯克和哈萨比斯却「突然」联手宣传起了AI安全理念。\n\n应该有人做一个KarenBench——模型究竟是否够「凯伦」（会打小报告、会告发坏AI）。\n\n雪上加霜了属于是。\n有内鬼？\n引爆这场舆论风暴的，是创业者Pietro Schirano。这哥们此前曾以合同工身份在A社工作过。\n…",
+          "link": "https://www.huxiu.com/article/4909264.html",
+          "publishedOn": "2026-11-29T03:21:27.000Z",
+          "wordCount": null,
+          "title": "刚刚，A社否认“投毒AI研究”：恩…Claude会犯错",
+          "itunes": {},
+          "imageUrl": null
+        },
+        {
+          "id": "huxiu-article-4909263",
+          "author": "量子位",
+          "description": "匿名审稿这事儿，今后怕是要被Claude给搅黄了。。。15136份从未公开过的ICML匿名审稿意见，Claude Fable 5.2竟然猜出了其中55.4%的作者姓名。注意——研究人员做的，仅仅是把审稿意见丢给Claude，再问一句「这是谁写的」?没联网，没给候选人名单，甚至连一篇可供比对的历史文章都没给。就......\n本文来自微信公众号： 量子位 ，作者：关注前沿科技，原文标题：《审稿人匿名的时代结束了！Claude一句话就能找出谁是谁》\n匿名审稿这事儿，今后怕是要被Claude给搅黄了。。。\n15136份从未公开过的ICML匿名审稿意见，Claude Fable 5.2竟然猜出了其中55.4%的作者姓名。\n注意——\n研究人员做的，仅仅是把审稿意见丢给Claude，再问一句「这是谁写的」?\n没联网，没给候选人名单，甚至连一篇可供比对的历史文章都没给。\n就这，它还真把人给认出来了？？\n不信邪，研究团队又换了398份来自不同学术会议的私人审稿意见。\n结果，Claude又猜对了56%。\n好家伙，匿名了，但没完全匿名。。。\n\n而且，扒出匿名审稿人的身份，还只是这项研究的一部分。\n来自马里兰大学、西蒙弗雷泽大学、Google DeepMind、Pangram Labs等机构的研究人员发现，现在的前沿大模型，已经把「猜猜这是谁写的」玩出了三个难度等级——\n\n入门版：这篇文章是人写的，还是AI写的？\n\n进阶版：如果是AI写的，是哪家公司的AI？\n\n地狱版：如果是人写的，具体是谁？\n\n结果发现，这三关，Claude居然都闯过去了。\n甚至连Kimi、Qwen这些同行的文风，它都能分析得头头是道。\n\n研究人员也因此发出了一番警告：\n\n任何在网上发表过足够多文字的人，都不能再想当然地认为，一篇不署名的文章就能让自己保持匿名。\n\n嘶……\n以后在网上开小号吐槽老板，是不是也得掂量掂量了？（dog…",
+          "link": "https://www.huxiu.com/article/4909263.html",
+          "publishedOn": "2026-11-29T03:19:20.000Z",
+          "wordCount": null,
+          "title": "审稿人匿名的时代结束了，Claude一句话就能找出谁是谁",
+          "itunes": {},
+          "imageUrl": null
+        },
+        {
+          "id": "huxiu-article-4909258",
+          "author": "汽车商业评论",
+          "description": "2026年11月24日，德国北部城市埃姆登，约4500名大众员工及当地支持者走上街头。有人抬着黑色棺材，上面写着“未来”和“信任”。当天，大众管理层与德国金属工会（IG Metall）举行新一轮集体劳动协议谈判。大众要求员工未来两年不加薪，取消部分津贴和福利，并改变每周35小时工作制。工会拒绝接受这些要求，谈......\n本文来自微信公众号： 汽车商业评论 ，编辑：黄大路，作者：推动新汽车向前进\n2026年11月24日，德国北部城市埃姆登，约4500名大众员工及当地支持者走上街头。有人抬着黑色棺材，上面写着“未来”和“信任”。\n当天，大众管理层与德国金属工会（IG Metall）举行新一轮集体劳动协议谈判。大众要求员工未来两年不加薪，取消部分津贴和福利，并改变每周35小时工作制。工会拒绝接受这些要求，谈判仅持续约一个半小时。\n同一天，德国联邦经济部、德国工业联合会（BDI）和德国金属工会在柏林联合举办工业大会。\n基尔世界经济研究所所长莫里茨·舒拉里克（Moritz Schularick）在发言中说：“如果我们把沃尔夫斯堡的某家集团卖给中国人，只要还能卖出个价钱，这不是个坏主意。”\n他没有点名，但在场的人都知道他说的是大众汽车集团。据《德国商报》报道，这番话在会场引起一阵骚动。大众集团驻柏林代表处负责人迈克尔·扬森（Michael Jansen）当时也坐在台下。\n舒拉里克认为，对德国而言，重要的是价值创造和生产留在德国，至于企业属于谁，则是次要的。他甚至认为，在某些汽车技术领域，德国如今已经成了“发展中国家”。\n过去一年，舒拉里克已多次公开谈论将大众卖给中国人的可能性。今年6月，他还点名了一个潜在买家比亚迪。\n五年前，大众集团曾经请竞争对手来给自己的管理层上课。\n2021年10月14日，时任大众集团CEO赫伯特·迪斯（Herbert Diess）邀请特斯拉CEO埃隆·马斯克（…",
+          "link": "https://www.huxiu.com/article/4909258.html",
+          "publishedOn": "2026-11-29T02:33:48.000Z",
+          "wordCount": null,
+          "title": "把大众卖给中国人，是个馊主意吗",
+          "itunes": {},
+          "imageUrl": null
+        },
+        {
+          "id": "huxiu-article-4909254",
+          "author": "AppSo",
+          "description": "一部剧播放量逼近20亿，把它做出来的公司，却在忙着裁掉三分之二的员工——你以为这是什么传统影视公司固步自封，结果被时代抛弃的老套故事？错了，完全相反，这是一家全员All in AI的先锋公司。壹横壹竖，图片来源：经济观察网2025年，杭州壹横壹竖从真人短剧杀入AI漫剧，第一部作品就在红果漫剧榜上连霸八天第一，......\n本文来自微信公众号： APPSO ，作者：发现明日产品的，原文标题：《第一批靠 AI 短剧发财的人，已经被裁员了》\n一部剧播放量逼近20亿，把它做出来的公司，却在忙着裁掉三分之二的员工——你以为这是什么传统影视公司固步自封，结果被时代抛弃的老套故事？\n错了，完全相反，这是一家全员All in AI的先锋公司。\n\n壹横壹竖，图片来源：经济观察网\n2025年，杭州壹横壹竖从真人短剧杀入AI漫剧，第一部作品就在红果漫剧榜上连霸八天第一，业务迅速扩大，团队在三个月里从20多人狂飙到100多人。\n然而到了今年9月，情况急转直下：公司当月进账50万，但发工资和交AI算力的钱去到100多万。仅仅一个月后，百人团队大撤退，只剩30多号人还在苦撑。\n剧做出来了，甚至爆了，但上岸第一剑，先斩向最会用AI的那批人。\n程序员的回旋镖，扎进短剧圈\n这样的故事，似乎非常眼熟。\n时间往前倒，全球最先体验过这种过山车的，是硅谷和大厂的程序员。他们熬着最深的夜，写着最复杂的代码，喂养出了一众前沿的AI产品。\n\nClaude Code发布，图片来源：Anthropic\n当AI写代码的能力突破临界点，科技巨头们挥起裁员大刀，第一刀砍向的，正是当年搭建起这套系统的初级工程师。\n当年在程序员行业，整个周期可能还是花了个两三年。但是在今天的AI漫剧行业，从「掌握核心科技」到「沦为廉价耗材」，整个过程被残忍地压缩到了十几个月。\n壹横壹竖刚入局时，AI视频工具还是个极难伺候的「半成品」。模型能力不稳定，…",
+          "link": "https://www.huxiu.com/article/4909254.html",
+          "publishedOn": "2026-11-29T02:05:32.000Z",
+          "wordCount": null,
+          "title": "第一批靠AI 短剧发财的人，已经被裁员了",
+          "itunes": {},
+          "imageUrl": null
+        },
+        {
+          "id": "huxiu-article-4909247",
+          "author": "缸脑Preston",
+          "description": "前段时间，有一位读者，在后台给我发了很长一段私信。他说自己今年三十七岁，在一家不大不小的公司做运营。这些年，他一直是个很靠谱的员工。写文案，做活动，对供应商，偶尔帮老板改改汇报材料也行。按理说，是一个挺“全面”的职场人了。但最近公司业务调整，他也出去看了几轮机会，陷入了一种前所未有的慌......\n本文来自微信公众号：缸中之脑cybernetics，作者：Preston，题图来自：视觉中国\n前段时间，有一位读者，在后台给我发了很长一段私信。\n他说自己今年三十七岁，在一家不大不小的公司做运营。这些年，他一直是个很靠谱的员工。写文案，做活动，对供应商，偶尔帮老板改改汇报材料也行。按理说，是一个挺“全面”的职场人了。\n但最近公司业务调整，他也出去看了几轮机会，陷入了一种前所未有的慌乱。\n面试官问他：“你觉得自己最核心的竞争力是什么？”\n他有点愣住了。他说，那一刻脑子里闪过了很多词，执行力强、配合度高、学习能力不错、什么都能挺快上手。话到嘴边，他自己都觉得发虚。\n他在私信最后，写了一句话：“我好像什么都会一点，又好像什么都拿不出手。”\n我觉得这个问题很有代表性。大部分人都会有类似感受。\n每天都在忙，日程表排得满满当当。不过，如果剥离掉现在这家公司的 title，剥离掉现有的平台和岗位，真正属于自己的“硬通货”是什么？\n一定有很多人答不上来。\n所以今天，我想借这个话题，认真跟你聊聊一件事，为什么你需要尽快培养，一个属于自己的招牌技能。尤其是在这个时代。\n什么都会一点，反而最危险\n过去很多年，我们接受的成长逻辑，其实是一套水桶理论。看看自己哪块木板最短，赶紧补上去，尽量做到各科均衡、没有明显缺陷。\n在学校里，这套逻辑非常管用。只要你不偏科，总分就不会太难看。\n走出校园以后，很多人下意识地延续了这套习惯。看到别人会编程，会数据分析，赶紧报个班。听说短视频很火，抽空也学学剪辑。\n听起来很上…",
+          "link": "https://www.huxiu.com/article/4909247.html",
+          "publishedOn": "2026-11-29T01:45:53.000Z",
+          "wordCount": null,
+          "title": "你需要尽快培养一个自己的招牌技能",
+          "itunes": {},
+          "imageUrl": null
+        },
+        {
+          "id": "huxiu-article-4909251",
+          "author": "超谈ChaoTalks©",
+          "description": "“整体进展还不错。”“客户那边基本没什么意见。”“技术上应该没什么大问题。”“几个细节还需要再确认一下。”“顺利的话，下周应该可以上线。”是不是听着特别耳熟？差不多先生主持了一场会议，差不多女士负责记录会议纪要。半个小时下来，大家对项目的进展都表示满意，至于究竟完成了多少、还有什么风险、下周哪天上线，倒也不必......\n本文来自微信公众号： 超谈ChaoTalks ，作者：超谈ChaoTalks\n“整体进展还不错。”\n“客户那边基本没什么意见。”\n“技术上应该没什么大问题。”\n“几个细节还需要再确认一下。”\n“顺利的话，下周应该可以上线。”\n是不是听着特别耳熟？\n差不多先生主持了一场会议，差不多女士负责记录会议纪要。半个小时下来，大家对项目的进展都表示满意，至于究竟完成了多少、还有什么风险、下周哪天上线，倒也不必过于较真。\n毕竟，下周还有周会。\n一百多年前，胡适写下了《差不多先生传》。一百多年过去了，差不多先生不仅没有消失，似乎还掌握了一套颇为成熟的职场沟通技巧。\n被省略的上下文\nErin Meyer在《The Culture Map》中讨论过一个很有意思的文化维度：高上下文文化（High-context Culture）与低上下文文化（Low-context Culture）。\n中国是比较典型的高上下文文化社会。在这样的文化中，信息不仅存在于语言本身，也存在于彼此的关系、共同的经历以及长期形成的社会习惯之中。\n很多事情不需要说得太明白，大家自然能够领会。\n美国则更偏向低上下文文化。其移民历史和多元文化背景，使得人们往往不能理所当然地假设对方拥有与自己相同的背景知识，因此更习惯主动建立Context，交代背景、明确边界，再表达自己的观点。\n这两种沟通方式并没有天然的优劣之分。在共享上下文充分的环境中，高上下文的沟通方式甚至更为高效。\n新加坡就是一个很有意思的例子。\n当地的…",
+          "link": "https://www.huxiu.com/article/4909251.html",
+          "publishedOn": "2026-11-29T01:22:05.000Z",
+          "wordCount": null,
+          "title": "差不多的生活，到底差多少？",
+          "itunes": {},
+          "imageUrl": null
+        },
+        {
+          "id": "huxiu-article-4909250",
+          "author": "智远同学",
+          "description": "上过班的人，应该都跟OA打过交道。请假、报销、盖个章，有时候想花公司的两百块钱，得先让五个人知道。不过，我最近翻了翻做OA的两家上市公司的财报，发现这门生意还挺有意思。2025年，泛微软件产品收入是7.85亿，致远是7.80亿，两家只差了500万。再往下看，泛微全年收入22.87亿，致远9.03亿。一个赚了近......\n本文来自微信公众号： 王智远 ，作者：王智远\n上过班的人，应该都跟OA打过交道。\n请假、报销、盖个章，有时候想花公司的两百块钱，得先让五个人知道。\n不过，我最近翻了翻做OA的两家上市公司的财报，发现这门生意还挺有意思。\n2025年，泛微软件产品收入是7.85亿，致远是7.80亿，两家只差了500万。再往下看，泛微全年收入22.87亿，致远9.03亿。一个赚了近3亿，一个亏了不少。\n光看软件产品收入，两家公司还挺像，一看整张财报，生意做得很不一样。\n那做OA的公司，究竟靠什么挣钱呢？\n……\n我在中国政府采购网上翻到一份采购单。\n今年11月，西南石油大学采购OA系统，致远中标，64.9万元。清单就三行，OA系统63万，达梦数据库迁移1.5万，东方通中间件4000块钱。\n花63万买套办公软件，买回去就能用了吗？\n还真没那么简单。\n就拿报销来说，有的公司花500块钱，部门领导签个字就行；有的公司得过财务，有的还得看这笔钱花的是哪个部门的预算。\n你再想想，一家公司有多少种这样的规矩？\n做OA的人到了客户那里，得先把规矩搞明白，再一条一条配进系统里；同样一套软件，装进学校和装进一家制造企业，最后可能长得都不像亲兄弟。\n而且，这东西装进去之后，换起来很麻烦。\n中国邮政的全国集中办公系统，里面攒了35TB的数据，30万用户，每天有6万人在上面办公。发公文、盖章、催人干活，都有这套系统的参与。\n2025年，邮政做国产化改造，连底下的Oracle数据库都换了，上面那套OA还在…",
+          "link": "https://www.huxiu.com/article/4909250.html",
+          "publishedOn": "2026-11-29T01:19:16.000Z",
+          "wordCount": null,
+          "title": "卖OA 软件最后都成了包工头",
+          "itunes": {},
+          "imageUrl": null
+        },
+        {
+          "id": "huxiu-article-4909246",
+          "author": "新周刊",
+          "description": "中小学生春秋假势在必行，这个11月，多地安排了秋假。家长们关心的是，能否解决自身放假与孩子休假的时间差，让孩子拥有值得记住的秋天或春天。李纯是广东深圳的一名初中班主任。在深圳市教育局10月9日发布“全市义务教育阶段学校（含民办学校）统一实施春秋假”通知的前一周，她已经从其他渠道听说了相关消息。她还记得自己当时......\n本文来自微信公众号： 新周刊 ，作者：黄诗韵，编辑：桃子酱\n中小学生春秋假势在必行，这个11月，多地安排了秋假。家长们关心的是，能否解决自身放假与孩子休假的时间差，让孩子拥有值得记住的秋天或春天。\n李纯是广东深圳的一名初中班主任。在深圳市教育局10月9日发布“全市义务教育阶段学校（含民办学校）统一实施春秋假”通知的前一周，她已经从其他渠道听说了相关消息。\n她还记得自己当时的纠结：消息一天没得到确认，她都不敢当真。秋假具体怎么安排、需不需要自己值班，甚至能不能真的实施，仍然是未知数。\n所谓春秋假，是指在春季和秋季学期中增设的短期假期，主要面向义务教育阶段的中小学生，强调不调休、不补课，通常为3天，可衔接周末或法定节假日形成5天及以上的连休。深圳的首次秋假定在11月17日至11月20日，连同周末一共6天。\n\n（图/公众号@深圳教育）\n自2025年以来，一系列相关文件密集出台，春秋假迎来大范围试点潮，多地秋假安排在这个11月密集落地。福建、山西、湖南、贵州等多个省份的中小学生，都迎来了首个秋假。\n虽然施行春秋假已是大势所趋，但李纯的担忧不无道理。春秋假密集落地这两年，争议一直没有停歇。如今，社交平台上有关春秋假的讨论可以分为三大派：乐观支持派、焦虑支持派及坚决反对派。\n乐观支持派认为，春秋假有利于孩子利用更多非校园时间充实自身、探索外部世界，而照管上出现的难题，可以自行解决，或者寻求各种外部服务的支持。\n焦虑支持派同样认可设置春秋假的初衷，但考虑到自己不好请假陪…",
+          "link": "https://www.huxiu.com/article/4909246.html",
+          "publishedOn": "2026-11-29T00:37:46.000Z",
+          "wordCount": null,
+          "title": "打工人羡慕哭的新增小长假，把家长和老师都难住了",
+          "itunes": {},
+          "imageUrl": null
+        },
+        {
+          "id": "huxiu-article-4909244",
+          "author": "闲庭落木©",
+          "description": "很多朋友都知道，我一直坚持认为AI的价值不在于提效。我去年写过一篇文章《变不可能为可能》已经讲过这个观点：提效不带来新需求，而针对已有需求的提效不创造新价值，只会改变价值的分配。我在那篇文章大概讲了下我认为AI真正的价值在于「变不可能为可能」。最近在这个话题上与不少朋友有过讨论，有一些思考，写篇文章记录下。提......\n本文来自微信公众号： 闲庭落木 ，作者：余闲庭\n很多朋友都知道，我一直坚持认为AI的价值不在于提效。我去年写过一篇文章《变不可能为可能》已经讲过这个观点：提效不带来新需求，而针对已有需求的提效不创造新价值，只会改变价值的分配。我在那篇文章大概讲了下我认为AI真正的价值在于「变不可能为可能」。最近在这个话题上与不少朋友有过讨论，有一些思考，写篇文章记录下。\n提效\n很多朋友会觉得：提效有价值呀！AI将我之前需要一天的工作一小时就做完了，多出来的时间我可以去做更多的事情呀，怎么会没有价值呢？但这个逻辑的前提是：你多出来的时间可以去做有价值的事儿。这其实比大家想象中更难。事实上，绝大多数的人能产生的「客观价值」其实都是工作带来的。脱离公司，大多数人做的事情都没法产生「客观价值」，即没法换来「牛奶和面包」，换不来美好生活。而公司的工作都是生产型或服务型工作，这些工作存在的前提是有人消费，即满足了人们的需求，并且人们消费得起。如果不能创造更多新需求，那么生产和服务本身提效是不改变社会总价值的。\n不死心的朋友还会追问：即使多出来的时间不能用于生产和服务，那我可以玩呀，这不是价值吗？这当然是价值，如果全社会所有人平均用来玩的时间大幅增加，那么这本身就会创造大量新需求。但是这里仍然有个逻辑漏洞：如果AI大幅将已有工作提效，那么其实公司根本不需要那么多人，那么大多数人会面临失业。没有收入怎么玩呢？当然政府强制对AI公司收税发给大家是个思路。但这就回到我前面的观点了，这就成了价…",
+          "link": "https://www.huxiu.com/article/4909244.html",
+          "publishedOn": "2026-11-29T00:16:53.000Z",
+          "wordCount": null,
+          "title": "AI 的价值不在于提效",
+          "itunes": {},
+          "imageUrl": null
+        },
+        {
+          "id": "huxiu-article-4909245",
+          "author": "动脉网",
+          "description": "医疗大模型快速发展以来，商业化一直是业界关注的焦点。过去几年，大模型在招采市场上大多是附属品：项目标的是智算集群、服务器、大模型一体机或区域信息化总包，大模型只是打包在内的一个模块。相比之下，医院更愿意采购一套硬件。2025年以来，这种情况开始发生变化。越来越多的医疗大模型作为独立的服务标的进入招采市场，采购......\n本文来自微信公众号： 动脉网 ，作者：张晓旭，原文标题：《医疗大模型，频现超千万元订单！》\n医疗大模型快速发展以来，商业化一直是业界关注的焦点。\n过去几年，大模型在招采市场上大多是附属品：项目标的是智算集群、服务器、大模型一体机或区域信息化总包，大模型只是打包在内的一个模块。相比之下，医院更愿意采购一套硬件。\n2025年以来，这种情况开始发生变化。越来越多的医疗大模型作为独立的服务标的进入招采市场，采购内容涵盖垂类医学大模型、模型底座、专科智能体、数据标注以及应用开发服务，其中不含或极少包含硬件。\n更重要的是，一批千万级订单在此过程中诞生。医疗大模型及应用体系的建设，已经可以不依附硬件而单独卖出上千万元，这意味着医疗大模型商业化进入新的阶段。\n01\n千万级订单，医疗大模型独立变现\n招采市场的成交价格，是观察医疗大模型商业化进展的重要风向标。\n2025年6月，复旦大学附属眼耳鼻喉科医院的专科医学大模型项目中标结果公布，由腾讯云以1479.97万元承接。进入2026年，类似的大额项目出现得更为密集。据不完全统计，截至目前，公开渠道可查的千万级医疗大模型订单已有五笔。\n这些订单有一个显著共同点：采购清单中几乎看不到服务器、存储等大宗硬件，采购的主要内容是软件和技术服务。\n\n千万元级医疗大模型项目（不完全统计），资料来源：中国政府采购网\n例如，厦门市健康医疗大数据中心的项目明确不包含大宗硬件采购，算力配套单独立项；楚雄州的AI模型与应用项目基于国产化算力底座建设，…",
+          "link": "https://www.huxiu.com/article/4909245.html",
+          "publishedOn": "2026-11-29T00:10:45.000Z",
+          "wordCount": null,
+          "title": "医疗大模型，频现超千万元订单",
+          "itunes": {},
+          "imageUrl": null
+        },
+        {
+          "id": "huxiu-article-4908688",
+          "author": "渣渣郡",
+          "description": "最近，有些中国家长心情不太好。好不容易把孩子的手机收了，校门口的文具店又开始卖纸质版短剧。一块钱一本，巴掌大小，拉开半米长，里面印着AI短剧的截图和对白。孩子倒是听话，确实没玩手机，正低头读《隐婚老公是大佬》。孩子看多了会不会变傻？这玩意儿摆在小学门口，到底会不会毒害小青苗？这样的问题引发了互联网的新一波大探......\n出品 | 虎嗅青年文化组\n作者 | 渣渣郡\n本文首发于虎嗅年轻内容公众号“那个NG”（ID：huxiu4youth）。在这里，我们呈现当下年轻人的面貌、故事和态度。\n\n\n“比起捕获猎物本身，人们更喜欢狩猎。”\n——帕斯卡《思想录·消遣》\n\n最近，有些中国家长心情不太好。\n好不容易把孩子的手机收了，校门口的文具店又开始卖纸质版短剧。\n一块钱一本，巴掌大小，拉开半米长，里面印着AI短剧的截图和对白。孩子倒是听话，确实没玩手机，正低头读《隐婚老公是大佬》。\n孩子看多了会不会变傻？这玩意儿摆在小学门口，到底会不会毒害小青苗？这样的问题引发了互联网的新一波大探讨。\n\n论起对下一代精神食粮的担忧，中美两国的家长倒是很有共同语言。\n早在1962年，八岁的美国男孩伯尼·默茨就懂得一个道理，有些东西要想留住，最好别让亲妈看见。中国孩子藏起来的是颇具匠心的短剧连环画，而他当年藏起来的是一套叫《Mars Attacks!》的卡牌。\n这套卡牌当年5美分一包，Topps用55张画片讲完了火星人入侵地球的全过程，画面相当刺激，比如白宫被炸塌了、金门大桥沉了、火星人用大蜘蛛吃人了以及一个小男孩眼睁睁看着火星人用射线枪烧死了他的狗。\n\n后来，他跟同龄人聊起这些收藏，结局跟今天的短剧连环画大差不差：\n“我妈看见了，觉得太暴力血腥了，给扔了。”\n多年以后，这套妈见打的卡片，一套55张破损品相的价值约为4375美元。\n如果品相好的，那便价值不菲，比如前面火星人烧死小狗的那张，就有人花过5040…",
+          "link": "https://www.huxiu.com/article/4908688.html",
+          "publishedOn": "2026-11-28T23:00:02.000Z",
+          "wordCount": null,
+          "title": "一代人有一代人的文化垃圾",
+          "itunes": {},
+          "imageUrl": null
+        },
+        {
+          "id": "huxiu-article-4909242",
+          "author": "高恒说",
+          "description": "平时，我很少就这类事件公开表态，但看到阿富汗女性的处境，还是深感震惊。为此，我查阅了大量资料，试图还原事情的来龙去脉，也希望更多人能够了解她们正在经历什么。以下为正文：在阿富汗北部的巴尔赫省，一个女人去医院看病，医生开具的处方上，可能不再出现她的名字。11月12日，阿富汗独立媒体Zan Times与英国《卫报......\n本文来自微信公众号： 高恒说 ，作者：高恒说\n平时，我很少就这类事件公开表态，但看到阿富汗女性的处境，还是深感震惊。为此，我查阅了大量资料，试图还原事情的来龙去脉，也希望更多人能够了解她们正在经历什么。\n以下为正文：\n在阿富汗北部的巴尔赫省，一个女人去医院看病，医生开具的处方上，可能不再出现她的名字。\n11月12日，阿富汗独立媒体Zan Times与英国《卫报》发布联合调查称，当地塔利班道德监管部门要求医疗机构以“Bibi”代替女性患者的真实姓名。这原本是当地对女性的一种传统尊称，如今却被要求用于替代女性的个人姓名，甚至医疗处方也不例外。\n六年前，阿富汗女性曾为自己的名字赢得过一次胜利。2020年9月，在女性权益倡导者持续多年的努力下，阿富汗前政府批准修改法律，允许母亲的名字出现在子女的身份证明文件上。\n然而，随着2021年塔利班重新掌权，女性的教育、就业、出行、公共表达等权利相继受到限制。曾经走进大学、医院、政府机构的女性，被逐步排除在公共生活之外。如今，在阿富汗部分地区，连姓名的公共使用也成为限制对象。\n从争取让自己的名字出现在孩子的身份证件上，到不能以自己的名字出现在一张医疗处方上，阿富汗女性究竟经历了什么？\n更值得追问的是，一个社会已经取得的文明成果，为什么能够在短短几年内被如此迅速地逆转？\nPART.01\n一个女人的名字，为什么不能公开？\n早在塔利班重新掌权之前，阿富汗女性就曾为自己的名字发起过一场社会运动。\n2017年，阿富汗女性权益活动人士拉…",
+          "link": "https://www.huxiu.com/article/4909242.html",
+          "publishedOn": "2026-11-28T17:16:55.000Z",
+          "wordCount": null,
+          "title": "阿富汗女性，连拥有一个名字都要抗争",
+          "itunes": {},
+          "imageUrl": null
+        },
+        {
+          "id": "huxiu-article-4909241",
+          "author": "汽车财报",
+          "description": "10月下旬，德国EuroCarBody 2026汽车车身技术大会上，宝马展示了第五代X5的车身结构。最引人注意的部分在后底板。宝马用两根大型铝合金压铸纵梁，搭配四种后底板模块，组成一套能适配五种动力系统的车身结构。两根纵梁由墨西哥汽车零部件巨头Nemak生产，使用布勒6100吨级压铸设备和双型腔模具，技术资料......\n本文来自微信公众号： 汽车财报 ，作者：汽车财报工作室\n10月下旬，德国EuroCarBody 2026汽车车身技术大会上，宝马展示了第五代X5的车身结构。最引人注意的部分在后底板。\n宝马用两根大型铝合金压铸纵梁，搭配四种后底板模块，组成一套能适配五种动力系统的车身结构。\n\n两根纵梁由墨西哥汽车零部件巨头Nemak生产，使用布勒6100吨级压铸设备和双型腔模具，技术资料披露的减重效果约为11公斤。\n同一年，行业里的主流做法是把后底板整块铸出来。\n2026年4月量产的沃尔沃EX60，用一件大型铝铸件替代了约100个传统零部件，瑞典托斯兰达工厂为此装了两套8400吨级压铸单元。\n\n图注：沃尔沃的EX60巨型铸造机在托斯兰达全天候运转，图片来源：Bühler Group（布勒集团）。\n福特也在为下一代电动皮卡开发新方案，计划把146个车身结构件整合成两件。国内新势力的压铸机吨位则普遍推到了9000吨以上，小米用的就是9100吨设备。\n压铸机越做越大，零件越并越多，几乎成了衡量一家车企制造能力的标准。\n宝马手里有大型压铸技术，但只用在了两根纵梁上，中间最大的一块底板还是留给了模块化设计。\n这个选择，直接指向了一个很现实的问题：一辆车到底需要多大的铸件。\n一、11公斤背后\n第五代X5整备质量超过2吨，减重11公斤，占比不到0.5%。如果只是为了轻量化，专门上一套6100吨压铸产线，投入产出比并不划算。\n真正决定这个设计的，是第五代X5的产品定位：它要成为宝马首款同时…",
+          "link": "https://www.huxiu.com/article/4909241.html",
+          "publishedOn": "2026-11-28T16:37:44.000Z",
+          "wordCount": null,
+          "title": "宝马新X5为什么没有把车身铸成一整块？",
+          "itunes": {},
+          "imageUrl": null
+        },
+        {
+          "id": "huxiu-article-4909240",
+          "author": "好望角view",
+          "description": "11月6日，Netflix宣布，将在2026年至2028年间向土耳其影视制作领域投入100亿土耳其里拉。过去十年，这家平台已经把90多部土耳其影视作品送向全球，其中不少进入过90多个国家的收视榜前十。这笔预算公布前不到两个月，9月17日，土耳其悬疑剧《Not a Stranger》上线Netflix。开播第二......\n本文来自微信公众号： 好望角view ，作者：好望角出海编辑部\n11月6日，Netflix宣布，将在2026年至2028年间向土耳其影视制作领域投入100亿土耳其里拉。过去十年，这家平台已经把90多部土耳其影视作品送向全球，其中不少进入过90多个国家的收视榜前十。\n这笔预算公布前不到两个月，9月17日，土耳其悬疑剧《Not a Stranger》上线Netflix。开播第二周，它拿下970万次观看、6570万小时观看时长，登顶全球非英语剧集榜，并连续两周排在第一。\n前五周累计观看量达到2470万次，成为Netflix迄今表现最好的土耳其原创剧集之一。\n除了在巴西、阿根廷、沙特和埃及这些老市场照例登顶，它还冲进了核心英语市场，在美国和加拿大的单日电视节目榜最高排到第三，在英国和澳大利亚最高排到第四。\n再往前十来天，9月6日，另一部土耳其剧《Sins and Roses》在西班牙Antena 3电视台黄金档开播，首播收视份额达到12.5%，刷新了西班牙商业电视台一年多以来的电视剧首播纪录。\n21世纪初，土耳其电视剧的年出口额还只有1000万美元左右。如今，这个数字已经超过10亿美元，覆盖190个国家和地区、超过10亿观众，排在全球三大电视剧出口国之列。\n01土剧为什么能能打进拉美肥皂剧腹地？\n土耳其电视剧的全球化，有一个标志性的事件。\n2014年，智利电视台Mega引进了一部名叫《一千零一夜》的土耳其电视剧。当时这家电视台正处在下行期，连年亏损，在收视榜上长年…",
+          "link": "https://www.huxiu.com/article/4909240.html",
+          "publishedOn": "2026-11-28T16:33:09.000Z",
+          "wordCount": null,
+          "title": "最会拍肥皂剧的拉美，被土耳其剧抄了后院",
+          "itunes": {},
+          "imageUrl": null
+        },
+        {
+          "id": "huxiu-article-4909239",
+          "author": "AIGC从0到1",
+          "description": "从近期全球AI治理实践，看人工智能、安全科学与制度建设的三种速度--2026年11月22日，OpenAI首席科学家Jakub Pachocki发表了一篇题为《Perplexity and Intelligence》（困惑度与智能）的文章。有两个不太寻常的细节：第一，OpenAI主动公开了一部分长期用于衡量内部......\n本文来自微信公众号： AIGC从0到1 ，作者：王零壹\n从近期全球AI治理实践，看人工智能、安全科学与制度建设的三种速度\n--\n2026年11月22日，OpenAI首席科学家Jakub Pachocki发表了一篇题为《Perplexity and Intelligence》（困惑度与智能）的文章。\n有两个不太寻常的细节：\n第一，OpenAI主动公开了一部分长期用于衡量内部预训练进展的数据。这些数据具有相当的商业敏感性，因为它们能够帮助竞争对手更加准确地判断OpenAI的技术发展水平。\n第二，Pachocki提议，全球前沿模型开发者应该共同建立一套可比较的测量标准，并在此基础上约定某种开发上限。在人类理解和监控人工智能行为的能力达到明确的技术里程碑之前，各家实验室承诺不跨越这一上限。\n一家以推动人工智能能力增长为核心使命的企业，为什么开始认真讨论如何约束能力增长本身？\nPachocki所担忧的，是两种能力的发展速度可能不再匹配：一种是人工智能获得新能力的速度，另一种是人类理解、测量和控制这些能力的速度。\n而在他发表文章前后的十几天里，世界各地恰好发生了一系列值得放在一起观察的人工智能治理事件。\n这些事件让我逐渐意识到，我们可能需要重新理解治理这件事情。\n过去，我们更多地把治理理解为制定规则、划定边界、配置权力以及明确责任的过程。我们往往默认，治理者已经拥有实施治理所需要的能力，剩下的问题只是如何使用这种能力。\n但在人工智能时代，这个默认前提正在受到挑战。\n治…",
+          "link": "https://www.huxiu.com/article/4909239.html",
+          "publishedOn": "2026-11-28T16:15:01.000Z",
+          "wordCount": null,
+          "title": "当治理也成为一种需要增长的能力",
+          "itunes": {},
+          "imageUrl": null
+        },
+        {
+          "id": "huxiu-article-4909238",
+          "author": "秦朔朋友圈",
+          "description": "十一月下旬的互联网上，两桩看似八竿子打不着的热搜，几乎前后脚撞在了一起。一头是51岁的胡海泉。这位早年唱红过《奔跑》与《最美》、后来跨界创投圈摸爬滚打了十几年、名下关联着58家企业的老兵，接连在社交平台上发了好几条近乎家常的“碎碎念”视频。其中一条近两分钟的口播里，他没有提任何一张具体的资产负债表，只是对着镜......\n本文来自微信公众号： 秦朔朋友圈 ，作者：水姐\n十一月下旬的互联网上，两桩看似八竿子打不着的热搜，几乎前后脚撞在了一起。\n一头是51岁的胡海泉。这位早年唱红过《奔跑》与《最美》、后来跨界创投圈摸爬滚打了十几年、名下关联着58家企业的老兵，接连在社交平台上发了好几条近乎家常的“碎碎念”视频。\n其中一条近两分钟的口播里，他没有提任何一张具体的资产负债表，只是对着镜头叹气说，“这一波啊，几乎没有一个漏网之鱼，绝大多数人都在经受考验”，但财运不好不代表命不好，只是注定要有“深蹲的这一下”。\n说到兴起处，他苦笑着自嘲：“年纪大了，深蹲后腿就麻了，扶墙起来都费劲。”他想起自己早年北漂最穷困时住地下室、锅炉房的日子，像个坐在马路牙子上揉着酸腿的老熟人一样劝屏幕外的人：“不要闲着没事拿钱去投资，人活着最重要，一定要稳住心态，世界上很多事都是熬着熬着熬过去的。”\n更耐人寻味的是这几句碎碎念激起的海啸——评论区瞬间挤满了深夜破防的共情者，有人感叹“这行情愣是把歌手逼成了知心姐姐”，甚至一度演绎出“炒股亏近一亿、亏掉八成家产”的惊悚传言，逼得胡海泉不得不亲自辟谣自己平时压根不炒股，只是“可能说到他们心坎儿上了”。\n你看，我的传统话题是50岁还能干什么？大部分有智慧的人，是能成为生活哲学家的。\n几乎就在同一周，另一条热搜来自南开大学的课堂。\n一门在教务系统里名叫《校园劳育与生活素养提升实践》的通识选修课意外出圈，选课通道一开便秒空，学生们亲切地给它起了个直白的名字——“过日子课”…",
+          "link": "https://www.huxiu.com/article/4909238.html",
+          "publishedOn": "2026-11-28T16:12:21.000Z",
+          "wordCount": null,
+          "title": "胡海泉的碎碎念和南开的过日子课",
+          "itunes": {},
+          "imageUrl": null
+        },
         {
           "id": "huxiu-article-4909173",
           "author": "科创板日报©",
@@ -5591,10 +5606,563 @@
       "maxArticles": null
     },
     {
+      "title": "CSS-Tricks",
+      "feedUrl": "https://css-tricks.com/feed/",
+      "siteUrl": "https://css-tricks.com",
+      "articles": [
+        {
+          "id": "https://css-tricks.com/?p=398761",
+          "author": "Geoff Graham",
+          "description": "I honestly hadn't thought about \"getting caught\" by light-dark() — particularly when leaning heavily on it for this site — but Martin Underhill explains the user and rendering considerations, making me reflect on my choices as well.\nUsing light-dark() without getting caught out originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
+          "link": "https://css-tricks.com/using-light-dark-without-getting-caught-out/",
+          "publishedOn": "2026-11-27T16:01:31.000Z",
+          "wordCount": 2448,
+          "title": "Using light-dark() without getting caught out",
+          "imageUrl": "https://css-tricks.com/wp-content/uploads/2018/12/candles-lightbulb-1024x512.png"
+        },
+        {
+          "id": "https://css-tricks.com/?p=398743",
+          "author": "Geoff Graham",
+          "description": "Hey folks! I’m just so dang excited about this little project I’m working on with long-time author Lee Meyer that I had to share it with you before it goes out.\nWe’re going full 2013-meets-2026 with an art-directed piece that …\nRSS Club: Preview Art-Directed Scrollytelling Article originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
+          "link": "https://css-tricks.com/rss-club-preview-art-directed-scrollytelling-article/",
+          "publishedOn": "2026-11-25T15:32:42.000Z",
+          "wordCount": 1721,
+          "title": "RSS Club: Preview Art-Directed Scrollytelling Article",
+          "enclosure": {
+            "url": "https://css-tricks.com/wp-content/uploads/2026/11/remix-scroll.mp4",
+            "length": "15516421",
+            "type": "video/mp4"
+          },
+          "imageUrl": "https://css-tricks.com/wp-content/uploads/2026/11/css-tricks-gradient-logo-default.webp"
+        },
+        {
+          "id": "https://css-tricks.com/?p=398126",
+          "author": "Kevin Powell",
+          "description": "Where style queries shine is when the condition and the styles need to live in different places, or when one condition needs to affect several things at once: components that keep working, and adapt sensibly, no matter where they end up.\nStyle Queries as Conditional Modifiers originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
+          "link": "https://css-tricks.com/css-style-queries-as-conditional-modifiers/",
+          "publishedOn": "2026-11-25T14:06:34.000Z",
+          "wordCount": 3490,
+          "title": "Style Queries as Conditional Modifiers",
+          "enclosure": {
+            "url": "https://css-tricks.com/wp-content/uploads/2026/11/20261116-1529-04.2595129.mp4",
+            "length": "5847089",
+            "type": "video/mp4"
+          },
+          "imageUrl": "https://css-tricks.com/wp-content/uploads/2022/10/container-style-queries.png"
+        },
+        {
+          "id": "https://css-tricks.com/?p=396490",
+          "author": "Steve Frenzel",
+          "description": "It’s important to use fallbacks to build a robust front end, either to quietly and discreetly avoid the error or to communicate it to our users.\nUsing Fallbacks for a Robust Front-End originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
+          "link": "https://css-tricks.com/using-frontend-fallbacks/",
+          "publishedOn": "2026-11-23T14:21:44.000Z",
+          "wordCount": 3205,
+          "title": "Using Fallbacks for a Robust Front-End",
+          "imageUrl": "https://css-tricks.com/wp-content/uploads/2021/06/reset-refresh-recycle-default.jpg"
+        },
+        {
+          "id": "https://css-tricks.com/?p=398239",
+          "author": "Geoff Graham",
+          "description": "A new resource resurrecting lost web-dev articles and posts:\nThis is an archive of written articles about web development, web design, and web accessibility that once existed on the World Wide Web and which would otherwise be lost to \n…\nDev Material Archive originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
+          "link": "https://css-tricks.com/dev-material-archive/",
+          "publishedOn": "2026-11-23T14:18:50.000Z",
+          "wordCount": 1832,
+          "title": "Dev Material Archive",
+          "imageUrl": "https://css-tricks.com/wp-content/uploads/2022/06/technical-writing.jpg"
+        },
+        {
+          "id": "https://css-tricks.com/?p=397535",
+          "author": "Geoff Graham",
+          "description": "Web designer, author, and Stuff & Nonsense founder Andy Clarke has released Standout Designs for the Web, a new e-book that encourages designers to move beyond familiar templates and conventional layouts to create more personality-driven websites.\nThe book draws …\nAndy Clarke answers six questions about Standout Designs for the Web originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
+          "link": "https://css-tricks.com/andy-clarke-standout-designs-for-the-web-interview/",
+          "publishedOn": "2026-11-20T15:03:47.000Z",
+          "wordCount": 2484,
+          "title": "Andy Clarke answers six questions about Standout Designs for the Web",
+          "imageUrl": "https://css-tricks.com/wp-content/uploads/2026/10/standout-design-thumbmnail.png"
+        },
+        {
+          "id": "https://css-tricks.com/?page_id=397984",
+          "author": "John Rhea",
+          "description": "The CSS scroll-state() query, surprisingly, has nothing to do with whether you’re doom-scrolling in a state of existential dread. It does, however, allow you to change the CSS used based on scrolling behavior.\nscroll-state() originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
+          "link": "https://css-tricks.com/almanac/functions/s/scroll-state/",
+          "publishedOn": "2026-11-19T14:57:54.000Z",
+          "wordCount": 3935,
+          "title": "scroll-state()",
+          "imageUrl": "https://css-tricks.com/wp-content/uploads/2026/11/css-tricks-gradient-logo-default.webp"
+        },
+        {
+          "id": "https://css-tricks.com/?p=398054",
+          "author": "Andy Bell",
+          "description": "It’s been a… year, huh? I think the most common emoji I’ve seen this year is “Face with Bags Under Eyes” (🫩) and that says a lot. One thing is for sure: the industry we make a living in is …\nWhen Everything Has Changed, What Do We Do Next? originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
+          "link": "https://css-tricks.com/when-everything-has-changed/",
+          "publishedOn": "2026-11-18T14:55:21.000Z",
+          "wordCount": 3996,
+          "title": "When Everything Has Changed, What Do We Do Next?",
+          "imageUrl": "https://css-tricks.com/wp-content/uploads/2018/06/brain-gears.png"
+        },
+        {
+          "id": "https://css-tricks.com/?p=395816",
+          "author": "Lee Meyer",
+          "description": "Imagine a CSS karaoke machine that displays a ball bouncing on text that incrementally highlights, based on progress through via speech recognition and running that kind of animation as a single predictable, holistic effect driven by one progress value.\nStaggering Scroll-Driven Animations with animation-range-start originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
+          "link": "https://css-tricks.com/staggering-scroll-driven-animations-with-animation-range-start/",
+          "publishedOn": "2026-11-16T16:47:05.000Z",
+          "wordCount": 3563,
+          "title": "Staggering Scroll-Driven Animations with animation-range-start",
+          "imageUrl": "https://css-tricks.com/wp-content/uploads/2019/06/staggered-items.png"
+        },
+        {
+          "id": "https://css-tricks.com/?p=397800",
+          "author": "Geoff Graham",
+          "description": "A big ol' roundup of Black Friday deals on front-end courses from the best independent publishers and educators in the business.\n10 Big Ol’ 2027 Black Friday Deals originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
+          "link": "https://css-tricks.com/2027-front-end-black-friday-deals/",
+          "publishedOn": "2026-11-13T14:05:24.000Z",
+          "wordCount": 2916,
+          "title": "10 Big Ol’ 2027 Black Friday Deals",
+          "imageUrl": "https://css-tricks.com/wp-content/uploads/2022/11/education-brackets.jpg"
+        },
+        {
+          "id": "https://css-tricks.com/?p=397598",
+          "author": "Andy Clarke",
+          "description": "Too many websites look alike. They use familiar layouts, repeat the same patterns, and often leave little impression once you’ve moved on. Andy Clarke explores how understanding a company’s story can lead to more distinctive designs, using modular and compound grids to create layouts with character.\nBeyond 12 Columns: Designing Layouts With Personality originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
+          "link": "https://css-tricks.com/beyond-12-columns/",
+          "publishedOn": "2026-11-12T16:06:55.000Z",
+          "wordCount": 3719,
+          "title": "Beyond 12 Columns: Designing Layouts With Personality",
+          "imageUrl": "https://css-tricks.com/wp-content/uploads/2026/10/css-tricks-1-8.webp"
+        },
+        {
+          "id": "https://css-tricks.com/?p=396572",
+          "author": "Jens Oliver Meiert",
+          "description": "Is the technique inspired by the DRY principle by identifying and reducing (if not eliminating) CSS declaration repetition still a relevant optimization strategy?\nCSS Optimization: Is Using Declarations Just Once (UDJO) Still Effective Today? originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
+          "link": "https://css-tricks.com/css-using-declarations-just-once/",
+          "publishedOn": "2026-11-10T16:42:18.000Z",
+          "wordCount": 2958,
+          "title": "CSS Optimization: Is Using Declarations Just Once (UDJO) Still Effective Today?",
+          "imageUrl": "https://css-tricks.com/wp-content/uploads/2018/04/ellipses-brackets.jpg"
+        },
+        {
+          "id": "https://css-tricks.com/?p=397812",
+          "author": "Geoff Graham",
+          "description": "Things look a little different around here? I hope so because we just pushed a site redesign! Here's everything new with the 20th(!!) version of CSS-Tricks.\nCSS-Tricks, Version 20 originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
+          "link": "https://css-tricks.com/css-tricks-version-20/",
+          "publishedOn": "2026-11-09T15:49:48.000Z",
+          "wordCount": 5030,
+          "title": "CSS-Tricks, Version 20",
+          "enclosure": {
+            "url": "https://css-tricks.com/wp-content/uploads/2026/11/css-tricks-20-theme-tiggle.mp4",
+            "length": "7389584",
+            "type": "video/mp4"
+          },
+          "imageUrl": "https://css-tricks.com/wp-content/uploads/2026/11/screenshot.png"
+        },
+        {
+          "id": "https://css-tricks.com/?p=397890",
+          "author": "Geoff Graham",
+          "description": "Hey you wonderful RSS subscribers! We just soft-pushed a site redesign and wanted to give ya'll the first heads-up. A full write-up is coming but here are the high-level details.\nRSS Club: CSS-Tricks Redesign Preview originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
+          "link": "https://css-tricks.com/css-tricks-redesign-preview/",
+          "publishedOn": "2026-11-06T18:52:59.000Z",
+          "wordCount": 2475,
+          "title": "RSS Club: CSS-Tricks Redesign Preview",
+          "imageUrl": "https://css-tricks.com/wp-content/uploads/2026/11/screenshot.png"
+        },
+        {
+          "id": "https://css-tricks.com/?p=396817",
+          "author": "Stu Robson",
+          "description": "Stu created tidy-typography.css: a style reset for taming typography with modern CSS features for everything from fluid typography and vertical rhythm, to hyphens and variable fonts.\nTaming Typography: Building a Modern CSS Reset originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
+          "link": "https://css-tricks.com/taming-typography-modern-css-reset/",
+          "publishedOn": "2026-11-05T14:55:31.000Z",
+          "wordCount": 4765,
+          "title": "Taming Typography: Building a Modern CSS Reset",
+          "imageUrl": "https://css-tricks.com/wp-content/uploads/2019/02/text-wrap.png"
+        },
+        {
+          "id": "https://css-tricks.com/?p=397777",
+          "author": "Geoff Graham",
+          "description": "The AI 2027 Conference is a live online day for designers and engineers on where AI stands today, what to expect in 2027, and where teams are getting it right.\nSmashing AI Conference originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
+          "link": "https://css-tricks.com/smashing-ai-conference/",
+          "publishedOn": "2026-11-04T15:02:51.000Z",
+          "wordCount": 1967,
+          "title": "Smashing AI Conference",
+          "imageUrl": "https://css-tricks.com/wp-content/uploads/2026/11/all.png"
+        },
+        {
+          "id": "https://css-tricks.com/?p=397741",
+          "author": "Temani Afif",
+          "description": "Combining :nth-child with style queries and sibling-index() to conditionally select child elements.\nRe-Implementing :nth-child() With Modern CSS originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
+          "link": "https://css-tricks.com/re-implementing-nth-child-with-modern-css/",
+          "publishedOn": "2026-11-03T14:50:32.000Z",
+          "wordCount": 3644,
+          "title": "Re-Implementing :nth-child() With Modern CSS",
+          "imageUrl": "https://css-tricks.com/wp-content/uploads/2026/11/nth-child-3n.webp"
+        },
+        {
+          "id": "https://css-tricks.com/?p=397698",
+          "author": "Daniel Schwarz",
+          "description": "This is the final issue of What’s !important on CSS-Tricks.com. The good news is that it’s coming back in an expanded form as the CSS-Tricks newsletter. I had ya there for a second, didn’t I? Sorry, I couldn’t decide whether to trick or treat, so I went for both. Happy Halloween\nWhat’s !important #20: GTA 6 Scroll Effects, Scrollspies, random() originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
+          "link": "https://css-tricks.com/whats-important-20/",
+          "publishedOn": "2026-11-02T15:06:07.000Z",
+          "wordCount": 2814,
+          "title": "What’s !important #20: GTA 6 Scroll Effects, Scrollspies, random()",
+          "imageUrl": "https://css-tricks.com/wp-content/uploads/2026/10/wi20-1.jpg"
+        }
+      ],
+      "group": null,
+      "maxArticles": null
+    },
+    {
+      "title": "freeCodeCamp Programming Tutorials: Python, JavaScript, Git & More",
+      "feedUrl": "https://www.freecodecamp.org/news/rss/",
+      "siteUrl": "https://www.freecodecamp.org/news/",
+      "articles": [
+        {
+          "id": "6b0740e9d9c19e6e465e6cbf",
+          "author": "Shradha Puri",
+          "description": "Have you ever found yourself waking up feeling perfectly normal and then being told by your wearable app that you've slept poorly? And perhaps not only that, but somehow finding yourself starting to f",
+          "link": "https://www.freecodecamp.org/news/how-wearables-can-turn-your-body-into-a-dashboard/",
+          "publishedOn": "2026-11-25T20:11:21.000Z",
+          "wordCount": 3932,
+          "title": "How Wearables Can Turn Your Body Into a Dashboard",
+          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/6103d1de-159f-474e-9981-b1c84778c5ff.png"
+        },
+        {
+          "id": "6b073bc61949010821f01797",
+          "author": "Ijeoma Igboagu",
+          "description": "When you're learning AWS, Amazon S3 is one of the services you're likely to come across early. Storage is one of the core components of cloud computing, and S3 makes it easy to store and manage files",
+          "link": "https://www.freecodecamp.org/news/how-to-deploy-to-amazon-s3-using-gitlab-ci-cd-and-aws-oidc-without-aws-access-keys/",
+          "publishedOn": "2026-11-25T19:49:25.000Z",
+          "wordCount": 4857,
+          "title": "How to Deploy to Amazon S3 Using GitLab CI/CD and AWS OIDC Without AWS Access Keys",
+          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/6c616b65-646a-49ca-8d72-22ce52ea4426.png"
+        },
+        {
+          "id": "6b06284b7f6906157677974a",
+          "author": "Ajay Patel",
+          "description": "If you've created a Next.js project with shadcn/ui recently, there's a good chance dark mode is already set up. I noticed this while looking through a fresh project. I opened app/globals.css expecting",
+          "link": "https://www.freecodecamp.org/news/how-to-set-up-and-customize-light-and-dark-mode-in-shadcn-with-next-js/",
+          "publishedOn": "2026-11-25T00:14:03.000Z",
+          "wordCount": 6569,
+          "title": "How to Set Up and Customize Light and Dark Mode in shadcn with Next.js",
+          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e0f2c2e490269cb30227a2b/cec83f18-c647-46a4-a7ca-125aea525bed.png"
+        },
+        {
+          "id": "6b061084d3cd7eb63b3e05fa",
+          "author": "Reetain Raina",
+          "description": "Phishing attacks are getting harder to recognize. And no, it isn't just because hackers have become better at hiding spelling mistakes. Some phishing emails now look almost identical to genuine securi",
+          "link": "https://www.freecodecamp.org/news/how-phishing-attacks-work/",
+          "publishedOn": "2026-11-24T22:32:36.000Z",
+          "wordCount": 4948,
+          "title": "How Phishing Attacks Actually Work (And How Developers Can Spot Them)",
+          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/cb02608a-4ac9-48f2-8d81-5c5684ab9892.png"
+        },
+        {
+          "id": "6b05b3498a6cb0ff981c0f3f",
+          "author": "Beau Carnes",
+          "description": "The Microsoft Azure AI Fundamentals (AI-901) is an entry-level certification that covers AI concepts, Microsoft Foundry, and a set of Azure AI services. It replaces the AI-900, and its exam guide is o",
+          "link": "https://www.freecodecamp.org/news/pass-the-microsoft-azure-ai-fundamentals-ai-901-certification-exam/",
+          "publishedOn": "2026-11-24T15:54:49.000Z",
+          "wordCount": 1588,
+          "title": "Pass the Microsoft Azure AI Fundamentals (AI-901) Certification Exam",
+          "imageUrl": "https://i.ytimg.com/vi/rCx4SCd4N-s/maxresdefault.jpg"
+        },
+        {
+          "id": "6b04590fe116d564954b31ad",
+          "author": "Rajdeep Singh",
+          "description": "GitHub CLI is a command-line tool that lets you manage GitHub's web features right in your local terminal. You can manage repositories, issues, pull requests, and automation workflows without needing",
+          "link": "https://www.freecodecamp.org/news/how-to-use-the-github-cli-with-github-actions/",
+          "publishedOn": "2026-11-23T15:17:35.000Z",
+          "wordCount": 3263,
+          "title": "How to Use the GitHub CLI with GitHub Actions",
+          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/4765e26b-1a6a-4ad7-9030-ac357eea5432.png"
+        },
+        {
+          "id": "6b04581bc6f7393e301ba3cd",
+          "author": "Chidiebere Njoku",
+          "description": "Working on machine learning projects in production can be a bit challenging. If you've built models in real-world environments, you know how quickly things get complicated once you step outside the cl",
+          "link": "https://www.freecodecamp.org/news/how-to-standardize-mlops-reporting-and-evaluation-using-an-open-source-python-package/",
+          "publishedOn": "2026-11-23T15:13:31.000Z",
+          "wordCount": 4006,
+          "title": "How to Standardize MLOps Reporting and Evaluation using an Open Source Python Package",
+          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/6b9dbd57-7ff7-497d-9b6c-7c5810f2ec81.png"
+        },
+        {
+          "id": "6b0457f1f1e50f6d0a06ec3f",
+          "author": "Manish Shivanandhan",
+          "description": "Enterprise AI traffic is hard to secure because security-relevant information is often inside an otherwise legitimate connection. A developer can send source code to a coding assistant over HTTPS. An",
+          "link": "https://www.freecodecamp.org/news/ai-network-firewalls-for-enterprise-security-architecture/",
+          "publishedOn": "2026-11-23T15:12:49.000Z",
+          "wordCount": 2407,
+          "title": "AI Network Firewalls for Enterprise Security Architecture",
+          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/a1dcbb09-9eb5-4c61-99c3-3da86dd82dea.png"
+        },
+        {
+          "id": "6b009404336f5868385eb26f",
+          "author": "Chosen Vincent",
+          "description": "When an API releases a new version, every developer using it has to update their code. If they only get a changelog entry that says “pagination now uses cursors,” then they’ll have to figure things ou",
+          "link": "https://www.freecodecamp.org/news/how-to-write-an-api-migration-guide/",
+          "publishedOn": "2026-11-20T18:40:04.000Z",
+          "wordCount": 5874,
+          "title": "How to Write an API Migration Guide (With a Real Example)",
+          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/47f2ef1a-31ff-4032-9f99-f98e293f7d92.png"
+        },
+        {
+          "id": "6aff718ab7bbd995ee693880",
+          "author": "Lakshmi Mahabaleshwara",
+          "description": "Healthcare generates huge amounts of data every day, from patient visits and lab results to diagnoses, medications, and medical imaging. For developers and data engineers building healthcare applicati",
+          "link": "https://www.freecodecamp.org/news/how-to-generate-synthetic-healthcare-data-using-synthea-a-hands-on-tutorial/",
+          "publishedOn": "2026-11-19T22:00:42.000Z",
+          "wordCount": 5000,
+          "title": "How to Generate Synthetic Healthcare Data Using Synthea: A Hands On Tutorial",
+          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/17f495db-a70b-427b-a69d-4b200d573081.png"
+        },
+        {
+          "id": "6aff37e26fa61df077387de3",
+          "author": "Bala Priya C",
+          "description": "Web scraping in Python usually starts with requests and Beautiful Soup. While this works well for static pages, it gets harder when a site loads content with JavaScript, blocks repeated requests, or c",
+          "link": "https://www.freecodecamp.org/news/how-to-scrape-websites-in-python-with-olostep/",
+          "publishedOn": "2026-11-19T17:54:42.000Z",
+          "wordCount": 2968,
+          "title": "How to Scrape Websites in Python with Olostep",
+          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/b1f48704-57ee-42f1-8687-766ff3abb630.png"
+        },
+        {
+          "id": "6aff2ffbede28e00513a0715",
+          "author": "Bhavin Sheth",
+          "description": "Contracts, invoices, medical reports, and scanned ID cards are often converted to PDF files. And if one of them ends up in the wrong inbox or on a shared drive, anyone can open it. Adding a password f",
+          "link": "https://www.freecodecamp.org/news/build-pdf-password-protector-javascript/",
+          "publishedOn": "2026-11-19T17:20:58.000Z",
+          "wordCount": 8036,
+          "title": "How to Build a Browser-Based PDF Password Protector Using JavaScript",
+          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/3ad5640f-31b1-412d-a20c-d1180ae363f2.png"
+        },
+        {
+          "id": "6afdc8c04e123f818c6a048e",
+          "author": "Beau Carnes",
+          "description": "Data structures such as arrays, linked lists, stacks, queues, hash tables, trees, heaps, and graphs determine how a program stores data and how fast it can search, insert, and remove items. Big O nota",
+          "link": "https://www.freecodecamp.org/news/learn-data-structures-and-algorithms-in-python-with-visualizations/",
+          "publishedOn": "2026-11-18T15:48:16.000Z",
+          "wordCount": 1662,
+          "title": "Learn Data Structures and Algorithms in Python with Visualizations",
+          "imageUrl": "https://i.ytimg.com/vi/ybe6EGe_wjo/maxresdefault.jpg"
+        },
+        {
+          "id": "6afba1044c9d975934925ee6",
+          "author": "Samuel Tosin",
+          "description": "Therapy progress notes are written records of what happened during a therapy session. They may include what a client said, what the therapist observed, the topics discussed, and plans for the next ses",
+          "link": "https://www.freecodecamp.org/news/build-nlp-pipeline-python-therapy-notes/",
+          "publishedOn": "2026-11-17T00:34:12.000Z",
+          "wordCount": 7958,
+          "title": "How to Build an NLP Pipeline in Python to Analyze Therapy Progress Notes",
+          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5fc16e412cae9c5b190b6cdd/2573405d-995c-4738-862d-0fadc243446c.png"
+        },
+        {
+          "id": "6afb9d63e1e477f325473f68",
+          "author": "David Aniebo",
+          "description": "Most translation features work the same way. The user types text, your app sends it to a translation API, and the API sends a translation back. That works, but every request adds cost and latency, and",
+          "link": "https://www.freecodecamp.org/news/how-to-build-a-translator-with-chrome-s-built-in-ai/",
+          "publishedOn": "2026-11-17T00:18:42.000Z",
+          "wordCount": 8170,
+          "title": "How to Build a Translator with Chrome’s Built-In AI",
+          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5fc16e412cae9c5b190b6cdd/1d251ce9-4e88-476b-9a54-0face0578c19.png"
+        },
+        {
+          "id": "6af88630044134836d5c4f7d",
+          "author": "Beau Carnes",
+          "description": "GLM-5.3-Flash combines linear and sparse attention, a mixture-of-experts design, and manifold constrained hyperconnections. A scaled-down version with 25 million parameters can be built in Python and",
+          "link": "https://www.freecodecamp.org/news/build-and-train-a-glm-53-flash-model-from-scratch-with-python/",
+          "publishedOn": "2026-11-14T16:02:56.000Z",
+          "wordCount": 1661,
+          "title": "Build and Train a GLM-5.3-Flash Model From Scratch with Python",
+          "imageUrl": "https://i.ytimg.com/vi/-gfgQfw2g_E/maxresdefault.jpg"
+        },
+        {
+          "id": "6af7069e2028f50f83240511",
+          "author": "Manish Shivanandhan",
+          "description": "Coding agents now write code faster than most CI pipelines can check it. In April 2026, GitHub COO Kyle Daigle said that his platform was handling 275 million commits a week, on pace for 14 billion in",
+          "link": "https://www.freecodecamp.org/news/speed-up-ci-in-the-age-of-ai-written-code/",
+          "publishedOn": "2026-11-13T12:46:22.000Z",
+          "wordCount": 3253,
+          "title": "How to Speed Up CI in the Age of AI-Written Code",
+          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5fc16e412cae9c5b190b6cdd/d1609f3b-9a5c-402f-b04d-30349dd2e10e.png"
+        },
+        {
+          "id": "6af6f326f94aa3564f351d31",
+          "author": "Yemi Ojedapo",
+          "description": "When a column is removed from a source database or dataset, the next pipeline run usually fails, making the problem easy to detect. But when a field keeps the same name and data type but its meaning c",
+          "link": "https://www.freecodecamp.org/news/schema-drift-vs-semantic-drift-in-data-pipelines/",
+          "publishedOn": "2026-11-13T11:23:18.000Z",
+          "wordCount": 6311,
+          "title": "Schema Drift vs. Semantic Drift in Data Pipelines",
+          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/ae47b7ae-2c13-49b9-bad7-a20a28edbecb.png"
+        },
+        {
+          "id": "6af6ea1b6758a8ccb76659d6",
+          "author": "Bhavin Sheth",
+          "description": "Before anyone films a video, shoots an ad or draws the final pages of a comic, someone usually sketches the plan as a storyboard: one picture per shot, in order, with a short note about what happens a",
+          "link": "https://www.freecodecamp.org/news/build-image-storyboard-to-pdf-tool-javascript/",
+          "publishedOn": "2026-11-13T10:44:43.000Z",
+          "wordCount": 9808,
+          "title": "How to Build a Browser-Based Image Storyboard to PDF Tool Using JavaScript",
+          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5fc16e412cae9c5b190b6cdd/eb2e1525-11db-47ef-a27c-b0672184efe8.png"
+        },
+        {
+          "id": "6af33ff6e6a1d476dd025c20",
+          "author": "Beau Carnes",
+          "description": "AI coding agents such as Codex read your codebase, edit multiple files, and run commands and tests while they work through larger tasks with you. In Codex, an AGENTS.md file holds persistent instructi",
+          "link": "https://www.freecodecamp.org/news/learn-agentic-coding-with-codex-ai-coding-agents/",
+          "publishedOn": "2026-11-10T16:01:58.000Z",
+          "wordCount": 1693,
+          "title": "Learn Agentic Coding with Codex & AI Coding Agents",
+          "imageUrl": "https://i.ytimg.com/vi/ajfQWhGQGLE/maxresdefault.jpg"
+        },
+        {
+          "id": "6af31a20042fa071f004461c",
+          "author": "Reetain Raina",
+          "description": "Sending a 5 GB video file might seem simple. You select the file, click Upload, wait for the progress bar to finish, and share a link with someone. But there are several things happening in the backgr",
+          "link": "https://www.freecodecamp.org/news/how-file-transfer-services-work/",
+          "publishedOn": "2026-11-10T13:20:32.000Z",
+          "wordCount": 5200,
+          "title": "What Happens When You Upload a Large File & Generate a Temporary Download Link",
+          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5fc16e412cae9c5b190b6cdd/5ab5b73d-ffb5-4c71-91b7-648b69bb79b7.png"
+        },
+        {
+          "id": "6aee2d6e123f77519047915d",
+          "author": "Bhavin Sheth",
+          "description": "PDF files are commonly used to share presentations, scripts, reports, lesson materials, comic pages, and other visual documents. But reviewing a long PDF page by page can take time, especially when so",
+          "link": "https://www.freecodecamp.org/news/build-pdf-storyboard-generator-javascript/",
+          "publishedOn": "2026-11-06T19:41:34.000Z",
+          "wordCount": 14368,
+          "title": "How to Build a PDF Storyboard Generator Using JavaScript",
+          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/e8109e42-db7b-4690-9d2b-2be82ab57943.png"
+        },
+        {
+          "id": "6aedfb097070ca4b7e00e608",
+          "author": "Beau Carnes",
+          "description": "A top-down action roguelite only works when combat feels sharp, rooms feel connected, and every run asks you to trade power for risk. Godot 4 has the tools for that, but most tutorials stop before tho",
+          "link": "https://www.freecodecamp.org/news/godot-4-roguelike-course-build-a-complete-top-down-action-game/",
+          "publishedOn": "2026-11-06T16:06:33.000Z",
+          "wordCount": 1675,
+          "title": "Godot 4 Roguelike Course – Build a Complete Top-Down Action Game",
+          "imageUrl": "https://cdn.hashnode.com/uploads/gql/5f68e7df6dfc523d0a894e7c/1bca1e16-d488-4afc-bc2f-ede5902092c4.jpg"
+        },
+        {
+          "id": "6aecb9efa7a2ab6fb8e3fe94",
+          "author": "Ajay Patel",
+          "description": "If you've built a couple of React Native apps, the following probably feels familiar. You start with a colors.ts file and a simple Button component. Everything looks fine at first. Then the design cha",
+          "link": "https://www.freecodecamp.org/news/how-to-use-shadcn-ui-in-react-native-applications-full-handbook/",
+          "publishedOn": "2026-11-05T17:16:30.000Z",
+          "wordCount": 13742,
+          "title": "How to Use shadcn/ui in React Native Applications [Full Handbook]",
+          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/ddea2027-27b4-407e-83a5-d84bfd295627.png"
+        },
+        {
+          "id": "6aeba47df91e889efe09a17a",
+          "author": "Reetain Raina",
+          "description": "CAPTCHAs are something most of us have come across while browsing the internet. Sometimes we're asked to identify traffic lights in pictures, solve a small puzzle, or simply tick a box to confirm we'r",
+          "link": "https://www.freecodecamp.org/news/captcha-farm-attack/",
+          "publishedOn": "2026-11-04T21:32:45.000Z",
+          "wordCount": 3831,
+          "title": "What a CAPTCHA Farm Attack Actually Looks Like",
+          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/392975d9-8fb2-4311-bbd9-8ec42af322ef.png"
+        },
+        {
+          "id": "6aeb864c3b9bd5f8621e17c4",
+          "author": "Quincy Larson",
+          "description": "freeCodeCamp just turned 12 years old. And so did our beloved forum. And today I'm thrilled to say that the forum is now focused on discussions rather than Q&A. This is thanks to Socrates, a new tool",
+          "link": "https://www.freecodecamp.org/news/introducing-socrates-and-the-new-freecodecamp-forum/",
+          "publishedOn": "2026-11-04T19:23:56.000Z",
+          "wordCount": 1739,
+          "title": "Introducing Socrates and the New freeCodeCamp Forum",
+          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/6b482fb0-6ce1-4cd9-8241-e83e65c390f8.png"
+        },
+        {
+          "id": "6aea2f4db1deb69c0283692a",
+          "author": "Saar Twito",
+          "description": "Let's say you've built a website. You've invested in the design, bought a domain, and so on. But a website isn't only what you see on the screen. A lot happens behind the scenes. You have to understan",
+          "link": "https://www.freecodecamp.org/news/fix-common-technical-seo-issues/",
+          "publishedOn": "2026-11-03T19:00:29.000Z",
+          "wordCount": 7201,
+          "title": "How to Find and Fix Common Technical SEO Issues on Your Website",
+          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/8d158690-136a-44a2-aa34-e24be77e004c.png"
+        },
+        {
+          "id": "6aea2aaffbe759481e70cb16",
+          "author": "jabo Landry",
+          "description": "If you have certain lines of code that repeat over and over again in a project, there's a pretty standard solution for it: using a function. But what about when you have the same project file setup th",
+          "link": "https://www.freecodecamp.org/news/how-to-automate-docker-image-creation-for-postgres-using-shell/",
+          "publishedOn": "2026-11-03T18:40:47.000Z",
+          "wordCount": 5029,
+          "title": "How to Automate Docker Image Creation for Postgres Using Shell Commands",
+          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/60aa4c00-42d7-4e36-84b4-89f55b140dca.png"
+        },
+        {
+          "id": "6aea10a0338bcff0a27d3b67",
+          "author": "Reetain Raina",
+          "description": "Let's say a design studio gets a new client project. The branding is ready, the wireframes are approved, the Figma file is polished, and every screen looks pretty much perfect. Then the developer join",
+          "link": "https://www.freecodecamp.org/news/freelance-developer-design-studios/",
+          "publishedOn": "2026-11-03T16:49:36.000Z",
+          "wordCount": 4271,
+          "title": "How to Partner with Design Studios on Client Builds: A Freelance Developer's Guide",
+          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/4192997d-6653-4cd6-a51f-22c379b2565c.png"
+        }
+      ],
+      "group": "默认",
+      "maxArticles": null
+    },
+    {
       "title": "InfoQ 推荐",
       "feedUrl": "https://rsshub.rssforever.com/infoq/recommend",
       "siteUrl": "https://www.infoq.cn",
       "articles": [
+        {
+          "id": "https://www.infoq.cn/article/WoDauuU0C7iFk5XyWtsK",
+          "author": "作者：Daniel Curtis",
+          "description": "Qwik 最初是由 Builder.io\" 开发的一个可恢复 JavaScript 框架。刚刚发布的 2.0 候选版本\"（RC）旨在重写服务器端渲染 HTML 中可恢复状态的编码方式，并引入了实验性的乱序流式传输功能。该候选版本于 2026 年 10 月 1 日发布，地址为 @qwik.dev/core@2.0.0-rc.0，距离当初的设计文章“迈向 Qwik 2.0\"”发布已经过去约两年零八个月。\n\n在 v1 中，Qwik 通过在渲染后的正文中穿插  和  等 HTML 注释标记来传播状态更新，以此标记组件边界以及需要更新的文本节点。这种方法强制要求进行单次有序写入，增加了 CPU 和内存开销，并且使得乱序流式传输无法实现，因为一次缓慢的读取操作会阻塞其后的所有操作。在 v2 中，这些注释已经被移除，取而代之的是将状态和虚拟节点信息压缩为两个",
+          "link": "https://www.infoq.cn/article/WoDauuU0C7iFk5XyWtsK",
+          "publishedOn": "2026-11-29T03:00:00.000Z",
+          "wordCount": 4423,
+          "title": "Qwik 2.0 RC：替换 HTML 注释标记，实现更快的响应速度和无序流式传输",
+          "imageUrl": "https://static001.infoq.cn/resource/image/75/cd/7563dd0ace8edabdb650fddaaf060fcd.jpg"
+        },
+        {
+          "id": "https://www.infoq.cn/article/xKUCY2MvJKSaJ4SkXkG7",
+          "author": "作者：Craig Risi",
+          "description": "Datadog\" 正在扩展其 Agent Observability 平台\"，新增 Online Experiments\" 能力，让工程团队能够基于真实生产流量比较 AI 智能体的不同版本，而不是完全依赖预定义的评估数据集。该能力将智能体评估得分与延迟、token 消耗、执行成本和错误数等运营指标结合起来，帮助团队确认对模型、提示词、检索策略或工具的改动是否真正改进了智能体。\n\n本次发布旨在解决智能体开发中一个日益凸显的难题：在受控测试中表现更好的改动在面对不可预测的用户请求时行为可能会有很大不同。Datadog 将受控实验、生产遥测和执行轨迹结合在一起，为团队提供关于最终结果以及结果背后的行为细节。\n\n离线评估仍然是智能体开发的重要组成部分。团队可以针对不同版本运行预定义数据集，在部署前评估输出结果并识别已知的功能退化问题。\n\n然而，这些评估的代表性完全取决于所使用的数据集和评分标准。新的用户工作流、意外请求以及工具响应的变化都可能暴露现有测试用例从未预见到的缺陷。\n\n在线实验则针对这一短板，基于真实用户交互来评估智能体行为。团队可以将对照版本与修改后的变体进行比较，通过在两者之间随机分配生产流量降低用户请求差异带来的影响。\n\n这能更真实地反映智能体在实际工作负载下的表现，同时帮助团队识别出新场景，并最终将其补充进离线回归数据集。\n\nDatadog 将 Agent Observability 评估器与 Experiments 能力集成，支持将评估得分和常规运行指标放在一起对比。\n\n团队可以在跟踪执行时长、token 消耗、估算成本和工作流错误的同时评估回答质量、准确性和完整性。功能开关（Feature Flags）\"机制用于管理流量分配，让工程师能够在全量发布之前先让一小部分用户接触到某项改动。\n\n这一点很重要，因为几乎不存在只有收益、没有代价的优化。更便宜的模型可能需要更多重试，而修订后的检索策略可能提升证据质量，但会增加执行时间。\n\nDatadog 还将实验结果与单个智能体执行轨迹关联起来。工程师可以检查工具调用、传入参数和返回结果，搞清楚某个变体为何表现出差异化。\n\n文中举例的实验对 GPT‑5.6 Luna 与 GPT‑6 Luna 进行了对照，并在两者之间均分流量。一个大模型评估器会从 1 到 5 分对调查质量进行评分，考量准确性、完整性以及结论是否有可用的证据支撑。\n\n实验结果显示，新模型预估成本下降了 44.3%，而质量得分仍很接近，分别为 3.84 和 3.86。\n但运营结果暴露出潜在问题。新模型的执行时长和工作流错误估计有所上升，但置信区间过宽，无法确定存在明确的回归问题。\n\n通过检查执行轨迹发现，新模型也更频繁地提供无效工具参数，但通常能在重试后恢复。这个问题在整体质量评分中很难充分体现出来。\n\nDatadog 利用这一发现在推进模型变更前改进了工具处理逻辑。失败的调用也为新增离线回归测试提供了候选用例。\n\n并非只有 Datadog 在尝试解决这一问题。LangSmith\" 和 Langfuse\" 等工具提供了智能体追踪与评估能力，而 LaunchDarkly\" 等实验平台则支持受控的功能发布。Datadog 的方案是在其现有可观测性生态系统中把这些关注点连接起来，将评估结果与生产实验和执行证据直接关联起来。\nDatadog 的核心理念是：在线实验可以在生产环境行为和开发测试之间构建反馈闭环。线上出现的意外故障会转化为新的回归测试用例，后续再通过实验验证修复方案是否真正生效。\n\n重要的转变在于：不再只关注智能体是否通过了预定义评估，而是要确认它在真实环境下是否表现更好。对于智能体工程而言，生产实验或许会变得与传统软件测试同样重要。\n\n【声明：本文由InfoQ翻译，未经许可禁止转载。】\n\n查看英文原文：https://www.infoq.com/news/2026/11/datadog-ai-agent-observability/\"",
+          "link": "https://www.infoq.cn/article/xKUCY2MvJKSaJ4SkXkG7",
+          "publishedOn": "2026-11-29T02:00:00.000Z",
+          "wordCount": 3888,
+          "title": "Datadog 将生产环境实验能力引入 AI 智能体可观测性",
+          "imageUrl": "https://static001.infoq.cn/resource/image/9c/35/9c1297e00755aaed61f90e728dd4f035.jpg"
+        },
+        {
+          "id": "https://www.infoq.cn/article/0vENa5PmrC00iIImGgI6",
+          "author": "AICon 全球人工智能开发与应用大会",
+          "description": "AI 正在从回答问题的辅助工具，走向能够理解目标、调用系统并完成任务的工作承担者。当 Agent 真正进入企业流程，挑战不再只是「如何把 AI 做出来」，而是哪些工作可以交给 AI、如何验收结果，以及怎样管理它的权限、成本与风险。\n\n12 月 18 日-19 日，2026 年 AICon 人工智能开发与应用大会 · 北京站\"将在北京新云南皇冠假日酒店举办。本届大会以「探索 AI 应用边界」为主题，设置 13 大技术专题，全日程共计近 60 场演讲，覆盖大模型后训练、推理优化、Agent 工程、知识工程、智能体评测与安全、自进化系统、AI 软件交付、原生架构及组织变革等核心方向。来自阿里巴巴、腾讯、蚂蚁集团、快手、京东、淘天、微软、华为、火山引擎、荣耀、携程、货拉拉、商汤、网易、科大讯飞、飞猪，以及清华大学、北京大学等高校与科研机构等一线技术专家，将系统分享 AI 在真实生产环境中的系统规模、任务效果、人工介入、运行成本、失败经验与架构取舍。\n\n快猫星云联合创始人秦晓辉已确认出席 “AI 原生架构的演进与治理\"” 专题，并发表题为《如何构建并实践生产级 SRE Agent？\"》的主题分享。AI SRE 进入真实运维后，难点往往不在模型能不能回答问题，而在它能否在多人协作、生产权限和长会话里可靠地完成任务。\n\n秦晓辉本次分享，基于一个 AI SRE 平台的生产工程实践，拆解三个运行时问题：一是多人群聊中，身份如何跟着任务走、资料如何在放进执行环境前按范围加载、业务接口如何用按发起人签发的临时凭据鉴权，以及凭据如何经专用通道交付而不进入 Shell 环境；二是长会话每轮重发整段上下文时，如何保持提示词前缀稳定，并及时发现缓存失效；三是在“没有报错”的表象下，如何结合工程信号、用户中断与 LLM-as-a-Judge 审计会话，把发现落到正确位置并分流验证。最后分享团队用 AI 协…",
+          "link": "https://www.infoq.cn/article/0vENa5PmrC00iIImGgI6",
+          "publishedOn": "2026-11-29T02:00:00.000Z",
+          "wordCount": 3965,
+          "title": "如何构建并实践生产级 SRE Agent？｜AICon北京",
+          "imageUrl": "https://static001.infoq.cn/resource/image/10/a3/10a1ca53cfb37d17880d885936ced8a3.png"
+        },
+        {
+          "id": "https://www.infoq.cn/article/7KVcvo2OcctG72LS3FrA",
+          "author": "作者：Daniel Curtis",
+          "description": "Dropbox 工程团队发布了一篇详细文章\"，介绍其内部 Cookie 审计器如何验证 200 多个 Web 页面的用户同意行为，展现了企业在大规模维持隐私合规时面临的实际挑战。文章由 Yasmin McDowell 和 Lawrence Good 撰写，介绍了一套基于 Playwright\" 的系统。该系统会像一名注重隐私的访问者一样浏览页面，检查页面加载的 Cookie 是否符合用户明确表达的偏好。\n\n审计器会对范围内的每个页面分别运行三项测试：一项模拟普通美国访问者，一项模拟欧盟访问者，第三项则发送全球隐私控制（GPC）信号。每项测试都会从一个全新且相互隔离、不包含任何现有 Cookie 的浏览器上下文开始，以还原新访问者看到的页面。在执行任何交互之前，审计器会记录已经加载的 Cookie，验证它们是否符合相应场景的预期基线；随后定位页面上的同意控件，拒绝非必要 Cookie，重新加载页面，并检查该偏好是否仍然有效。\n\n审计器不会通过文本识别这些控件。Dropbox 支持 22 种语言，同意横幅可能以浮动元素、偏好设置窗口或页脚链接的形式出现，因此审计器会直接操作底层的同意元素，而不是依赖按钮标签。Dropbox 还做出了一项务实的设计选择：将 Cookie 分类信息保存在审计器源代码之外。这样，隐私团队无须等待工程版本发布，就能更新获批 Cookie 清单和已知例外情况。由于同意横幅也是 Dropbox 内部开发的，审计器可以直接接入现有基础设施，而不必在第三方产品外再封装一层。\n\nDropbox 还构建了一款被称为“审计器的审计器”的配套 URL 检测工具，利用流量数据发现 Dropbox 所有仍在运行的 Web 页面。系统会将数十亿条访问记录筛选成一份规模可控的唯一路径清单，然后按照同意逻辑进行分组，使代表性 URL 可以覆盖大量相似页面。\n\n@slashgear/gdpr-cookie-scanner 等项目提供了开源 CLI，可以按照 0 到 100 分评估 GDPR 行为，并与 GitHub Actions 集成；ConsentCrawl\" 则支持超过 25 个同意管理平台，其中包括 OneTrust、CookieBot 和 TrustArc Truste。荷兰最近的一项研究\"使用 Playwright 分析了 6168 个政党网站 URL，检查其是否在未经用户同意的情况下进行追踪。这表明，同样的浏览器自动化方法正逐渐成为学术隐私研究中的标准做法。\n\n有兴趣构建类似工具的平台工程师，可以在近期发布的 qaskills.sh 指南\"中查看最小化 Playwright 断言的大致形式。\n\n目前，该审计器每周都会为隐私和工程团队生成一份报告，将疑似违规与已知误报分开，并跟踪历史趋势。Dropbox 计划在下一次迭代中，将检测结果直接发送给各个页面的负责团队，缩短从发现问题到完成修复的周期。团队指出，在这类项目中，浏览器自动化本身可能是最简单的部分，更困难的工作存在于外围：定义正确行为、维护准确的页面清单，以及从噪声中识别真正的问题。\n\nDropbox 是一家基于云的文件托管与协作平台，由 Drew Houston 和 Arash Ferdowsi 于 2007 年创立，总部位于旧金山。该公司在 Dropbox、Dropbox Sign、DocSend 和 FormSwift 等产品中运营着超过 200 个 Web 页面，并在覆盖 GDPR、CCPA 和 ISO 27018 的隐私与合规项目上投入了大量资源。\n\nPlaywright\" 是一个由 Microsoft 开发并维护的开源浏览器自动化库。它通过一套统一 API 驱动 Chromium、WebKit 和 Firefox，支持 JavaScript、TypeScript、Python、Java 和 .NET，已经成为端到端测试和网页抓取领域广泛使用的工具，并且正越来越多地应用于 Dropbox 所描述的自动化隐私与合规审计。\n\n原文链接：\nhttps://www.infoq.com/news/2026/11/dropbox-cookie-auditor/\"",
+          "link": "https://www.infoq.cn/article/7KVcvo2OcctG72LS3FrA",
+          "publishedOn": "2026-11-29T02:00:00.000Z",
+          "wordCount": 4004,
+          "title": "Dropbox 给 Cookie 审计器又配了一个“审计器”：200 多个页面一个都不能漏",
+          "imageUrl": "https://static001.infoq.cn/resource/image/90/ac/9013fe5fa8075da51d8f06f051595bac.jpg"
+        },
+        {
+          "id": "https://www.infoq.cn/article/SIbrDUHW0RWVoNaKDGbA",
+          "author": "Steef-Jan Wiggers",
+          "description": "Microsoft 发布了 Azure Logic Apps Standard\" 本地命令行界面的公开预览版，并以 Azure CLI\" 的 logicapp 扩展形式提供。此前，该工具只能管理已经部署的应用；如今，它增加了项目创建、工作流编写、本地运行时、连接器与连接管理、运行记录检查以及测试脚手架等功能，使开发者无须使用 Visual Studio Code，也能创建、运行和测试 Standard 工作流。\n\n在 Azure CLI 2.67.0\" 或更高版本中，首次运行 az logicapp developer 命令时，系统会自动安装该扩展。除了原有的 13 个云端管理命令外，扩展还新增了 19 个命令组，共计 64 条命令\"，原有命令不会受到影响。在工作流编写方面，project create 可以创建或接管一个本地项目；workflow create、set、export 和 validate 可以处理单个 workflow.json 文件，并且默认进行离线验证；runtime start、stop 和 show 用于管理运行在 7071 端口上的本地主机。当项目被配置为使用开发存储时，它还会启动 Azurite 存储模拟器\"。\n\n其余命令组则可以操作正在运行或已经部署的应用。connector 和 connection 用于检查内置及托管连接器，并将连接接入本地项目或已经部署的应用；run 和 trigger history 可以启动执行、等待执行完成、取消和重新提交执行，还可以下载某项操作记录的输入与输出；deployment package 则会生成文档所谓的确定性部署包。命名上下文快捷方式可以保存目标，使后续命令无须重复指定。\n\n\n\n来源：Microsoft Community Hub\"\n\ndoctor 和 test 命令最能体现这款工具希望服务的使用者…",
+          "link": "https://www.infoq.cn/article/SIbrDUHW0RWVoNaKDGbA",
+          "publishedOn": "2026-11-29T00:00:00.000Z",
+          "wordCount": 4093,
+          "title": "微软给 AI 编码智能体配上“权威命令行”，但本地运行也可能改动云端",
+          "imageUrl": "https://static001.infoq.cn/resource/image/a9/e5/a963744f658656fyy90ace0095aab1e5.jpg"
+        },
         {
           "id": "https://www.infoq.cn/article/FBXHYmfe2kQm7gTAu4yK",
           "author": "王一鹏",
@@ -5696,6 +6264,16 @@
           "imageUrl": "https://static001.infoq.cn/resource/image/12/8b/124833c28e4500518c7ff9f5a4bf948b.png"
         },
         {
+          "id": "https://www.infoq.cn/article/oCd3rsle0TZvPLRwRdXY",
+          "author": "Maria Ho",
+          "description": "每一次客户互动，都是赢得信任或失去客户关注的关键机会。为了保持竞争力，企业需要在互动结束之前采取行动。金融服务团队需要获取最新市场数据，以便与客户讨论投资组合调整；网络运营团队需要在网络性能开始下降的第一时间掌握情况，以便在实时客服对话中帮助受影响的客户；零售商需要在顾客购物过程中提供个性化体验，并根据实时需求优化库存水平；AI 智能体则需要可信、最新且准确的上下文，以推荐下一步最佳行动、解决问题或辅助决策。\n\n在上述每一种场景中，数据的价值都取决于团队能以多快的速度洞察正在发生的事情并采取行动。当团队能够及早发现问题、了解其影响并即时采取行动时，就能增加营收、改善客户体验，并做出更好的决策。这种快速响应和获取洞察的能力，正是企业形成差异化竞争优势的关键。然而，构建实时技术栈往往意味着需要手动整合数据摄取、转换和服务等独立系统：将数据生产者连接至消息代理，部署独立的数据转换作业，再将处理结果写入另一个数据库。每增加一层，就意味着需要运营更多基础设施、招聘更多专业人才、面对更多可能发生故障的数据管道、管理更多成本，以及维护另一套安全规则。\n\n为此，Snowflake 推出一体化的实时分析体验，让实时分析更易构建、更具规模化成本效益，并在每个环节实现治理。它将 Snowflake 原生表和 Apache Iceberg™ 表的数据连接、转换与服务能力整合起来，使团队无需管理碎片化的技术栈，也无需牺牲选择引擎和工具的自由，就能将最新数据转化为决策依据。\n\nSnowflake 实时分析能力介绍\n\n\n实时分析\"是指在数秒内将实时数据转化为可信洞察和实际行动的能力。实时分析在事件发生的同时处理和分析数据，使人员和系统能够及时了解当前情况，而适宜的延迟水平则取决于具体工作负载。\n\n\n\n\n如今，Snowflake 将数据连接、转换与服务整合起来，实现端到端的实时分析。本文将重点介绍这些能力…",
+          "link": "https://www.infoq.cn/article/oCd3rsle0TZvPLRwRdXY",
+          "publishedOn": "2026-11-27T06:00:00.000Z",
+          "wordCount": 4203,
+          "title": "Snowflake 实时分析：流式摄取、实时更新与低延迟查询 ｜ 技术趋势",
+          "imageUrl": "https://static001.infoq.cn/resource/image/b7/18/b70c92ae23922131c33e8684f3ce3618.jpeg"
+        },
+        {
           "id": "https://www.infoq.cn/article/QqEgs5GtC5gbwqcV5OSR",
           "author": "作者：Claudio Masolo",
           "description": "Netflix新增\"了单租户Titus\"模式，该模式会在一个硬件规模合适的专属EC2\"实例上单独运行一个任务。计算/平台团队依然负责宿主机的管理和补丁更新，因此应用团队可以继续使用相同的API和部署路径。首批采用者主要是有状态的、高吞吐量的流媒体工作负载。在这种场景下，邻居的干扰可能会导致数分钟的检查点恢复时间。\n\nTitus每周在数万个EC2实例上启动数百万个容器，默认会采用多租户模式。Netflix表示，cgroups、seccomp、iocost控制器和流量整形（traffic shaper）无法分割共享的硬件，包括末级缓存（last-level cache）和内存带宽等资源。他们的HTB流量整形器还需要获取全局锁。如果一个容器向宿主机发送大量的小包，可能会耗尽内核CPU，导致邻居节点出现资源不足的情况。虽然预测性CPU绑定（pinning）和基于eBPF\"的检测有所帮助，但Netflix得出的结论是，共享内核调优只能缩小差距，无法彻底消除问题。\n\n\n\nNetflix出于特定原因拒绝了其他的替代方案。Firecracker\"和Kata\"等MicroVM方案需要裸机或嵌套虚拟化，而嵌套虚拟化在Netflix当时的实例类型上尚未就绪。此外，这种方案意味着需要运行Hypervisor层，这增加了虚拟化的开销，并且缺乏对GPU的支持。gVisor在I/O密集型路径上增加了开销，并且其大部分维护工作由单一供应商完成。直接在EC2上运行容器则会将宿主机补丁更新和集群规模调整的责任交还给应用团队。Netflix认为，这些工作负载需要的是性能隔离，而不是防范恶意租户。\n\nTitus的联邦层（federation layer）承担了大部分工作。由计算/平台团队维护的白名单控制着准入资格和联邦记录，决定了任务可以使用哪些实例系列。自动扩缩器会启动满足任务所需的CPU、内存和GPU的最小实…",
@@ -5734,6 +6312,16 @@
           "wordCount": 4397,
           "title": "JEP 543在JDK 28中结束七轮预览，正式定稿结构化并发功能",
           "imageUrl": "https://static001.infoq.cn/resource/image/9d/d0/9db12b1124d920767559ccbe5b1fced0.jpg"
+        },
+        {
+          "id": "https://www.infoq.cn/article/UHAMyAekF5XtgIXbiLBL",
+          "author": "Lauren Delgado",
+          "description": "如何让 AI 投入转化为实实在在的营收增长？点击下载\"《GTM 领导者 AI 转型蓝图》白皮书，洞悉 Snowflake 一线转型实践与经过验证的方法论，重塑企业营销与销售引擎！\n\n如今，大多数企业都在努力思考应该构建哪些 AI 智能体和应用。但企业的数据战略能否跟上 AI 的发展步伐，则是另一个问题。如果智能体基于过时的数据给出答案，或者应用无法获取客户五分钟前提交的订单，用户的信任很快就会流失。事实上，AI 的规模化应用在很大程度上取决于为其提供数据的数据管道、数据表和事务系统。\n\n要做好数据工作，需要从两个方面入手：一是建立团队可以信赖的数据基础，包括采用声明式定义、版本控制和测试机制的数据管道，以及在同一平台上统一事务数据与分析数据；二是让 AI 承担更多日常工作。\n\n今天，在 Expedition 大会上，Snowflake 宣布推出一系列新能力，帮助企业同时实现这两个目标。这些能力涵盖实时分析、开放湖仓数据、企业级数据访问和事务系统等多个领域，而一切都始于数据管道的构建与持续运行。\n\n自主式数据工程的基础\n\n\nAI 可以帮助生成数据转换逻辑或提出修复建议，但工程团队仍然需要了解工作流的预期行为、哪些对象依赖于它，以及相关变更能否安全发布。对这些要素的掌握，决定了 AI 辅助究竟能够减少工作量，还是仅仅增加更多需要审查的变更。为此，企业需要建立以下基础能力。\n\n采用现代化基础设施\n\n\n首先，将底层硬件资源的选择与配置抽象化。Adaptive Compute（自适应计算，已正式可用）能够自动调整计算资源规模，根据不同工作负载匹配相应资源，无需手动调优虚拟仓库或集群。用户只需描述需要完成的工作，Snowflake 就会优化其运行方式。\n\nSpark 工作负载同样可以在 Adaptive Compute 上运行，从而减少处理此类工作负载所需的工作量。上手也十分简单，团队…",
+          "link": "https://www.infoq.cn/article/UHAMyAekF5XtgIXbiLBL",
+          "publishedOn": "2026-11-27T02:00:00.000Z",
+          "wordCount": 4616,
+          "title": "让数据跟上 AI 的步伐：智能体时代的数据工程革新 ｜ 技术趋势",
+          "imageUrl": "https://static001.infoq.cn/resource/image/ea/49/ea9ba3c6bd43a8cffc9e5246ef316e49.jpeg"
         },
         {
           "id": "https://www.infoq.cn/article/ASHxIY37Q9IFf52OWmo3",
@@ -7830,419 +8418,6 @@
       "maxArticles": null
     },
     {
-      "title": "Articles on Smashing Magazine — For Web Designers And Developers",
-      "feedUrl": "https://www.smashingmagazine.com/feed/",
-      "siteUrl": "https://www.smashingmagazine.com/",
-      "articles": [
-        {
-          "id": "https://smashingmagazine.com/2026/11/online-smashingconf-ai-2027/",
-          "author": "hello@smashingmagazine.com (Iris Lješnjanin)",
-          "description": "Roll up your sleeves! Meet shiny new [AI 2027 Conference](https://smashingconf.com/ai-2027-conference), a friendly online conference on AI-ready design systems, AI + Figma and AI design patterns. What to expect in 2027 and where teams are getting AI right. [Jump to tickets.](https://smashingconf.com/ai-2027-conference/registration)",
-          "link": "https://smashingmagazine.com/2026/11/online-smashingconf-ai-2027/",
-          "publishedOn": "2026-11-17T12:00:00.000Z",
-          "wordCount": 4651,
-          "title": "Meet AI 2027 Conference (Dec 1)",
-          "enclosure": {
-            "url": "http://files.smashing.media/articles/ai-conf/ai-conf-powered-by.png",
-            "length": "0",
-            "type": "image/png"
-          },
-          "imageUrl": "http://files.smashing.media/articles/ai-conf/ai-conf-powered-by.png"
-        },
-        {
-          "id": "https://smashingmagazine.com/2026/11/ai-sped-up-build-how-can-accessibility-testing-keep-up/",
-          "author": "hello@smashingmagazine.com (Andrew Chung)",
-          "description": "AI has sped up how teams design and build, but quality assurance (QA) testing hasn’t kept pace, and the web may be getting less accessible. Drawing on new research, Andrew Chung explains what separates the teams whose accessibility efforts are keeping up, and how to embed human judgment into AI-enabled workflows without slowing delivery.",
-          "link": "https://smashingmagazine.com/2026/11/ai-sped-up-build-how-can-accessibility-testing-keep-up/",
-          "publishedOn": "2026-11-17T08:00:00.000Z",
-          "wordCount": 4437,
-          "title": "AI Sped Up The Build: How Can Accessibility Testing Keep Up?",
-          "enclosure": {
-            "url": "http://files.smashing.media/articles/ai-sped-up-build-how-can-accessibility-testing-keep-up/ai-sped-up-build-how-can-accessibility-testing-keep-up.jpg",
-            "length": "0",
-            "type": "image/jpg"
-          },
-          "imageUrl": "http://files.smashing.media/articles/ai-sped-up-build-how-can-accessibility-testing-keep-up/ai-sped-up-build-how-can-accessibility-testing-keep-up.jpg"
-        },
-        {
-          "id": "https://smashingmagazine.com/2026/11/should-you-add-ai-audit-product-teams/",
-          "author": "hello@smashingmagazine.com (Victor Yocco)",
-          "description": "An AI feature can save users time on a task, only for them to spend it checking the results. This practical audit helps product teams decide where AI earns its place and what users need to verify its output.",
-          "link": "https://smashingmagazine.com/2026/11/should-you-add-ai-audit-product-teams/",
-          "publishedOn": "2026-11-12T10:00:00.000Z",
-          "wordCount": 6056,
-          "title": "Should You Actually Add AI To That? A Four-Question Audit For Product Teams",
-          "enclosure": {
-            "url": "http://files.smashing.media/articles/should-you-add-au-audit-product-teams/should-you-add-ai-audit-product-teams.jpg",
-            "length": "0",
-            "type": "image/jpg"
-          },
-          "imageUrl": "http://files.smashing.media/articles/should-you-add-au-audit-product-teams/should-you-add-ai-audit-product-teams.jpg"
-        },
-        {
-          "id": "https://smashingmagazine.com/2026/11/ux-insiders-community-in-house-ux-people/",
-          "author": "hello@smashingmagazine.com (Paul Boag)",
-          "description": "We’ve been working on something new! We’ve teamed up for a **new small community** for people doing UX-inside organizations — with weekly calls and a shared library of the business cases, templates, and research plans that have actually worked for other folks. [Jump to details](https://uxinsiders.boagworld.com/).",
-          "link": "https://smashingmagazine.com/2026/11/ux-insiders-community-in-house-ux-people/",
-          "publishedOn": "2026-11-06T08:00:00.000Z",
-          "wordCount": 3433,
-          "title": "A New Community For In-House UX People",
-          "enclosure": {
-            "url": "http://files.smashing.media/articles/ux-insiders-community-in-house-ux-people/ux-insiders-community-in-house-ux-people.jpg",
-            "length": "0",
-            "type": "image/jpg"
-          },
-          "imageUrl": "http://files.smashing.media/articles/ux-insiders-community-in-house-ux-people/ux-insiders-community-in-house-ux-people.jpg"
-        },
-        {
-          "id": "https://smashingmagazine.com/2026/11/making-immersive-llm-chat-experiences-more-accessible/",
-          "author": "hello@smashingmagazine.com (Eric Bailey)",
-          "description": "As LLM chat patterns become more widespread, making them accessible is essential to ensuring everyone can access the information, tools, and opportunities they offer. Drawing on his work improving these interfaces, Eric Bailey shares practical ways to make chat-based experiences on the web more accessible and usable for people who rely on assistive technology.",
-          "link": "https://smashingmagazine.com/2026/11/making-immersive-llm-chat-experiences-more-accessible/",
-          "publishedOn": "2026-11-05T13:00:00.000Z",
-          "wordCount": 6887,
-          "title": "Making Immersive LLM Chat Experiences More Accessible",
-          "enclosure": {
-            "url": "http://files.smashing.media/articles/making-immersive-llm-chat-experiences-more-accessible/making-immersive-llm-chat-experiences-more-accessible.jpg",
-            "length": "0",
-            "type": "image/jpg"
-          },
-          "imageUrl": "http://files.smashing.media/articles/making-immersive-llm-chat-experiences-more-accessible/making-immersive-llm-chat-experiences-more-accessible.jpg"
-        },
-        {
-          "id": "https://smashingmagazine.com/2026/11/modern-css-might-make-your-front-end-more-complex/",
-          "author": "hello@smashingmagazine.com (Gabriel Shoyombo)",
-          "description": "Replacing JavaScript with a modern CSS feature can simplify a piece of code while making the wider application harder to reason about. Gabriel Shoyombo explores what happens when logic is split between CSS and JavaScript, sharing practical guidance to help you keep complexity in check during migration.",
-          "link": "https://smashingmagazine.com/2026/11/modern-css-might-make-your-front-end-more-complex/",
-          "publishedOn": "2026-11-03T10:00:00.000Z",
-          "wordCount": 6991,
-          "title": "Modern CSS Might Make Your Front-End More Complex",
-          "enclosure": {
-            "url": "http://files.smashing.media/articles/modern-css-might-make-your-front-end-more-complex/modern-css-might-make-your-front-end-more-complex.jpg",
-            "length": "0",
-            "type": "image/jpg"
-          },
-          "imageUrl": "http://files.smashing.media/articles/modern-css-might-make-your-front-end-more-complex/modern-css-might-make-your-front-end-more-complex.jpg"
-        },
-        {
-          "id": "https://smashingmagazine.com/2026/10/desktop-wallpaper-calendars-november-2026/",
-          "author": "hello@smashingmagazine.com (Cosima Mielke)",
-          "description": "Let’s kick of November with a new collection of desktop wallpapers! Designed by creatives from across the globe, the wallpapers come in a variety of screen resolutions and can be downloaded for free. Enjoy!",
-          "link": "https://smashingmagazine.com/2026/10/desktop-wallpaper-calendars-november-2026/",
-          "publishedOn": "2026-10-31T08:00:00.000Z",
-          "wordCount": 4537,
-          "title": "A Spark Of Color In November’s Gray (2026 Wallpapers Edition)",
-          "enclosure": {
-            "url": "http://archive.smashing.media/assets/344dbf88-fdf9-42bb-adb4-46f01eedd629/8edeb776-d8d5-4b5b-867f-6964f7addcd6/nov-17-colorful-autumn-preview-opt.png",
-            "length": "0",
-            "type": "image/png"
-          },
-          "imageUrl": "http://archive.smashing.media/assets/344dbf88-fdf9-42bb-adb4-46f01eedd629/8edeb776-d8d5-4b5b-867f-6964f7addcd6/nov-17-colorful-autumn-preview-opt.png"
-        }
-      ],
-      "group": null,
-      "maxArticles": null
-    },
-    {
-      "title": "freeCodeCamp Programming Tutorials: Python, JavaScript, Git & More",
-      "feedUrl": "https://www.freecodecamp.org/news/rss/",
-      "siteUrl": "https://www.freecodecamp.org/news/",
-      "articles": [
-        {
-          "id": "6b0740e9d9c19e6e465e6cbf",
-          "author": "Shradha Puri",
-          "description": "Have you ever found yourself waking up feeling perfectly normal and then being told by your wearable app that you've slept poorly? And perhaps not only that, but somehow finding yourself starting to f",
-          "link": "https://www.freecodecamp.org/news/how-wearables-can-turn-your-body-into-a-dashboard/",
-          "publishedOn": "2026-11-25T20:11:21.000Z",
-          "wordCount": 3932,
-          "title": "How Wearables Can Turn Your Body Into a Dashboard",
-          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/6103d1de-159f-474e-9981-b1c84778c5ff.png"
-        },
-        {
-          "id": "6b073bc61949010821f01797",
-          "author": "Ijeoma Igboagu",
-          "description": "When you're learning AWS, Amazon S3 is one of the services you're likely to come across early. Storage is one of the core components of cloud computing, and S3 makes it easy to store and manage files",
-          "link": "https://www.freecodecamp.org/news/how-to-deploy-to-amazon-s3-using-gitlab-ci-cd-and-aws-oidc-without-aws-access-keys/",
-          "publishedOn": "2026-11-25T19:49:25.000Z",
-          "wordCount": 4857,
-          "title": "How to Deploy to Amazon S3 Using GitLab CI/CD and AWS OIDC Without AWS Access Keys",
-          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/6c616b65-646a-49ca-8d72-22ce52ea4426.png"
-        },
-        {
-          "id": "6b06284b7f6906157677974a",
-          "author": "Ajay Patel",
-          "description": "If you've created a Next.js project with shadcn/ui recently, there's a good chance dark mode is already set up. I noticed this while looking through a fresh project. I opened app/globals.css expecting",
-          "link": "https://www.freecodecamp.org/news/how-to-set-up-and-customize-light-and-dark-mode-in-shadcn-with-next-js/",
-          "publishedOn": "2026-11-25T00:14:03.000Z",
-          "wordCount": 6569,
-          "title": "How to Set Up and Customize Light and Dark Mode in shadcn with Next.js",
-          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e0f2c2e490269cb30227a2b/cec83f18-c647-46a4-a7ca-125aea525bed.png"
-        },
-        {
-          "id": "6b061084d3cd7eb63b3e05fa",
-          "author": "Reetain Raina",
-          "description": "Phishing attacks are getting harder to recognize. And no, it isn't just because hackers have become better at hiding spelling mistakes. Some phishing emails now look almost identical to genuine securi",
-          "link": "https://www.freecodecamp.org/news/how-phishing-attacks-work/",
-          "publishedOn": "2026-11-24T22:32:36.000Z",
-          "wordCount": 4948,
-          "title": "How Phishing Attacks Actually Work (And How Developers Can Spot Them)",
-          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/cb02608a-4ac9-48f2-8d81-5c5684ab9892.png"
-        },
-        {
-          "id": "6b05b3498a6cb0ff981c0f3f",
-          "author": "Beau Carnes",
-          "description": "The Microsoft Azure AI Fundamentals (AI-901) is an entry-level certification that covers AI concepts, Microsoft Foundry, and a set of Azure AI services. It replaces the AI-900, and its exam guide is o",
-          "link": "https://www.freecodecamp.org/news/pass-the-microsoft-azure-ai-fundamentals-ai-901-certification-exam/",
-          "publishedOn": "2026-11-24T15:54:49.000Z",
-          "wordCount": 1588,
-          "title": "Pass the Microsoft Azure AI Fundamentals (AI-901) Certification Exam",
-          "imageUrl": "https://i.ytimg.com/vi/rCx4SCd4N-s/maxresdefault.jpg"
-        },
-        {
-          "id": "6b04590fe116d564954b31ad",
-          "author": "Rajdeep Singh",
-          "description": "GitHub CLI is a command-line tool that lets you manage GitHub's web features right in your local terminal. You can manage repositories, issues, pull requests, and automation workflows without needing",
-          "link": "https://www.freecodecamp.org/news/how-to-use-the-github-cli-with-github-actions/",
-          "publishedOn": "2026-11-23T15:17:35.000Z",
-          "wordCount": 3263,
-          "title": "How to Use the GitHub CLI with GitHub Actions",
-          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/4765e26b-1a6a-4ad7-9030-ac357eea5432.png"
-        },
-        {
-          "id": "6b04581bc6f7393e301ba3cd",
-          "author": "Chidiebere Njoku",
-          "description": "Working on machine learning projects in production can be a bit challenging. If you've built models in real-world environments, you know how quickly things get complicated once you step outside the cl",
-          "link": "https://www.freecodecamp.org/news/how-to-standardize-mlops-reporting-and-evaluation-using-an-open-source-python-package/",
-          "publishedOn": "2026-11-23T15:13:31.000Z",
-          "wordCount": 4006,
-          "title": "How to Standardize MLOps Reporting and Evaluation using an Open Source Python Package",
-          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/6b9dbd57-7ff7-497d-9b6c-7c5810f2ec81.png"
-        },
-        {
-          "id": "6b0457f1f1e50f6d0a06ec3f",
-          "author": "Manish Shivanandhan",
-          "description": "Enterprise AI traffic is hard to secure because security-relevant information is often inside an otherwise legitimate connection. A developer can send source code to a coding assistant over HTTPS. An",
-          "link": "https://www.freecodecamp.org/news/ai-network-firewalls-for-enterprise-security-architecture/",
-          "publishedOn": "2026-11-23T15:12:49.000Z",
-          "wordCount": 2407,
-          "title": "AI Network Firewalls for Enterprise Security Architecture",
-          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/a1dcbb09-9eb5-4c61-99c3-3da86dd82dea.png"
-        },
-        {
-          "id": "6b009404336f5868385eb26f",
-          "author": "Chosen Vincent",
-          "description": "When an API releases a new version, every developer using it has to update their code. If they only get a changelog entry that says “pagination now uses cursors,” then they’ll have to figure things ou",
-          "link": "https://www.freecodecamp.org/news/how-to-write-an-api-migration-guide/",
-          "publishedOn": "2026-11-20T18:40:04.000Z",
-          "wordCount": 5874,
-          "title": "How to Write an API Migration Guide (With a Real Example)",
-          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/47f2ef1a-31ff-4032-9f99-f98e293f7d92.png"
-        },
-        {
-          "id": "6aff718ab7bbd995ee693880",
-          "author": "Lakshmi Mahabaleshwara",
-          "description": "Healthcare generates huge amounts of data every day, from patient visits and lab results to diagnoses, medications, and medical imaging. For developers and data engineers building healthcare applicati",
-          "link": "https://www.freecodecamp.org/news/how-to-generate-synthetic-healthcare-data-using-synthea-a-hands-on-tutorial/",
-          "publishedOn": "2026-11-19T22:00:42.000Z",
-          "wordCount": 5000,
-          "title": "How to Generate Synthetic Healthcare Data Using Synthea: A Hands On Tutorial",
-          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/17f495db-a70b-427b-a69d-4b200d573081.png"
-        },
-        {
-          "id": "6aff37e26fa61df077387de3",
-          "author": "Bala Priya C",
-          "description": "Web scraping in Python usually starts with requests and Beautiful Soup. While this works well for static pages, it gets harder when a site loads content with JavaScript, blocks repeated requests, or c",
-          "link": "https://www.freecodecamp.org/news/how-to-scrape-websites-in-python-with-olostep/",
-          "publishedOn": "2026-11-19T17:54:42.000Z",
-          "wordCount": 2968,
-          "title": "How to Scrape Websites in Python with Olostep",
-          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/b1f48704-57ee-42f1-8687-766ff3abb630.png"
-        },
-        {
-          "id": "6aff2ffbede28e00513a0715",
-          "author": "Bhavin Sheth",
-          "description": "Contracts, invoices, medical reports, and scanned ID cards are often converted to PDF files. And if one of them ends up in the wrong inbox or on a shared drive, anyone can open it. Adding a password f",
-          "link": "https://www.freecodecamp.org/news/build-pdf-password-protector-javascript/",
-          "publishedOn": "2026-11-19T17:20:58.000Z",
-          "wordCount": 8036,
-          "title": "How to Build a Browser-Based PDF Password Protector Using JavaScript",
-          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/3ad5640f-31b1-412d-a20c-d1180ae363f2.png"
-        },
-        {
-          "id": "6afdc8c04e123f818c6a048e",
-          "author": "Beau Carnes",
-          "description": "Data structures such as arrays, linked lists, stacks, queues, hash tables, trees, heaps, and graphs determine how a program stores data and how fast it can search, insert, and remove items. Big O nota",
-          "link": "https://www.freecodecamp.org/news/learn-data-structures-and-algorithms-in-python-with-visualizations/",
-          "publishedOn": "2026-11-18T15:48:16.000Z",
-          "wordCount": 1662,
-          "title": "Learn Data Structures and Algorithms in Python with Visualizations",
-          "imageUrl": "https://i.ytimg.com/vi/ybe6EGe_wjo/maxresdefault.jpg"
-        },
-        {
-          "id": "6afba1044c9d975934925ee6",
-          "author": "Samuel Tosin",
-          "description": "Therapy progress notes are written records of what happened during a therapy session. They may include what a client said, what the therapist observed, the topics discussed, and plans for the next ses",
-          "link": "https://www.freecodecamp.org/news/build-nlp-pipeline-python-therapy-notes/",
-          "publishedOn": "2026-11-17T00:34:12.000Z",
-          "wordCount": 7958,
-          "title": "How to Build an NLP Pipeline in Python to Analyze Therapy Progress Notes",
-          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5fc16e412cae9c5b190b6cdd/2573405d-995c-4738-862d-0fadc243446c.png"
-        },
-        {
-          "id": "6afb9d63e1e477f325473f68",
-          "author": "David Aniebo",
-          "description": "Most translation features work the same way. The user types text, your app sends it to a translation API, and the API sends a translation back. That works, but every request adds cost and latency, and",
-          "link": "https://www.freecodecamp.org/news/how-to-build-a-translator-with-chrome-s-built-in-ai/",
-          "publishedOn": "2026-11-17T00:18:42.000Z",
-          "wordCount": 8170,
-          "title": "How to Build a Translator with Chrome’s Built-In AI",
-          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5fc16e412cae9c5b190b6cdd/1d251ce9-4e88-476b-9a54-0face0578c19.png"
-        },
-        {
-          "id": "6af88630044134836d5c4f7d",
-          "author": "Beau Carnes",
-          "description": "GLM-5.3-Flash combines linear and sparse attention, a mixture-of-experts design, and manifold constrained hyperconnections. A scaled-down version with 25 million parameters can be built in Python and",
-          "link": "https://www.freecodecamp.org/news/build-and-train-a-glm-53-flash-model-from-scratch-with-python/",
-          "publishedOn": "2026-11-14T16:02:56.000Z",
-          "wordCount": 1661,
-          "title": "Build and Train a GLM-5.3-Flash Model From Scratch with Python",
-          "imageUrl": "https://i.ytimg.com/vi/-gfgQfw2g_E/maxresdefault.jpg"
-        },
-        {
-          "id": "6af7069e2028f50f83240511",
-          "author": "Manish Shivanandhan",
-          "description": "Coding agents now write code faster than most CI pipelines can check it. In April 2026, GitHub COO Kyle Daigle said that his platform was handling 275 million commits a week, on pace for 14 billion in",
-          "link": "https://www.freecodecamp.org/news/speed-up-ci-in-the-age-of-ai-written-code/",
-          "publishedOn": "2026-11-13T12:46:22.000Z",
-          "wordCount": 3253,
-          "title": "How to Speed Up CI in the Age of AI-Written Code",
-          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5fc16e412cae9c5b190b6cdd/d1609f3b-9a5c-402f-b04d-30349dd2e10e.png"
-        },
-        {
-          "id": "6af6f326f94aa3564f351d31",
-          "author": "Yemi Ojedapo",
-          "description": "When a column is removed from a source database or dataset, the next pipeline run usually fails, making the problem easy to detect. But when a field keeps the same name and data type but its meaning c",
-          "link": "https://www.freecodecamp.org/news/schema-drift-vs-semantic-drift-in-data-pipelines/",
-          "publishedOn": "2026-11-13T11:23:18.000Z",
-          "wordCount": 6311,
-          "title": "Schema Drift vs. Semantic Drift in Data Pipelines",
-          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/ae47b7ae-2c13-49b9-bad7-a20a28edbecb.png"
-        },
-        {
-          "id": "6af6ea1b6758a8ccb76659d6",
-          "author": "Bhavin Sheth",
-          "description": "Before anyone films a video, shoots an ad or draws the final pages of a comic, someone usually sketches the plan as a storyboard: one picture per shot, in order, with a short note about what happens a",
-          "link": "https://www.freecodecamp.org/news/build-image-storyboard-to-pdf-tool-javascript/",
-          "publishedOn": "2026-11-13T10:44:43.000Z",
-          "wordCount": 9808,
-          "title": "How to Build a Browser-Based Image Storyboard to PDF Tool Using JavaScript",
-          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5fc16e412cae9c5b190b6cdd/eb2e1525-11db-47ef-a27c-b0672184efe8.png"
-        },
-        {
-          "id": "6af33ff6e6a1d476dd025c20",
-          "author": "Beau Carnes",
-          "description": "AI coding agents such as Codex read your codebase, edit multiple files, and run commands and tests while they work through larger tasks with you. In Codex, an AGENTS.md file holds persistent instructi",
-          "link": "https://www.freecodecamp.org/news/learn-agentic-coding-with-codex-ai-coding-agents/",
-          "publishedOn": "2026-11-10T16:01:58.000Z",
-          "wordCount": 1693,
-          "title": "Learn Agentic Coding with Codex & AI Coding Agents",
-          "imageUrl": "https://i.ytimg.com/vi/ajfQWhGQGLE/maxresdefault.jpg"
-        },
-        {
-          "id": "6af31a20042fa071f004461c",
-          "author": "Reetain Raina",
-          "description": "Sending a 5 GB video file might seem simple. You select the file, click Upload, wait for the progress bar to finish, and share a link with someone. But there are several things happening in the backgr",
-          "link": "https://www.freecodecamp.org/news/how-file-transfer-services-work/",
-          "publishedOn": "2026-11-10T13:20:32.000Z",
-          "wordCount": 5200,
-          "title": "What Happens When You Upload a Large File & Generate a Temporary Download Link",
-          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5fc16e412cae9c5b190b6cdd/5ab5b73d-ffb5-4c71-91b7-648b69bb79b7.png"
-        },
-        {
-          "id": "6aee2d6e123f77519047915d",
-          "author": "Bhavin Sheth",
-          "description": "PDF files are commonly used to share presentations, scripts, reports, lesson materials, comic pages, and other visual documents. But reviewing a long PDF page by page can take time, especially when so",
-          "link": "https://www.freecodecamp.org/news/build-pdf-storyboard-generator-javascript/",
-          "publishedOn": "2026-11-06T19:41:34.000Z",
-          "wordCount": 14368,
-          "title": "How to Build a PDF Storyboard Generator Using JavaScript",
-          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/e8109e42-db7b-4690-9d2b-2be82ab57943.png"
-        },
-        {
-          "id": "6aedfb097070ca4b7e00e608",
-          "author": "Beau Carnes",
-          "description": "A top-down action roguelite only works when combat feels sharp, rooms feel connected, and every run asks you to trade power for risk. Godot 4 has the tools for that, but most tutorials stop before tho",
-          "link": "https://www.freecodecamp.org/news/godot-4-roguelike-course-build-a-complete-top-down-action-game/",
-          "publishedOn": "2026-11-06T16:06:33.000Z",
-          "wordCount": 1675,
-          "title": "Godot 4 Roguelike Course – Build a Complete Top-Down Action Game",
-          "imageUrl": "https://cdn.hashnode.com/uploads/gql/5f68e7df6dfc523d0a894e7c/1bca1e16-d488-4afc-bc2f-ede5902092c4.jpg"
-        },
-        {
-          "id": "6aecb9efa7a2ab6fb8e3fe94",
-          "author": "Ajay Patel",
-          "description": "If you've built a couple of React Native apps, the following probably feels familiar. You start with a colors.ts file and a simple Button component. Everything looks fine at first. Then the design cha",
-          "link": "https://www.freecodecamp.org/news/how-to-use-shadcn-ui-in-react-native-applications-full-handbook/",
-          "publishedOn": "2026-11-05T17:16:30.000Z",
-          "wordCount": 13742,
-          "title": "How to Use shadcn/ui in React Native Applications [Full Handbook]",
-          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/ddea2027-27b4-407e-83a5-d84bfd295627.png"
-        },
-        {
-          "id": "6aeba47df91e889efe09a17a",
-          "author": "Reetain Raina",
-          "description": "CAPTCHAs are something most of us have come across while browsing the internet. Sometimes we're asked to identify traffic lights in pictures, solve a small puzzle, or simply tick a box to confirm we'r",
-          "link": "https://www.freecodecamp.org/news/captcha-farm-attack/",
-          "publishedOn": "2026-11-04T21:32:45.000Z",
-          "wordCount": 3831,
-          "title": "What a CAPTCHA Farm Attack Actually Looks Like",
-          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/392975d9-8fb2-4311-bbd9-8ec42af322ef.png"
-        },
-        {
-          "id": "6aeb864c3b9bd5f8621e17c4",
-          "author": "Quincy Larson",
-          "description": "freeCodeCamp just turned 12 years old. And so did our beloved forum. And today I'm thrilled to say that the forum is now focused on discussions rather than Q&A. This is thanks to Socrates, a new tool",
-          "link": "https://www.freecodecamp.org/news/introducing-socrates-and-the-new-freecodecamp-forum/",
-          "publishedOn": "2026-11-04T19:23:56.000Z",
-          "wordCount": 1739,
-          "title": "Introducing Socrates and the New freeCodeCamp Forum",
-          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/6b482fb0-6ce1-4cd9-8241-e83e65c390f8.png"
-        },
-        {
-          "id": "6aea2f4db1deb69c0283692a",
-          "author": "Saar Twito",
-          "description": "Let's say you've built a website. You've invested in the design, bought a domain, and so on. But a website isn't only what you see on the screen. A lot happens behind the scenes. You have to understan",
-          "link": "https://www.freecodecamp.org/news/fix-common-technical-seo-issues/",
-          "publishedOn": "2026-11-03T19:00:29.000Z",
-          "wordCount": 7201,
-          "title": "How to Find and Fix Common Technical SEO Issues on Your Website",
-          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/8d158690-136a-44a2-aa34-e24be77e004c.png"
-        },
-        {
-          "id": "6aea2aaffbe759481e70cb16",
-          "author": "jabo Landry",
-          "description": "If you have certain lines of code that repeat over and over again in a project, there's a pretty standard solution for it: using a function. But what about when you have the same project file setup th",
-          "link": "https://www.freecodecamp.org/news/how-to-automate-docker-image-creation-for-postgres-using-shell/",
-          "publishedOn": "2026-11-03T18:40:47.000Z",
-          "wordCount": 5029,
-          "title": "How to Automate Docker Image Creation for Postgres Using Shell Commands",
-          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/60aa4c00-42d7-4e36-84b4-89f55b140dca.png"
-        },
-        {
-          "id": "6aea10a0338bcff0a27d3b67",
-          "author": "Reetain Raina",
-          "description": "Let's say a design studio gets a new client project. The branding is ready, the wireframes are approved, the Figma file is polished, and every screen looks pretty much perfect. Then the developer join",
-          "link": "https://www.freecodecamp.org/news/freelance-developer-design-studios/",
-          "publishedOn": "2026-11-03T16:49:36.000Z",
-          "wordCount": 4271,
-          "title": "How to Partner with Design Studios on Client Builds: A Freelance Developer's Guide",
-          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/4192997d-6653-4cd6-a51f-22c379b2565c.png"
-        }
-      ],
-      "group": "默认",
-      "maxArticles": null
-    },
-    {
       "title": "programming",
       "feedUrl": "https://www.reddit.com/r/programming.rss",
       "siteUrl": "https://www.reddit.com/r/programming",
@@ -9101,6 +9276,120 @@
       "group": "开发",
       "maxArticles": null,
       "recovered": true
+    },
+    {
+      "title": "Articles on Smashing Magazine — For Web Designers And Developers",
+      "feedUrl": "https://www.smashingmagazine.com/feed/",
+      "siteUrl": "https://www.smashingmagazine.com/",
+      "articles": [
+        {
+          "id": "https://smashingmagazine.com/2026/11/online-smashingconf-ai-2027/",
+          "author": "hello@smashingmagazine.com (Iris Lješnjanin)",
+          "description": "Roll up your sleeves! Meet shiny new [AI 2027 Conference](https://smashingconf.com/ai-2027-conference), a friendly online conference on AI-ready design systems, AI + Figma and AI design patterns. What to expect in 2027 and where teams are getting AI right. [Jump to tickets.](https://smashingconf.com/ai-2027-conference/registration)",
+          "link": "https://smashingmagazine.com/2026/11/online-smashingconf-ai-2027/",
+          "publishedOn": "2026-11-17T12:00:00.000Z",
+          "wordCount": 4651,
+          "title": "Meet AI 2027 Conference (Dec 1)",
+          "enclosure": {
+            "url": "http://files.smashing.media/articles/ai-conf/ai-conf-powered-by.png",
+            "length": "0",
+            "type": "image/png"
+          },
+          "imageUrl": "http://files.smashing.media/articles/ai-conf/ai-conf-powered-by.png"
+        },
+        {
+          "id": "https://smashingmagazine.com/2026/11/ai-sped-up-build-how-can-accessibility-testing-keep-up/",
+          "author": "hello@smashingmagazine.com (Andrew Chung)",
+          "description": "AI has sped up how teams design and build, but quality assurance (QA) testing hasn’t kept pace, and the web may be getting less accessible. Drawing on new research, Andrew Chung explains what separates the teams whose accessibility efforts are keeping up, and how to embed human judgment into AI-enabled workflows without slowing delivery.",
+          "link": "https://smashingmagazine.com/2026/11/ai-sped-up-build-how-can-accessibility-testing-keep-up/",
+          "publishedOn": "2026-11-17T08:00:00.000Z",
+          "wordCount": 4437,
+          "title": "AI Sped Up The Build: How Can Accessibility Testing Keep Up?",
+          "enclosure": {
+            "url": "http://files.smashing.media/articles/ai-sped-up-build-how-can-accessibility-testing-keep-up/ai-sped-up-build-how-can-accessibility-testing-keep-up.jpg",
+            "length": "0",
+            "type": "image/jpg"
+          },
+          "imageUrl": "http://files.smashing.media/articles/ai-sped-up-build-how-can-accessibility-testing-keep-up/ai-sped-up-build-how-can-accessibility-testing-keep-up.jpg"
+        },
+        {
+          "id": "https://smashingmagazine.com/2026/11/should-you-add-ai-audit-product-teams/",
+          "author": "hello@smashingmagazine.com (Victor Yocco)",
+          "description": "An AI feature can save users time on a task, only for them to spend it checking the results. This practical audit helps product teams decide where AI earns its place and what users need to verify its output.",
+          "link": "https://smashingmagazine.com/2026/11/should-you-add-ai-audit-product-teams/",
+          "publishedOn": "2026-11-12T10:00:00.000Z",
+          "wordCount": 6056,
+          "title": "Should You Actually Add AI To That? A Four-Question Audit For Product Teams",
+          "enclosure": {
+            "url": "http://files.smashing.media/articles/should-you-add-au-audit-product-teams/should-you-add-ai-audit-product-teams.jpg",
+            "length": "0",
+            "type": "image/jpg"
+          },
+          "imageUrl": "http://files.smashing.media/articles/should-you-add-au-audit-product-teams/should-you-add-ai-audit-product-teams.jpg"
+        },
+        {
+          "id": "https://smashingmagazine.com/2026/11/ux-insiders-community-in-house-ux-people/",
+          "author": "hello@smashingmagazine.com (Paul Boag)",
+          "description": "We’ve been working on something new! We’ve teamed up for a **new small community** for people doing UX-inside organizations — with weekly calls and a shared library of the business cases, templates, and research plans that have actually worked for other folks. [Jump to details](https://uxinsiders.boagworld.com/).",
+          "link": "https://smashingmagazine.com/2026/11/ux-insiders-community-in-house-ux-people/",
+          "publishedOn": "2026-11-06T08:00:00.000Z",
+          "wordCount": 3433,
+          "title": "A New Community For In-House UX People",
+          "enclosure": {
+            "url": "http://files.smashing.media/articles/ux-insiders-community-in-house-ux-people/ux-insiders-community-in-house-ux-people.jpg",
+            "length": "0",
+            "type": "image/jpg"
+          },
+          "imageUrl": "http://files.smashing.media/articles/ux-insiders-community-in-house-ux-people/ux-insiders-community-in-house-ux-people.jpg"
+        },
+        {
+          "id": "https://smashingmagazine.com/2026/11/making-immersive-llm-chat-experiences-more-accessible/",
+          "author": "hello@smashingmagazine.com (Eric Bailey)",
+          "description": "As LLM chat patterns become more widespread, making them accessible is essential to ensuring everyone can access the information, tools, and opportunities they offer. Drawing on his work improving these interfaces, Eric Bailey shares practical ways to make chat-based experiences on the web more accessible and usable for people who rely on assistive technology.",
+          "link": "https://smashingmagazine.com/2026/11/making-immersive-llm-chat-experiences-more-accessible/",
+          "publishedOn": "2026-11-05T13:00:00.000Z",
+          "wordCount": 6887,
+          "title": "Making Immersive LLM Chat Experiences More Accessible",
+          "enclosure": {
+            "url": "http://files.smashing.media/articles/making-immersive-llm-chat-experiences-more-accessible/making-immersive-llm-chat-experiences-more-accessible.jpg",
+            "length": "0",
+            "type": "image/jpg"
+          },
+          "imageUrl": "http://files.smashing.media/articles/making-immersive-llm-chat-experiences-more-accessible/making-immersive-llm-chat-experiences-more-accessible.jpg"
+        },
+        {
+          "id": "https://smashingmagazine.com/2026/11/modern-css-might-make-your-front-end-more-complex/",
+          "author": "hello@smashingmagazine.com (Gabriel Shoyombo)",
+          "description": "Replacing JavaScript with a modern CSS feature can simplify a piece of code while making the wider application harder to reason about. Gabriel Shoyombo explores what happens when logic is split between CSS and JavaScript, sharing practical guidance to help you keep complexity in check during migration.",
+          "link": "https://smashingmagazine.com/2026/11/modern-css-might-make-your-front-end-more-complex/",
+          "publishedOn": "2026-11-03T10:00:00.000Z",
+          "wordCount": 6991,
+          "title": "Modern CSS Might Make Your Front-End More Complex",
+          "enclosure": {
+            "url": "http://files.smashing.media/articles/modern-css-might-make-your-front-end-more-complex/modern-css-might-make-your-front-end-more-complex.jpg",
+            "length": "0",
+            "type": "image/jpg"
+          },
+          "imageUrl": "http://files.smashing.media/articles/modern-css-might-make-your-front-end-more-complex/modern-css-might-make-your-front-end-more-complex.jpg"
+        },
+        {
+          "id": "https://smashingmagazine.com/2026/10/desktop-wallpaper-calendars-november-2026/",
+          "author": "hello@smashingmagazine.com (Cosima Mielke)",
+          "description": "Let’s kick of November with a new collection of desktop wallpapers! Designed by creatives from across the globe, the wallpapers come in a variety of screen resolutions and can be downloaded for free. Enjoy!",
+          "link": "https://smashingmagazine.com/2026/10/desktop-wallpaper-calendars-november-2026/",
+          "publishedOn": "2026-10-31T08:00:00.000Z",
+          "wordCount": 4537,
+          "title": "A Spark Of Color In November’s Gray (2026 Wallpapers Edition)",
+          "enclosure": {
+            "url": "http://archive.smashing.media/assets/344dbf88-fdf9-42bb-adb4-46f01eedd629/8edeb776-d8d5-4b5b-867f-6964f7addcd6/nov-17-colorful-autumn-preview-opt.png",
+            "length": "0",
+            "type": "image/png"
+          },
+          "imageUrl": "http://archive.smashing.media/assets/344dbf88-fdf9-42bb-adb4-46f01eedd629/8edeb776-d8d5-4b5b-867f-6964f7addcd6/nov-17-colorful-autumn-preview-opt.png"
+        }
+      ],
+      "group": null,
+      "maxArticles": null
     }
   ],
   "cliVersion": "1.18.1"
