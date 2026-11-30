@@ -1,10 +1,172 @@
 {
   "sources": [
     {
+      "title": "Release notes from osmosfeed",
+      "feedUrl": "https://github.com/osmoscraft/osmosfeed/releases.atom",
+      "siteUrl": "https://github.com/osmoscraft/osmosfeed/releases",
+      "articles": [
+        {
+          "id": "https://github.com/osmoscraft/osmosfeed/releases/tag/v1.15.1",
+          "author": null,
+          "description": "Fixed: Favicon used as article image",
+          "link": "https://github.com/osmoscraft/osmosfeed/releases/tag/v1.15.1",
+          "publishedOn": "2022-06-22T06:05:35.000Z",
+          "wordCount": 291,
+          "title": "v1.15.1",
+          "imageUrl": "https://opengraph.githubassets.com/773fe75a9ebd447ce664e0a73ba1ff89839c8a12b901abc4891691fbafe17c19/osmoscraft/osmosfeed/releases/tag/v1.15.1"
+        }
+      ],
+      "group": null,
+      "maxArticles": null
+    },
+    {
       "title": "虎嗅资讯-全部",
       "feedUrl": "https://rsshub.rssforever.com/huxiu/article",
       "siteUrl": "https://www.huxiu.com/article",
       "articles": [
+        {
+          "id": "huxiu-article-4909523",
+          "author": "底线思维©",
+          "description": "由于俄罗斯的袭击和能源供给等问题，基辅当局、专家，包括笔者的同事，都越来越担心乌克兰今冬的处境。当局的高级官员已经开始频繁向民众喊话，比如总统泽连斯基表示“我们将不得不为非常艰难的冬天做好准备。”总理谢尔盖・科列茨基说即将到来的冬天将是“迄今为止最艰难的”。利沃夫市第一副市长安德烈・莫斯卡连科也称该市正在为“......\n本文来自微信公众号： 底线思维 ，作者：安东·尼尔曼\n由于俄罗斯的袭击和能源供给等问题，基辅当局、专家，包括笔者的同事，都越来越担心乌克兰今冬的处境。\n当局的高级官员已经开始频繁向民众喊话，比如总统泽连斯基表示“我们将不得不为非常艰难的冬天做好准备。”总理谢尔盖・科列茨基说即将到来的冬天将是“迄今为止最艰难的”。利沃夫市第一副市长安德烈・莫斯卡连科也称该市正在为“2026-2027年最具挑战性的冬季供暖季”做准备。基辅当局已经在准备名单，以便在“紧急情况”下疏散行动不便的人员。\n根据笔者与同事们交换的信息，目前乌克兰的能源供应已经出现了很多问题。很多地方的公寓楼最早可能在11月底就出现断暖气、断热水的现象，电力供应每天只能持续几个小时，而且都集中在夜间。\n多个城市的居民至今没有等到哪怕一次市政供热，明面上的原因是管网未修复、燃气压力不足或“技术调试”，实际上问题源自去年冬天被炸毁的热源和管道至今没有恢复，而且经常出现供暖只覆盖部分城区、同一城市“有的楼热、有的楼冷”的混乱局面。\n入秋以来，基辅第聂伯河东岸（左岸）的居民区反复陷入长时间停电，个别日子几乎全天断电。去年冬天受损的约2000栋住宅楼，绝大多数至今没有修复，这意味着数以万计的家庭要在窗户破损、保温层残缺的房子里过冬。去年冬天随处可见的所谓“无敌点”（就是断电时有电的“避难地”，译者注），如今已经大面积关闭或名存实亡。\n由于能源紧缺，连木柴和颗粒燃料价格都在一年内翻了一倍，便携式发电机断货，蜡烛、充…",
+          "link": "https://www.huxiu.com/article/4909523.html",
+          "publishedOn": "2026-11-30T07:14:23.000Z",
+          "wordCount": null,
+          "title": "乌克兰人开始抢购乡村老房子，只为熬过这个冬天",
+          "itunes": {},
+          "imageUrl": null
+        },
+        {
+          "id": "huxiu-article-4909521",
+          "author": "底线思维©",
+          "description": "共和党在中期选举中遭遇罕见的失败，但是占据国会的民主党，却很难如一些预测设想的那样，对特朗普发起明快的复仇，一场“轮替加速”的回合制比赛已在美国政坛成型。在无法解决基层民生困局的情况下，“两个美国、多个驴象”的矛盾将更为突出，未来两年的美国政坛将陷入一种攻讦、甩锅与勾结并存的态势，并且将矛头指向那个“最大的公......\n本文来自微信公众号： 底线思维 ，作者：江宇舟\n共和党在中期选举中遭遇罕见的失败，但是占据国会的民主党，却很难如一些预测设想的那样，对特朗普发起明快的复仇，一场“轮替加速”的回合制比赛已在美国政坛成型。\n在无法解决基层民生困局的情况下，“两个美国、多个驴象”的矛盾将更为突出，未来两年的美国政坛将陷入一种攻讦、甩锅与勾结并存的态势，并且将矛头指向那个“最大的公约数”。\n一、“金手指”的陨落——本次中期选举特朗普的最大损失\n中期选举后白宫跛脚，是美国政坛的常态。但本次选举对共和党来说依然是全方位的惨败，不仅丢了参众两院的控制权，而且州长改选，也被民主党翻转了得克萨斯、佐治亚、俄亥俄、艾奥瓦、内华达等州，2024年总统大选的六个摇摆州悉数转蓝，民主党二十年来首次掌握全美多数州长职位。得州32年以来、堪萨斯州94年以来第一次有了民主党籍参议员，西班牙裔和黑人群体民意逆转……\n对特朗普来说，与这些表面现象相比，更为严峻的问题是自己以往“挺谁谁赢”的“金手指”，这一次却不再灵光，南卡的格雷厄姆、得州的帕克斯顿、俄亥俄的拉马斯瓦米……一批他背书的候选人在大选中惨败。自伊朗战事到数据中心建设风波，一些共和党人开始与特朗普拉开距离，如今他们的疏远得到了选举的验证。\n早在去年4月，笔者在评论特朗普成为“万税爷”时，已经悉数预测到今天的结果：\n\n共和党内选后已经开始传出异样的声音，共和党顾问约翰·菲赫里（John Feehery）表示，2016年起就被特朗普掌舵的共和党现在“可…",
+          "link": "https://www.huxiu.com/article/4909521.html",
+          "publishedOn": "2026-11-30T07:11:59.000Z",
+          "wordCount": null,
+          "title": "两个美国，多个驴象：中期选举后的角力与共识",
+          "itunes": {},
+          "imageUrl": null
+        },
+        {
+          "id": "huxiu-article-4909520",
+          "author": "底线思维©",
+          "description": "当地时间11月29日，西班牙大选落下帷幕。保守派人民党（PP）与右翼呼声党（Vox）合计获得议会187个席位，超过绝对多数所需的176席。执政八年的西班牙首相桑切斯已承认败选。随着右翼阵营取得胜利，右翼力量也迎来了西班牙恢复民主制度以来首次进入中央政府的机会。西班牙左翼为何输掉了这场选举？今天的西班牙右翼与传......\n本文来自微信公众号： 底线思维 ，作者：观察者网\n当地时间11月29日，西班牙大选落下帷幕。保守派人民党（PP）与右翼呼声党（Vox）合计获得议会187个席位，超过绝对多数所需的176席。执政八年的西班牙首相桑切斯已承认败选。随着右翼阵营取得胜利，右翼力量也迎来了西班牙恢复民主制度以来首次进入中央政府的机会。\n西班牙左翼为何输掉了这场选举？今天的西班牙右翼与传统右翼有何不同？在欧洲政治整体右转的背景下，此次大选又将如何影响西班牙的经济发展、外交政策及其在欧洲乃至世界的角色？\n围绕上述问题，观察者网与西班牙马德里康普顿斯大学政治学教授霍尔赫·雷西纳（Jorge Resina）进行了对话。雷西纳认为，尽管左翼政府在过去八年的执政过程中未能有效解决诸多民生问题，但左右翼之间的竞争并不仅仅是意识形态之争，其背后实际上是两种截然不同的经济发展模式和外交理念之争。在他看来，右翼的崛起不仅关系到西班牙国内的政治与社会发展，也将对欧洲未来的政治走向产生深远影响。\n以下为对话实录，仅代表专家本人观点。\n\n观察者网对话西班牙马德里康普顿斯大学政治学教授霍尔赫·雷西纳\n西班牙左翼为何输掉了这场选举？\n观察者网：当地时间11月29日，西班牙大选落下帷幕，人民党与呼声党合计获得议会绝对多数，桑切斯已承认败选。您如何看待这次选举结果？这样的结果是否符合您的预期？\n霍尔赫·雷西纳：从选举前的形势来看，右翼阵营获胜本来就是可能性较高的结果。我认为，有几个重要因素可以帮助我们理解这次选举。…",
+          "link": "https://www.huxiu.com/article/4909520.html",
+          "publishedOn": "2026-11-30T07:11:33.000Z",
+          "wordCount": null,
+          "title": "桑切斯败选后，西班牙失去的可能不只是一位首相",
+          "itunes": {},
+          "imageUrl": null
+        },
+        {
+          "id": "huxiu-article-4909515",
+          "author": "具身研习社",
+          "description": "数万元的AI工作站、几千元的智能眼镜，还有智能水杯、随身录音卡、陪伴玩具。这些价格、形态和用途相去甚远的商品，在刚刚过去的双11，出现在了同一张大促成绩单上。它们各自回应着不同的生活需求，却因为共享一个技术前缀，被一并归入了这场消费热潮。截至11月11日，京东全周期售出超5000万件AI产品，AIPC、AI眼......\n本文来自微信公众号： AI物燥 ，作者：沈子嫣，编辑：吕鑫燚\n数万元的AI工作站、几千元的智能眼镜，还有智能水杯、随身录音卡、陪伴玩具。\n这些价格、形态和用途相去甚远的商品，在刚刚过去的双11，出现在了同一张大促成绩单上。它们各自回应着不同的生活需求，却因为共享一个技术前缀，被一并归入了这场消费热潮。\n截至11月11日，京东全周期售出超5000万件AI产品，AIPC、AI眼镜、AI录音设备等多个趋势品类成交额同比翻番；星图数据统计的全网电商销售额同比增长4.8%，在大盘微增的背景下，AI硬件的翻倍增长显得格外扎眼。尽管统计口径不同，5000万件也远不只是AI硬件，但这张越来越丰富的货架，足够说明变化正在发生。\n一年前，这个行业最响亮的故事还发生在资本市场。2025年上半年，国内具身智能与AI硬件领域发生114起投融资，金额超过145亿元。投资人押注的是下一代终端的可能性。如今，那些依附于PPT和路演文档的技术愿景，已然变成了物流车里沉甸甸的包裹。\n但把双11视为AI硬件全面成熟的分水岭，显然过于乐观。\n包裹拆开之后，命运开始分岔，有人因为它重新购买了一件熟悉的商品，有人在冲动消费后将其束之高阁，也有人在新鲜感褪去后，默默点击了退货。\n新技术总是在想象中诞生，却注定要在具体的现实里接受检验。购物车诚实又残酷，人们在这里下单，也在这里反悔。透过这一车车包裹，真正需要追问的是，当AI硬件从技术能够创造的产品，走向市场真正愿意购买、使用并持续经营的商品时，真实需求…",
+          "link": "https://www.huxiu.com/article/4909515.html",
+          "publishedOn": "2026-11-30T07:11:07.000Z",
+          "wordCount": null,
+          "title": "双十一散场，AI硬件挤进大众购物车为什么反而更难做了？",
+          "itunes": {},
+          "imageUrl": null
+        },
+        {
+          "id": "huxiu-article-4909511",
+          "author": "Key关键变量©",
+          "description": "年度商业演讲，早已是精心修剪的正确废话。昨天和伙伴聊起刚结束的刘润年度演讲，两个人的感受出奇一致：说不上哪里故意说错，也不算刻意吹牛忽悠，但就是听不下去。满场比喻、金句、案例，关掉直播之后脑子里剩不下任何能落地的判断，只剩一堆漂亮的句子在飘。聊到最后我们都认为，这一类商业演讲者，本质上都是总结者，是知识的搬运......\n本文来自微信公众号： Key关键变量 ，作者：Key关键变量\n年度商业演讲，早已是精心修剪的正确废话。\n昨天和伙伴聊起刚结束的刘润年度演讲，两个人的感受出奇一致：说不上哪里故意说错，也不算刻意吹牛忽悠，但就是听不下去。满场比喻、金句、案例，关掉直播之后脑子里剩不下任何能落地的判断，只剩一堆漂亮的句子在飘。\n聊到最后我们都认为，这一类商业演讲者，本质上都是总结者，是知识的搬运工。\n他们真正超群的长板，从来不是一线操盘的实战经验，也不是深挖行业的研究功底，而是提炼概念的能力。能把杂乱的行业现象，压缩成一句好记、好转、自洽的结论。这套能力放在事实清晰、脉络分明的时代，确实能产出不少有价值的洞察。\n可问题是，现在的市场本身就是一团混沌。没有干净的样本，没有稳定的趋势，没有可以被清晰归纳的主线。他们根本不知道该拿什么去提炼，最后只能退一步，到处搜集碎片，拼一套听起来正确的叙事。\n只是如今内容里的空洞感，比往年更明显。\n我自己的感受更直接：现在的年度演讲，天生就背着三个必须完成的KPI：\n足够的洞见，足够的总结，足够的预言。\n这三样东西堆在一起，就注定了内容必须安全、必须稳妥、必须正向、必须无懈可击。毕竟不要忘了有一年刘润的数据引入和案例引发了广泛的讨论和纠错。\n你不能讲“这事不一定”，不能讲“我也看不清”，不能讲“这条路大概率会摔跟头”。一旦边界讲多了，洞见就不够锋利，总结就不够干脆，预言就不够笃定。\n最后落出来的成品，就只能是金句堆叠的正确废话。\n它的论证逻辑也非…",
+          "link": "https://www.huxiu.com/article/4909511.html",
+          "publishedOn": "2026-11-30T07:04:27.000Z",
+          "wordCount": null,
+          "title": "该褪去滤镜了：年度演讲空洞的原因，是刻意剪掉了真实的复杂",
+          "itunes": {},
+          "imageUrl": null
+        },
+        {
+          "id": "huxiu-article-4909508",
+          "author": "中国证券报©",
+          "description": "25岁，管理着规模一度高达450亿美元的态势感知基金，今年上半年净值大涨439%，被市场捧作“AI股神”。孰料，仅7月一个月的时间，基金便大幅回撤近七成，差点走向清算。婚礼前一晚，他还在华尔街四处筹钱补保证金，被迫打折卖掉了自己最看好的几只股票的仓位——而第二天开盘，那些股票就反弹了。近日，这位“AI股神”披......\n本文来自微信公众号： 中国证券报 ，作者：葛瑶\n25岁，管理着规模一度高达450亿美元的态势感知基金，今年上半年净值大涨439%，被市场捧作“AI股神”。\n孰料，仅7月一个月的时间，基金便大幅回撤近七成，差点走向清算。婚礼前一晚，他还在华尔街四处筹钱补保证金，被迫打折卖掉了自己最看好的几只股票的仓位——而第二天开盘，那些股票就反弹了。\n近日，这位“AI股神”披露了基金的最新成绩单：三季度巨亏65%，今年以来的收益率大幅缩水，降至88.5%。\n他就是莱奥波德·阿申布伦纳。“AI算力存储芯片迎来超级行情”“Anthropic价值会大幅抬升”“AI会冲击传统软件企业的商业根基”“AI基础设施链是主线”……这个夏天，他对AI的判断几乎全对。唯一错的，是他买入这些“好生意”的方式。\n他没有看错产业，却把正确的判断，押在了一种承受不起波动的方式上。在瞬息万变的股市里，谨慎少赚的钱一目了然，谨慎躲开的亏损却无从计算，这正是杠杆最擅长寄来的“账单”。\n婚礼前夜的抛售\n“这个月，我们让你们失望了。”今年7月30日，阿申布伦纳在自己婚礼前的一封信中，开头这样写道。这封信，并非写给当天到达的宾客，而是写给他的基金投资者。\n7月之前，阿申布伦纳可谓“春风得意马蹄疾”。\n由于押对了AI风口，阿申布伦纳管理的基金净值一路大涨，最早一批投资者的收益率已超过1000%——而这距离他创办态势感知基金成立还不到两年。媒体争相报道之下，阿申布伦纳在华尔街声名鹊起，“AI股神”的名号也传播开来。…",
+          "link": "https://www.huxiu.com/article/4909508.html",
+          "publishedOn": "2026-11-30T07:00:59.000Z",
+          "wordCount": null,
+          "title": "褪色的“AI股神”：看对方向，赌错杠杆",
+          "itunes": {},
+          "imageUrl": null
+        },
+        {
+          "id": "huxiu-article-4909367",
+          "author": "虎嗅",
+          "description": "作·嗅之星榜单，以周榜的形式，呈现每周新鲜出炉的优秀作品。一、2026年11月13日～2026年11月19日，虎嗅第341期，作·嗅之星的获奖文章分别是：TOP 1：《人生回报率最高的20件小事》作者：缸脑PrestonTOP 2：《达里奥为什么要整黄仁勋？》作者：局外人的视界TO......\n作·嗅之星榜单，以周榜的形式，呈现每周新鲜出炉的优秀作品。\n一、2026年11月13日～2026年11月19日，虎嗅第341期，作·嗅之星的获奖文章分别是：\nTOP 1：《人生回报率最高的20件小事》作者：缸脑Preston\nTOP 2：《达里奥为什么要整黄仁勋？》作者：局外人的视界\nTOP 3：《天崩开局，印度和中国的差距究竟有多大？》作者：地球知识局\nTOP 4：《第一性原理正在失效：当最聪明的一群人突然穿起了同一双跑鞋》作者：不懂经\nTOP 5：《耐克的中场战事》作者：远川研究所\nTOP 6：《一朝天子一朝臣，激流勇退且藏身》作者：培风客\nTOP 7：《可能是今年高盛最好的中国报告》作者：嬉笑创客\nTOP 8：《为什么黄仁勋出轨直接下台，马斯克孩子都生了4个了也没事？》作者：果壳\n二、2026年11月20日～2026年11月26日，虎嗅第342期，作·嗅之星的获奖文章分别是：\nTOP 1：《我最近听到最有水平的两句话》作者：缸脑Preston\nTOP 2：《我发现，真正的高手都很会闲聊》作者：缸脑Preston\nTOP 3：《B站盈利的代价》作者：镜相工作室\nTOP 4：《贬值世代》作者：满分激光枪\nTOP 5：《家门口的养老院正在消失》作者：经济观察报\nTOP 6：《产品经理，被全部裁了》作者：ToB老人家\nTOP 7：《如果你离异带娃，想再婚，一定要格外慎重》作者：蔡雅奇刑法",
+          "link": "https://www.huxiu.com/article/4909367.html",
+          "publishedOn": "2026-11-30T07:00:00.000Z",
+          "wordCount": null,
+          "title": "虎嗅【作·嗅之星】周榜第341～342期",
+          "itunes": {},
+          "imageUrl": null
+        },
+        {
+          "id": "huxiu-article-4909505",
+          "author": "发宏商业",
+          "description": "美妆行业有一个被反复验证却很少被正面命名的现象：一款产品在直播间卖爆了，退货率也爆了；包装被夸“高级”，用完之后消费者却说“无功无过”；视觉上堆满了流行元素，拿到手里第一反应却是“塑料感有点重”。这些反馈有一个共同的结构——消费者说不出具体哪里不好，但就是“不对劲”。行业习惯把它归因为“品控问题”或“预期管理......\n本文来自微信公众号： 发宏商业 ，作者：发宏商业\n美妆行业有一个被反复验证却很少被正面命名的现象：一款产品在直播间卖爆了，退货率也爆了；包装被夸“高级”，用完之后消费者却说“无功无过”；视觉上堆满了流行元素，拿到手里第一反应却是“塑料感有点重”。\n这些反馈有一个共同的结构——消费者说不出具体哪里不好，但就是“不对劲”。行业习惯把它归因为“品控问题”或“预期管理问题”，然后交给售后和客服去消化。但更准确的诊断是：产品在印象层面就没有闭合。\n“印象层面”这个词需要被认真对待，因为它指向的不是好不好看、好不好用这些单项指标，而是一个更底层的认知机制：消费者接收到的从来不是一堆“优点+缺点”的明细，而是一个被压缩过的整体判断。如果各个触点传递的信号彼此打架，消费者不会把矛盾并存为“有好有坏”，他会卡在一个“说不清”的中间状态——有痕迹，但没有结论。\n这就是美妆设计中最普遍、也最被低估的失败：不是产品不够好，而是印象没有完成闭合。\n一、“第一印象”这个说法，把问题带偏了\n“第一印象很重要”是一句正确的废话。它的问题不在于错，而在于太浅，浅到掩盖了真正起作用的机制。\n社会认知研究里有一个比“第一印象”更接近本质的概念：印象一致性。人有一种根深蒂固的倾向，会把关于一个对象零散的、甚至矛盾的信息，整合成一个连贯的整体。这不是一种可有可无的偏好。当信息彼此冲突时，认知系统会持续处于一种低度的紧张状态，直到矛盾被消解或压制。消费者面对一款产品时，视觉、触感、气味、价格、话术同…",
+          "link": "https://www.huxiu.com/article/4909505.html",
+          "publishedOn": "2026-11-30T06:54:57.000Z",
+          "wordCount": null,
+          "title": "美妆产品最大的浪费：消费者买完了，却“说不清哪里不对”",
+          "itunes": {},
+          "imageUrl": null
+        },
+        {
+          "id": "huxiu-article-4909500",
+          "author": "腾讯科技",
+          "description": "2026年黑色星期五购物季，纽约一位29岁的消费者迪恩决定让AI帮助他给姐姐挑选礼物。他使用的是Meta推出的个人智能代理Muse。此前，这个助手已经替他在eBay上出售过物品，还为他整理了几家承包商关于更换房门的报价。姐姐喜欢烹饪，他想看看AI能不能找到一份特别的礼物。Muse官方演示：从生成购物清单到添加......\n本文来自微信公众号：腾讯科技，作者：胡泳（北大新闻与传播学院教授），编辑：苏扬，题图来自：视觉中国\n2026年黑色星期五购物季，纽约一位29岁的消费者迪恩决定让AI帮助他给姐姐挑选礼物。他使用的是Meta推出的个人智能代理（Agent）Muse。\n此前，这个助手已经替他在eBay上出售过物品，还为他整理了几家承包商关于更换房门的报价。姐姐喜欢烹饪，他想看看AI能不能找到一份特别的礼物。\n\nMuse官方演示：从生成购物清单到添加购物车、请求用户授权付款。\nMuse推荐了一套刀具。这个建议不能说错，但也谈不上特别贴心。迪恩自己首先想到的其实是一本食谱，可Muse却直接把注意力放到具体的厨具和设备上。迪恩觉得，AI始终欠缺的，是对人与人之间关系的理解。\n在接下来的购物过程中，Muse又遇到了商品下架、库存不足和电商网站阻止访问等麻烦。最后，迪恩决定还是通过传统方式为姐姐挑选礼物。\n刊于11月22日《商业内幕》网站的报道，记录了“黑五”购物季当中的一个颇具象征意味的场景：\n智能代理已经能够代用户寻找商品、比较选择，甚至尝试完成交易，但人们似乎还没有准备好把信用卡和决定权一并交给它。\n11月的“黑五”是操作简便的AI代理进入公众视野以来的第一个节日购物季。\n尽管这类工具已经能够为许多人充当私人助理，但消费者仍在犹豫，是否真的能够把每年为亲友挑选礼物这件事交给AI。\n毕竟，对大部分人来说，节日购物是一种具有深厚个人情感意义的体验。\n像迪恩这样的消费者并不排斥AI自主行…",
+          "link": "https://www.huxiu.com/article/4909500.html",
+          "publishedOn": "2026-11-30T06:46:17.000Z",
+          "wordCount": null,
+          "title": "不要轻易把付款的权力，交给你的Agent",
+          "itunes": {},
+          "imageUrl": null
+        },
+        {
+          "id": "huxiu-article-4909503",
+          "author": "神经现实",
+          "description": "一切开始于高飞（Goofy）对我妈妈下流的飞吻。那是我五岁的时候，我和父母一起在迪士尼乐园快乐地玩耍。在我进入一场似乎是通奸的噩梦中时，快乐戛然而止。我妈妈开始回应高飞，戳他的腰，抚摸他的胸肌，而我爸爸只是无动于衷地看着。我的心被恐惧所攫取，而我的大脑响起了警报：妈妈要为了高飞而离开爸爸了。假期的剩余时间，我......\n本文来自微信公众号： 神经现实 ，作者：Lucas LaFreniere\n一切开始于高飞（Goofy）对我妈妈下流的飞吻。那是我五岁的时候，我和父母一起在迪士尼乐园快乐地玩耍。在我进入一场似乎是通奸的噩梦中时，快乐戛然而止。我妈妈开始回应高飞，戳他的腰，抚摸他的胸肌，而我爸爸只是无动于衷地看着。我的心被恐惧所攫取，而我的大脑响起了警报：妈妈要为了高飞而离开爸爸了。假期的剩余时间，我一直在担心这件事。如果我们再次见到高飞，这段恋情就要无法避免了。我们必须不计一切代价避开他。于是，我避开了令人兴奋的景点，一整天都感到痛苦无比，毁掉了原本应当十分有趣（并且昂贵！）的出游日体验。\n现在，作为一个成年人，我能看出这个故事中的幽默。当然，我的担忧是极不可能且不切实际的，但对还是孩子的我来说，这是一种折磨，它完美地诠释了什么是担忧。担忧是指对事件在未来会变得糟糕的预期，它也是一种包括确认并关注，即将到来的潜在威胁的思考过程。绝大多数人都会时不时地担忧，但每次担忧的频率和严重程度因人事而异，因事而异。有些人的担忧不频繁、不持久且更为现实，造成的痛苦程度相对较低。对另一些人，担忧却是不可控的、无情的、不切实际的以及在情绪上是难以承受的，这样的担忧可能会部分地构成使人精疲力尽的焦虑症。\n经常担忧的人（不管是否有焦虑症）倾向于相信担忧是有用的，尽管担忧会造成痛苦、疲惫和沮丧。这种对担忧的看法被心理学家称作“积极担忧信念”，包括相信担忧能帮助你有效地准备和预防未来的挑战，增加对即…",
+          "link": "https://www.huxiu.com/article/4909503.html",
+          "publishedOn": "2026-11-30T06:39:19.000Z",
+          "wordCount": null,
+          "title": "担忧，活在未来的痛苦",
+          "itunes": {},
+          "imageUrl": null
+        },
+        {
+          "id": "huxiu-article-4909501",
+          "author": "读城记工作室",
+          "description": "中国景区正在面临一个现实问题：游客来了，还会再来吗？近日，一批国家5A级旅游景区拟确定名单公布，各省也在陆续公布新的4A级景区。有的景区在不断升级，有的没能守住原来的招牌。今年以来，20多个省份陆续摘下一批景区的4A招牌。拿下一块招牌不容易，但现在对景区来说，更大的烦恼是，有了招牌，游客就一定满意吗？打工人的......\n本文来自微信公众号： 读城记工作室 ，编辑：朱人奉，作者：潘展虹\n中国景区正在面临一个现实问题：\n游客来了，还会再来吗？\n近日，一批国家5A级旅游景区拟确定名单公布，各省也在陆续公布新的4A级景区。有的景区在不断升级，有的没能守住原来的招牌。今年以来，20多个省份陆续摘下一批景区的4A招牌。\n拿下一块招牌不容易，但现在对景区来说，更大的烦恼是，有了招牌，游客就一定满意吗？\n打工人的假期和预算都是有限的，但景区是越来越多。\n一个景区能不能吸引游客，名气和宣传很重要。但真正到了现场，景色、游玩项目、配套服务，甚至吃一顿饭是否方便，都会影响游客的感受。\n第一次到访，可能是因为听说过；下一次还愿不愿意来，就要看这趟旅行有没有留下值得回味的东西。\n当下不少景区的尴尬恰恰在于：景区忙着争更高的等级，擦亮自己的招牌，而游客在意的是，这里有没有值得再来一次的理由。\n好玩的地方那么多，何必总去同一个\n咏琳刚刚结束了一次家庭旅游，带着父母小孩去了一趟河南。\n“不是假期，景区游客少一点，住宿也没那么贵，整体开销能少一点。”\n当地的游玩项目是她选择目的地的前提，“不是大热门旅游地，有一两个能逛上一天的景点”。经过一番筛选，她选定了清明上河园、龙门石窟和少林寺。\n“尤其是清明上河园，一张门票120元，能玩三天，景区够大，还有NPC和孩子互动，还挺不错。”\n咏琳没发现，自己选定的这几个景点恰巧都是国家5A级景区，“真的没留意，一般只看景点好不好玩，门票贵不贵，再决定去不去”。\n回来之…",
+          "link": "https://www.huxiu.com/article/4909501.html",
+          "publishedOn": "2026-11-30T06:37:47.000Z",
+          "wordCount": null,
+          "title": "光靠一块5A招牌，已经哄不好今天的游客了",
+          "itunes": {},
+          "imageUrl": null
+        },
+        {
+          "id": "huxiu-article-4909494",
+          "author": "高校历史现况研究",
+          "description": "2022年2月14日，第二轮\"双一流\"名单尘埃落定。全国147所建设高校，7张新面孔，东北三省，又是一所未增。比零新增更刺眼的是账面之下的损耗：首轮东北大学被降为一流大学B类，第二轮东北师范大学数学学科被替换成教育学，辽宁大学、延边大学的学科被公开警示。两个周期算下来，东北还不是零新增，简直是负新增。关于这件......\n本文来自微信公众号： 高校历史现况研究 ，作者：高历研\n2022年2月14日，第二轮\"双一流\"名单尘埃落定。全国147所建设高校，7张新面孔，东北三省，又是一所未增。\n比零新增更刺眼的是账面之下的损耗：首轮东北大学被降为一流大学B类，第二轮东北师范大学数学学科被替换成教育学，辽宁大学、延边大学的学科被公开警示。两个周期算下来，东北还不是零新增，简直是负新增。\n关于这件事，最让人憋屈的还不是落选本身，而是一套永远自洽、永远对东北不利的双重标准。你和他讲实力，他和你讲规则；你和他讲规则，他和你讲需求；你和他讲需求，他又绕回了实力。翻来覆去，像是鬼打墙一样，东北怎么都不对。\n许飞和厉娜说话，都没这么无力过。\n一、东北大学，凭什么被贬为B类？\n2017年首轮双一流评选，39所985连带着3所211，总计42所大学，被生硬地切成A、B两类：A类36所，B类6所。B类六席分别是东北大学、湖南大学、西北农林科技大学、郑州大学、云南大学、新疆大学。\n郑州、云南、新疆三校进B类，逻辑是摆在台面上的：河南、云南、新疆三个省区没有本土985，用B类\"一流大学\"补齐区域空白，是明确的区域平衡政策。\n湖南大学、西北农林科技大学是原985降档，东北大学也是。但六所B类高校里，东北大学是唯一一所以硬核工科为主、深度支撑国家重工业与国防体系的高校。\n更让人无法信服的，是A类名单里的参照系。中央民族大学稳坐A类，中国海洋大学也在A类。按第四轮学科评估结果，中央民族大学仅有民族学一个A+学科…",
+          "link": "https://www.huxiu.com/article/4909494.html",
+          "publishedOn": "2026-11-30T05:53:05.000Z",
+          "wordCount": null,
+          "title": "两轮无新增，东北不配有新的双一流大学吗？",
+          "itunes": {},
+          "imageUrl": null
+        },
+        {
+          "id": "huxiu-article-4909492",
+          "author": "时间线 Timelines",
+          "description": "外卖大战偃旗息鼓之后，京东依旧在多方布局来做大蛋糕。11月12日，京东以13.35亿欧元完成对欧洲消费电子零售商CECONOMY的控股收购。后者旗下拥有MediaMarkt、Saturn等品牌，在欧洲11个市场经营超过1000家门店。就这样，京东的欧洲控股版图中，多了一家经营超过1000家门店的消费电子零售商......\n本文来自微信公众号： 时间线 Timelines ，编辑：周易，作者：于悦，原文标题：《深度 | 告别外卖大战后，京东的增长如何持续？》\n外卖大战偃旗息鼓之后，京东依旧在多方布局来做大蛋糕。\n11月12日，京东以13.35亿欧元完成对欧洲消费电子零售商CECONOMY的控股收购。后者旗下拥有MediaMarkt、Saturn等品牌，在欧洲11个市场经营超过1000家门店。\n就这样，京东的欧洲控股版图中，多了一家经营超过1000家门店的消费电子零售商，也多了一笔需要长期消化的账单。\n对京东而言，这笔交易带来的不只是收入规模，还有门店整合、仓储履约和本地化经营的一系列后续投入。\n五天后，京东发布2026年Q3财报。报告期内，京东收入为3095.93亿元，同比增长3.5%；经调整净利润83亿元，同比增长43.7%；经营利润也由上年同期亏损11亿元转为盈利52亿元。\n尽管CECONOMY的收入和利润还未计入京东Q3业绩，但这笔收购与财报放在一起，恰好呈现出京东当前的经营状态：利润正在恢复，对新业务的投入却没有停下。\n过去半年多，外卖投入收缩，带动了集团整体利润的修复。但京东还在持续加码其他新业务——国内外卖业务转向加码供应链、海外零售继续扩张，AI投入也在增长。\n京东获得了继续扩张的空间，但这些投入最终能带来多少收入和利润，还要靠后续经营给出答案。\n零售守住了，增量仍然不够\n支撑京东收入大盘的，仍然是零售。\n财报显示，Q3京东零售实现收入2579.7亿元，占集团收…",
+          "link": "https://www.huxiu.com/article/4909492.html",
+          "publishedOn": "2026-11-30T05:47:16.000Z",
+          "wordCount": null,
+          "title": "深度 | 告别外卖大战后，京东的增长如何持续？",
+          "itunes": {},
+          "imageUrl": null
+        },
         {
           "id": "huxiu-article-4909491",
           "author": "谷雨星球©",
@@ -5862,25 +6024,6 @@
       "maxArticles": null
     },
     {
-      "title": "Release notes from osmosfeed",
-      "feedUrl": "https://github.com/osmoscraft/osmosfeed/releases.atom",
-      "siteUrl": "https://github.com/osmoscraft/osmosfeed/releases",
-      "articles": [
-        {
-          "id": "https://github.com/osmoscraft/osmosfeed/releases/tag/v1.15.1",
-          "author": null,
-          "description": "Fixed: Favicon used as article image",
-          "link": "https://github.com/osmoscraft/osmosfeed/releases/tag/v1.15.1",
-          "publishedOn": "2022-06-22T06:05:35.000Z",
-          "wordCount": 291,
-          "title": "v1.15.1",
-          "imageUrl": "https://opengraph.githubassets.com/773fe75a9ebd447ce664e0a73ba1ff89839c8a12b901abc4891691fbafe17c19/osmoscraft/osmosfeed/releases/tag/v1.15.1"
-        }
-      ],
-      "group": null,
-      "maxArticles": null
-    },
-    {
       "title": "CSS-Tricks",
       "feedUrl": "https://css-tricks.com/feed/",
       "siteUrl": "https://css-tricks.com",
@@ -6079,6 +6222,105 @@
           "wordCount": 2814,
           "title": "What’s !important #20: GTA 6 Scroll Effects, Scrollspies, random()",
           "imageUrl": "https://css-tricks.com/wp-content/uploads/2026/10/wi20-1.jpg"
+        }
+      ],
+      "group": null,
+      "maxArticles": null
+    },
+    {
+      "title": "Articles on Smashing Magazine — For Web Designers And Developers",
+      "feedUrl": "https://www.smashingmagazine.com/feed/",
+      "siteUrl": "https://www.smashingmagazine.com/",
+      "articles": [
+        {
+          "id": "https://smashingmagazine.com/2026/11/online-smashingconf-ai-2027/",
+          "author": "hello@smashingmagazine.com (Iris Lješnjanin)",
+          "description": "Roll up your sleeves! Meet shiny new [AI 2027 Conference](https://smashingconf.com/ai-2027-conference), a friendly online conference on AI-ready design systems, AI + Figma and AI design patterns. What to expect in 2027 and where teams are getting AI right. [Jump to tickets.](https://smashingconf.com/ai-2027-conference/registration)",
+          "link": "https://smashingmagazine.com/2026/11/online-smashingconf-ai-2027/",
+          "publishedOn": "2026-11-17T12:00:00.000Z",
+          "wordCount": 4651,
+          "title": "Meet AI 2027 Conference (Dec 1)",
+          "enclosure": {
+            "url": "http://files.smashing.media/articles/ai-conf/ai-conf-powered-by.png",
+            "length": "0",
+            "type": "image/png"
+          },
+          "imageUrl": "http://files.smashing.media/articles/ai-conf/ai-conf-powered-by.png"
+        },
+        {
+          "id": "https://smashingmagazine.com/2026/11/ai-sped-up-build-how-can-accessibility-testing-keep-up/",
+          "author": "hello@smashingmagazine.com (Andrew Chung)",
+          "description": "AI has sped up how teams design and build, but quality assurance (QA) testing hasn’t kept pace, and the web may be getting less accessible. Drawing on new research, Andrew Chung explains what separates the teams whose accessibility efforts are keeping up, and how to embed human judgment into AI-enabled workflows without slowing delivery.",
+          "link": "https://smashingmagazine.com/2026/11/ai-sped-up-build-how-can-accessibility-testing-keep-up/",
+          "publishedOn": "2026-11-17T08:00:00.000Z",
+          "wordCount": 4437,
+          "title": "AI Sped Up The Build: How Can Accessibility Testing Keep Up?",
+          "enclosure": {
+            "url": "http://files.smashing.media/articles/ai-sped-up-build-how-can-accessibility-testing-keep-up/ai-sped-up-build-how-can-accessibility-testing-keep-up.jpg",
+            "length": "0",
+            "type": "image/jpg"
+          },
+          "imageUrl": "http://files.smashing.media/articles/ai-sped-up-build-how-can-accessibility-testing-keep-up/ai-sped-up-build-how-can-accessibility-testing-keep-up.jpg"
+        },
+        {
+          "id": "https://smashingmagazine.com/2026/11/should-you-add-ai-audit-product-teams/",
+          "author": "hello@smashingmagazine.com (Victor Yocco)",
+          "description": "An AI feature can save users time on a task, only for them to spend it checking the results. This practical audit helps product teams decide where AI earns its place and what users need to verify its output.",
+          "link": "https://smashingmagazine.com/2026/11/should-you-add-ai-audit-product-teams/",
+          "publishedOn": "2026-11-12T10:00:00.000Z",
+          "wordCount": 6056,
+          "title": "Should You Actually Add AI To That? A Four-Question Audit For Product Teams",
+          "enclosure": {
+            "url": "http://files.smashing.media/articles/should-you-add-au-audit-product-teams/should-you-add-ai-audit-product-teams.jpg",
+            "length": "0",
+            "type": "image/jpg"
+          },
+          "imageUrl": "http://files.smashing.media/articles/should-you-add-au-audit-product-teams/should-you-add-ai-audit-product-teams.jpg"
+        },
+        {
+          "id": "https://smashingmagazine.com/2026/11/ux-insiders-community-in-house-ux-people/",
+          "author": "hello@smashingmagazine.com (Paul Boag)",
+          "description": "We’ve been working on something new! We’ve teamed up for a **new small community** for people doing UX-inside organizations — with weekly calls and a shared library of the business cases, templates, and research plans that have actually worked for other folks. [Jump to details](https://uxinsiders.boagworld.com/).",
+          "link": "https://smashingmagazine.com/2026/11/ux-insiders-community-in-house-ux-people/",
+          "publishedOn": "2026-11-06T08:00:00.000Z",
+          "wordCount": 3433,
+          "title": "A New Community For In-House UX People",
+          "enclosure": {
+            "url": "http://files.smashing.media/articles/ux-insiders-community-in-house-ux-people/ux-insiders-community-in-house-ux-people.jpg",
+            "length": "0",
+            "type": "image/jpg"
+          },
+          "imageUrl": "http://files.smashing.media/articles/ux-insiders-community-in-house-ux-people/ux-insiders-community-in-house-ux-people.jpg"
+        },
+        {
+          "id": "https://smashingmagazine.com/2026/11/making-immersive-llm-chat-experiences-more-accessible/",
+          "author": "hello@smashingmagazine.com (Eric Bailey)",
+          "description": "As LLM chat patterns become more widespread, making them accessible is essential to ensuring everyone can access the information, tools, and opportunities they offer. Drawing on his work improving these interfaces, Eric Bailey shares practical ways to make chat-based experiences on the web more accessible and usable for people who rely on assistive technology.",
+          "link": "https://smashingmagazine.com/2026/11/making-immersive-llm-chat-experiences-more-accessible/",
+          "publishedOn": "2026-11-05T13:00:00.000Z",
+          "wordCount": 6887,
+          "title": "Making Immersive LLM Chat Experiences More Accessible",
+          "enclosure": {
+            "url": "http://files.smashing.media/articles/making-immersive-llm-chat-experiences-more-accessible/making-immersive-llm-chat-experiences-more-accessible.jpg",
+            "length": "0",
+            "type": "image/jpg"
+          },
+          "imageUrl": "http://files.smashing.media/articles/making-immersive-llm-chat-experiences-more-accessible/making-immersive-llm-chat-experiences-more-accessible.jpg"
+        },
+        {
+          "id": "https://smashingmagazine.com/2026/11/modern-css-might-make-your-front-end-more-complex/",
+          "author": "hello@smashingmagazine.com (Gabriel Shoyombo)",
+          "description": "Replacing JavaScript with a modern CSS feature can simplify a piece of code while making the wider application harder to reason about. Gabriel Shoyombo explores what happens when logic is split between CSS and JavaScript, sharing practical guidance to help you keep complexity in check during migration.",
+          "link": "https://smashingmagazine.com/2026/11/modern-css-might-make-your-front-end-more-complex/",
+          "publishedOn": "2026-11-03T10:00:00.000Z",
+          "wordCount": 6991,
+          "title": "Modern CSS Might Make Your Front-End More Complex",
+          "enclosure": {
+            "url": "http://files.smashing.media/articles/modern-css-might-make-your-front-end-more-complex/modern-css-might-make-your-front-end-more-complex.jpg",
+            "length": "0",
+            "type": "image/jpg"
+          },
+          "imageUrl": "http://files.smashing.media/articles/modern-css-might-make-your-front-end-more-complex/modern-css-might-make-your-front-end-more-complex.jpg"
         }
       ],
       "group": null,
@@ -6384,10 +6626,910 @@
       "maxArticles": null
     },
     {
+      "title": "programming",
+      "feedUrl": "https://www.reddit.com/r/programming.rss",
+      "siteUrl": "https://www.reddit.com/r/programming",
+      "articles": [
+        {
+          "id": "https://www.reddit.com/r/programming/comments/1xy71dn/carnegie_mellon_is_putting_computer_science/",
+          "author": null,
+          "description": "submitted by    /u/gvufhidjo  \n [link]   [comments]",
+          "link": "https://www.reddit.com/r/programming/comments/1xy71dn/carnegie_mellon_is_putting_computer_science/",
+          "publishedOn": "2026-11-17T01:10:10.000Z",
+          "wordCount": null,
+          "title": "Carnegie Mellon is putting computer science courses on YouTube for free",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.reddit.com/r/programming/comments/1xxza0t/what_happens_to_work_after_a_timeout/",
+          "author": null,
+          "description": "submitted by    /u/Cool-Click1253  \n [link]   [comments]",
+          "link": "https://www.reddit.com/r/programming/comments/1xxza0t/what_happens_to_work_after_a_timeout/",
+          "publishedOn": "2026-11-16T19:51:23.000Z",
+          "wordCount": null,
+          "title": "What Happens to Work After a Timeout?",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.reddit.com/r/programming/comments/1xxytd6/and_the_proof_is_checked_in_lean/",
+          "author": null,
+          "description": "submitted by    /u/mttd  \n [link]   [comments]",
+          "link": "https://www.reddit.com/r/programming/comments/1xxytd6/and_the_proof_is_checked_in_lean/",
+          "publishedOn": "2026-11-16T19:34:22.000Z",
+          "wordCount": null,
+          "title": "“…and the proof is checked in Lean”",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.reddit.com/r/programming/comments/1xxw6xh/introducing_the_worlds_strongest_sokoban_solver/",
+          "author": null,
+          "description": "submitted by    /u/candurz  \n [link]   [comments]",
+          "link": "https://www.reddit.com/r/programming/comments/1xxw6xh/introducing_the_worlds_strongest_sokoban_solver/",
+          "publishedOn": "2026-11-16T17:56:30.000Z",
+          "wordCount": null,
+          "title": "Introducing the World's Strongest Sokoban Solver",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.reddit.com/r/programming/comments/1xxvugz/publishing_the_python_wheels_pypi_is_missing_each/",
+          "author": null,
+          "description": "submitted by    /u/ManufacturerKey6917  \n [link]   [comments]",
+          "link": "https://www.reddit.com/r/programming/comments/1xxvugz/publishing_the_python_wheels_pypi_is_missing_each/",
+          "publishedOn": "2026-11-16T17:43:19.000Z",
+          "wordCount": null,
+          "title": "Publishing the Python wheels PyPI is missing: each built twice from the sdist, released only if the builds are byte-identical",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.reddit.com/r/programming/comments/1xxu86p/learning_to_code_in_2026_the_data/",
+          "author": null,
+          "description": "submitted by    /u/wagslane  \n [link]   [comments]",
+          "link": "https://www.reddit.com/r/programming/comments/1xxu86p/learning_to_code_in_2026_the_data/",
+          "publishedOn": "2026-11-16T16:43:47.000Z",
+          "wordCount": null,
+          "title": "Learning to Code in 2026: The Data",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.reddit.com/r/programming/comments/1xxu2yo/do_repeat_yourself/",
+          "author": null,
+          "description": "submitted by    /u/wolframhempel  \n [link]   [comments]",
+          "link": "https://www.reddit.com/r/programming/comments/1xxu2yo/do_repeat_yourself/",
+          "publishedOn": "2026-11-16T16:38:21.000Z",
+          "wordCount": null,
+          "title": "Do Repeat Yourself",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.reddit.com/r/programming/comments/1xxrwnt/from_charging_a_blended_rate_to_ic_pass_network/",
+          "author": null,
+          "description": "submitted by    /u/Ok_Stomach6651  \n [link]   [comments]",
+          "link": "https://www.reddit.com/r/programming/comments/1xxrwnt/from_charging_a_blended_rate_to_ic_pass_network/",
+          "publishedOn": "2026-11-16T15:14:49.000Z",
+          "wordCount": null,
+          "title": "From charging a blended rate to IC++: pass network costs to your connected accounts",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.reddit.com/r/programming/comments/1xxq90s/i_found_a_5_performance_problem_hiding_in_plain/",
+          "author": null,
+          "description": "To keep DPOLens's Docker image small, I dropped sentence-transformers and called the embedding model through ONNX Runtime directly. It took about forty lines of my own code, and the image came out roughly 800 MB lighter.\n It worked. Then, while load-testing the community version, I found that the first start took nearly 23 minutes on 1.5 CPUs and peaked at 3.4 GB of memory.\n I had quietly lost two things:\n  \nSorting by length. sentence-transformers sorts its inputs by length before batching them, and it doesn't tell you. My code didn't sort, so a 20-token paragraph sharing a batch with a 512-token article was padded to 512. Almost two thirds of the model's work was padding.\n \nThe CPU limit. Inside a container capped at 2.5 CPUs, Python and ONNX Runtime both saw all 10 of my laptop's cores and started 10 threads, which then took turns on two and a half CPUs' worth of time.\n \n I sorted the inputs and capped each batch by its shape, and set the thread count from the container's real limit. The result was 5.1× faster with 65% less memory, and the vectors and search results stayed the same.\n What I learned: a library is more than its API. When you replace one, you also take over everything it did without being asked, and the only way to find out what that was is to measure.\n    submitted by    /u/No-Negotiation-8359  \n [link]   [comments]",
+          "link": "https://www.reddit.com/r/programming/comments/1xxq90s/i_found_a_5_performance_problem_hiding_in_plain/",
+          "publishedOn": "2026-11-16T14:08:15.000Z",
+          "wordCount": null,
+          "title": "I Found a 5× Performance Problem Hiding in Plain Sight",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.reddit.com/r/programming/comments/1xxpaa4/browserpod_40_the_microvm_that_runs_in_the/",
+          "author": null,
+          "description": "submitted by    /u/alexp_lt  \n [link]   [comments]",
+          "link": "https://www.reddit.com/r/programming/comments/1xxpaa4/browserpod_40_the_microvm_that_runs_in_the/",
+          "publishedOn": "2026-11-16T13:25:41.000Z",
+          "wordCount": null,
+          "title": "BrowserPod 4.0: the microVM that runs in the browser, now free for any use",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.reddit.com/r/programming/comments/1xxp5pe/microsoft_outage_preliminary_postmortem/",
+          "author": null,
+          "description": "submitted by    /u/ROFLLOLSTER  \n [link]   [comments]",
+          "link": "https://www.reddit.com/r/programming/comments/1xxp5pe/microsoft_outage_preliminary_postmortem/",
+          "publishedOn": "2026-11-16T13:19:47.000Z",
+          "wordCount": null,
+          "title": "Microsoft Outage Preliminary Postmortem",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.reddit.com/r/programming/comments/1xxmn7s/ring_programming_language_version_128_is_released/",
+          "author": null,
+          "description": "Hello\n I have already released Ring 1.28 \n Ring is a dynamic language with lightweight implementation like Lua but with more features like Python/Ruby. I created it because I was looking for a Visual FoxPro replacement but was not satisfied with many other languages that I tried. The development started in Sept. 2013, and Ring 1.0 is released in January 2016, and I continued developing it as open-source project for over 10 years. I used to get feedback about the language through this group which contains over 3,000 topics.\n So, here is what Ring is trying to do\n (1) Keeping the implementation simple and small (The KISS Principle) that one programmer can study/understand in short time, but still a powerful and practical dynamic language with many useful programming paradigms.\n The motivatio…",
+          "link": "https://www.reddit.com/r/programming/comments/1xxmn7s/ring_programming_language_version_128_is_released/",
+          "publishedOn": "2026-11-16T11:05:11.000Z",
+          "wordCount": null,
+          "title": "Ring programming language version 1.28 is released!",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.reddit.com/r/programming/comments/1xxm6d1/when_good_practices_become_empty_rituals/",
+          "author": null,
+          "description": "submitted by    /u/wordbit12  \n [link]   [comments]",
+          "link": "https://www.reddit.com/r/programming/comments/1xxm6d1/when_good_practices_become_empty_rituals/",
+          "publishedOn": "2026-11-16T10:36:48.000Z",
+          "wordCount": null,
+          "title": "When Good Practices Become Empty Rituals",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.reddit.com/r/programming/comments/1xxk3zb/how_javascript_and_python_actually_run_your_code/",
+          "author": null,
+          "description": "submitted by    /u/faqir-ila-rhmatillah  \n [link]   [comments]",
+          "link": "https://www.reddit.com/r/programming/comments/1xxk3zb/how_javascript_and_python_actually_run_your_code/",
+          "publishedOn": "2026-11-16T08:24:15.000Z",
+          "wordCount": null,
+          "title": "How JavaScript and Python actually run your code",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.reddit.com/r/programming/comments/1xxek1d/after_clash_royales_top_ladder_has_now_started/",
+          "author": null,
+          "description": "I am so curious, after seeing bots dominate in Chess, and now recently in competitive games like Clash Royale, are there any games/websites where theoretically a bot that plays better than humans can be built?\n    submitted by    /u/PandaXPanther  \n [link]   [comments]",
+          "link": "https://www.reddit.com/r/programming/comments/1xxek1d/after_clash_royales_top_ladder_has_now_started/",
+          "publishedOn": "2026-11-16T03:04:54.000Z",
+          "wordCount": null,
+          "title": "After Clash Royale's top ladder has now started being dominated by bots, are there any videogames where people want to see a bot capable of beating humans built?",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.reddit.com/r/programming/comments/1xxd0ul/route_to_hosting_videos_for_websites_apps_and/",
+          "author": null,
+          "description": "submitted by    /u/Old-Illustrator-8692  \n [link]   [comments]",
+          "link": "https://www.reddit.com/r/programming/comments/1xxd0ul/route_to_hosting_videos_for_websites_apps_and/",
+          "publishedOn": "2026-11-16T01:48:44.000Z",
+          "wordCount": null,
+          "title": "Route To Hosting Videos For Websites, Apps And Subscription Services",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.reddit.com/r/programming/comments/1xx0jyi/many_tiles_one_space_two_worlds_at_last_a_use_for/",
+          "author": null,
+          "description": "submitted by    /u/zeroone  \n [link]   [comments]",
+          "link": "https://www.reddit.com/r/programming/comments/1xx0jyi/many_tiles_one_space_two_worlds_at_last_a_use_for/",
+          "publishedOn": "2026-11-15T16:59:57.000Z",
+          "wordCount": null,
+          "title": "Many Tiles, One Space, Two Worlds -- At Last, a Use for Bubble Sort",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.reddit.com/r/programming/comments/1xwz44b/understanding_go_inside_pgo/",
+          "author": null,
+          "description": "submitted by    /u/Charming_Skin_8549  \n [link]   [comments]",
+          "link": "https://www.reddit.com/r/programming/comments/1xwz44b/understanding_go_inside_pgo/",
+          "publishedOn": "2026-11-15T16:03:16.000Z",
+          "wordCount": null,
+          "title": "Understanding Go: inside PGO",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.reddit.com/r/programming/comments/1xwyhpm/544_unmaintained_pypi_packages_with_imports_that/",
+          "author": null,
+          "description": "Python 3.12 and 3.13 dropped 25 stdlib modules (distutils, imp, cgi, pipes, telnetlib...). This scan of PyPI found 1,623 projects that still import one of them outside a try/except. 852 of those are in the 60k most downloaded packages, and 544 of the 852 haven't had a release in two years. Index covers last year's releases plus the top 60k by downloads, so the real number is higher. Download numbers are from ClickHouse's public PyPI dataset (ClickPy). \n    submitted by    /u/Business-Feedback635  \n [link]   [comments]",
+          "link": "https://www.reddit.com/r/programming/comments/1xwyhpm/544_unmaintained_pypi_packages_with_imports_that/",
+          "publishedOn": "2026-11-15T15:37:40.000Z",
+          "wordCount": null,
+          "title": "544 unmaintained PyPI packages with imports that fail on Python 3.12+ still get 100M+ downloads a month",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.reddit.com/r/programming/comments/1xwxmp1/brockettdobkin_rectangular_matrix_multiplication/",
+          "author": null,
+          "description": "submitted by    /u/DataBaeBee  \n [link]   [comments]",
+          "link": "https://www.reddit.com/r/programming/comments/1xwxmp1/brockettdobkin_rectangular_matrix_multiplication/",
+          "publishedOn": "2026-11-15T15:01:42.000Z",
+          "wordCount": null,
+          "title": "Brockett-Dobkin Rectangular Matrix Multiplication Algorithm From 1970s",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.reddit.com/r/programming/comments/1xwxhbp/memory_management_in_40_major_c_projects_a_survey/",
+          "author": null,
+          "description": "submitted by    /u/alexeyr  \n [link]   [comments]",
+          "link": "https://www.reddit.com/r/programming/comments/1xwxhbp/memory_management_in_40_major_c_projects_a_survey/",
+          "publishedOn": "2026-11-15T14:55:39.000Z",
+          "wordCount": null,
+          "title": "Memory management in 40 major C projects, a survey",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.reddit.com/r/programming/comments/1xwtfmr/what_go_127s_generic_methods_made_possible_for/",
+          "author": null,
+          "description": "submitted by    /u/ZealousidealStorm200  \n [link]   [comments]",
+          "link": "https://www.reddit.com/r/programming/comments/1xwtfmr/what_go_127s_generic_methods_made_possible_for/",
+          "publishedOn": "2026-11-15T11:41:01.000Z",
+          "wordCount": null,
+          "title": "What Go 1.27’s generic methods made possible for ORMs. Compile-checked columns with no generated code",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.reddit.com/r/programming/comments/1xwsbxo/slacks_migration_to_a_cellular_architecture/",
+          "author": null,
+          "description": "submitted by    /u/Ok_Stomach6651  \n [link]   [comments]",
+          "link": "https://www.reddit.com/r/programming/comments/1xwsbxo/slacks_migration_to_a_cellular_architecture/",
+          "publishedOn": "2026-11-15T10:33:28.000Z",
+          "wordCount": null,
+          "title": "Slack’s Migration to a Cellular Architecture",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.reddit.com/r/programming/comments/1xwac98/what_we_learned_operating_auth_for_1000_apis/",
+          "author": null,
+          "description": "submitted by    /u/fagnerbrack  \n [link]   [comments]",
+          "link": "https://www.reddit.com/r/programming/comments/1xwac98/what_we_learned_operating_auth_for_1000_apis/",
+          "publishedOn": "2026-11-14T19:00:37.000Z",
+          "wordCount": null,
+          "title": "What we learned operating auth for 1,000+ APIs",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.reddit.com/r/programming/comments/1xw8tdv/designing_payouts_that_never_payout_twice/",
+          "author": null,
+          "description": "Author here. I’ve spent quite some time building the payout side of a cross-border payments platform, mostly the routing engine.\n The thing that surprised me most was that what looks like one international transfer is really a series of local payments, and the money usually doesn’t cross the border when you hit send.\n The hardest bug class was timeouts. When a partner doesn’t answer, you don’t know if the money went through, and retrying can pay someone twice. We handle that with status checks using the same reference.\n We learned it the hard way when we relied on one partner for one of our major routes, and when it went down, most of our payouts failed with it.\n Curious how others handle the “unknown” state. Happy to answer questions.\n    submitted by    /u/Nice_Thought_2000  \n [link]   [comments]",
+          "link": "https://www.reddit.com/r/programming/comments/1xw8tdv/designing_payouts_that_never_payout_twice/",
+          "publishedOn": "2026-11-14T17:59:42.000Z",
+          "wordCount": null,
+          "title": "Designing payouts that never payout twice: timeouts, an \"Unknown\" state, and idempotency in cross-border payments",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.reddit.com/r/programming/comments/1xw63wj/a_unicode_escape_can_turn_a_java_comment_into/",
+          "author": null,
+          "description": "submitted by    /u/Cool-Click1253  \n [link]   [comments]",
+          "link": "https://www.reddit.com/r/programming/comments/1xw63wj/a_unicode_escape_can_turn_a_java_comment_into/",
+          "publishedOn": "2026-11-14T16:10:10.000Z",
+          "wordCount": null,
+          "title": "A Unicode Escape Can Turn a Java Comment Into Executable Code",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.reddit.com/r/programming/comments/1xw3jy7/under_the_hood_serving_kimi_k3_digitalocean/",
+          "author": null,
+          "description": "submitted by    /u/Ok_Stomach6651  \n [link]   [comments]",
+          "link": "https://www.reddit.com/r/programming/comments/1xw3jy7/under_the_hood_serving_kimi_k3_digitalocean/",
+          "publishedOn": "2026-11-14T14:21:19.000Z",
+          "wordCount": null,
+          "title": "Under the Hood: Serving Kimi K3 | DigitalOcean",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.reddit.com/r/programming/comments/1xw2equ/beating_the_frontier_on_nethack/",
+          "author": null,
+          "description": "submitted by    /u/alexeyr  \n [link]   [comments]",
+          "link": "https://www.reddit.com/r/programming/comments/1xw2equ/beating_the_frontier_on_nethack/",
+          "publishedOn": "2026-11-14T13:28:14.000Z",
+          "wordCount": null,
+          "title": "Beating the frontier on NetHack",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.reddit.com/r/programming/comments/1xw1um8/problem_with_concurrent_linter_fixes/",
+          "author": null,
+          "description": "submitted by    /u/fagnerbrack  \n [link]   [comments]",
+          "link": "https://www.reddit.com/r/programming/comments/1xw1um8/problem_with_concurrent_linter_fixes/",
+          "publishedOn": "2026-11-14T13:00:28.000Z",
+          "wordCount": null,
+          "title": "Problem with concurrent linter fixes",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.reddit.com/r/programming/comments/1xw1sem/its_all_about_the_allocator/",
+          "author": null,
+          "description": "submitted by    /u/despacit0_  \n [link]   [comments]",
+          "link": "https://www.reddit.com/r/programming/comments/1xw1sem/its_all_about_the_allocator/",
+          "publishedOn": "2026-11-14T12:57:35.000Z",
+          "wordCount": null,
+          "title": "It's all about the allocator",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.reddit.com/r/programming/comments/1xvyyl1/the_reason_you_arent_making_300k_as_a_developer/",
+          "author": null,
+          "description": "submitted by    /u/javinpaul  \n [link]   [comments]",
+          "link": "https://www.reddit.com/r/programming/comments/1xvyyl1/the_reason_you_arent_making_300k_as_a_developer/",
+          "publishedOn": "2026-11-14T10:12:21.000Z",
+          "wordCount": null,
+          "title": "The reason you aren’t making $300k as a developer",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.reddit.com/r/programming/comments/1xvx0nl/some_projects_need_to_fail/",
+          "author": null,
+          "description": "submitted by    /u/Either_Collection349  \n [link]   [comments]",
+          "link": "https://www.reddit.com/r/programming/comments/1xvx0nl/some_projects_need_to_fail/",
+          "publishedOn": "2026-11-14T08:08:48.000Z",
+          "wordCount": null,
+          "title": "Some Projects Need to Fail",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.reddit.com/r/programming/comments/1xvug39/formal_verification_is_not_verifiable_bouba_and/",
+          "author": null,
+          "description": "submitted by    /u/mttd  \n [link]   [comments]",
+          "link": "https://www.reddit.com/r/programming/comments/1xvug39/formal_verification_is_not_verifiable_bouba_and/",
+          "publishedOn": "2026-11-14T05:37:03.000Z",
+          "wordCount": null,
+          "title": "Formal Verification is Not Verifiable: Bouba and Kiki Software",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.reddit.com/r/programming/comments/1xvr455/how_i_accidentally_became_a_millionaire/",
+          "author": null,
+          "description": "submitted by    /u/NXGZ  \n [link]   [comments]",
+          "link": "https://www.reddit.com/r/programming/comments/1xvr455/how_i_accidentally_became_a_millionaire/",
+          "publishedOn": "2026-11-14T02:38:21.000Z",
+          "wordCount": null,
+          "title": "How I accidentally became a millionaire",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.reddit.com/r/programming/comments/1xvmjn4/ubers_rate_limiting_system/",
+          "author": null,
+          "description": "submitted by    /u/Ok_Stomach6651  \n [link]   [comments]",
+          "link": "https://www.reddit.com/r/programming/comments/1xvmjn4/ubers_rate_limiting_system/",
+          "publishedOn": "2026-11-13T23:01:25.000Z",
+          "wordCount": null,
+          "title": "Uber’s Rate Limiting System",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.reddit.com/r/programming/comments/1xvkeuh/the_age_of_hyperpersonal_software_is_here/",
+          "author": null,
+          "description": "… Wait, does this also mean I could just build my own Apollo reddit app now and finally stop the pain? \n    submitted by    /u/wauter  \n [link]   [comments]",
+          "link": "https://www.reddit.com/r/programming/comments/1xvkeuh/the_age_of_hyperpersonal_software_is_here/",
+          "publishedOn": "2026-11-13T21:32:49.000Z",
+          "wordCount": null,
+          "title": "The age of hyper-personal software is here",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.reddit.com/r/programming/comments/1xvixj7/announcing_rust_11000/",
+          "author": null,
+          "description": "submitted by    /u/Either_Collection349  \n [link]   [comments]",
+          "link": "https://www.reddit.com/r/programming/comments/1xvixj7/announcing_rust_11000/",
+          "publishedOn": "2026-11-13T20:34:53.000Z",
+          "wordCount": null,
+          "title": "Announcing Rust 1.100.0",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.reddit.com/r/programming/comments/1xviun2/concurrent_shell_command_queues/",
+          "author": null,
+          "description": "submitted by    /u/Either_Collection349  \n [link]   [comments]",
+          "link": "https://www.reddit.com/r/programming/comments/1xviun2/concurrent_shell_command_queues/",
+          "publishedOn": "2026-11-13T20:31:35.000Z",
+          "wordCount": null,
+          "title": "Concurrent Shell Command Queues",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.reddit.com/r/programming/comments/1xva4qf/ml_modules_for_mere_mortals/",
+          "author": null,
+          "description": "submitted by    /u/thunderseethe  \n [link]   [comments]",
+          "link": "https://www.reddit.com/r/programming/comments/1xva4qf/ml_modules_for_mere_mortals/",
+          "publishedOn": "2026-11-13T15:01:37.000Z",
+          "wordCount": null,
+          "title": "ML Modules for Mere Mortals",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.reddit.com/r/programming/comments/1xv8oe9/formatting_an_entire_25_million_line_codebase/",
+          "author": null,
+          "description": "submitted by    /u/Ok_Stomach6651  \n [link]   [comments]",
+          "link": "https://www.reddit.com/r/programming/comments/1xv8oe9/formatting_an_entire_25_million_line_codebase/",
+          "publishedOn": "2026-11-13T14:02:17.000Z",
+          "wordCount": null,
+          "title": "Formatting an entire 25 million line codebase overnight: the rubyfmt story",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.reddit.com/r/programming/comments/1xv6v71/a_leaderboard_you_cant_fake_deterministic_replay/",
+          "author": null,
+          "description": "I wrote this up after building the leaderboard for a programming game. The server proves a run is legal and that a program produced it, not that a human wrote it. The post covers what it checks and the gaps I know about. I'd like to hear how you would attack it.\n    submitted by    /u/CoolGuidance3352  \n [link]   [comments]",
+          "link": "https://www.reddit.com/r/programming/comments/1xv6v71/a_leaderboard_you_cant_fake_deterministic_replay/",
+          "publishedOn": "2026-11-13T12:42:13.000Z",
+          "wordCount": null,
+          "title": "A leaderboard you can't fake: deterministic replay, sealed replays and a source check",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.reddit.com/r/programming/comments/1xv1mjg/steadfast_update_i_the_baseline/",
+          "author": null,
+          "description": "submitted by    /u/noteflakes  \n [link]   [comments]",
+          "link": "https://www.reddit.com/r/programming/comments/1xv1mjg/steadfast_update_i_the_baseline/",
+          "publishedOn": "2026-11-13T07:32:55.000Z",
+          "wordCount": null,
+          "title": "Steadfast Update I - The Baseline",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.reddit.com/r/programming/comments/1xv1i5m/exploit_a_22_years_old_postgresql_compositetype/",
+          "author": null,
+          "description": "submitted by    /u/wtfse  \n [link]   [comments]",
+          "link": "https://www.reddit.com/r/programming/comments/1xv1i5m/exploit_a_22_years_old_postgresql_compositetype/",
+          "publishedOn": "2026-11-13T07:25:18.000Z",
+          "wordCount": null,
+          "title": "exploit a 22 years old PostgreSQL composite-type vulnerability",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.reddit.com/r/programming/comments/1xv01hz/artisanal_coding_02_animated_ascii_donut_in_pure/",
+          "author": null,
+          "description": "submitted by    /u/JuanixVentures  \n [link]   [comments]",
+          "link": "https://www.reddit.com/r/programming/comments/1xv01hz/artisanal_coding_02_animated_ascii_donut_in_pure/",
+          "publishedOn": "2026-11-13T05:58:24.000Z",
+          "wordCount": null,
+          "title": "Artisanal Coding #02: Animated ASCII Donut in pure zig",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.reddit.com/r/programming/comments/1xv009s/im_starting_a_youtube_channel_where_i_am/",
+          "author": null,
+          "description": "submitted by    /u/JuanixVentures  \n [link]   [comments]",
+          "link": "https://www.reddit.com/r/programming/comments/1xv009s/im_starting_a_youtube_channel_where_i_am/",
+          "publishedOn": "2026-11-13T05:56:31.000Z",
+          "wordCount": null,
+          "title": "I'm starting a Youtube channel where I am uploading artisanal coding videos before I forget how to code.",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.reddit.com/r/programming/comments/1xuydgm/discord_is_ditching_electron_and_its_new_app_uses/",
+          "author": null,
+          "description": "submitted by    /u/Personal_Rough6944  \n [link]   [comments]",
+          "link": "https://www.reddit.com/r/programming/comments/1xuydgm/discord_is_ditching_electron_and_its_new_app_uses/",
+          "publishedOn": "2026-11-13T04:26:51.000Z",
+          "wordCount": null,
+          "title": "Discord is ditching Electron and its new app uses less RAM",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.reddit.com/r/programming/comments/1xuv4ux/how_cloudflare_uses_quepaxaa_leaderless/",
+          "author": null,
+          "description": "submitted by    /u/Ok_Stomach6651  \n [link]   [comments]",
+          "link": "https://www.reddit.com/r/programming/comments/1xuv4ux/how_cloudflare_uses_quepaxaa_leaderless/",
+          "publishedOn": "2026-11-13T01:45:17.000Z",
+          "wordCount": null,
+          "title": "How Cloudflare uses QuePaxa—a leaderless, fault-detection-free consensus algorithm—for its global control plane",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.reddit.com/r/programming/comments/1xupnmw/proactive_measures_against_password_breaches_and/",
+          "author": null,
+          "description": "submitted by    /u/Ok_Stomach6651  \n [link]   [comments]",
+          "link": "https://www.reddit.com/r/programming/comments/1xupnmw/proactive_measures_against_password_breaches_and/",
+          "publishedOn": "2026-11-12T21:43:22.000Z",
+          "wordCount": null,
+          "title": "Proactive Measures Against Password Breaches and Cookie Hijacking",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.reddit.com/r/programming/comments/1xuk4d5/exploit_a_22_years_old_postgresql_compositetype/",
+          "author": null,
+          "description": "submitted by    /u/wtfse  \n [link]   [comments]",
+          "link": "https://www.reddit.com/r/programming/comments/1xuk4d5/exploit_a_22_years_old_postgresql_compositetype/",
+          "publishedOn": "2026-11-12T18:12:49.000Z",
+          "wordCount": null,
+          "title": "exploit a 22 years old PostgreSQL composite-type vulnerability",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.reddit.com/r/programming/comments/1xufafk/building_barista_formal_verification_and_tla/",
+          "author": null,
+          "description": "submitted by    /u/teivah  \n [link]   [comments]",
+          "link": "https://www.reddit.com/r/programming/comments/1xufafk/building_barista_formal_verification_and_tla/",
+          "publishedOn": "2026-11-12T15:12:25.000Z",
+          "wordCount": null,
+          "title": "Building Barista: Formal Verification and TLA+",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.reddit.com/r/programming/comments/1xuci0t/c3_086_released_library_fetching_30_smaller/",
+          "author": null,
+          "description": "submitted by    /u/Nuoji  \n [link]   [comments]",
+          "link": "https://www.reddit.com/r/programming/comments/1xuci0t/c3_086_released_library_fetching_30_smaller/",
+          "publishedOn": "2026-11-12T13:16:09.000Z",
+          "wordCount": null,
+          "title": "C3 0.8.6 released: Library fetching, 30% smaller safe-mode binaries, and stricter type rules",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.reddit.com/r/programming/comments/1xu8mlk/overtheair_updates_come_to_nativephp_apps/",
+          "author": null,
+          "description": "PHP is known for being easy to deploy and has been battle-hardened over 30 years on the web. By contrast, mobile apps are infamous for being tough to deploy.\n Today, we bring PHP's ease of deployment to mobile apps, thanks to OTA builds in Bifrost and a free and open source plugin for your apps.\n Fully offline-first, native apps with the flexibility of PHP. That's SuperNative!\n    submitted by    /u/nativephp_official  \n [link]   [comments]",
+          "link": "https://www.reddit.com/r/programming/comments/1xu8mlk/overtheair_updates_come_to_nativephp_apps/",
+          "publishedOn": "2026-11-12T09:43:46.000Z",
+          "wordCount": null,
+          "title": "Over-the-air updates come to NativePHP apps",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.reddit.com/r/programming/comments/1xu79k2/this_turkish_letter_keeps_breaking_the_worlds/",
+          "author": null,
+          "description": "This video sheds light on a bug that has been around for a few decades but is still easily missed; specifically due to the letter \"i\" having unique casing rules for Turkish as \"İ/i\" (dotted I) and \"I/ı\" (dotless i).\n To add a few extra points of my own:\n  \nThe root cause of the Unity box letter bug is also related to the regular uppercasing method of C# (ToUpper), since Unity itself is written on C#. For the same reason, multiple other Turkish-related bugs (like Unity failing to recognize VR controllers on Turkish PCs) have also been reported and fixed. The particular \"i\" bug mentioned in this video has been fixed on Unity version 6.2 in 2024, or at least that was what Unity told me when I contacted them; I haven't confirmed it myself.\n I have seen two Unity video games (CRYSTAR and Speedr…",
+          "link": "https://www.reddit.com/r/programming/comments/1xu79k2/this_turkish_letter_keeps_breaking_the_worlds/",
+          "publishedOn": "2026-11-12T08:15:24.000Z",
+          "wordCount": null,
+          "title": "This Turkish Letter Keeps Breaking the World's Software - YouTube",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.reddit.com/r/programming/comments/1xu6252/lean_explained_with_typescript/",
+          "author": null,
+          "description": "submitted by    /u/fagnerbrack  \n [link]   [comments]",
+          "link": "https://www.reddit.com/r/programming/comments/1xu6252/lean_explained_with_typescript/",
+          "publishedOn": "2026-11-12T07:00:41.000Z",
+          "wordCount": null,
+          "title": "Lean explained with TypeScript",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.reddit.com/r/programming/comments/1xu0jb5/go_1274_security_release_cgo_flags_and_a_nethttp/",
+          "author": null,
+          "description": "submitted by    /u/Efficient_File  \n [link]   [comments]",
+          "link": "https://www.reddit.com/r/programming/comments/1xu0jb5/go_1274_security_release_cgo_flags_and_a_nethttp/",
+          "publishedOn": "2026-11-12T02:06:26.000Z",
+          "wordCount": null,
+          "title": "Go 1.27.4 security release: cgo flags and a net/http fix",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.reddit.com/r/programming/comments/1xtvkph/rusts_type_system_is_all_you_need/",
+          "author": null,
+          "description": "How do you balance performance and readability in Rust? Are there any strategies or any paradigms to guarantee professional code quality?\n The answer to both is simple: Rust’s type system is all you need.\n (this is a satirical piece)\n    submitted by    /u/PastEar9661  \n [link]   [comments]",
+          "link": "https://www.reddit.com/r/programming/comments/1xtvkph/rusts_type_system_is_all_you_need/",
+          "publishedOn": "2026-11-11T22:22:44.000Z",
+          "wordCount": null,
+          "title": "Rust's Type System is All You Need",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.reddit.com/r/programming/comments/1xtrm8s/emudhras_official_incident_report_on_how_they/",
+          "author": null,
+          "description": "submitted by    /u/alexeyr  \n [link]   [comments]",
+          "link": "https://www.reddit.com/r/programming/comments/1xtrm8s/emudhras_official_incident_report_on_how_they/",
+          "publishedOn": "2026-11-11T19:46:16.000Z",
+          "wordCount": null,
+          "title": "eMudhra's official incident report on how they ended up with private key 4",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.reddit.com/r/programming/comments/1xtmzs5/google_searchs_foundational_pagerank_patent_has/",
+          "author": null,
+          "description": "submitted by    /u/Ok_Stomach6651  \n [link]   [comments]",
+          "link": "https://www.reddit.com/r/programming/comments/1xtmzs5/google_searchs_foundational_pagerank_patent_has/",
+          "publishedOn": "2026-11-11T16:56:23.000Z",
+          "wordCount": null,
+          "title": "Google Search's foundational PageRank patent has expired. What will be the impact of this",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.reddit.com/r/programming/comments/1xtmw9l/i_made_sandboxed_development_feel_like_local/",
+          "author": null,
+          "description": "submitted by    /u/artemave  \n [link]   [comments]",
+          "link": "https://www.reddit.com/r/programming/comments/1xtmw9l/i_made_sandboxed_development_feel_like_local/",
+          "publishedOn": "2026-11-11T16:52:45.000Z",
+          "wordCount": null,
+          "title": "I made sandboxed development feel like local development",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.reddit.com/r/programming/comments/1xtm606/go_turns_17_the_go_programming_language/",
+          "author": null,
+          "description": "submitted by    /u/BrewedDoritos  \n [link]   [comments]",
+          "link": "https://www.reddit.com/r/programming/comments/1xtm606/go_turns_17_the_go_programming_language/",
+          "publishedOn": "2026-11-11T16:25:55.000Z",
+          "wordCount": null,
+          "title": "Go Turns 17 - The Go Programming Language",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.reddit.com/r/programming/comments/1xtk21c/can_someone_help_me_with_java_junit/",
+          "author": null,
+          "description": "I have been working on this for two hours; it's a new topic my lecturer introduced but didn't bother to explain how it works, and they gave me a whole-ass code to correct. This is first test which i wrote and corrected below, and everything seems to be fine i get all the green checkmarks. Still, it does not show up on the terminal; I can't see the result; the only thing I can see is, \"The test run did not record any output.\" I tried with Claude, Gemini, and ChatGPT, but nothing helps; they are just morons, os sif anyone can help, please do. Also dont mind link i had to so i was able to post\n import static org.junit.Assert.assertEquals; import org.junit.Test; public class PurseTest { public static final double EPSILON = 0.01; public static final double ONE_EURO_VALUE = 1.0; public static final double FIFTY_CENT_VALUE = .50; public static final double TEN_CENT_VALUE = .10; public static final double ONE_CENT_VALUE = .01; private int numOneEuro; private int numFiftyCent; private int numTenCent; private int numOneCent; public double getTotal() { return numOneEuro * ONE_EURO_VALUE + numFiftyCent * FIFTY_CENT_VALUE + numTenCent * TEN_CENT_VALUE + numOneCent * ONE_CENT_VALUE; } public double addOneCentCoins(){ return numOneCent++; } u/Test public void testAddOneCentCoins() { numOneEuro = numFiftyCent = numTenCent = numOneCent = 0; PurseTest myPurse = new PurseTest(); assertEquals(0, myPurse.getTotal(), EPSILON); myPurse.addOneCentCoins(); assertEquals(0.01, myPurse.getTotal(), EPSILON); } \n    submitted by    /u/WildAction3904  \n [link]   [comments]",
+          "link": "https://www.reddit.com/r/programming/comments/1xtk21c/can_someone_help_me_with_java_junit/",
+          "publishedOn": "2026-11-11T15:05:23.000Z",
+          "wordCount": null,
+          "title": "Can someone help me with java Junit",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.reddit.com/r/programming/comments/1xtfqog/why_we_shouldnt_trust_clocks_in_distributed/",
+          "author": null,
+          "description": "submitted by    /u/H_chibaX  \n [link]   [comments]",
+          "link": "https://www.reddit.com/r/programming/comments/1xtfqog/why_we_shouldnt_trust_clocks_in_distributed/",
+          "publishedOn": "2026-11-11T11:48:25.000Z",
+          "wordCount": null,
+          "title": "Why We Shouldn't Trust Clocks in Distributed Systems",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.reddit.com/r/programming/comments/1xt7wkx/regressive_jpegs/",
+          "author": null,
+          "description": "submitted by    /u/fagnerbrack  \n [link]   [comments]",
+          "link": "https://www.reddit.com/r/programming/comments/1xt7wkx/regressive_jpegs/",
+          "publishedOn": "2026-11-11T04:01:00.000Z",
+          "wordCount": null,
+          "title": "Regressive JPEGs",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.reddit.com/r/programming/comments/1xsvulu/a_chromium_bug_caused_by_a_25hour_day/",
+          "author": null,
+          "description": "submitted by    /u/SamrayLeung  \n [link]   [comments]",
+          "link": "https://www.reddit.com/r/programming/comments/1xsvulu/a_chromium_bug_caused_by_a_25hour_day/",
+          "publishedOn": "2026-11-10T19:15:19.000Z",
+          "wordCount": null,
+          "title": "A Chromium Bug Caused by a 25-Hour Day",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.reddit.com/r/programming/comments/1xsuvp3/benchmarking_ios_builds_on_apple_silicon_newer/",
+          "author": null,
+          "description": "submitted by    /u/Patient-Pollution46  \n [link]   [comments]",
+          "link": "https://www.reddit.com/r/programming/comments/1xsuvp3/benchmarking_ios_builds_on_apple_silicon_newer/",
+          "publishedOn": "2026-11-10T18:38:32.000Z",
+          "wordCount": null,
+          "title": "Benchmarking iOS builds on Apple silicon: newer chips beat extra cores",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.reddit.com/r/programming/comments/1xstxzv/announcing_net_11/",
+          "author": null,
+          "description": "submitted by    /u/359Panda3U  \n [link]   [comments]",
+          "link": "https://www.reddit.com/r/programming/comments/1xstxzv/announcing_net_11/",
+          "publishedOn": "2026-11-10T18:04:29.000Z",
+          "wordCount": null,
+          "title": "Announcing .NET 11",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.reddit.com/r/programming/comments/1xsqsrb/why_openssh_accepts_a_password_it_shouldnt_patch/",
+          "author": null,
+          "description": "submitted by    /u/Swimming-Shop-1564  \n [link]   [comments]",
+          "link": "https://www.reddit.com/r/programming/comments/1xsqsrb/why_openssh_accepts_a_password_it_shouldnt_patch/",
+          "publishedOn": "2026-11-10T16:06:51.000Z",
+          "wordCount": null,
+          "title": "Why OpenSSH Accepts a Password It Shouldn’t | Patch Notes",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.reddit.com/r/programming/comments/1xskt8m/let_over_lambda_book_is_now_free_to_read_online/",
+          "author": null,
+          "description": "submitted by    /u/alexeyr  \n [link]   [comments]",
+          "link": "https://www.reddit.com/r/programming/comments/1xskt8m/let_over_lambda_book_is_now_free_to_read_online/",
+          "publishedOn": "2026-11-10T11:45:22.000Z",
+          "wordCount": null,
+          "title": "Let Over Lambda book is now free to read online",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.reddit.com/r/programming/comments/1xskt6g/microservices_can_work_for_lowlatency_workloads/",
+          "author": null,
+          "description": "submitted by    /u/Happycodeine  \n [link]   [comments]",
+          "link": "https://www.reddit.com/r/programming/comments/1xskt6g/microservices_can_work_for_lowlatency_workloads/",
+          "publishedOn": "2026-11-10T11:45:16.000Z",
+          "wordCount": null,
+          "title": "Microservices can work for low-latency workloads",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.reddit.com/r/programming/comments/1xsiojn/a_faster_way_to_calculate_the_date_of_easter/",
+          "author": null,
+          "description": "submitted by    /u/benjoffe  \n [link]   [comments]",
+          "link": "https://www.reddit.com/r/programming/comments/1xsiojn/a_faster_way_to_calculate_the_date_of_easter/",
+          "publishedOn": "2026-11-10T09:36:42.000Z",
+          "wordCount": null,
+          "title": "A faster way to calculate the date of Easter",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.reddit.com/r/programming/comments/1xse6zb/decoding_rexpaint_files_in_odin/",
+          "author": null,
+          "description": "submitted by    /u/ChromeBadger  \n [link]   [comments]",
+          "link": "https://www.reddit.com/r/programming/comments/1xse6zb/decoding_rexpaint_files_in_odin/",
+          "publishedOn": "2026-11-10T04:59:39.000Z",
+          "wordCount": null,
+          "title": "Decoding REXPaint Files in Odin",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.reddit.com/r/programming/comments/1xs9ou9/how_we_reduced_core_unit_boot_time_from_hours_to/",
+          "author": null,
+          "description": "submitted by    /u/Ok_Stomach6651  \n [link]   [comments]",
+          "link": "https://www.reddit.com/r/programming/comments/1xs9ou9/how_we_reduced_core_unit_boot_time_from_hours_to/",
+          "publishedOn": "2026-11-10T01:13:15.000Z",
+          "wordCount": null,
+          "title": "How we reduced core unit boot time from hours to minutes",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.reddit.com/r/programming/comments/1xrzu9t/the_eniac_in_context_80_years_of_computing_history/",
+          "author": null,
+          "description": "submitted by    /u/mttd  \n [link]   [comments]",
+          "link": "https://www.reddit.com/r/programming/comments/1xrzu9t/the_eniac_in_context_80_years_of_computing_history/",
+          "publishedOn": "2026-11-09T18:40:12.000Z",
+          "wordCount": null,
+          "title": "The ENIAC in Context: 80 Years of Computing History",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.reddit.com/r/programming/comments/1xrwyq8/a_matrix_multiplication_algorithm_rooted_in_graph/",
+          "author": null,
+          "description": "submitted by    /u/DataBaeBee  \n [link]   [comments]",
+          "link": "https://www.reddit.com/r/programming/comments/1xrwyq8/a_matrix_multiplication_algorithm_rooted_in_graph/",
+          "publishedOn": "2026-11-09T16:55:33.000Z",
+          "wordCount": null,
+          "title": "A Matrix Multiplication Algorithm Rooted In Graph Theory",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.reddit.com/r/programming/comments/1xrrmk7/c_15_union_types_closed_hierarchies_and_the_one/",
+          "author": null,
+          "description": "submitted by    /u/cekrem  \n [link]   [comments]",
+          "link": "https://www.reddit.com/r/programming/comments/1xrrmk7/c_15_union_types_closed_hierarchies_and_the_one/",
+          "publishedOn": "2026-11-09T13:27:16.000Z",
+          "wordCount": null,
+          "title": "C# 15: Union Types, Closed Hierarchies, and the One Value™ That Isn't Any of Them · cekrem.github.io",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.reddit.com/r/programming/comments/1xrbciy/c64_demo_effect_explained_the_bumpmapped_rain_in/",
+          "author": null,
+          "description": "submitted by    /u/jailbird  \n [link]   [comments]",
+          "link": "https://www.reddit.com/r/programming/comments/1xrbciy/c64_demo_effect_explained_the_bumpmapped_rain_in/",
+          "publishedOn": "2026-11-08T22:43:05.000Z",
+          "wordCount": null,
+          "title": "C64 Demo Effect Explained: The Bumpmapped Rain in Lunatico",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.reddit.com/r/programming/comments/1xr4v4f/sem86_a_fullsystem_emulator_without_hardcoded/",
+          "author": null,
+          "description": "submitted by    /u/mttd  \n [link]   [comments]",
+          "link": "https://www.reddit.com/r/programming/comments/1xr4v4f/sem86_a_fullsystem_emulator_without_hardcoded/",
+          "publishedOn": "2026-11-08T18:09:53.000Z",
+          "wordCount": null,
+          "title": "Sem86 - A full-system emulator without hardcoded semantics",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.reddit.com/r/programming/comments/1xqyx52/micron_a_pascaloberonderived_systems_language/",
+          "author": null,
+          "description": "submitted by    /u/suhcoR  \n [link]   [comments]",
+          "link": "https://www.reddit.com/r/programming/comments/1xqyx52/micron_a_pascaloberonderived_systems_language/",
+          "publishedOn": "2026-11-08T13:52:58.000Z",
+          "wordCount": null,
+          "title": "Micron - a Pascal/Oberon-derived systems language with the power of C",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.reddit.com/r/programming/comments/1xqu801/introducing_project_steadfast/",
+          "author": null,
+          "description": "submitted by    /u/noteflakes  \n [link]   [comments]",
+          "link": "https://www.reddit.com/r/programming/comments/1xqu801/introducing_project_steadfast/",
+          "publishedOn": "2026-11-08T09:08:43.000Z",
+          "wordCount": null,
+          "title": "Introducing Project Steadfast",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.reddit.com/r/programming/comments/1xqs5vb/profiles_for_simplicity_and_guarantees_bjarne/",
+          "author": null,
+          "description": "submitted by    /u/_telesis  \n [link]   [comments]",
+          "link": "https://www.reddit.com/r/programming/comments/1xqs5vb/profiles_for_simplicity_and_guarantees_bjarne/",
+          "publishedOn": "2026-11-08T06:53:33.000Z",
+          "wordCount": null,
+          "title": "Profiles for Simplicity and Guarantees - Bjarne Stroustrup",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.reddit.com/r/programming/comments/1xqq13j/objects_attributes_maps_oh_my/",
+          "author": null,
+          "description": "submitted by    /u/imbev  \n [link]   [comments]",
+          "link": "https://www.reddit.com/r/programming/comments/1xqq13j/objects_attributes_maps_oh_my/",
+          "publishedOn": "2026-11-08T04:44:15.000Z",
+          "wordCount": null,
+          "title": "Objects, attributes, maps, oh my!",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.reddit.com/r/programming/comments/1xqp9wx/a_quick_look_at_zeroknowledge_proofs/",
+          "author": null,
+          "description": "submitted by    /u/fagnerbrack  \n [link]   [comments]",
+          "link": "https://www.reddit.com/r/programming/comments/1xqp9wx/a_quick_look_at_zeroknowledge_proofs/",
+          "publishedOn": "2026-11-08T04:01:15.000Z",
+          "wordCount": null,
+          "title": "A quick look at zero-knowledge proofs",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.reddit.com/r/programming/comments/1xqklmx/unified_grid_how_we_rearchitected_slack_for_our/",
+          "author": null,
+          "description": "submitted by    /u/Ok_Stomach6651  \n [link]   [comments]",
+          "link": "https://www.reddit.com/r/programming/comments/1xqklmx/unified_grid_how_we_rearchitected_slack_for_our/",
+          "publishedOn": "2026-11-07T23:58:05.000Z",
+          "wordCount": null,
+          "title": "Unified Grid: How We Re-Architected Slack for Our Largest Customers",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.reddit.com/r/programming/comments/1xq391t/internals_of_asyncio/",
+          "author": null,
+          "description": "This article is a deep dive into the internals of the asyncio Python standard library. It is written from a debugging perspective, stepping through the code line by line.\n    submitted by    /u/humbulani-ndou  \n [link]   [comments]",
+          "link": "https://www.reddit.com/r/programming/comments/1xq391t/internals_of_asyncio/",
+          "publishedOn": "2026-11-07T10:26:39.000Z",
+          "wordCount": null,
+          "title": "Internals of asyncio",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.reddit.com/r/programming/comments/1xptemt/libghostty_10/",
+          "author": null,
+          "description": "submitted by    /u/rmadriz  \n [link]   [comments]",
+          "link": "https://www.reddit.com/r/programming/comments/1xptemt/libghostty_10/",
+          "publishedOn": "2026-11-07T01:00:30.000Z",
+          "wordCount": null,
+          "title": "Libghostty 1.0",
+          "imageUrl": null
+        }
+      ],
+      "group": "开发",
+      "maxArticles": null,
+      "recovered": true
+    },
+    {
       "title": "InfoQ 推荐",
       "feedUrl": "https://rsshub.rssforever.com/infoq/recommend",
       "siteUrl": "https://www.infoq.cn",
       "articles": [
+        {
+          "id": "https://www.infoq.cn/article/l28ZwJrLFELAm0fsKxpH",
+          "author": "Tina",
+          "description": "开源软件最引以为傲的护城河是“代码透明”，但当它被开发者逐行拆解后，露出的却是一条暗中运行了八个月的数据采集通道。\n\n2026 年 11 月底，GitHub 上拥有 7.75 万颗星的明星 AI 编程控制台 T3 Code 遭遇了上线以来最严重的口碑反噬——它不仅在官网宣称“零遥测”的同时默认回传使用数据，还被指出跨目录读取本地的 Claude 与 Codex 认证文件，甚至存在“假删除”留存记录、后台全机扫描进程明文参数等高危越界行为。\n\n面对社区质疑，创始人 Theo 在社交平台 X 上一度情绪失控，放话“今晚就闭源 T3 Code”，尽管他随后又公开否认了闭源计划，但这场风波，已经把 AI 编程工具在隐私采集与权限越界上的灰色地带摆上了台面。\n\n\n\n\n\n\n源码级拆解：一条推文引发的连锁反应\n\n\n在海外开发者社区中，Theo Browne（网名 t3dotgg）是一个颇具影响力的名字。凭借在 YouTube 频道积累的 58.5 万订阅者，以及长期倡导开源生态的形象，他推出的 AI 编程工具 T3 Code 在 GitHub 上迅速收获了 7.75 万颗 Star，不少开发者也因此放心地将本地代码库与开发权限接入其中。\n\n然而，近日硬核开发者 @realchendahuang（陈大黄） 通过比对源码与公开 Issue 提出的多项质疑，让这款工具陷入了争议——随着代码细节被逐一梳理，T3 Code 在底层数据采集与本地权限上的真实做法逐渐浮出水面。\n\n\n\n\n\n首先是官网宣称与代码实现的直接矛盾。T3 Code 在宣传中强调隐私友好，但源码显示，软件在桌面端和网页端均静默接入了 PostHog 与 Sentry 分析服务，将用户行为与错误堆栈发往外部，甚至连用户通过命令行启动本地服务（t3 serve）时也会在后台自动上报事件。直到 2026 年 11 月的更新中，团队才在…",
+          "link": "https://www.infoq.cn/article/l28ZwJrLFELAm0fsKxpH",
+          "publishedOn": "2026-11-30T07:18:38.000Z",
+          "wordCount": 4073,
+          "title": "被中国网友扒出“偷数据”，7.7 万星开源AI编程神器创始人当场破防：今晚就闭源！",
+          "imageUrl": "https://static001.infoq.cn/resource/image/99/18/9971c28647b436c85ccf5c05e9742718.png"
+        },
+        {
+          "id": "https://www.infoq.cn/article/Xaz0JDCXJEyAdoCu2ahF",
+          "author": "Chanin Nantasenamat",
+          "description": "如何让 AI 投入转化为实实在在的营收增长？点击下载\"《GTM 领导者 AI 转型蓝图》白皮书，洞悉 Snowflake 一线转型实践与经过验证的方法论，重塑企业营销与销售引擎！\n\n这些年来，无论是做研究、工作，还是进行内容创作，我都制作过不少图表。但时至今日，我依然需要花费大量时间反复调整它们。\n\n于是，我问了自己一个简单的问题：如果把制作图表时的决策逻辑写成规则，再交给 Agent 执行，会怎么样？这个想法最终催生了 Chartify。它是一款由 Snowflake Cortex Agent 驱动的 Streamlit 应用，其中的 Agent 遵循 15 条规则来选择图表类型、排序方式和配色方案。这些规则提炼自我多年的图表制作经验、五本数据可视化书籍，以及一篇广为流传的图表设计论文，因此，Agent 可以沿着与我相同的思路开展工作。\n\n在这个过程中，我意识到，让 Agent 给出正确的推荐只是完成了一半的工作。另一半工作，是确保屏幕上实际呈现的图表与推荐结果一致。\n\n所有代码均已收录在配套代码仓库\"中，你可以自行运行 Chartify，也可以根据自己的数据调整其中的规则。本文将介绍以下内容：\n\n问题所在：为什么图表设计决策难以交给 Agent，以及一个影响整个项目后续开发的排序 Bug。构建 Agent：Agent 应该推荐什么、需要遵循哪些规则，以及如何使用工具检查自己的推荐结果。测试 Agent：针对一系列示例问题，展示 Agent 给出的推荐结果及相应的图表截图。检查屏幕上实际呈现的图表：介绍排序问题的修复方案，以及用于检查实际绘图结果的 Evaluation（评估）选项卡。总结：各个组件如何协同工作、演示应用尚未覆盖的检查内容，以及我从中获得的经验。\n\n1. 问题所在\n\n\n1.1 为什么图表设计决策难以交给 Agent\n\n\n让 Agent 绘制一张各地区营收图…",
+          "link": "https://www.infoq.cn/article/Xaz0JDCXJEyAdoCu2ahF",
+          "publishedOn": "2026-11-30T06:39:25.000Z",
+          "wordCount": 6532,
+          "title": "让 AI Agent 学会数据可视化：15 条设计规则与实战经验 ｜ 技术实践",
+          "imageUrl": "https://static001.infoq.cn/resource/image/cf/20/cf8dd1defd498666132fd29bb3929420.png"
+        },
+        {
+          "id": "https://www.infoq.cn/article/RAa7xcRsVBzcQhxEMIVi",
+          "author": "杨过",
+          "description": "在中国，企业办公环境高度分散。不同企业使用不同的即时通信工具，即便在同一家企业内部，员工也可能同时使用飞书、钉钉、企业微信等多个平台。\n\n以科技媒体的日常工作为例，一场开发者活动的筹备，可能在钉钉中进行内部讨论，在飞书中与客户沟通，在微信中与合作伙伴确认细节，而项目文档和交付成果又存放在其他平台。\n\n由于不同平台之间的上下文难以互通，员工不得不充当“上下文搬运工”：转发聊天记录、同步客户需求、解释决策背景、更新项目文档。尤其当一个项目经历多轮讨论、需求反复变更时，信息的传递和维护本身就成为一项工作。\n\n过去两年，办公 Agent 已经能够完成从技术调研、文档生成到 PPT 制作等复杂任务。随着多智能体技术的发展，一项任务还可以被拆分给不同的专业 Agent，由它们协同完成。\n\n然而，如果 Agent 只能在单一会话中工作，员工依然需要为它搬运上下文。每次切换工作平台、开启新的会话或推进下一阶段任务，都可能需要重新交代项目背景、补充材料和同步最新进展。\n\n如何让 Agent 自身成为上下文的维护者，跨越不同会话、不同办公平台，持续推进一项工作？\n\n华为 openJiuwen 发布的 Hyper-Agent 架构，提出了一个明确的设计思路：Agent 不应与某个 Session 绑定，持续推进工作也不应受会话边界限制。\n\n在这一架构中，Agent 是长期承接工作的主体，Session 则成为底层调度资源。系统负责会话分配、并发调度和上下文接续，用户可以围绕任务本身组织工作，无需直接管理 Agent 背后的会话生命周期。\n\n围绕这一思路，WorkSwarm 提供了两类协作能力。\n\n首先是基于 SwarmEngine 的多智能体协作。用户可以组织单个专家、专家团或多支专家团，共同执行一项任务。不同专家团可以分工、接力，任务进展和成果通过群聊、任务卡片及成果看板进行管理。\n\n其次是跨…",
+          "link": "https://www.infoq.cn/article/RAa7xcRsVBzcQhxEMIVi",
+          "publishedOn": "2026-11-30T06:19:52.000Z",
+          "wordCount": 4160,
+          "title": "Agent如何跨Session持续工作？实测JiuwenAgentOS Hyper-Agent",
+          "imageUrl": "https://static001.infoq.cn/resource/image/3e/61/3e0da271b6413ee5a1fd56172b34d461.png"
+        },
+        {
+          "id": "https://www.infoq.cn/article/Oeojp7DL2UKxZQAvl450",
+          "author": "Steef-Jan Wiggers",
+          "description": "亚马逊云科技推出了 Nitro Sandboxes\"。对于选择启用该功能的 Kubernetes Pod、ECS 任务或 EC2 工作负载，Nitro 虚拟机监控程序会从正在运行的 EC2 实例中划分出一台拥有独立客户机内核的轻量级虚拟机，并在其中运行该工作负载。在 Amazon EKS 上，只需更改 Pod 的一个字段：`runtimeClassName: isolated-sandbox` 或 confidential-sandbox。\n\n该功能已在所有商业区域推出\"，不收取额外费用。亚马逊云科技将其定位于租户或代码不可信的工作负载，并首先提到了编程智能体。Carlos Santana 和 Trishi Mehta 在亚马逊云科技博客文章中写道：\n\n每个 Pod 都会获得自己的操作系统，与宿主机及其他所有相邻工作负载完全隔离。\n\n\n根据 EKS 文档\"，父实例上的 containerd-shim-nitro-sandbox-v2 进程会启动一个由 Firecracker\" 提供的 microVM，将其作为采用硬件辅助虚拟化的第一级客户机。随后，虚拟机内部的智能体通过自己的 containerd 运行 Pod 中的容器，两侧则通过 virtio 和 vsock 通信。最终形成的沙箱既不与父实例共享内核或内存映射，也不与其他沙箱共享这些资源，而容器本身无须修改即可启动。节点如何获得这种能力取决于集群类型：在 EKS Auto Mode\" 中，每个集群都自带这两个 RuntimeClass，并会按需预置支持沙箱的节点；在标准 EKS 中，团队则需要为节点组或 Karpenter 构建启用沙箱的 AMI\"。\n\n\n来源：Amazon EKS 用户指南\"\n\n两种模式的区别在于边界的哪一侧被视为可信。隔离模式信任父实例，但不信任客户机，因此 kubectl exec、日志和进程列表等…",
+          "link": "https://www.infoq.cn/article/Oeojp7DL2UKxZQAvl450",
+          "publishedOn": "2026-11-30T06:00:00.000Z",
+          "wordCount": 4167,
+          "title": "每个 Pod 一台虚拟机，亚马逊云科技用密度换隔离值得吗？",
+          "imageUrl": "https://static001.infoq.cn/resource/image/7b/4f/7b742bfa937f891445fe032aef08034f.jpg"
+        },
         {
           "id": "https://www.infoq.cn/article/xA1EeJY3z43WGUUWNKDW",
           "author": "作者：Edin Kapić",
@@ -8790,965 +9932,6 @@
         }
       ],
       "group": "国内科技",
-      "maxArticles": null
-    },
-    {
-      "title": "programming",
-      "feedUrl": "https://www.reddit.com/r/programming.rss",
-      "siteUrl": "https://www.reddit.com/r/programming",
-      "articles": [
-        {
-          "id": "https://www.reddit.com/r/programming/comments/1xy71dn/carnegie_mellon_is_putting_computer_science/",
-          "author": null,
-          "description": "submitted by    /u/gvufhidjo  \n [link]   [comments]",
-          "link": "https://www.reddit.com/r/programming/comments/1xy71dn/carnegie_mellon_is_putting_computer_science/",
-          "publishedOn": "2026-11-17T01:10:10.000Z",
-          "wordCount": null,
-          "title": "Carnegie Mellon is putting computer science courses on YouTube for free",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.reddit.com/r/programming/comments/1xxza0t/what_happens_to_work_after_a_timeout/",
-          "author": null,
-          "description": "submitted by    /u/Cool-Click1253  \n [link]   [comments]",
-          "link": "https://www.reddit.com/r/programming/comments/1xxza0t/what_happens_to_work_after_a_timeout/",
-          "publishedOn": "2026-11-16T19:51:23.000Z",
-          "wordCount": null,
-          "title": "What Happens to Work After a Timeout?",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.reddit.com/r/programming/comments/1xxytd6/and_the_proof_is_checked_in_lean/",
-          "author": null,
-          "description": "submitted by    /u/mttd  \n [link]   [comments]",
-          "link": "https://www.reddit.com/r/programming/comments/1xxytd6/and_the_proof_is_checked_in_lean/",
-          "publishedOn": "2026-11-16T19:34:22.000Z",
-          "wordCount": null,
-          "title": "“…and the proof is checked in Lean”",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.reddit.com/r/programming/comments/1xxw6xh/introducing_the_worlds_strongest_sokoban_solver/",
-          "author": null,
-          "description": "submitted by    /u/candurz  \n [link]   [comments]",
-          "link": "https://www.reddit.com/r/programming/comments/1xxw6xh/introducing_the_worlds_strongest_sokoban_solver/",
-          "publishedOn": "2026-11-16T17:56:30.000Z",
-          "wordCount": null,
-          "title": "Introducing the World's Strongest Sokoban Solver",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.reddit.com/r/programming/comments/1xxvugz/publishing_the_python_wheels_pypi_is_missing_each/",
-          "author": null,
-          "description": "submitted by    /u/ManufacturerKey6917  \n [link]   [comments]",
-          "link": "https://www.reddit.com/r/programming/comments/1xxvugz/publishing_the_python_wheels_pypi_is_missing_each/",
-          "publishedOn": "2026-11-16T17:43:19.000Z",
-          "wordCount": null,
-          "title": "Publishing the Python wheels PyPI is missing: each built twice from the sdist, released only if the builds are byte-identical",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.reddit.com/r/programming/comments/1xxu86p/learning_to_code_in_2026_the_data/",
-          "author": null,
-          "description": "submitted by    /u/wagslane  \n [link]   [comments]",
-          "link": "https://www.reddit.com/r/programming/comments/1xxu86p/learning_to_code_in_2026_the_data/",
-          "publishedOn": "2026-11-16T16:43:47.000Z",
-          "wordCount": null,
-          "title": "Learning to Code in 2026: The Data",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.reddit.com/r/programming/comments/1xxu2yo/do_repeat_yourself/",
-          "author": null,
-          "description": "submitted by    /u/wolframhempel  \n [link]   [comments]",
-          "link": "https://www.reddit.com/r/programming/comments/1xxu2yo/do_repeat_yourself/",
-          "publishedOn": "2026-11-16T16:38:21.000Z",
-          "wordCount": null,
-          "title": "Do Repeat Yourself",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.reddit.com/r/programming/comments/1xxrwnt/from_charging_a_blended_rate_to_ic_pass_network/",
-          "author": null,
-          "description": "submitted by    /u/Ok_Stomach6651  \n [link]   [comments]",
-          "link": "https://www.reddit.com/r/programming/comments/1xxrwnt/from_charging_a_blended_rate_to_ic_pass_network/",
-          "publishedOn": "2026-11-16T15:14:49.000Z",
-          "wordCount": null,
-          "title": "From charging a blended rate to IC++: pass network costs to your connected accounts",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.reddit.com/r/programming/comments/1xxq90s/i_found_a_5_performance_problem_hiding_in_plain/",
-          "author": null,
-          "description": "To keep DPOLens's Docker image small, I dropped sentence-transformers and called the embedding model through ONNX Runtime directly. It took about forty lines of my own code, and the image came out roughly 800 MB lighter.\n It worked. Then, while load-testing the community version, I found that the first start took nearly 23 minutes on 1.5 CPUs and peaked at 3.4 GB of memory.\n I had quietly lost two things:\n  \nSorting by length. sentence-transformers sorts its inputs by length before batching them, and it doesn't tell you. My code didn't sort, so a 20-token paragraph sharing a batch with a 512-token article was padded to 512. Almost two thirds of the model's work was padding.\n \nThe CPU limit. Inside a container capped at 2.5 CPUs, Python and ONNX Runtime both saw all 10 of my laptop's cores and started 10 threads, which then took turns on two and a half CPUs' worth of time.\n \n I sorted the inputs and capped each batch by its shape, and set the thread count from the container's real limit. The result was 5.1× faster with 65% less memory, and the vectors and search results stayed the same.\n What I learned: a library is more than its API. When you replace one, you also take over everything it did without being asked, and the only way to find out what that was is to measure.\n    submitted by    /u/No-Negotiation-8359  \n [link]   [comments]",
-          "link": "https://www.reddit.com/r/programming/comments/1xxq90s/i_found_a_5_performance_problem_hiding_in_plain/",
-          "publishedOn": "2026-11-16T14:08:15.000Z",
-          "wordCount": null,
-          "title": "I Found a 5× Performance Problem Hiding in Plain Sight",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.reddit.com/r/programming/comments/1xxpaa4/browserpod_40_the_microvm_that_runs_in_the/",
-          "author": null,
-          "description": "submitted by    /u/alexp_lt  \n [link]   [comments]",
-          "link": "https://www.reddit.com/r/programming/comments/1xxpaa4/browserpod_40_the_microvm_that_runs_in_the/",
-          "publishedOn": "2026-11-16T13:25:41.000Z",
-          "wordCount": null,
-          "title": "BrowserPod 4.0: the microVM that runs in the browser, now free for any use",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.reddit.com/r/programming/comments/1xxp5pe/microsoft_outage_preliminary_postmortem/",
-          "author": null,
-          "description": "submitted by    /u/ROFLLOLSTER  \n [link]   [comments]",
-          "link": "https://www.reddit.com/r/programming/comments/1xxp5pe/microsoft_outage_preliminary_postmortem/",
-          "publishedOn": "2026-11-16T13:19:47.000Z",
-          "wordCount": null,
-          "title": "Microsoft Outage Preliminary Postmortem",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.reddit.com/r/programming/comments/1xxmn7s/ring_programming_language_version_128_is_released/",
-          "author": null,
-          "description": "Hello\n I have already released Ring 1.28 \n Ring is a dynamic language with lightweight implementation like Lua but with more features like Python/Ruby. I created it because I was looking for a Visual FoxPro replacement but was not satisfied with many other languages that I tried. The development started in Sept. 2013, and Ring 1.0 is released in January 2016, and I continued developing it as open-source project for over 10 years. I used to get feedback about the language through this group which contains over 3,000 topics.\n So, here is what Ring is trying to do\n (1) Keeping the implementation simple and small (The KISS Principle) that one programmer can study/understand in short time, but still a powerful and practical dynamic language with many useful programming paradigms.\n The motivatio…",
-          "link": "https://www.reddit.com/r/programming/comments/1xxmn7s/ring_programming_language_version_128_is_released/",
-          "publishedOn": "2026-11-16T11:05:11.000Z",
-          "wordCount": null,
-          "title": "Ring programming language version 1.28 is released!",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.reddit.com/r/programming/comments/1xxm6d1/when_good_practices_become_empty_rituals/",
-          "author": null,
-          "description": "submitted by    /u/wordbit12  \n [link]   [comments]",
-          "link": "https://www.reddit.com/r/programming/comments/1xxm6d1/when_good_practices_become_empty_rituals/",
-          "publishedOn": "2026-11-16T10:36:48.000Z",
-          "wordCount": null,
-          "title": "When Good Practices Become Empty Rituals",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.reddit.com/r/programming/comments/1xxk3zb/how_javascript_and_python_actually_run_your_code/",
-          "author": null,
-          "description": "submitted by    /u/faqir-ila-rhmatillah  \n [link]   [comments]",
-          "link": "https://www.reddit.com/r/programming/comments/1xxk3zb/how_javascript_and_python_actually_run_your_code/",
-          "publishedOn": "2026-11-16T08:24:15.000Z",
-          "wordCount": null,
-          "title": "How JavaScript and Python actually run your code",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.reddit.com/r/programming/comments/1xxek1d/after_clash_royales_top_ladder_has_now_started/",
-          "author": null,
-          "description": "I am so curious, after seeing bots dominate in Chess, and now recently in competitive games like Clash Royale, are there any games/websites where theoretically a bot that plays better than humans can be built?\n    submitted by    /u/PandaXPanther  \n [link]   [comments]",
-          "link": "https://www.reddit.com/r/programming/comments/1xxek1d/after_clash_royales_top_ladder_has_now_started/",
-          "publishedOn": "2026-11-16T03:04:54.000Z",
-          "wordCount": null,
-          "title": "After Clash Royale's top ladder has now started being dominated by bots, are there any videogames where people want to see a bot capable of beating humans built?",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.reddit.com/r/programming/comments/1xxd0ul/route_to_hosting_videos_for_websites_apps_and/",
-          "author": null,
-          "description": "submitted by    /u/Old-Illustrator-8692  \n [link]   [comments]",
-          "link": "https://www.reddit.com/r/programming/comments/1xxd0ul/route_to_hosting_videos_for_websites_apps_and/",
-          "publishedOn": "2026-11-16T01:48:44.000Z",
-          "wordCount": null,
-          "title": "Route To Hosting Videos For Websites, Apps And Subscription Services",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.reddit.com/r/programming/comments/1xx0jyi/many_tiles_one_space_two_worlds_at_last_a_use_for/",
-          "author": null,
-          "description": "submitted by    /u/zeroone  \n [link]   [comments]",
-          "link": "https://www.reddit.com/r/programming/comments/1xx0jyi/many_tiles_one_space_two_worlds_at_last_a_use_for/",
-          "publishedOn": "2026-11-15T16:59:57.000Z",
-          "wordCount": null,
-          "title": "Many Tiles, One Space, Two Worlds -- At Last, a Use for Bubble Sort",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.reddit.com/r/programming/comments/1xwz44b/understanding_go_inside_pgo/",
-          "author": null,
-          "description": "submitted by    /u/Charming_Skin_8549  \n [link]   [comments]",
-          "link": "https://www.reddit.com/r/programming/comments/1xwz44b/understanding_go_inside_pgo/",
-          "publishedOn": "2026-11-15T16:03:16.000Z",
-          "wordCount": null,
-          "title": "Understanding Go: inside PGO",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.reddit.com/r/programming/comments/1xwyhpm/544_unmaintained_pypi_packages_with_imports_that/",
-          "author": null,
-          "description": "Python 3.12 and 3.13 dropped 25 stdlib modules (distutils, imp, cgi, pipes, telnetlib...). This scan of PyPI found 1,623 projects that still import one of them outside a try/except. 852 of those are in the 60k most downloaded packages, and 544 of the 852 haven't had a release in two years. Index covers last year's releases plus the top 60k by downloads, so the real number is higher. Download numbers are from ClickHouse's public PyPI dataset (ClickPy). \n    submitted by    /u/Business-Feedback635  \n [link]   [comments]",
-          "link": "https://www.reddit.com/r/programming/comments/1xwyhpm/544_unmaintained_pypi_packages_with_imports_that/",
-          "publishedOn": "2026-11-15T15:37:40.000Z",
-          "wordCount": null,
-          "title": "544 unmaintained PyPI packages with imports that fail on Python 3.12+ still get 100M+ downloads a month",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.reddit.com/r/programming/comments/1xwxmp1/brockettdobkin_rectangular_matrix_multiplication/",
-          "author": null,
-          "description": "submitted by    /u/DataBaeBee  \n [link]   [comments]",
-          "link": "https://www.reddit.com/r/programming/comments/1xwxmp1/brockettdobkin_rectangular_matrix_multiplication/",
-          "publishedOn": "2026-11-15T15:01:42.000Z",
-          "wordCount": null,
-          "title": "Brockett-Dobkin Rectangular Matrix Multiplication Algorithm From 1970s",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.reddit.com/r/programming/comments/1xwxhbp/memory_management_in_40_major_c_projects_a_survey/",
-          "author": null,
-          "description": "submitted by    /u/alexeyr  \n [link]   [comments]",
-          "link": "https://www.reddit.com/r/programming/comments/1xwxhbp/memory_management_in_40_major_c_projects_a_survey/",
-          "publishedOn": "2026-11-15T14:55:39.000Z",
-          "wordCount": null,
-          "title": "Memory management in 40 major C projects, a survey",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.reddit.com/r/programming/comments/1xwtfmr/what_go_127s_generic_methods_made_possible_for/",
-          "author": null,
-          "description": "submitted by    /u/ZealousidealStorm200  \n [link]   [comments]",
-          "link": "https://www.reddit.com/r/programming/comments/1xwtfmr/what_go_127s_generic_methods_made_possible_for/",
-          "publishedOn": "2026-11-15T11:41:01.000Z",
-          "wordCount": null,
-          "title": "What Go 1.27’s generic methods made possible for ORMs. Compile-checked columns with no generated code",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.reddit.com/r/programming/comments/1xwsbxo/slacks_migration_to_a_cellular_architecture/",
-          "author": null,
-          "description": "submitted by    /u/Ok_Stomach6651  \n [link]   [comments]",
-          "link": "https://www.reddit.com/r/programming/comments/1xwsbxo/slacks_migration_to_a_cellular_architecture/",
-          "publishedOn": "2026-11-15T10:33:28.000Z",
-          "wordCount": null,
-          "title": "Slack’s Migration to a Cellular Architecture",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.reddit.com/r/programming/comments/1xwac98/what_we_learned_operating_auth_for_1000_apis/",
-          "author": null,
-          "description": "submitted by    /u/fagnerbrack  \n [link]   [comments]",
-          "link": "https://www.reddit.com/r/programming/comments/1xwac98/what_we_learned_operating_auth_for_1000_apis/",
-          "publishedOn": "2026-11-14T19:00:37.000Z",
-          "wordCount": null,
-          "title": "What we learned operating auth for 1,000+ APIs",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.reddit.com/r/programming/comments/1xw8tdv/designing_payouts_that_never_payout_twice/",
-          "author": null,
-          "description": "Author here. I’ve spent quite some time building the payout side of a cross-border payments platform, mostly the routing engine.\n The thing that surprised me most was that what looks like one international transfer is really a series of local payments, and the money usually doesn’t cross the border when you hit send.\n The hardest bug class was timeouts. When a partner doesn’t answer, you don’t know if the money went through, and retrying can pay someone twice. We handle that with status checks using the same reference.\n We learned it the hard way when we relied on one partner for one of our major routes, and when it went down, most of our payouts failed with it.\n Curious how others handle the “unknown” state. Happy to answer questions.\n    submitted by    /u/Nice_Thought_2000  \n [link]   [comments]",
-          "link": "https://www.reddit.com/r/programming/comments/1xw8tdv/designing_payouts_that_never_payout_twice/",
-          "publishedOn": "2026-11-14T17:59:42.000Z",
-          "wordCount": null,
-          "title": "Designing payouts that never payout twice: timeouts, an \"Unknown\" state, and idempotency in cross-border payments",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.reddit.com/r/programming/comments/1xw63wj/a_unicode_escape_can_turn_a_java_comment_into/",
-          "author": null,
-          "description": "submitted by    /u/Cool-Click1253  \n [link]   [comments]",
-          "link": "https://www.reddit.com/r/programming/comments/1xw63wj/a_unicode_escape_can_turn_a_java_comment_into/",
-          "publishedOn": "2026-11-14T16:10:10.000Z",
-          "wordCount": null,
-          "title": "A Unicode Escape Can Turn a Java Comment Into Executable Code",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.reddit.com/r/programming/comments/1xw3jy7/under_the_hood_serving_kimi_k3_digitalocean/",
-          "author": null,
-          "description": "submitted by    /u/Ok_Stomach6651  \n [link]   [comments]",
-          "link": "https://www.reddit.com/r/programming/comments/1xw3jy7/under_the_hood_serving_kimi_k3_digitalocean/",
-          "publishedOn": "2026-11-14T14:21:19.000Z",
-          "wordCount": null,
-          "title": "Under the Hood: Serving Kimi K3 | DigitalOcean",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.reddit.com/r/programming/comments/1xw2equ/beating_the_frontier_on_nethack/",
-          "author": null,
-          "description": "submitted by    /u/alexeyr  \n [link]   [comments]",
-          "link": "https://www.reddit.com/r/programming/comments/1xw2equ/beating_the_frontier_on_nethack/",
-          "publishedOn": "2026-11-14T13:28:14.000Z",
-          "wordCount": null,
-          "title": "Beating the frontier on NetHack",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.reddit.com/r/programming/comments/1xw1um8/problem_with_concurrent_linter_fixes/",
-          "author": null,
-          "description": "submitted by    /u/fagnerbrack  \n [link]   [comments]",
-          "link": "https://www.reddit.com/r/programming/comments/1xw1um8/problem_with_concurrent_linter_fixes/",
-          "publishedOn": "2026-11-14T13:00:28.000Z",
-          "wordCount": null,
-          "title": "Problem with concurrent linter fixes",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.reddit.com/r/programming/comments/1xw1sem/its_all_about_the_allocator/",
-          "author": null,
-          "description": "submitted by    /u/despacit0_  \n [link]   [comments]",
-          "link": "https://www.reddit.com/r/programming/comments/1xw1sem/its_all_about_the_allocator/",
-          "publishedOn": "2026-11-14T12:57:35.000Z",
-          "wordCount": null,
-          "title": "It's all about the allocator",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.reddit.com/r/programming/comments/1xvyyl1/the_reason_you_arent_making_300k_as_a_developer/",
-          "author": null,
-          "description": "submitted by    /u/javinpaul  \n [link]   [comments]",
-          "link": "https://www.reddit.com/r/programming/comments/1xvyyl1/the_reason_you_arent_making_300k_as_a_developer/",
-          "publishedOn": "2026-11-14T10:12:21.000Z",
-          "wordCount": null,
-          "title": "The reason you aren’t making $300k as a developer",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.reddit.com/r/programming/comments/1xvx0nl/some_projects_need_to_fail/",
-          "author": null,
-          "description": "submitted by    /u/Either_Collection349  \n [link]   [comments]",
-          "link": "https://www.reddit.com/r/programming/comments/1xvx0nl/some_projects_need_to_fail/",
-          "publishedOn": "2026-11-14T08:08:48.000Z",
-          "wordCount": null,
-          "title": "Some Projects Need to Fail",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.reddit.com/r/programming/comments/1xvug39/formal_verification_is_not_verifiable_bouba_and/",
-          "author": null,
-          "description": "submitted by    /u/mttd  \n [link]   [comments]",
-          "link": "https://www.reddit.com/r/programming/comments/1xvug39/formal_verification_is_not_verifiable_bouba_and/",
-          "publishedOn": "2026-11-14T05:37:03.000Z",
-          "wordCount": null,
-          "title": "Formal Verification is Not Verifiable: Bouba and Kiki Software",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.reddit.com/r/programming/comments/1xvr455/how_i_accidentally_became_a_millionaire/",
-          "author": null,
-          "description": "submitted by    /u/NXGZ  \n [link]   [comments]",
-          "link": "https://www.reddit.com/r/programming/comments/1xvr455/how_i_accidentally_became_a_millionaire/",
-          "publishedOn": "2026-11-14T02:38:21.000Z",
-          "wordCount": null,
-          "title": "How I accidentally became a millionaire",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.reddit.com/r/programming/comments/1xvmjn4/ubers_rate_limiting_system/",
-          "author": null,
-          "description": "submitted by    /u/Ok_Stomach6651  \n [link]   [comments]",
-          "link": "https://www.reddit.com/r/programming/comments/1xvmjn4/ubers_rate_limiting_system/",
-          "publishedOn": "2026-11-13T23:01:25.000Z",
-          "wordCount": null,
-          "title": "Uber’s Rate Limiting System",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.reddit.com/r/programming/comments/1xvkeuh/the_age_of_hyperpersonal_software_is_here/",
-          "author": null,
-          "description": "… Wait, does this also mean I could just build my own Apollo reddit app now and finally stop the pain? \n    submitted by    /u/wauter  \n [link]   [comments]",
-          "link": "https://www.reddit.com/r/programming/comments/1xvkeuh/the_age_of_hyperpersonal_software_is_here/",
-          "publishedOn": "2026-11-13T21:32:49.000Z",
-          "wordCount": null,
-          "title": "The age of hyper-personal software is here",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.reddit.com/r/programming/comments/1xvixj7/announcing_rust_11000/",
-          "author": null,
-          "description": "submitted by    /u/Either_Collection349  \n [link]   [comments]",
-          "link": "https://www.reddit.com/r/programming/comments/1xvixj7/announcing_rust_11000/",
-          "publishedOn": "2026-11-13T20:34:53.000Z",
-          "wordCount": null,
-          "title": "Announcing Rust 1.100.0",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.reddit.com/r/programming/comments/1xviun2/concurrent_shell_command_queues/",
-          "author": null,
-          "description": "submitted by    /u/Either_Collection349  \n [link]   [comments]",
-          "link": "https://www.reddit.com/r/programming/comments/1xviun2/concurrent_shell_command_queues/",
-          "publishedOn": "2026-11-13T20:31:35.000Z",
-          "wordCount": null,
-          "title": "Concurrent Shell Command Queues",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.reddit.com/r/programming/comments/1xva4qf/ml_modules_for_mere_mortals/",
-          "author": null,
-          "description": "submitted by    /u/thunderseethe  \n [link]   [comments]",
-          "link": "https://www.reddit.com/r/programming/comments/1xva4qf/ml_modules_for_mere_mortals/",
-          "publishedOn": "2026-11-13T15:01:37.000Z",
-          "wordCount": null,
-          "title": "ML Modules for Mere Mortals",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.reddit.com/r/programming/comments/1xv8oe9/formatting_an_entire_25_million_line_codebase/",
-          "author": null,
-          "description": "submitted by    /u/Ok_Stomach6651  \n [link]   [comments]",
-          "link": "https://www.reddit.com/r/programming/comments/1xv8oe9/formatting_an_entire_25_million_line_codebase/",
-          "publishedOn": "2026-11-13T14:02:17.000Z",
-          "wordCount": null,
-          "title": "Formatting an entire 25 million line codebase overnight: the rubyfmt story",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.reddit.com/r/programming/comments/1xv6v71/a_leaderboard_you_cant_fake_deterministic_replay/",
-          "author": null,
-          "description": "I wrote this up after building the leaderboard for a programming game. The server proves a run is legal and that a program produced it, not that a human wrote it. The post covers what it checks and the gaps I know about. I'd like to hear how you would attack it.\n    submitted by    /u/CoolGuidance3352  \n [link]   [comments]",
-          "link": "https://www.reddit.com/r/programming/comments/1xv6v71/a_leaderboard_you_cant_fake_deterministic_replay/",
-          "publishedOn": "2026-11-13T12:42:13.000Z",
-          "wordCount": null,
-          "title": "A leaderboard you can't fake: deterministic replay, sealed replays and a source check",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.reddit.com/r/programming/comments/1xv1mjg/steadfast_update_i_the_baseline/",
-          "author": null,
-          "description": "submitted by    /u/noteflakes  \n [link]   [comments]",
-          "link": "https://www.reddit.com/r/programming/comments/1xv1mjg/steadfast_update_i_the_baseline/",
-          "publishedOn": "2026-11-13T07:32:55.000Z",
-          "wordCount": null,
-          "title": "Steadfast Update I - The Baseline",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.reddit.com/r/programming/comments/1xv1i5m/exploit_a_22_years_old_postgresql_compositetype/",
-          "author": null,
-          "description": "submitted by    /u/wtfse  \n [link]   [comments]",
-          "link": "https://www.reddit.com/r/programming/comments/1xv1i5m/exploit_a_22_years_old_postgresql_compositetype/",
-          "publishedOn": "2026-11-13T07:25:18.000Z",
-          "wordCount": null,
-          "title": "exploit a 22 years old PostgreSQL composite-type vulnerability",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.reddit.com/r/programming/comments/1xv01hz/artisanal_coding_02_animated_ascii_donut_in_pure/",
-          "author": null,
-          "description": "submitted by    /u/JuanixVentures  \n [link]   [comments]",
-          "link": "https://www.reddit.com/r/programming/comments/1xv01hz/artisanal_coding_02_animated_ascii_donut_in_pure/",
-          "publishedOn": "2026-11-13T05:58:24.000Z",
-          "wordCount": null,
-          "title": "Artisanal Coding #02: Animated ASCII Donut in pure zig",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.reddit.com/r/programming/comments/1xv009s/im_starting_a_youtube_channel_where_i_am/",
-          "author": null,
-          "description": "submitted by    /u/JuanixVentures  \n [link]   [comments]",
-          "link": "https://www.reddit.com/r/programming/comments/1xv009s/im_starting_a_youtube_channel_where_i_am/",
-          "publishedOn": "2026-11-13T05:56:31.000Z",
-          "wordCount": null,
-          "title": "I'm starting a Youtube channel where I am uploading artisanal coding videos before I forget how to code.",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.reddit.com/r/programming/comments/1xuydgm/discord_is_ditching_electron_and_its_new_app_uses/",
-          "author": null,
-          "description": "submitted by    /u/Personal_Rough6944  \n [link]   [comments]",
-          "link": "https://www.reddit.com/r/programming/comments/1xuydgm/discord_is_ditching_electron_and_its_new_app_uses/",
-          "publishedOn": "2026-11-13T04:26:51.000Z",
-          "wordCount": null,
-          "title": "Discord is ditching Electron and its new app uses less RAM",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.reddit.com/r/programming/comments/1xuv4ux/how_cloudflare_uses_quepaxaa_leaderless/",
-          "author": null,
-          "description": "submitted by    /u/Ok_Stomach6651  \n [link]   [comments]",
-          "link": "https://www.reddit.com/r/programming/comments/1xuv4ux/how_cloudflare_uses_quepaxaa_leaderless/",
-          "publishedOn": "2026-11-13T01:45:17.000Z",
-          "wordCount": null,
-          "title": "How Cloudflare uses QuePaxa—a leaderless, fault-detection-free consensus algorithm—for its global control plane",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.reddit.com/r/programming/comments/1xupnmw/proactive_measures_against_password_breaches_and/",
-          "author": null,
-          "description": "submitted by    /u/Ok_Stomach6651  \n [link]   [comments]",
-          "link": "https://www.reddit.com/r/programming/comments/1xupnmw/proactive_measures_against_password_breaches_and/",
-          "publishedOn": "2026-11-12T21:43:22.000Z",
-          "wordCount": null,
-          "title": "Proactive Measures Against Password Breaches and Cookie Hijacking",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.reddit.com/r/programming/comments/1xuk4d5/exploit_a_22_years_old_postgresql_compositetype/",
-          "author": null,
-          "description": "submitted by    /u/wtfse  \n [link]   [comments]",
-          "link": "https://www.reddit.com/r/programming/comments/1xuk4d5/exploit_a_22_years_old_postgresql_compositetype/",
-          "publishedOn": "2026-11-12T18:12:49.000Z",
-          "wordCount": null,
-          "title": "exploit a 22 years old PostgreSQL composite-type vulnerability",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.reddit.com/r/programming/comments/1xufafk/building_barista_formal_verification_and_tla/",
-          "author": null,
-          "description": "submitted by    /u/teivah  \n [link]   [comments]",
-          "link": "https://www.reddit.com/r/programming/comments/1xufafk/building_barista_formal_verification_and_tla/",
-          "publishedOn": "2026-11-12T15:12:25.000Z",
-          "wordCount": null,
-          "title": "Building Barista: Formal Verification and TLA+",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.reddit.com/r/programming/comments/1xuci0t/c3_086_released_library_fetching_30_smaller/",
-          "author": null,
-          "description": "submitted by    /u/Nuoji  \n [link]   [comments]",
-          "link": "https://www.reddit.com/r/programming/comments/1xuci0t/c3_086_released_library_fetching_30_smaller/",
-          "publishedOn": "2026-11-12T13:16:09.000Z",
-          "wordCount": null,
-          "title": "C3 0.8.6 released: Library fetching, 30% smaller safe-mode binaries, and stricter type rules",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.reddit.com/r/programming/comments/1xu8mlk/overtheair_updates_come_to_nativephp_apps/",
-          "author": null,
-          "description": "PHP is known for being easy to deploy and has been battle-hardened over 30 years on the web. By contrast, mobile apps are infamous for being tough to deploy.\n Today, we bring PHP's ease of deployment to mobile apps, thanks to OTA builds in Bifrost and a free and open source plugin for your apps.\n Fully offline-first, native apps with the flexibility of PHP. That's SuperNative!\n    submitted by    /u/nativephp_official  \n [link]   [comments]",
-          "link": "https://www.reddit.com/r/programming/comments/1xu8mlk/overtheair_updates_come_to_nativephp_apps/",
-          "publishedOn": "2026-11-12T09:43:46.000Z",
-          "wordCount": null,
-          "title": "Over-the-air updates come to NativePHP apps",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.reddit.com/r/programming/comments/1xu79k2/this_turkish_letter_keeps_breaking_the_worlds/",
-          "author": null,
-          "description": "This video sheds light on a bug that has been around for a few decades but is still easily missed; specifically due to the letter \"i\" having unique casing rules for Turkish as \"İ/i\" (dotted I) and \"I/ı\" (dotless i).\n To add a few extra points of my own:\n  \nThe root cause of the Unity box letter bug is also related to the regular uppercasing method of C# (ToUpper), since Unity itself is written on C#. For the same reason, multiple other Turkish-related bugs (like Unity failing to recognize VR controllers on Turkish PCs) have also been reported and fixed. The particular \"i\" bug mentioned in this video has been fixed on Unity version 6.2 in 2024, or at least that was what Unity told me when I contacted them; I haven't confirmed it myself.\n I have seen two Unity video games (CRYSTAR and Speedr…",
-          "link": "https://www.reddit.com/r/programming/comments/1xu79k2/this_turkish_letter_keeps_breaking_the_worlds/",
-          "publishedOn": "2026-11-12T08:15:24.000Z",
-          "wordCount": null,
-          "title": "This Turkish Letter Keeps Breaking the World's Software - YouTube",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.reddit.com/r/programming/comments/1xu6252/lean_explained_with_typescript/",
-          "author": null,
-          "description": "submitted by    /u/fagnerbrack  \n [link]   [comments]",
-          "link": "https://www.reddit.com/r/programming/comments/1xu6252/lean_explained_with_typescript/",
-          "publishedOn": "2026-11-12T07:00:41.000Z",
-          "wordCount": null,
-          "title": "Lean explained with TypeScript",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.reddit.com/r/programming/comments/1xu0jb5/go_1274_security_release_cgo_flags_and_a_nethttp/",
-          "author": null,
-          "description": "submitted by    /u/Efficient_File  \n [link]   [comments]",
-          "link": "https://www.reddit.com/r/programming/comments/1xu0jb5/go_1274_security_release_cgo_flags_and_a_nethttp/",
-          "publishedOn": "2026-11-12T02:06:26.000Z",
-          "wordCount": null,
-          "title": "Go 1.27.4 security release: cgo flags and a net/http fix",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.reddit.com/r/programming/comments/1xtvkph/rusts_type_system_is_all_you_need/",
-          "author": null,
-          "description": "How do you balance performance and readability in Rust? Are there any strategies or any paradigms to guarantee professional code quality?\n The answer to both is simple: Rust’s type system is all you need.\n (this is a satirical piece)\n    submitted by    /u/PastEar9661  \n [link]   [comments]",
-          "link": "https://www.reddit.com/r/programming/comments/1xtvkph/rusts_type_system_is_all_you_need/",
-          "publishedOn": "2026-11-11T22:22:44.000Z",
-          "wordCount": null,
-          "title": "Rust's Type System is All You Need",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.reddit.com/r/programming/comments/1xtrm8s/emudhras_official_incident_report_on_how_they/",
-          "author": null,
-          "description": "submitted by    /u/alexeyr  \n [link]   [comments]",
-          "link": "https://www.reddit.com/r/programming/comments/1xtrm8s/emudhras_official_incident_report_on_how_they/",
-          "publishedOn": "2026-11-11T19:46:16.000Z",
-          "wordCount": null,
-          "title": "eMudhra's official incident report on how they ended up with private key 4",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.reddit.com/r/programming/comments/1xtmzs5/google_searchs_foundational_pagerank_patent_has/",
-          "author": null,
-          "description": "submitted by    /u/Ok_Stomach6651  \n [link]   [comments]",
-          "link": "https://www.reddit.com/r/programming/comments/1xtmzs5/google_searchs_foundational_pagerank_patent_has/",
-          "publishedOn": "2026-11-11T16:56:23.000Z",
-          "wordCount": null,
-          "title": "Google Search's foundational PageRank patent has expired. What will be the impact of this",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.reddit.com/r/programming/comments/1xtmw9l/i_made_sandboxed_development_feel_like_local/",
-          "author": null,
-          "description": "submitted by    /u/artemave  \n [link]   [comments]",
-          "link": "https://www.reddit.com/r/programming/comments/1xtmw9l/i_made_sandboxed_development_feel_like_local/",
-          "publishedOn": "2026-11-11T16:52:45.000Z",
-          "wordCount": null,
-          "title": "I made sandboxed development feel like local development",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.reddit.com/r/programming/comments/1xtm606/go_turns_17_the_go_programming_language/",
-          "author": null,
-          "description": "submitted by    /u/BrewedDoritos  \n [link]   [comments]",
-          "link": "https://www.reddit.com/r/programming/comments/1xtm606/go_turns_17_the_go_programming_language/",
-          "publishedOn": "2026-11-11T16:25:55.000Z",
-          "wordCount": null,
-          "title": "Go Turns 17 - The Go Programming Language",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.reddit.com/r/programming/comments/1xtk21c/can_someone_help_me_with_java_junit/",
-          "author": null,
-          "description": "I have been working on this for two hours; it's a new topic my lecturer introduced but didn't bother to explain how it works, and they gave me a whole-ass code to correct. This is first test which i wrote and corrected below, and everything seems to be fine i get all the green checkmarks. Still, it does not show up on the terminal; I can't see the result; the only thing I can see is, \"The test run did not record any output.\" I tried with Claude, Gemini, and ChatGPT, but nothing helps; they are just morons, os sif anyone can help, please do. Also dont mind link i had to so i was able to post\n import static org.junit.Assert.assertEquals; import org.junit.Test; public class PurseTest { public static final double EPSILON = 0.01; public static final double ONE_EURO_VALUE = 1.0; public static final double FIFTY_CENT_VALUE = .50; public static final double TEN_CENT_VALUE = .10; public static final double ONE_CENT_VALUE = .01; private int numOneEuro; private int numFiftyCent; private int numTenCent; private int numOneCent; public double getTotal() { return numOneEuro * ONE_EURO_VALUE + numFiftyCent * FIFTY_CENT_VALUE + numTenCent * TEN_CENT_VALUE + numOneCent * ONE_CENT_VALUE; } public double addOneCentCoins(){ return numOneCent++; } u/Test public void testAddOneCentCoins() { numOneEuro = numFiftyCent = numTenCent = numOneCent = 0; PurseTest myPurse = new PurseTest(); assertEquals(0, myPurse.getTotal(), EPSILON); myPurse.addOneCentCoins(); assertEquals(0.01, myPurse.getTotal(), EPSILON); } \n    submitted by    /u/WildAction3904  \n [link]   [comments]",
-          "link": "https://www.reddit.com/r/programming/comments/1xtk21c/can_someone_help_me_with_java_junit/",
-          "publishedOn": "2026-11-11T15:05:23.000Z",
-          "wordCount": null,
-          "title": "Can someone help me with java Junit",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.reddit.com/r/programming/comments/1xtfqog/why_we_shouldnt_trust_clocks_in_distributed/",
-          "author": null,
-          "description": "submitted by    /u/H_chibaX  \n [link]   [comments]",
-          "link": "https://www.reddit.com/r/programming/comments/1xtfqog/why_we_shouldnt_trust_clocks_in_distributed/",
-          "publishedOn": "2026-11-11T11:48:25.000Z",
-          "wordCount": null,
-          "title": "Why We Shouldn't Trust Clocks in Distributed Systems",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.reddit.com/r/programming/comments/1xt7wkx/regressive_jpegs/",
-          "author": null,
-          "description": "submitted by    /u/fagnerbrack  \n [link]   [comments]",
-          "link": "https://www.reddit.com/r/programming/comments/1xt7wkx/regressive_jpegs/",
-          "publishedOn": "2026-11-11T04:01:00.000Z",
-          "wordCount": null,
-          "title": "Regressive JPEGs",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.reddit.com/r/programming/comments/1xsvulu/a_chromium_bug_caused_by_a_25hour_day/",
-          "author": null,
-          "description": "submitted by    /u/SamrayLeung  \n [link]   [comments]",
-          "link": "https://www.reddit.com/r/programming/comments/1xsvulu/a_chromium_bug_caused_by_a_25hour_day/",
-          "publishedOn": "2026-11-10T19:15:19.000Z",
-          "wordCount": null,
-          "title": "A Chromium Bug Caused by a 25-Hour Day",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.reddit.com/r/programming/comments/1xsuvp3/benchmarking_ios_builds_on_apple_silicon_newer/",
-          "author": null,
-          "description": "submitted by    /u/Patient-Pollution46  \n [link]   [comments]",
-          "link": "https://www.reddit.com/r/programming/comments/1xsuvp3/benchmarking_ios_builds_on_apple_silicon_newer/",
-          "publishedOn": "2026-11-10T18:38:32.000Z",
-          "wordCount": null,
-          "title": "Benchmarking iOS builds on Apple silicon: newer chips beat extra cores",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.reddit.com/r/programming/comments/1xstxzv/announcing_net_11/",
-          "author": null,
-          "description": "submitted by    /u/359Panda3U  \n [link]   [comments]",
-          "link": "https://www.reddit.com/r/programming/comments/1xstxzv/announcing_net_11/",
-          "publishedOn": "2026-11-10T18:04:29.000Z",
-          "wordCount": null,
-          "title": "Announcing .NET 11",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.reddit.com/r/programming/comments/1xsqsrb/why_openssh_accepts_a_password_it_shouldnt_patch/",
-          "author": null,
-          "description": "submitted by    /u/Swimming-Shop-1564  \n [link]   [comments]",
-          "link": "https://www.reddit.com/r/programming/comments/1xsqsrb/why_openssh_accepts_a_password_it_shouldnt_patch/",
-          "publishedOn": "2026-11-10T16:06:51.000Z",
-          "wordCount": null,
-          "title": "Why OpenSSH Accepts a Password It Shouldn’t | Patch Notes",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.reddit.com/r/programming/comments/1xskt8m/let_over_lambda_book_is_now_free_to_read_online/",
-          "author": null,
-          "description": "submitted by    /u/alexeyr  \n [link]   [comments]",
-          "link": "https://www.reddit.com/r/programming/comments/1xskt8m/let_over_lambda_book_is_now_free_to_read_online/",
-          "publishedOn": "2026-11-10T11:45:22.000Z",
-          "wordCount": null,
-          "title": "Let Over Lambda book is now free to read online",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.reddit.com/r/programming/comments/1xskt6g/microservices_can_work_for_lowlatency_workloads/",
-          "author": null,
-          "description": "submitted by    /u/Happycodeine  \n [link]   [comments]",
-          "link": "https://www.reddit.com/r/programming/comments/1xskt6g/microservices_can_work_for_lowlatency_workloads/",
-          "publishedOn": "2026-11-10T11:45:16.000Z",
-          "wordCount": null,
-          "title": "Microservices can work for low-latency workloads",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.reddit.com/r/programming/comments/1xsiojn/a_faster_way_to_calculate_the_date_of_easter/",
-          "author": null,
-          "description": "submitted by    /u/benjoffe  \n [link]   [comments]",
-          "link": "https://www.reddit.com/r/programming/comments/1xsiojn/a_faster_way_to_calculate_the_date_of_easter/",
-          "publishedOn": "2026-11-10T09:36:42.000Z",
-          "wordCount": null,
-          "title": "A faster way to calculate the date of Easter",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.reddit.com/r/programming/comments/1xse6zb/decoding_rexpaint_files_in_odin/",
-          "author": null,
-          "description": "submitted by    /u/ChromeBadger  \n [link]   [comments]",
-          "link": "https://www.reddit.com/r/programming/comments/1xse6zb/decoding_rexpaint_files_in_odin/",
-          "publishedOn": "2026-11-10T04:59:39.000Z",
-          "wordCount": null,
-          "title": "Decoding REXPaint Files in Odin",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.reddit.com/r/programming/comments/1xs9ou9/how_we_reduced_core_unit_boot_time_from_hours_to/",
-          "author": null,
-          "description": "submitted by    /u/Ok_Stomach6651  \n [link]   [comments]",
-          "link": "https://www.reddit.com/r/programming/comments/1xs9ou9/how_we_reduced_core_unit_boot_time_from_hours_to/",
-          "publishedOn": "2026-11-10T01:13:15.000Z",
-          "wordCount": null,
-          "title": "How we reduced core unit boot time from hours to minutes",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.reddit.com/r/programming/comments/1xrzu9t/the_eniac_in_context_80_years_of_computing_history/",
-          "author": null,
-          "description": "submitted by    /u/mttd  \n [link]   [comments]",
-          "link": "https://www.reddit.com/r/programming/comments/1xrzu9t/the_eniac_in_context_80_years_of_computing_history/",
-          "publishedOn": "2026-11-09T18:40:12.000Z",
-          "wordCount": null,
-          "title": "The ENIAC in Context: 80 Years of Computing History",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.reddit.com/r/programming/comments/1xrwyq8/a_matrix_multiplication_algorithm_rooted_in_graph/",
-          "author": null,
-          "description": "submitted by    /u/DataBaeBee  \n [link]   [comments]",
-          "link": "https://www.reddit.com/r/programming/comments/1xrwyq8/a_matrix_multiplication_algorithm_rooted_in_graph/",
-          "publishedOn": "2026-11-09T16:55:33.000Z",
-          "wordCount": null,
-          "title": "A Matrix Multiplication Algorithm Rooted In Graph Theory",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.reddit.com/r/programming/comments/1xrrmk7/c_15_union_types_closed_hierarchies_and_the_one/",
-          "author": null,
-          "description": "submitted by    /u/cekrem  \n [link]   [comments]",
-          "link": "https://www.reddit.com/r/programming/comments/1xrrmk7/c_15_union_types_closed_hierarchies_and_the_one/",
-          "publishedOn": "2026-11-09T13:27:16.000Z",
-          "wordCount": null,
-          "title": "C# 15: Union Types, Closed Hierarchies, and the One Value™ That Isn't Any of Them · cekrem.github.io",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.reddit.com/r/programming/comments/1xrbciy/c64_demo_effect_explained_the_bumpmapped_rain_in/",
-          "author": null,
-          "description": "submitted by    /u/jailbird  \n [link]   [comments]",
-          "link": "https://www.reddit.com/r/programming/comments/1xrbciy/c64_demo_effect_explained_the_bumpmapped_rain_in/",
-          "publishedOn": "2026-11-08T22:43:05.000Z",
-          "wordCount": null,
-          "title": "C64 Demo Effect Explained: The Bumpmapped Rain in Lunatico",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.reddit.com/r/programming/comments/1xr4v4f/sem86_a_fullsystem_emulator_without_hardcoded/",
-          "author": null,
-          "description": "submitted by    /u/mttd  \n [link]   [comments]",
-          "link": "https://www.reddit.com/r/programming/comments/1xr4v4f/sem86_a_fullsystem_emulator_without_hardcoded/",
-          "publishedOn": "2026-11-08T18:09:53.000Z",
-          "wordCount": null,
-          "title": "Sem86 - A full-system emulator without hardcoded semantics",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.reddit.com/r/programming/comments/1xqyx52/micron_a_pascaloberonderived_systems_language/",
-          "author": null,
-          "description": "submitted by    /u/suhcoR  \n [link]   [comments]",
-          "link": "https://www.reddit.com/r/programming/comments/1xqyx52/micron_a_pascaloberonderived_systems_language/",
-          "publishedOn": "2026-11-08T13:52:58.000Z",
-          "wordCount": null,
-          "title": "Micron - a Pascal/Oberon-derived systems language with the power of C",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.reddit.com/r/programming/comments/1xqu801/introducing_project_steadfast/",
-          "author": null,
-          "description": "submitted by    /u/noteflakes  \n [link]   [comments]",
-          "link": "https://www.reddit.com/r/programming/comments/1xqu801/introducing_project_steadfast/",
-          "publishedOn": "2026-11-08T09:08:43.000Z",
-          "wordCount": null,
-          "title": "Introducing Project Steadfast",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.reddit.com/r/programming/comments/1xqs5vb/profiles_for_simplicity_and_guarantees_bjarne/",
-          "author": null,
-          "description": "submitted by    /u/_telesis  \n [link]   [comments]",
-          "link": "https://www.reddit.com/r/programming/comments/1xqs5vb/profiles_for_simplicity_and_guarantees_bjarne/",
-          "publishedOn": "2026-11-08T06:53:33.000Z",
-          "wordCount": null,
-          "title": "Profiles for Simplicity and Guarantees - Bjarne Stroustrup",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.reddit.com/r/programming/comments/1xqq13j/objects_attributes_maps_oh_my/",
-          "author": null,
-          "description": "submitted by    /u/imbev  \n [link]   [comments]",
-          "link": "https://www.reddit.com/r/programming/comments/1xqq13j/objects_attributes_maps_oh_my/",
-          "publishedOn": "2026-11-08T04:44:15.000Z",
-          "wordCount": null,
-          "title": "Objects, attributes, maps, oh my!",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.reddit.com/r/programming/comments/1xqp9wx/a_quick_look_at_zeroknowledge_proofs/",
-          "author": null,
-          "description": "submitted by    /u/fagnerbrack  \n [link]   [comments]",
-          "link": "https://www.reddit.com/r/programming/comments/1xqp9wx/a_quick_look_at_zeroknowledge_proofs/",
-          "publishedOn": "2026-11-08T04:01:15.000Z",
-          "wordCount": null,
-          "title": "A quick look at zero-knowledge proofs",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.reddit.com/r/programming/comments/1xqklmx/unified_grid_how_we_rearchitected_slack_for_our/",
-          "author": null,
-          "description": "submitted by    /u/Ok_Stomach6651  \n [link]   [comments]",
-          "link": "https://www.reddit.com/r/programming/comments/1xqklmx/unified_grid_how_we_rearchitected_slack_for_our/",
-          "publishedOn": "2026-11-07T23:58:05.000Z",
-          "wordCount": null,
-          "title": "Unified Grid: How We Re-Architected Slack for Our Largest Customers",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.reddit.com/r/programming/comments/1xq391t/internals_of_asyncio/",
-          "author": null,
-          "description": "This article is a deep dive into the internals of the asyncio Python standard library. It is written from a debugging perspective, stepping through the code line by line.\n    submitted by    /u/humbulani-ndou  \n [link]   [comments]",
-          "link": "https://www.reddit.com/r/programming/comments/1xq391t/internals_of_asyncio/",
-          "publishedOn": "2026-11-07T10:26:39.000Z",
-          "wordCount": null,
-          "title": "Internals of asyncio",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.reddit.com/r/programming/comments/1xptemt/libghostty_10/",
-          "author": null,
-          "description": "submitted by    /u/rmadriz  \n [link]   [comments]",
-          "link": "https://www.reddit.com/r/programming/comments/1xptemt/libghostty_10/",
-          "publishedOn": "2026-11-07T01:00:30.000Z",
-          "wordCount": null,
-          "title": "Libghostty 1.0",
-          "imageUrl": null
-        }
-      ],
-      "group": "开发",
-      "maxArticles": null,
-      "recovered": true
-    },
-    {
-      "title": "Articles on Smashing Magazine — For Web Designers And Developers",
-      "feedUrl": "https://www.smashingmagazine.com/feed/",
-      "siteUrl": "https://www.smashingmagazine.com/",
-      "articles": [
-        {
-          "id": "https://smashingmagazine.com/2026/11/online-smashingconf-ai-2027/",
-          "author": "hello@smashingmagazine.com (Iris Lješnjanin)",
-          "description": "Roll up your sleeves! Meet shiny new [AI 2027 Conference](https://smashingconf.com/ai-2027-conference), a friendly online conference on AI-ready design systems, AI + Figma and AI design patterns. What to expect in 2027 and where teams are getting AI right. [Jump to tickets.](https://smashingconf.com/ai-2027-conference/registration)",
-          "link": "https://smashingmagazine.com/2026/11/online-smashingconf-ai-2027/",
-          "publishedOn": "2026-11-17T12:00:00.000Z",
-          "wordCount": 4651,
-          "title": "Meet AI 2027 Conference (Dec 1)",
-          "enclosure": {
-            "url": "http://files.smashing.media/articles/ai-conf/ai-conf-powered-by.png",
-            "length": "0",
-            "type": "image/png"
-          },
-          "imageUrl": "http://files.smashing.media/articles/ai-conf/ai-conf-powered-by.png"
-        },
-        {
-          "id": "https://smashingmagazine.com/2026/11/ai-sped-up-build-how-can-accessibility-testing-keep-up/",
-          "author": "hello@smashingmagazine.com (Andrew Chung)",
-          "description": "AI has sped up how teams design and build, but quality assurance (QA) testing hasn’t kept pace, and the web may be getting less accessible. Drawing on new research, Andrew Chung explains what separates the teams whose accessibility efforts are keeping up, and how to embed human judgment into AI-enabled workflows without slowing delivery.",
-          "link": "https://smashingmagazine.com/2026/11/ai-sped-up-build-how-can-accessibility-testing-keep-up/",
-          "publishedOn": "2026-11-17T08:00:00.000Z",
-          "wordCount": 4437,
-          "title": "AI Sped Up The Build: How Can Accessibility Testing Keep Up?",
-          "enclosure": {
-            "url": "http://files.smashing.media/articles/ai-sped-up-build-how-can-accessibility-testing-keep-up/ai-sped-up-build-how-can-accessibility-testing-keep-up.jpg",
-            "length": "0",
-            "type": "image/jpg"
-          },
-          "imageUrl": "http://files.smashing.media/articles/ai-sped-up-build-how-can-accessibility-testing-keep-up/ai-sped-up-build-how-can-accessibility-testing-keep-up.jpg"
-        },
-        {
-          "id": "https://smashingmagazine.com/2026/11/should-you-add-ai-audit-product-teams/",
-          "author": "hello@smashingmagazine.com (Victor Yocco)",
-          "description": "An AI feature can save users time on a task, only for them to spend it checking the results. This practical audit helps product teams decide where AI earns its place and what users need to verify its output.",
-          "link": "https://smashingmagazine.com/2026/11/should-you-add-ai-audit-product-teams/",
-          "publishedOn": "2026-11-12T10:00:00.000Z",
-          "wordCount": 6056,
-          "title": "Should You Actually Add AI To That? A Four-Question Audit For Product Teams",
-          "enclosure": {
-            "url": "http://files.smashing.media/articles/should-you-add-au-audit-product-teams/should-you-add-ai-audit-product-teams.jpg",
-            "length": "0",
-            "type": "image/jpg"
-          },
-          "imageUrl": "http://files.smashing.media/articles/should-you-add-au-audit-product-teams/should-you-add-ai-audit-product-teams.jpg"
-        },
-        {
-          "id": "https://smashingmagazine.com/2026/11/ux-insiders-community-in-house-ux-people/",
-          "author": "hello@smashingmagazine.com (Paul Boag)",
-          "description": "We’ve been working on something new! We’ve teamed up for a **new small community** for people doing UX-inside organizations — with weekly calls and a shared library of the business cases, templates, and research plans that have actually worked for other folks. [Jump to details](https://uxinsiders.boagworld.com/).",
-          "link": "https://smashingmagazine.com/2026/11/ux-insiders-community-in-house-ux-people/",
-          "publishedOn": "2026-11-06T08:00:00.000Z",
-          "wordCount": 3433,
-          "title": "A New Community For In-House UX People",
-          "enclosure": {
-            "url": "http://files.smashing.media/articles/ux-insiders-community-in-house-ux-people/ux-insiders-community-in-house-ux-people.jpg",
-            "length": "0",
-            "type": "image/jpg"
-          },
-          "imageUrl": "http://files.smashing.media/articles/ux-insiders-community-in-house-ux-people/ux-insiders-community-in-house-ux-people.jpg"
-        },
-        {
-          "id": "https://smashingmagazine.com/2026/11/making-immersive-llm-chat-experiences-more-accessible/",
-          "author": "hello@smashingmagazine.com (Eric Bailey)",
-          "description": "As LLM chat patterns become more widespread, making them accessible is essential to ensuring everyone can access the information, tools, and opportunities they offer. Drawing on his work improving these interfaces, Eric Bailey shares practical ways to make chat-based experiences on the web more accessible and usable for people who rely on assistive technology.",
-          "link": "https://smashingmagazine.com/2026/11/making-immersive-llm-chat-experiences-more-accessible/",
-          "publishedOn": "2026-11-05T13:00:00.000Z",
-          "wordCount": 6887,
-          "title": "Making Immersive LLM Chat Experiences More Accessible",
-          "enclosure": {
-            "url": "http://files.smashing.media/articles/making-immersive-llm-chat-experiences-more-accessible/making-immersive-llm-chat-experiences-more-accessible.jpg",
-            "length": "0",
-            "type": "image/jpg"
-          },
-          "imageUrl": "http://files.smashing.media/articles/making-immersive-llm-chat-experiences-more-accessible/making-immersive-llm-chat-experiences-more-accessible.jpg"
-        },
-        {
-          "id": "https://smashingmagazine.com/2026/11/modern-css-might-make-your-front-end-more-complex/",
-          "author": "hello@smashingmagazine.com (Gabriel Shoyombo)",
-          "description": "Replacing JavaScript with a modern CSS feature can simplify a piece of code while making the wider application harder to reason about. Gabriel Shoyombo explores what happens when logic is split between CSS and JavaScript, sharing practical guidance to help you keep complexity in check during migration.",
-          "link": "https://smashingmagazine.com/2026/11/modern-css-might-make-your-front-end-more-complex/",
-          "publishedOn": "2026-11-03T10:00:00.000Z",
-          "wordCount": 6991,
-          "title": "Modern CSS Might Make Your Front-End More Complex",
-          "enclosure": {
-            "url": "http://files.smashing.media/articles/modern-css-might-make-your-front-end-more-complex/modern-css-might-make-your-front-end-more-complex.jpg",
-            "length": "0",
-            "type": "image/jpg"
-          },
-          "imageUrl": "http://files.smashing.media/articles/modern-css-might-make-your-front-end-more-complex/modern-css-might-make-your-front-end-more-complex.jpg"
-        }
-      ],
-      "group": null,
       "maxArticles": null
     }
   ],
