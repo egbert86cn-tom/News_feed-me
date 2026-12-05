@@ -2,10 +2,198 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://egbert86cn-tom.github.io/News_feed-me/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-05T05:32:23.285Z</updated>
+    <updated>2026-12-05T06:57:05.320Z</updated>
     <generator>osmosfeed 1.18.1</generator>
     <link rel="alternate" href="https://egbert86cn-tom.github.io/News_feed-me/index.html"/>
     <link rel="self" href="https://egbert86cn-tom.github.io/News_feed-me/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[无人矿卡出海遇技术适配难题，弱网工况倒逼路线调整]]></title>
+        <id>https://www.huxiu.com/article/4911146.html</id>
+        <link href="https://www.huxiu.com/article/4911146.html"/>
+        <updated>2026-12-05T06:22:11.000Z</updated>
+        <summary type="html"><![CDATA[不少海外矿区仅有4G公网覆盖，山体遮挡造成频繁信号断连；海外矿企也普遍不愿为无人驾驶额外承担专网、路侧设施的大额投入。在这种情况下，国内无人矿卡企业开始重新权衡单车智能与云端协同的配比。中国无人驾驶矿卡正迎来出海窗口期，但国内自动驾驶标准化方案难以直接复用至海外，引发行业对无人矿卡技术路线的讨论。在不久前的宝......
+本文来自微信公众号： 经济观察报 ，作者：周信
+不少海外矿区仅有4G公网覆盖，山体遮挡造成频繁信号断连；海外矿企也普遍不愿为无人驾驶额外承担专网、路侧设施的大额投入。在这种情况下，国内无人矿卡企业开始重新权衡单车智能与云端协同的配比。
+中国无人驾驶矿卡正迎来出海窗口期，但国内自动驾驶标准化方案难以直接复用至海外，引发行业对无人矿卡技术路线的讨论。
+在不久前的宝马展上，易控智驾、希迪智驾、踏歌智行等矿卡自动驾驶厂商开始针对海外矿区做单车更智能、更轻量化的自动驾驶解决方案。这与国内的车路云协同路线大不一样。
+在技术路线之外，如何实现可持续的无人矿卡规模化商业运营，也需要各企业不断探索。目前，无人矿卡企业在海外虽然拿到了订单，但大多数项目仍处在早期试点阶段。
+更轻量化的方案
+当海外订单集中落地的同时，方案适配的难题也随之显现。国内头部露天矿山大多配套自建5G专网，网络时延、稳定性可提前规划管控。早期国内无人矿卡方案，很多设计思路依托这套稳定专网，依靠云端调度、路侧感知协同完成作业。
+但不少海外矿区仅有4G公网覆盖，山体遮挡造成频繁信号断连；海外矿企也普遍不愿为无人驾驶额外承担专网、路侧设施的大额投入。在这种情况下，国内无人矿卡企业开始重新权衡单车智能与云端协同的配比。
+在不久前的宝马展上，易控智驾面向网络基础设施条件相对薄弱的矿区，发布了新一代矿卡无人驾驶解决方案“著山4.0”以及智慧矿山数字化解决方案“暮野2.0”。易控智驾总经理林巧表示：“国内5G配套成熟，…]]></summary>
+        <author>
+            <name>经济观察报</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[800万年薪难招人、一名患者15万美元：中国药企闯关全球试验]]></title>
+        <id>https://www.huxiu.com/article/4911145.html</id>
+        <link href="https://www.huxiu.com/article/4911145.html"/>
+        <updated>2026-12-05T06:19:15.000Z</updated>
+        <summary type="html"><![CDATA[800万元年薪在海外招不到首席医学官，一个患者需投入15万—20万美元，两次失败就可能让现金流断裂……中国药企在人才储备、资金实力、管理思维和跨文化协作等方面，都面临挑战。2026年10月至今，艾力斯（688578.SH）、映恩生物（09606.HK）、康方生物（09926.HK）等中国明星药企都因全球临床试......
+本文来自微信公众号： 经济观察报 ，作者：张英 刘晓诺
+800万元年薪在海外招不到首席医学官，一个患者需投入15万—20万美元，两次失败就可能让现金流断裂……中国药企在人才储备、资金实力、管理思维和跨文化协作等方面，都面临挑战。
+2026年10月至今，艾力斯（688578.SH）、映恩生物（09606.HK）、康方生物（09926.HK）等中国明星药企都因全球临床试验进展，出现股价巨震。
+中国创新药行业已走过两大“命运时刻”：2018年至2021年融资热，资本密集涌入，推动行业快速扩张；2023年至今药物授权（BD）热，中国创新药通过对外授权不断获得外部验证。
+如今，中国药企的全球化进程开始面对一个崭新的关卡——全球临床试验。
+全球临床试验，既决定一款药物能否卖向全球，也检验着一家药企能否完成从“青苗”到“参天大树”的跨越。欧美、日本药企都曾顺利闯关，现在，考验来到了中国药企面前。
+近期引发股价波动的全球临床试验，并非由中国药企主导，而是中国药企完成BD后，授权给合作方在海外开展。现在，开始有药企考虑自己主导海外临床试验。
+“有自己的全球临床开发团队、报批团队、商业化团队，一家公司才能从现在的40亿美元增长到400亿美元，甚至某一天到4000亿美元。”一家上市药企的CEO说。
+目之所及，这条路有着一系列具体的难点。比如，800万元年薪在海外招不到首席医学官，一个患者需投入15万—20万美元，两次失败就可能让现金流断裂……中国药企在人才储备、资金实力、管理思…]]></summary>
+        <author>
+            <name>经济观察报</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[年轻人自认“蟑螂”，映出印度一代“备考无产阶级”的死局]]></title>
+        <id>https://www.huxiu.com/article/4911144.html</id>
+        <link href="https://www.huxiu.com/article/4911144.html"/>
+        <updated>2026-12-05T06:09:12.000Z</updated>
+        <summary type="html"><![CDATA[【导读】在2026年5月的一次庭审中，印度首席大法官坎特将部分没有工作的年轻人比作“蟑螂”和“寄生虫”。这番言论激怒了许多印度青年。有人在社交平台上发问：“如果所有蟑螂联合起来呢？”并顺水推舟地建立起“蟑螂人民党”的网站和社交媒体账号，旨在代表“那些被体制忘记统计的人”。此后，随着7月印度全国医学入学考试泄题......
+本文来自微信公众号： 文化纵横 ，编辑：王尧池，作者：王静
+【导读】在2026年5月的一次庭审中，印度首席大法官坎特将部分没有工作的年轻人比作“蟑螂”和“寄生虫”。这番言论激怒了许多印度青年。有人在社交平台上发问：“如果所有蟑螂联合起来呢？”并顺水推舟地建立起“蟑螂人民党”的网站和社交媒体账号，旨在代表“那些被体制忘记统计的人”。此后，随着7月印度全国医学入学考试泄题、10月首席选举专员涉嫌操纵选举等事件接连发生，这场运动进一步演变为全国性的抗议浪潮。
+本文作者指出，蟑螂人民党运动虽由大规模考试作弊引起，其根源在于印度新自由主义加速期资本积累体制所面临的再生产困境。2014年莫迪政府上台后，印度的新自由主义改革加速，国家从直接生产与就业供给中后撤，市场与私人资本在资源配置中的权重上升。然而，资本积累体制把结构性危机的存在变成了政治事实，却无力把结构性危机的克服变成政治方案；这一改革非但没能带来持续增长，而且从就业、减贫与公平的角度造成了破坏性后果。所以，当莫迪政府“就业”“印度制造”“发达国家”等承诺相继失去现实支撑时，印度政治体系仍能运转，却失去了把不满转译为希望的能力。
+本文原载于《文化纵横》2026年12月刊，仅代表作者观点，供读者参考。
+蟑螂人民党运动：
+印度青年抗议背后的结构性危机
+2026年5月出现在印度的“蟑螂人民党”，触发了一场“命名战争”，这场“命名战争”包含三重含义。第一重是污名的认领，“谁是蟑螂”？首席大法官将失业青年蔑称为“蟑螂”与…]]></summary>
+        <author>
+            <name>文化纵横</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[他写了无数硬核畅销书，但最爱的是观鸟│ 专访贾雷德·戴蒙德]]></title>
+        <id>https://www.huxiu.com/article/4911143.html</id>
+        <link href="https://www.huxiu.com/article/4911143.html"/>
+        <updated>2026-12-05T06:02:11.000Z</updated>
+        <summary type="html"><![CDATA[贾雷德·戴蒙德有很多身份，如生理学家、演化生物学家、生物地理学家、环境史学家、科普作家等，横跨多个学科领域。他研究枪炮、病菌、钢铁、人类、国家、君王等背后的宏大历史，更深深沉迷于鸟类。可以说，先有观鸟者戴蒙德，才有大学者戴蒙德。今年89岁的贾雷德·戴蒙德出了本新书，初看上去，老爷子又跨界了。这位闻名世界的演化......
+本文来自微信公众号： 新周刊 ，作者：朱人奉，编辑：詹腾宇，原文标题：《他写了无数硬核畅销书，但最爱的是观鸟 │ 专访贾雷德·戴蒙德》
+贾雷德·戴蒙德有很多身份，如生理学家、演化生物学家、生物地理学家、环境史学家、科普作家等，横跨多个学科领域。他研究枪炮、病菌、钢铁、人类、国家、君王等背后的宏大历史，更深深沉迷于鸟类。可以说，先有观鸟者戴蒙德，才有大学者戴蒙德。
+今年89岁的贾雷德·戴蒙德出了本新书，初看上去，老爷子又跨界了。
+这位闻名世界的演化生物学家、历史学家和作家，写了一本题为《财阀、先知、主帅与君王》的作品，讨论政治首脑、生物学家、商业巨子、宗教先知和体育主帅的成与败。
+因为他横跨的学科太多，曾有不少人怀疑，“贾雷德·戴蒙德”会不会是一群专家共用的笔名？他通晓12种语言，年纪轻轻就成了一流的胆囊生理学家，后来转入生物地理学、演化生物学、生态学、人类学等诸多领域，凭一部《枪炮、病菌与钢铁：人类社会的命运》获得1998年的普利策奖。2005年，《前景》和《外交政策》杂志与读者一起选出全球百大公共知识分子，戴蒙德名列第九。
+而在诸多显赫的名头背后，戴蒙德有一个从7岁起便未曾改变的身份——观鸟者。
+新书里有一章提到，1961年戴蒙德从剑桥大学拿到生理学博士学位后，他惊恐地意识到，学界好像默认他往后余生只能研究胆囊了。于是，1966年去加利福尼亚大学洛杉矶分校（UCLA）医学院谈教职时，他向院长谢尔曼·梅林科夫提了一个条件：每年夏天允许他离开实验室几个月，去…]]></summary>
+        <author>
+            <name>新周刊</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[马斯克要“烧毁”1000颗卫星，星链的对手该担心什么？]]></title>
+        <id>https://www.huxiu.com/article/4911139.html</id>
+        <link href="https://www.huxiu.com/article/4911139.html"/>
+        <updated>2026-12-05T05:58:35.000Z</updated>
+        <summary type="html"><![CDATA[当全球众多卫星互联网运营商还在为每一颗卫星的成功入轨而庆祝时，马斯克已经准备主动淘汰近千颗在轨卫星。12月1日，SpaceX旗下星链（Starlink）宣布，由于提高了内部安全标准，计划对约1000颗卫星实施受控离轨，使其在重返大气层的过程中烧毁。这相当于目前星链在轨卫星总量的近十分之一。就在几天前，美国联邦......
+本文来自微信公众号： 反熵 ，作者：司马大大
+当全球众多卫星互联网运营商还在为每一颗卫星的成功入轨而庆祝时，马斯克已经准备主动淘汰近千颗在轨卫星。
+12月1日，SpaceX旗下星链（Starlink）宣布，由于提高了内部安全标准，计划对约1000颗卫星实施受控离轨，使其在重返大气层的过程中烧毁。这相当于目前星链在轨卫星总量的近十分之一。
+就在几天前，美国联邦通信委员会（FCC）附条件批准SpaceX部署最多100万颗太空算力卫星，用于建设名为Starmind（星脑）的太空数据中心星座。
+相比百万颗卫星的扩张计划，这次主动退役或许更值得星链的竞争对手警惕。扩张体现了一个星座的规模雄心，敢于主动淘汰资产，则需要足够的工业实力。
+因为他们正在追赶的，是一个具备持续自我更新能力的太空基础设施运营商。
+01卫星未老先退
+一颗卫星为什么要在耗尽使用寿命之前退役？
+今年5月7日，SpaceX在回复美国证券交易委员会（SEC）的信函中透露，星链宽带卫星的预计有用寿命为5年。虽然这些卫星通常在5年之后依然具备创收能力，但SpaceX经常在其实际寿命耗尽之前实施离轨，以降低设备进一步老化对自主避碰系统和星座安全造成的风险。
+单颗卫星的使用价值与整个网络的安全利益，并不总是一致。
+传统通信卫星造价高昂，运营商需要尽量延长其服役时间，以摊薄研制和发射成本。提前退役意味着放弃部分预期收益，还需要承担资产替换支出。
+当卫星数量达到万颗级别，运营逻辑就发生了变化。
+近地轨道上的卫星以每…]]></summary>
+        <author>
+            <name>反熵</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[用了AI 之后，我变得不幸福了]]></title>
+        <id>https://www.huxiu.com/article/4911142.html</id>
+        <link href="https://www.huxiu.com/article/4911142.html"/>
+        <updated>2026-12-05T05:58:05.000Z</updated>
+        <summary type="html"><![CDATA[AI越来越强了，但年轻人对自己的能力，却越来越没有信心了。我确实怀念自己写代码的日子，但现在已经没有回头路了，历史的车轮就是这样滚滚向前的。这句话来自一位普通的Claude用户。在Anthropic最新发布的《幸福感与AI使用》研究报告里，研究员给这句话打上了一个「认命感」的标签，表示不那么幸福。图｜http......
+本文来自微信公众号： APPSO ，作者：发现明日产品的，原文标题：《用了 AI 之后，我变得不幸福了》
+AI越来越强了，但年轻人对自己的能力，却越来越没有信心了。
+我确实怀念自己写代码的日子，但现在已经没有回头路了，历史的车轮就是这样滚滚向前的。
+这句话来自一位普通的Claude用户。在Anthropic最新发布的《幸福感与AI使用》研究报告里，研究员给这句话打上了一个「认命感」的标签，表示不那么幸福。
+
+图｜https://www.anthropic.com/research/wellbeing-ai-use
+今年三月，Anthropic邀请了约2000名Claude用户，用自家的AI访谈工具对他们进行了一场深度的问卷调查与对话，并在六个月后的9月，对其中624人进行了追踪回访。
+他们试图测量生活满意度、能力自信、自我认知和人际关系这四个维度，来衡量AI是不是真的给我们带来了幸福。
+结果发现，受访者对自身能力的评价出现了显著下降，其中降幅最大的是18–24岁的年轻人，达到了整体平均降幅的三倍。
+
+图｜3月到9月，参与者对自身能力的感受变化，其中18至24岁人群的降幅最大。
+而在关于技能变化的访谈中，25%的年轻人提到，自从开始使用AI，自己至少有一项技能出现了退化。相比之下，45岁及以上受访者的这一比例仅为7%。
+最早拥抱AI、也将在未来几十年里和AI深度打交道的我们这批年轻人，在这份报告里，似乎遇到了一些麻烦。
+此外，Anthropic的这份报告还揭…]]></summary>
+        <author>
+            <name>AppSo</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[营收不及预期，OpenAI急了：上市前夕放弃“拉新”，全力拼营收]]></title>
+        <id>https://www.huxiu.com/article/4911141.html</id>
+        <link href="https://www.huxiu.com/article/4911141.html"/>
+        <updated>2026-12-05T05:58:05.000Z</updated>
+        <summary type="html"><![CDATA[在预期明年进行IPO之前，OpenAI正将战略重心从扩大用户规模转向短期营收增长，要求全体员工在推进项目前直接评估其对营收的贡献。12月4日，据彭博援引OpenAI发给员工的备忘录，OpenAI总裁Greg Brockman表示，公司将在上市前夕放弃以用户数量作为核心考核指标，转而将“时间折现营收”（time......
+本文来自微信公众号： 华尔街见闻 ，作者：鲍奕龙
+在预期明年进行IPO之前，OpenAI正将战略重心从扩大用户规模转向短期营收增长，要求全体员工在推进项目前直接评估其对营收的贡献。
+12月4日，据彭博援引OpenAI发给员工的备忘录，OpenAI总裁Greg Brockman表示，公司将在上市前夕放弃以用户数量作为核心考核指标，转而将“时间折现营收”（time-discounted revenue）确立为新的“北极星”指标。
+该指标通常用于衡量未来营收的现值，标志着这家ChatGPT开发商在财务纪律上的重大转向。
+受季度营收不及预期及战略调整消息的影响，周五全球人工智能概念股出现下跌。华尔街见闻提及，截至11月底，OpenAI的年化营收为500亿美元，较其内部设定的第四季度目标低出约20%。
+目前OpenAI正面临来自Anthropic等竞争对手的激烈角逐，急需在未来几个月内提振销售势头，以向公开市场证明其商业变现能力。
+考核体系重塑：告别“代理指标”，聚焦六个月短周期
+Greg Brockman在备忘录中明确要求，员工应直接聚焦于推动营收增长，而非依赖每周活跃用户数等“代理指标”，因为这些指标“需要经过第二步转化才能变成营收”。
+Greg Brockman写道：
+
+我们即将成为一家上市公司，这意味着我们的业务指标将面临日益严格的审视，我们应该顺应与规范化商业运营相关的压力，同时抵制那些妨碍使命实现的因素。我们最重要的业务指标将是总营收，这也将由效率驱动。我们的算力效率越高，就能将越多的算力投入到创造营收的用途中。
+
+为了配合这一财务目标，OpenAI大幅压缩了项目评估周期。Greg Brockman指出，人工智能领域瞬息万变，“两年在AI领域宛如一个世纪，尤其是接下来的这两年”，因此大多数项目应聚焦于六个月左右的较短时间跨度。
+不过，OpenAI并未完全放弃长线布局。Greg Brockman表示，公司仍会推进人工智能驱动的药物研发等长期项目，而“最持续的投资”将继续放在保持通用推理模型的前沿地位上，公司预计这将成为“两年期营收的最重要基石”。
+增长动能放缓与巨额现金消耗
+尽管今年早些时候OpenAI的营收曾出现加速增长。
+据彭博此前报道，受AI编程软件和新兴广告业务的推动，其年化营收从8月的约400亿美元攀升至10月的约500亿美元，但这一增长势头近期已陷入停滞。据《华尔街日报》援引相关因素报道，最新GPT-6.2模型的发布表现平平，拖累了整体增速。
+在用户规模方面，OpenAI于12月披露其每周活跃用户已达12亿，其中付费订阅用户为1亿。报道援引知情人士透露，公司仍计划继续扩大每周活跃用户群。
+针对营收不及目标的报道，OpenAI发言人在一份声明中回应称：
+
+我们的企业级营收运行率在第三季度翻了一番，广告业务正在迅速扩张，我们还在网络安全等领域释放了重大的新商业机遇。我们仍处于实现这项技术经济潜力的极早期阶段。
+
+财务数据显示，OpenAI在扩张的同时正承受着高昂的资金压力。
+据The Information披露的财务细节，该公司今年预计将消耗高达450亿美元的现金，全年实际营收预计约为350亿美元。尽管当前增长放缓，OpenAI仍预计明年营收将跃升至约1050亿美元。
+应对企业市场竞争，削减成本并调整融资预期
+在企业级AI市场的争夺战中，OpenAI正面临多方围剿。
+追踪AI支出的机构Ramp近期数据显示，10月份OpenAI在美国企业采用率中的份额基本持平，而竞争对手Anthropic的份额则上升了1.1个百分点，包括马斯克旗下SpaceXAI在内的其他小型参与者也录得了更快的增速。
+为应对大量低价模型，OpenAI已采取激进的降价策略，下调了部分AI模型的价格。同时，公司也在精简产品线以控制成本，其中包括关停了Sora人工智能视频生成器。
+战略与财务节奏的调整也直接反映在资本运作上。在将公开上市计划推迟至明年后，OpenAI正寻求以1.25万亿美元的估值融资至多200亿美元。
+这一融资方案较此前设定的目标有所下调，该公司此前曾计划以1.4万亿美元的估值筹集300亿美元或更多资金。]]></summary>
+        <author>
+            <name>华尔街见闻</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[英伟达大跌，官宣10-Q报告延迟，称内控存在重大缺陷]]></title>
+        <id>https://www.huxiu.com/article/4911140.html</id>
+        <link href="https://www.huxiu.com/article/4911140.html"/>
+        <updated>2026-12-05T05:57:47.000Z</updated>
+        <summary type="html"><![CDATA[英伟达股价周五大幅下挫，收跌7.8%，盘后继续跌近3%。季度10-Q推迟提交，加上OpenAI营收增长落后于内部目标，令市场对英伟达的信息披露以及AI行业增长前景产生新的担忧。周五美股盘后，英伟达官宣，在近期听证会后重新审查信息披露事项，推迟递交季度性10-Q报告，内部控制存在重大缺陷；董事会就利益冲突问题调......
+本文来自微信公众号： 华尔街见闻 ，作者：杨宸，原文标题：《英伟达大跌！官宣10-Q报告延迟，称内控存在重大缺陷》
+英伟达股价周五大幅下挫，收跌7.8%，盘后继续跌近3%。季度10-Q推迟提交，加上OpenAI营收增长落后于内部目标，令市场对英伟达的信息披露以及AI行业增长前景产生新的担忧。
+周五美股盘后，英伟达官宣，在近期听证会后重新审查信息披露事项，推迟递交季度性10-Q报告，内部控制存在重大缺陷；董事会就利益冲突问题调查CEO黄仁勋，同时调查前执行副总裁Ajay Puri与超微电脑一名前销售主管的关系，英伟达盘后继续跌2.9%。
+此前已有媒体报道英伟达推迟递交季度性10-Q报告，导致英伟达收跌7.8%。周五美股盘前，据Semafor援引知情人士报道，英伟达可能无法在周五之前完成季度10-Q文件的提交。截至当地时间周四晚间，公司顾问团队尚未完成报告相关工作。
+与此同时，华尔街见闻提及，OpenAI第四季度营收未能达到公司此前设定的目标。这一消息加剧了市场对AI行业增长速度的担忧，英伟达作为AI基础设施投资浪潮的核心受益者，也受到波及。
+周五美股盘中，英伟达股价一度下跌9.3%，至136.51美元，为11月20日以来最大盘中跌幅。半导体板块同步走弱，费城半导体指数下跌6.3%，AMD、Arm Holdings和Cerebras等公司的跌幅甚至超过英伟达。
+
+10-Q文件延迟提交，英伟达称仍在完善风险披露
+英伟达季度10-Q文件迟迟未能提交，成为投资者关注…]]></summary>
+        <author>
+            <name>华尔街见闻</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Pipedream Cybersecurity Incident]]></title>
+        <id>https://status.perplexity.com/incidents/01M915PACNW98P5015NZ4NTQHE</id>
+        <link href="https://status.perplexity.com/incidents/01M915PACNW98P5015NZ4NTQHE"/>
+        <updated>2026-12-05T05:43:42.000Z</updated>
+        <summary type="html"><![CDATA[Comments]]></summary>
+        <author>
+            <name>Hacker News</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[还没临床数据，格式塔就先融到近9亿？]]></title>
         <id>https://www.huxiu.com/article/4911138.html</id>
@@ -25,6 +213,16 @@
 也因此，超声脑机接口就被视作一条差异化备选路径。格式塔计划靠相控阵聚焦超声，在不开颅条件下靶向调控颅内区域；同时借助功能超声成像捕捉微血管血流变化，尝试解码脑活动。如果这套机制成立，超声有望覆盖侵入式电极难以触达…]]></summary>
         <author>
             <name>第四波</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[BetterSPICE is a free, open-source SPICE circuit simulator]]></title>
+        <id>https://bspicesim.com/</id>
+        <link href="https://bspicesim.com/"/>
+        <updated>2026-12-05T04:52:49.000Z</updated>
+        <summary type="html"><![CDATA[Comments]]></summary>
+        <author>
+            <name>Hacker News</name>
         </author>
     </entry>
     <entry>
@@ -429,6 +627,16 @@ SAR 应当清晰、简洁地说…]]></summary>
 这就很麻烦，因为国会实际上没有行政系统那种调查权力，没有资源，没有人力，不能像FBI、SEC那样动用行政资源去进行执法调查。关键，也不专业，因为议员老爷们每天很忙，天天开会，审这个议案，提那个议案，他们根本不是专业搞调查的。议员老爷都是美国老百姓票选出来的，美国老百姓选议员老爷是不看智商的，因此议员老爷的提问就会千奇百怪。就同一个话题，议员老爷们关心的问题也不一样，有的视角非常清奇，这些都不…]]></summary>
         <author>
             <name>太阳照常升起©</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Caddy: PQC, Disabling 256-bit ECC, Using P-384 Let's Encrypt Cert]]></title>
+        <id>https://www.triplebit.org/blog/pqc-2026-caddy/</id>
+        <link href="https://www.triplebit.org/blog/pqc-2026-caddy/"/>
+        <updated>2026-12-05T02:33:21.000Z</updated>
+        <summary type="html"><![CDATA[Comments]]></summary>
+        <author>
+            <name>Hacker News</name>
         </author>
     </entry>
     <entry>
@@ -4554,6 +4762,16 @@ Skrygan 在文中…]]></summary>
 Azure Cobalt 200 虚拟机现已正式发布。此前，InfoQ 曾于一年前报道微软在 Ignite 2025 上推出这款芯片"，又于两年半前报道 Cobalt 100 虚拟机的预览版"。根据 Azure 的公告"，这款处理器采用台积电 3 纳米工艺，集成 132 个 Arm Neoverse V3 核心。目前，相关虚拟机已在 14 个区域运行，计划到 2026 年底扩展至 23 个区域。微软称，与 Cobalt 100 相比，其 CPU 性能最高提升 50%；借助 Azure Boost，网络带宽最高提升 15%，远程存储 IOPS 最高提升 20%。客户可以在确定性模式下让核心以固定的 3.2 GHz 运行，也可以在机会模式下使频率最高提升至 3.6 GHz。产品阵容还新增了面向高内存工作负载的 Mpsv4 虚拟机和针对存储优化的 Lpsv5 虚拟机。Ama…]]></summary>
         <author>
             <name>Steef-Jan Wiggers</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Termite Mounds as Colimits]]></title>
+        <id>https://presheaf.blogspot.com/2026/12/termite-mounds-as-colimits.html</id>
+        <link href="https://presheaf.blogspot.com/2026/12/termite-mounds-as-colimits.html"/>
+        <updated>2026-12-01T18:35:55.000Z</updated>
+        <summary type="html"><![CDATA[Comments]]></summary>
+        <author>
+            <name>Hacker News</name>
         </author>
     </entry>
     <entry>
@@ -18659,16 +18877,6 @@ AI 正在从回答问题的辅助工具，走向理解目标、调用系统、�
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[AI Sped Up The Build: How Can Accessibility Testing Keep Up?]]></title>
-        <id>https://smashingmagazine.com/2026/11/ai-sped-up-build-how-can-accessibility-testing-keep-up/</id>
-        <link href="https://smashingmagazine.com/2026/11/ai-sped-up-build-how-can-accessibility-testing-keep-up/"/>
-        <updated>2026-11-17T08:00:00.000Z</updated>
-        <summary type="html"><![CDATA[AI has sped up how teams design and build, but quality assurance (QA) testing hasn’t kept pace, and the web may be getting less accessible. Drawing on new research, Andrew Chung explains what separates the teams whose accessibility efforts are keeping up, and how to embed human judgment into AI-enabled workflows without slowing delivery.]]></summary>
-        <author>
-            <name>hello@smashingmagazine.com (Andrew Chung)</name>
-        </author>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[Varlock 发布了 Bumpy：一种基于文件、可替代 Changesets 的版本控制方案]]></title>
         <id>https://www.infoq.cn/article/SR3rNIg8NsPC3tWq48EM</id>
         <link href="https://www.infoq.cn/article/SR3rNIg8NsPC3tWq48EM"/>
@@ -18702,6 +18910,16 @@ Bumpy 采用 MIT 许可，使用 TypeScript 构建，可以通过 npm" 上的 @v
 原文链接：https://www.infoq.com/news/2026/11/bumpy-Changesets-alternative/"]]></summary>
         <author>
             <name>作者：Daniel Curtis</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[AI Sped Up The Build: How Can Accessibility Testing Keep Up?]]></title>
+        <id>https://smashingmagazine.com/2026/11/ai-sped-up-build-how-can-accessibility-testing-keep-up/</id>
+        <link href="https://smashingmagazine.com/2026/11/ai-sped-up-build-how-can-accessibility-testing-keep-up/"/>
+        <updated>2026-11-17T08:00:00.000Z</updated>
+        <summary type="html"><![CDATA[AI has sped up how teams design and build, but quality assurance (QA) testing hasn’t kept pace, and the web may be getting less accessible. Drawing on new research, Andrew Chung explains what separates the teams whose accessibility efforts are keeping up, and how to embed human judgment into AI-enabled workflows without slowing delivery.]]></summary>
+        <author>
+            <name>hello@smashingmagazine.com (Andrew Chung)</name>
         </author>
     </entry>
     <entry>
