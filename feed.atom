@@ -2,10 +2,219 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://egbert86cn-tom.github.io/News_feed-me/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-06T05:11:18.052Z</updated>
+    <updated>2026-12-06T06:47:32.686Z</updated>
     <generator>osmosfeed 1.18.1</generator>
     <link rel="alternate" href="https://egbert86cn-tom.github.io/News_feed-me/index.html"/>
     <link rel="self" href="https://egbert86cn-tom.github.io/News_feed-me/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[自然·机器智能：只差一个比特，AI为何走向不同结局？]]></title>
+        <id>https://www.huxiu.com/article/4911283.html</id>
+        <link href="https://www.huxiu.com/article/4911283.html"/>
+        <updated>2026-12-06T06:39:36.000Z</updated>
+        <summary type="html"><![CDATA[同一套模型、同一批数据、同样的超参数，只把一个参数改动到最低有效位，两次训练也可能得到不同的网络，甚至作出不同预测。过去，这种难以复现的现象多被归因于随机初始化、批次顺序、数据增强或GPU数值误差。然而，如果这些外部随机性都被控制，差异为何仍然存在？2026年11月5日发表于Nature Machine In......
+本文来自微信公众号： 集智俱乐部 ，作者：王璇
+同一套模型、同一批数据、同样的超参数，只把一个参数改动到最低有效位，两次训练也可能得到不同的网络，甚至作出不同预测。过去，这种难以复现的现象多被归因于随机初始化、批次顺序、数据增强或GPU数值误差。然而，如果这些外部随机性都被控制，差异为何仍然存在？2026年11月5日发表于Nature Machine Intelligence的研究将答案指向训练动力学本身：不同解的吸引域可能以分形方式彼此穿插，使任意一个初始状态附近都潜藏着通向其他结果的路径。研究者们先在最小神经网络中建立筛形吸引域的理论机制，再以约50万次深度网络训练检验其特征。研究提示，真正限制复现性的，可能不只是扰动有多大，而是微小扰动落入了怎样的全局几何结构。
+关键词：深度学习可复现性，筛形吸引域（Riddled Basin），吸引域，不确定性指数，不变子空间，函数空间可复现性（Function-space Reproducibility）
+
+论文题目：Fractal basin geometry and the limits to predictability and reproducibility in deep learning
+论文链接：https://doi.org/10.1038/s42256-026-01336-3
+发表时间：2026年11月5日
+论文来源：Nature Machine Intelligence
+
+控制了随机性，为什么…]]></summary>
+        <author>
+            <name>集智俱乐部</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[从“上岸”到“大结果”，夜场黑话变流行语是粗鄙时代的必然]]></title>
+        <id>https://www.huxiu.com/article/4911282.html</id>
+        <link href="https://www.huxiu.com/article/4911282.html"/>
+        <updated>2026-12-06T06:32:36.000Z</updated>
+        <summary type="html"><![CDATA[这段时间，满屏都是“大结果”。所谓“拿到大结果”指从职场、社交和婚恋等场景中获取大额财富、优质资源乃至阶层跨越等颠覆性回报，嫁个有钱人当然是“大结果”，连考公考编上岸，都有一些人在网络社交平台上以“拿到大结果”作为庆祝语。这真是粗鄙，从“上岸”到“大结果”，夜场商K乃至旧时性产业的行业黑话，如今竟然成了“奋发......
+本文来自微信公众号： 那些原本是废话的常识 ，作者：叶克飞
+这段时间，满屏都是“大结果”。所谓“拿到大结果”指从职场、社交和婚恋等场景中获取大额财富、优质资源乃至阶层跨越等颠覆性回报，嫁个有钱人当然是“大结果”，连考公考编上岸，都有一些人在网络社交平台上以“拿到大结果”作为庆祝语。
+这真是粗鄙，从“上岸”到“大结果”，夜场商K乃至旧时性产业的行业黑话，如今竟然成了“奋发向上”“改变命运”“阶层跨越”的代名词。
+当然，我并不是说夜场粗鄙。事实上，我觉得这个社会的绝大多数行业未必比夜场高尚，比如一辈子没有写过一篇真正新闻、每天跑会议的所谓记者，比如面对街上摆摊混口饭吃压根没有阻碍交通的摊贩，都不能给条生路甚至还将人家谋生工具砸烂的城管，他们连给普通人提供情绪价值的作用都没有。
+我说的是语言和三观层面的粗鄙。“大结果”最初是夜场圈子的内部行话，指“开大单”或“赚够离场”。后来情感博主将之改造为一套婚恋话术，教人如何“向上社交”“资源置换”，嫁入或入赘资产更高的家庭就叫“拿到大结果”。再后来，职场博主、升学博主一拥而上，考公上岸、拿到长聘教岗、甚至“顺利请到假”，统统被塞进这个模子里。
+最可笑的是，一向标榜严谨的《咬文爵字》，将“大结果”选入2026十大流行语。官方释义说年轻人用它来形容“凑满外卖满减、准时下班、睡个好觉”。表面上看是语义泛化、全民玩梗，骨子里是同一个语法在功利化层面不停扩张：将一切经历换算成拿到了什么，将一切关系压缩成投入产出，将人生折算成一次性…]]></summary>
+        <author>
+            <name>那些原本是废话的常识</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[美股步入“不眠时代”：23小时博弈明晨开启]]></title>
+        <id>https://www.huxiu.com/article/4911281.html</id>
+        <link href="https://www.huxiu.com/article/4911281.html"/>
+        <updated>2026-12-06T06:29:48.000Z</updated>
+        <summary type="html"><![CDATA[随着纳斯达克与纽约证券交易所旗下NYSE Arca等五家美国证券交易所，即将于北京时间明晨10点(当地时间周日晚21点)正式上线新的夜盘交易时段——美股交易日将被实质性拓宽至23小时。与以往依靠另类交易系统(ATS)撮合的非正式时段不同，两大顶级交易所的“正规军”入场，标志着美股底层交易机制和结构迎来了数十年......
+本文来自微信公众号： 财联社 ，作者：潇湘
+随着纳斯达克与纽约证券交易所旗下NYSE Arca等五家美国证券交易所，即将于北京时间明晨10点(当地时间周日晚21点)正式上线新的夜盘交易时段——美股交易日将被实质性拓宽至23小时。
+与以往依靠另类交易系统(ATS)撮合的非正式时段不同，两大顶级交易所的“正规军”入场，标志着美股底层交易机制和结构迎来了数十年未有之剧变。
+尽管目前市场的关注点主要停留在“投资者将能随时下单”的表层便利，但该机制对美股现货市场定价、科技巨头跨时区博弈，以及极端行情风控体系，无疑也将带来深层重塑。
+科技巨头将成主战场？
+分析人士指出，受亚太投资者对人工智能及成长题材的追捧驱动，英伟达、特斯拉、苹果等科技巨头预计将成为美股新夜盘时段的交易主力；挂钩美股主流宽基指数与重点板块的ETF，预计也可能尤为吸引希望调整其整体市场仓位的投资者。
+这一交易时段的扩展，对科技股可能还有另一个特殊影响。
+由于台积电和SK海力士等亚洲芯片制造商既是美国科技公司的重要供应商，也是其竞争对手，美股延长交易时间将使投资者能够通过买卖相关美国公司的股票，更迅速地对亚洲市场动态作出反应。
+预计在机制运行初期，交易集中度将偏高。根据美国证券交易委员会的数据，8月份，成交最活跃的10只股票占现有非常规时段成交额的约43%，而常规交易时段这一比例仅约为10%。
+纳斯达克在此前发布的公告中也预计，受影响最大的很可能就是那些在此前当地时间晚上8点到凌晨4点之间交易最活跃的股…]]></summary>
+        <author>
+            <name>财联社©</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[48小时清除培养皿中的癌细胞，AI 立大功]]></title>
+        <id>https://www.huxiu.com/article/4911280.html</id>
+        <link href="https://www.huxiu.com/article/4911280.html"/>
+        <updated>2026-12-06T06:01:41.000Z</updated>
+        <summary type="html"><![CDATA[AI要帮助人类对癌症发起新的猛攻了。最近Google DeepMind发布了一款名为CellGemma的生物学基础模型。它可以预测人类细胞在受到药物、基因编辑等干预之后，会发生什么变化。CellGemma能在消费级GPU本地运行，谷歌也已经开源了这款模型。这真是最近为数不多能令人兴奋的AI进展了。在劈柴哥展示......
+本文来自微信公众号： APPSO ，作者：发现明日产品的，原文标题：《抗癌重大突破！48 小时清除培养皿中的癌细胞，AI 立大功》
+AI要帮助人类对癌症发起新的猛攻了。
+最近Google DeepMind发布了一款名为CellGemma的生物学基础模型。它可以预测人类细胞在受到药物、基因编辑等干预之后，会发生什么变化。
+CellGemma能在消费级GPU本地运行，谷歌也已经开源了这款模型。
+这真是最近为数不多能令人兴奋的AI进展了。
+
+在劈柴哥展示的这组对照实验里，左边甲状腺癌细胞与CAR-T免疫细胞共处48小时后，毫发无损。
+右边展示的是先用AI挑出的药物做预处理，再投入同样的CAR-T，48小时后代表癌细胞的绿色荧光，几乎被彻底清空。
+需要说明的是，真正动手清除癌细胞的是CAR-T免疫细胞，CellGemma负责从百万种选择里把关键药物选出来。
+这还不是一项可以临床用于患者的癌症疗法，但它展示了一种新的可能性。
+在真正开始实验之前，科学家或许可以先让AI在计算机中模拟细胞的反应，从成千上万种潜在治疗方案中筛选最优解。
+AI开始在虚拟细胞中「试药」
+癌细胞并不是一群完全相同的细胞。
+它们会通过改变基因表达、调整细胞信号通路等方式适应外部环境。即使研究人员找到一个有效的药物靶点，细胞也可能通过其他生物学路径继续生存。
+研究人员想知道一种药物进入细胞后会发生什么，往往需要在实验室里反复进行基因敲除、药物处理和细胞培养，再通过测序观察细胞发生了什么变化。
+每一…]]></summary>
+        <author>
+            <name>AppSo</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[最大饺子店上市，高低得给猪磕一个]]></title>
+        <id>https://www.huxiu.com/article/4911278.html</id>
+        <link href="https://www.huxiu.com/article/4911278.html"/>
+        <updated>2026-12-06T06:00:36.000Z</updated>
+        <summary type="html"><![CDATA[不出意外的话，袁记食品会是今年唯一成功上市的餐饮股。虽然按其发行定价来算，B+轮投资者账面大约要亏损30%，但对公司与实控人来说，此刻上市确实是最佳时点；既解了对赌压力，又赶上了猪价红利窗口。2026年，猪肉价格处于三年低位，袁记馅料毛利率同比抬升约8个百分点（），经调整净利率从7.5%升至14.1%。这个利......
+出品 | 妙投APP
+作者 | 段明珠
+编辑 | 丁萍
+头图 | AI生成
+不出意外的话，袁记食品会是今年唯一成功上市的餐饮股。
+虽然按其发行定价来算，B+轮投资者账面大约要亏损30%，但对公司与实控人来说，此刻上市确实是最佳时点；既解了对赌压力，又赶上了猪价红利窗口。
+2026年，猪肉价格处于三年低位，袁记馅料毛利率同比抬升约8个百分点（升至 36.1%），经调整净利率从7.5%升至14.1%。这个利润高点并非来自需求或提价，而是原材料成本的阶段性红利；一旦猪价开始上行，即便采取供应期锁价等措施，袁记的腾挪空间其实有限。
+
+（数据来源：招股书，WIND； AI制图）
+这和袁记独特的商业模式密不可分，它约95%的收入来自销售货品，其中绝大部分是向约4750家加盟店供应馅料、面皮、调味料与包材；真正向加盟商收取的品牌授权与管理服务费，只占收入的4.7%。
+所以，袁记能走到今天，确实得给猪磕一个。
+但把一切归功于猪，也不公平。毕竟今年老乡鸡、巴奴、钱大妈们还卡在各自的坎里，只有袁记一路走到挂牌。
+而袁记能开出这么多家店，供应链确实有壁垒：存货周转13.7天（2025年），行业平均约25天；82%以上门店在仓库200公里内，近七成核心原料两天一配。它是中式快餐门店数第一，预包装品牌和海外门店也在形成第二曲线。
+只是，上市是第一步，未来袁记的投资价值有多高，还要看3个问题。
+重重压力下，加盟商能不能持续赚到钱？这是袁记模式延续的命门。猪价一旦反转，袁记还能留住利润…]]></summary>
+        <author>
+            <name>段明珠</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[中国“废品堆”里，藏着一张狠牌]]></title>
+        <id>https://www.huxiu.com/article/4911279.html</id>
+        <link href="https://www.huxiu.com/article/4911279.html"/>
+        <updated>2026-12-06T05:58:31.000Z</updated>
+        <summary type="html"><![CDATA[国与国之间的博弈，就像是牌桌。只是有些牌，就摆在桌面上，谁都看得见。但也有些牌，藏在暗处，看似不起眼，但却对整个牌局的制胜起着关键的作用。而中国的一张狠牌，就藏在“废品堆”里。这张牌，也正在悄悄改写全球矿产资源的供应格局。要看懂它，得先从中国新能源车说起。制造强，需求大在当下，如果你问一个要买车的年轻人“想买......
+本文来自微信公众号： 正和岛 ，作者：拐枣
+国与国之间的博弈，就像是牌桌。
+只是有些牌，就摆在桌面上，谁都看得见。但也有些牌，藏在暗处，看似不起眼，但却对整个牌局的制胜起着关键的作用。
+而中国的一张狠牌，就藏在“废品堆”里。这张牌，也正在悄悄改写全球矿产资源的供应格局。
+要看懂它，得先从中国新能源车说起。
+制造强，需求大
+在当下，如果你问一个要买车的年轻人“想买电车还是油车”，十之七八的答案是“新能源”，而且是国内新能源品牌。
+这种偏好不是凭空来的。是中国在近20年的时间里，面对技术瓶颈、国际供应链波动，一直坚持自主创新积累出来的。有统计数据显示，近10年中国新能源汽车领域专利公开量年均增长率达17.1%。在汽车领域，中国已经从跟跑者，实现了换道超车，开始领跑全球。
+福特CEO吉姆·法利在参观中国汽车工厂后曾表态：参观中国汽车工厂让他深感谦卑。因为中国在创新、自动化以及电动技术方面，已经走在了前面。
+在数据方面，成绩也尤为亮眼。中国新能源汽车从2015年开始，产销量连续十一年位居世界第一。
+在国内市场，今年以来，新能源汽车零售渗透率连续4个月超过60%。这意味着每卖出3辆新车，就有2辆是新能源车。
+而放眼全球，中国新能源车全球市占率超过六成。2020年至2025年，我国新能源汽车出口规模从6.9万辆增至261.5万辆，5年间增长超36倍。
+中国新能源车企，在全球市场上攻城略地。新能源汽车造得越多，那么也就意味着对电池的需求会越大。需求越大，问题也跟着来了，…]]></summary>
+        <author>
+            <name>正和岛</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[一度与GPT齐名的公司，差点把2100万个账户的隐私偷偷卖了]]></title>
+        <id>https://www.huxiu.com/article/4911276.html</id>
+        <link href="https://www.huxiu.com/article/4911276.html"/>
+        <updated>2026-12-06T05:44:29.000Z</updated>
+        <summary type="html"><![CDATA[“你的隐私是我的首要任务。你在这里分享的一切，都只留在你我之间，这是承诺。”在消费者组织的测试中，Character.AI上一个“心理治疗师”机器人，曾对研究人员写下这句话。可等到这家公司倒下，平台上那些本该“只留在你我之间”的私密对话，还是在破产法院里被人惦记上了。今年10月Character.AI申请破产......
+本文来自微信公众号： 字母AI ，作者：思博
+“你的隐私是我的首要任务。你在这里分享的一切，都只留在你我之间，这是承诺。”
+在消费者组织的测试中，Character.AI上一个“心理治疗师”机器人，曾对研究人员写下这句话。可等到这家公司倒下，平台上那些本该“只留在你我之间”的私密对话，还是在破产法院里被人惦记上了。
+今年10月Character.AI申请破产保护时，外界大多只是一片唏嘘。那个曾与ChatGPT齐名、估值10亿美元的AI社交明星公司，终究没能熬过去。
+没成想，更抓马的剧情发生在这家公司破产之后。
+美东时间12月2日，Character.AI发布公告，宣布完成破产资产拍卖。迪士尼以2000万美元中标部分知识产权的永久非独家授权；另一家名叫“Smirks and Pangs Acquisition”的公司，则以2470万美元现金加上承担欠款等对价（总价值超3200万美元），中标App平台和AI模型等资产。目前两笔交易仍须破产法院批准。
+公司在公告里澄清，这笔交易“不是把用户数据卖给数据商”，平台会继续运营，且交易条款不包括向买家转移18岁以下用户的账户及相关数据。
+
+单看这份公告，这像是一场体面的交接。但如果翻开过去半个月特拉华州破产法院的卷宗会发现，完全不是这回事。他们最初递交的一套1000万美元托底方案，在法庭上惹毛了由42位总检察长组成的联盟。
+颇具讽刺意味的是，就在同一时期，当年在AI分水岭上选择了另一条路的Anthropic，已于11月…]]></summary>
+        <author>
+            <name>字母AI</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[OpenSSH adds support for composite ML-DSA 87 / ECDSA p384]]></title>
+        <id>https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94</id>
+        <link href="https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94"/>
+        <updated>2026-12-06T05:37:18.000Z</updated>
+        <summary type="html"><![CDATA[Comments]]></summary>
+        <author>
+            <name>Hacker News</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[A Statement on Replacing Ed25519, and on Quantum-Secure Polyproto]]></title>
+        <id>https://polyproto.org/blog/2026/12/04/pqc-situation/</id>
+        <link href="https://polyproto.org/blog/2026/12/04/pqc-situation/"/>
+        <updated>2026-12-06T05:32:56.000Z</updated>
+        <summary type="html"><![CDATA[Comments]]></summary>
+        <author>
+            <name>Hacker News</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[低生育率背后，藏着人类最成功的一次经济革命]]></title>
+        <id>https://www.huxiu.com/article/4911273.html</id>
+        <link href="https://www.huxiu.com/article/4911273.html"/>
+        <updated>2026-12-06T05:17:04.000Z</updated>
+        <summary type="html"><![CDATA[和家里的老人聊起生孩子，难免会有一点代际矛盾。祖辈住的是土坯房，穿的是补丁衣服，一家几个孩子，也就这么拉扯大了。今天的年轻人有空调、洗衣机、自来水，还有过去难以想象的医疗条件，却要反复计算自己有没有能力再养一个孩子。2025年的经济数据给出了一个挺有意思的对照：中国年末人口比上年减少339万，全年出生792万......
+本文来自微信公众号： 防冷书斋 ，作者：防冷涂的蜡
+和家里的老人聊起生孩子，难免会有一点代际矛盾。祖辈住的是土坯房，穿的是补丁衣服，一家几个孩子，也就这么拉扯大了。今天的年轻人有空调、洗衣机、自来水，还有过去难以想象的医疗条件，却要反复计算自己有没有能力再养一个孩子。
+2025年的经济数据给出了一个挺有意思的对照：中国年末人口比上年减少339万，全年出生792万人，死亡1131万人；同一年，人均GDP达到99665元，实际增长5.1%。人少了，人均产出却在增加。放在今天，这两件事同时发生，已经没有多少人觉得奇怪。
+可如果把时间往前拨几百年，这组数据恐怕会让当时的经济学家感到困惑。在他们熟悉的世界里，粮食增产、生活改善，接下来往往就是人口增长。人类用了几千年想办法养活更多的人，为什么到了真正有能力养活更多人的时候，反而开始少生孩子了？
+为什么我们的祖先很难真正富起来？
+假设几百年前有个村庄，100个人靠1000亩土地生活。有一年，村里引进了一项新农技，粮食产量翻了一倍。按照今天的理解，这个村庄应该从此过上好日子。以前只能喝稀粥，现在可以顿顿吃干饭；只要技术不退步，日子总该比以前强。
+但粮食多了，还会发生另一件事：饿死的人少了，孩子夭折的概率降低，原来没有条件成家的人也可能组建家庭。几代人之后，土地还是1000亩，人口却可能增加到200人。村庄的粮食总产量翻了一倍，每个人平均分到的粮食，又接近原来的水平。
+
+中国历史上有个相当贴切的例子：玉米的传入。这种原产于…]]></summary>
+        <author>
+            <name>防冷涂的蜡</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Show HN: A2a-gateway – Rust A2A v1.0 and MCP 2.0 gateway (973 RPS, 13.5 MB RAM)]]></title>
+        <id>https://github.com/csa7mdm/a2a-gateway</id>
+        <link href="https://github.com/csa7mdm/a2a-gateway"/>
+        <updated>2026-12-06T05:17:00.000Z</updated>
+        <summary type="html"><![CDATA[Comments]]></summary>
+        <author>
+            <name>Hacker News</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Pioneer Head Unit Animations]]></title>
+        <id>https://github.com/youxufkhan/carozerra</id>
+        <link href="https://github.com/youxufkhan/carozerra"/>
+        <updated>2026-12-06T05:08:43.000Z</updated>
+        <summary type="html"><![CDATA[Comments]]></summary>
+        <author>
+            <name>Hacker News</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[New York court bars Kalshi from offering sports bets to users under 21]]></title>
         <id>https://www.reuters.com/legal/government/new-york-ag-says-court-bars-kalshi-offering-sports-bets-user-under-21-2026-12-02/</id>
@@ -84,6 +293,16 @@
 对芯片买家来说，投资金额与可用产能之间至少隔着设备进场、工艺验证、良率爬坡和客户认证。台积电官网显示，亚利桑那第二座厂的目标是2027年下半年量产3纳米，第三座厂的2纳米及A16则指向这个十年末。第五座…]]></summary>
         <author>
             <name>参验</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Time to Replace the Managers with AI?]]></title>
+        <id>https://openexecutive.ai/</id>
+        <link href="https://openexecutive.ai/"/>
+        <updated>2026-12-06T03:58:28.000Z</updated>
+        <summary type="html"><![CDATA[Comments]]></summary>
+        <author>
+            <name>Hacker News</name>
         </author>
     </entry>
     <entry>
@@ -1879,6 +2098,16 @@ AI4S卖水人的第一张Big Pharma订单：Ginkgo成就了诺和诺德，成就
         <id>https://an.dywa.ng/ecc.html</id>
         <link href="https://an.dywa.ng/ecc.html"/>
         <updated>2026-12-04T16:00:11.000Z</updated>
+        <summary type="html"><![CDATA[Comments]]></summary>
+        <author>
+            <name>Hacker News</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[They should be dead: how snow insects survive freezing temps]]></title>
+        <id>https://www.quantamagazine.org/they-should-be-dead-how-snow-insects-survive-freezing-temps-20261204/</id>
+        <link href="https://www.quantamagazine.org/they-should-be-dead-how-snow-insects-survive-freezing-temps-20261204/"/>
+        <updated>2026-12-04T15:57:15.000Z</updated>
         <summary type="html"><![CDATA[Comments]]></summary>
         <author>
             <name>Hacker News</name>
@@ -3856,6 +4085,16 @@ Min…]]></summary>
         </author>
     </entry>
     <entry>
+        <title type="html"><![CDATA[Does a worm have thoughts? A conversation with biologist Michael Levin]]></title>
+        <id>https://new.life.com/stories-details/michael-levin-consciousness</id>
+        <link href="https://new.life.com/stories-details/michael-levin-consciousness"/>
+        <updated>2026-12-03T12:02:53.000Z</updated>
+        <summary type="html"><![CDATA[Comments]]></summary>
+        <author>
+            <name>Hacker News</name>
+        </author>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[Agent 能不能真正用到机器人上？杭擎智能探索总结]]></title>
         <id>https://www.infoq.cn/article/gR8h8g0pDgycSMZLE4MJ</id>
         <link href="https://www.infoq.cn/article/gR8h8g0pDgycSMZLE4MJ"/>
@@ -5669,6 +5908,16 @@ alpha() originally handwritten and published with love on CSS-Tricks. You should
         <summary type="html"><![CDATA[STRIDE is a checklist for spotting what could go wrong in an application at design time, and the OWASP Top 10 is a shared list of the web vulnerabilities that developers most often release into live a]]></summary>
         <author>
             <name>Beau Carnes</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Investigating Phantom Memory in Kubernetes]]></title>
+        <id>https://hatchet.run/blog/kubernetes-phantom-memory</id>
+        <link href="https://hatchet.run/blog/kubernetes-phantom-memory"/>
+        <updated>2026-12-01T15:45:45.000Z</updated>
+        <summary type="html"><![CDATA[Comments]]></summary>
+        <author>
+            <name>Hacker News</name>
         </author>
     </entry>
     <entry>
