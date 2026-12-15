@@ -2,10 +2,302 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://egbert86cn-tom.github.io/News_feed-me/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-14T13:22:00.420Z</updated>
+    <updated>2026-12-15T17:53:58.759Z</updated>
     <generator>osmosfeed 1.18.1</generator>
     <link rel="alternate" href="https://egbert86cn-tom.github.io/News_feed-me/index.html"/>
     <link rel="self" href="https://egbert86cn-tom.github.io/News_feed-me/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[Fibmalloc, the new fastest general-purpose memory allocator]]></title>
+        <id>https://github.com/rfgplk/fibmalloc</id>
+        <link href="https://github.com/rfgplk/fibmalloc"/>
+        <updated>2026-12-15T17:26:23.000Z</updated>
+        <summary type="html"><![CDATA[Comments]]></summary>
+        <author>
+            <name>Hacker News</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Stellantis to Pause Production at Nine North American Plants]]></title>
+        <id>https://www.edmunds.com/car-news/stellantis-to-pause-production-across-nine-plants-2027.html</id>
+        <link href="https://www.edmunds.com/car-news/stellantis-to-pause-production-across-nine-plants-2027.html"/>
+        <updated>2026-12-15T17:23:50.000Z</updated>
+        <summary type="html"><![CDATA[Comments]]></summary>
+        <author>
+            <name>Hacker News</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Windows testing 2 new sub system NtBasic and TrustedApp]]></title>
+        <id>https://blog.himanshuanand.com/2026/12/windows-basic-process-trustedapp/</id>
+        <link href="https://blog.himanshuanand.com/2026/12/windows-basic-process-trustedapp/"/>
+        <updated>2026-12-15T17:11:48.000Z</updated>
+        <summary type="html"><![CDATA[Comments]]></summary>
+        <author>
+            <name>Hacker News</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Kyber – An OSS in-database reactivity engine for live queries in Postgres]]></title>
+        <id>https://kybersql.com/whitepaper</id>
+        <link href="https://kybersql.com/whitepaper"/>
+        <updated>2026-12-15T16:42:00.000Z</updated>
+        <summary type="html"><![CDATA[Comments]]></summary>
+        <author>
+            <name>Hacker News</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Winamp clone in a 55kb HTML file]]></title>
+        <id>https://github.com/webxos/webXOS/tree/main/mobileamp</id>
+        <link href="https://github.com/webxos/webXOS/tree/main/mobileamp"/>
+        <updated>2026-12-15T16:37:16.000Z</updated>
+        <summary type="html"><![CDATA[Comments]]></summary>
+        <author>
+            <name>Hacker News</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Sprites 2]]></title>
+        <id>https://docs.fly.io/sprites/sprites-2/overview</id>
+        <link href="https://docs.fly.io/sprites/sprites-2/overview"/>
+        <updated>2026-12-15T16:32:53.000Z</updated>
+        <summary type="html"><![CDATA[Comments]]></summary>
+        <author>
+            <name>Hacker News</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ChatGPT: Chat, Work and Codex now share usage limits]]></title>
+        <id>https://help.openai.com/en/articles/6825453-chatgpt-release-notes</id>
+        <link href="https://help.openai.com/en/articles/6825453-chatgpt-release-notes"/>
+        <updated>2026-12-15T16:30:49.000Z</updated>
+        <summary type="html"><![CDATA[Comments]]></summary>
+        <author>
+            <name>Hacker News</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Amazon’s email campaign against NYC’s Intro 518, the Delivery Protection Act]]></title>
+        <id>https://www.ericdidierbolton.com/amazon-is-stealing-your-voice/</id>
+        <link href="https://www.ericdidierbolton.com/amazon-is-stealing-your-voice/"/>
+        <updated>2026-12-15T16:28:08.000Z</updated>
+        <summary type="html"><![CDATA[Comments]]></summary>
+        <author>
+            <name>Hacker News</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB]]></title>
+        <id>https://jo3-l.dev/posts/chonky-sdk/</id>
+        <link href="https://jo3-l.dev/posts/chonky-sdk/"/>
+        <updated>2026-12-15T16:19:24.000Z</updated>
+        <summary type="html"><![CDATA[Comments]]></summary>
+        <author>
+            <name>Hacker News</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Researcher releases iOS zero-day after no response from Apple]]></title>
+        <id>https://github.com/lostfnm/hotd0g</id>
+        <link href="https://github.com/lostfnm/hotd0g"/>
+        <updated>2026-12-15T16:03:32.000Z</updated>
+        <summary type="html"><![CDATA[Comments]]></summary>
+        <author>
+            <name>Hacker News</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Spanish court has ordered Proton to comply with LaLiga's request and block sites]]></title>
+        <id>https://twitter.com/ProtonVPN/status/2132843995231666445</id>
+        <link href="https://twitter.com/ProtonVPN/status/2132843995231666445"/>
+        <updated>2026-12-15T15:46:38.000Z</updated>
+        <summary type="html"><![CDATA[Comments]]></summary>
+        <author>
+            <name>Hacker News</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering]]></title>
+        <id>https://arxiv.org/abs/2612.19018</id>
+        <link href="https://arxiv.org/abs/2612.19018"/>
+        <updated>2026-12-15T15:44:26.000Z</updated>
+        <summary type="html"><![CDATA[Comments]]></summary>
+        <author>
+            <name>Hacker News</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ZRuby: A Ruby Implementation in Zig]]></title>
+        <id>https://github.com/tenderlove/zruby</id>
+        <link href="https://github.com/tenderlove/zruby"/>
+        <updated>2026-12-15T15:31:05.000Z</updated>
+        <summary type="html"><![CDATA[Comments]]></summary>
+        <author>
+            <name>Hacker News</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Ask HN: How do I stop getting dumber]]></title>
+        <id>https://news.ycombinator.com/item?id=50906074</id>
+        <link href="https://news.ycombinator.com/item?id=50906074"/>
+        <updated>2026-12-15T15:26:14.000Z</updated>
+        <summary type="html"><![CDATA[Comments]]></summary>
+        <author>
+            <name>Hacker News</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Beal's Conjecture has been solved by OpenAI [pdf]]]></title>
+        <id>https://raw.githubusercontent.com/openai/math/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf</id>
+        <link href="https://raw.githubusercontent.com/openai/math/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf"/>
+        <updated>2026-12-15T15:15:41.000Z</updated>
+        <summary type="html"><![CDATA[Comments]]></summary>
+        <author>
+            <name>Hacker News</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Perplexity: The Browser in the Agent API]]></title>
+        <id>https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api</id>
+        <link href="https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api"/>
+        <updated>2026-12-15T15:13:59.000Z</updated>
+        <summary type="html"><![CDATA[Comments]]></summary>
+        <author>
+            <name>Hacker News</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[This Weight Does Not Spark Joy]]></title>
+        <id>https://ianbarber.blog/2026/11/18/this-weight-does-not-spark-joy/</id>
+        <link href="https://ianbarber.blog/2026/11/18/this-weight-does-not-spark-joy/"/>
+        <updated>2026-12-15T14:54:02.000Z</updated>
+        <summary type="html"><![CDATA[Comments]]></summary>
+        <author>
+            <name>Hacker News</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[A Programmable Firewall for Linux]]></title>
+        <id>https://pfw.sh/</id>
+        <link href="https://pfw.sh/"/>
+        <updated>2026-12-15T14:53:59.000Z</updated>
+        <summary type="html"><![CDATA[Comments]]></summary>
+        <author>
+            <name>Hacker News</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Go Contributions in the LLM Era]]></title>
+        <id>https://go.dev/blog/llm-era</id>
+        <link href="https://go.dev/blog/llm-era"/>
+        <updated>2026-12-15T14:53:47.000Z</updated>
+        <summary type="html"><![CDATA[Comments]]></summary>
+        <author>
+            <name>Hacker News</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[frame-sizing]]></title>
+        <id>https://css-tricks.com/?page_id=399644</id>
+        <link href="https://css-tricks.com/almanac/properties/f/frame-sizing/"/>
+        <updated>2026-12-15T14:50:05.000Z</updated>
+        <summary type="html"><![CDATA[The frame-sizing CSS property makes the horizontal or vertical size of an <iframe< that of its embedded document.
+frame-sizing originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
+        <author>
+            <name>Daniel Schwarz</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Principles of Loop Engineering]]></title>
+        <id>https://jonathannen.com/principles-of-loop-engineering/</id>
+        <link href="https://jonathannen.com/principles-of-loop-engineering/"/>
+        <updated>2026-12-15T11:35:41.000Z</updated>
+        <summary type="html"><![CDATA[Comments]]></summary>
+        <author>
+            <name>Hacker News</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The Xserve Raid Battery Module Has an iBook G3 Battery Inside]]></title>
+        <id>https://www.jeffgeerling.com/blog/2026/xserve-raid-battery-module-ibook-battery/</id>
+        <link href="https://www.jeffgeerling.com/blog/2026/xserve-raid-battery-module-ibook-battery/"/>
+        <updated>2026-12-15T11:12:29.000Z</updated>
+        <summary type="html"><![CDATA[Comments]]></summary>
+        <author>
+            <name>Hacker News</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Debugging Mobile Applications On Real Devices]]></title>
+        <id>https://smashingmagazine.com/2026/12/debugging-mobile-applications-real-devices/</id>
+        <link href="https://smashingmagazine.com/2026/12/debugging-mobile-applications-real-devices/"/>
+        <updated>2026-12-15T10:00:00.000Z</updated>
+        <summary type="html"><![CDATA[A mobile app can behave differently depending on the device, OS version, or network conditions. Here are the most common mobile app debugging challenges, along with best practices and tools for finding and fixing bugs on real Android and iOS devices before they affect users.]]></summary>
+        <author>
+            <name>hello@smashingmagazine.com (Vaishali Vatsayan)</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[How to Build a Data Lake on AWS Using Amazon S3, Glue, and Athena]]></title>
+        <id>https://www.freecodecamp.org/news/build-a-data-lake-using-s3-glue-and-athena/</id>
+        <link href="https://www.freecodecamp.org/news/build-a-data-lake-using-s3-glue-and-athena/"/>
+        <updated>2026-12-15T00:46:47.000Z</updated>
+        <summary type="html"><![CDATA[Most teams don't push every dataset into one expensive database. They drop raw files into cheap storage, describe those files in a catalog, and let analysts query them with SQL whenever they need to.]]></summary>
+        <author>
+            <name>Samuel Emediong Thomas</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[GPT-6.3 Astra is a beast at video creation and 3D modeling]]></title>
+        <id>https://simonwillison.net/2026/Dec/13/astra-is-a-beast/</id>
+        <link href="https://simonwillison.net/2026/Dec/13/astra-is-a-beast/"/>
+        <updated>2026-12-15T00:41:50.000Z</updated>
+        <summary type="html"><![CDATA[Comments]]></summary>
+        <author>
+            <name>Hacker News</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Technical Review at Oxide]]></title>
+        <id>https://rfd.shared.oxide.computer/rfd/0801</id>
+        <link href="https://rfd.shared.oxide.computer/rfd/0801"/>
+        <updated>2026-12-14T19:25:33.000Z</updated>
+        <summary type="html"><![CDATA[Comments]]></summary>
+        <author>
+            <name>Hacker News</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Skydive]]></title>
+        <id>https://openai.com/index/meet-skydive/</id>
+        <link href="https://openai.com/index/meet-skydive/"/>
+        <updated>2026-12-14T19:02:44.000Z</updated>
+        <summary type="html"><![CDATA[Comments]]></summary>
+        <author>
+            <name>Hacker News</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[How to Build an AI Agent with Encryption and Cryptographic Authorization]]></title>
+        <id>https://www.freecodecamp.org/news/how-to-build-an-ai-agent-with-encryption-and-cryptographic-authorization/</id>
+        <link href="https://www.freecodecamp.org/news/how-to-build-an-ai-agent-with-encryption-and-cryptographic-authorization/"/>
+        <updated>2026-12-14T18:33:02.000Z</updated>
+        <summary type="html"><![CDATA[AI agents can perform many different tasks. They can read documents, call APIs, query databases, invoke tools, and perform actions for users. But giving an AI agent access to sensitive data introduces]]></summary>
+        <author>
+            <name>Syed Zubeen</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Clarifying random() Cache]]></title>
+        <id>https://css-tricks.com/?p=398198</id>
+        <link href="https://css-tricks.com/css-random-cache/"/>
+        <updated>2026-12-14T14:48:55.000Z</updated>
+        <summary type="html"><![CDATA["Cache" is a loaded dev term and we have to put on a different mental hat to unpack what it means in the context of randomly-returned values in CSS, as opposed to say, serving a cached stylesheet.
+Clarifying random() Cache originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
+        <author>
+            <name>Geoff Graham</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[取代英伟达，美光或成标普500盈利增长头号推手]]></title>
         <id>https://www.huxiu.com/article/4913472.html</id>
@@ -952,6 +1244,16 @@ VAST（三启万物）年内连续完成多轮融资，投资方包括经纬创�
 力量格局变化之外，国际关系也呈现出一系列新的趋势。…]]></summary>
         <author>
             <name>和讯网©</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Polish Diacritics: How To?]]></title>
+        <id>https://www.twardoch.com/download/polishhowto/index.html</id>
+        <link href="https://www.twardoch.com/download/polishhowto/index.html"/>
+        <updated>2026-12-14T09:21:01.000Z</updated>
+        <summary type="html"><![CDATA[Comments]]></summary>
+        <author>
+            <name>Hacker News</name>
         </author>
     </entry>
     <entry>
@@ -2324,6 +2626,16 @@ CircleCI 更宏观的观点是：更快的代码生成速度必须配以更高�
         </author>
     </entry>
     <entry>
+        <title type="html"><![CDATA[Owl Attacks Persist Outside Boston, Despite Capture of Top Suspect]]></title>
+        <id>https://www.nytimes.com/2026/12/10/us/owl-attacks-brookline-massachusetts.html</id>
+        <link href="https://www.nytimes.com/2026/12/10/us/owl-attacks-brookline-massachusetts.html"/>
+        <updated>2026-12-13T01:53:21.000Z</updated>
+        <summary type="html"><![CDATA[Comments]]></summary>
+        <author>
+            <name>Hacker News</name>
+        </author>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[S-Transistors Reports 99.86% Pilot-Line Wafer Yield for Graphene Transistors]]></title>
         <id>https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors/</id>
         <link href="https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors/"/>
@@ -2368,6 +2680,16 @@ CircleCI 更宏观的观点是：更快的代码生成速度必须配以更高�
         <id>https://github.com/jthwho/bmds</id>
         <link href="https://github.com/jthwho/bmds"/>
         <updated>2026-12-12T22:17:45.000Z</updated>
+        <summary type="html"><![CDATA[Comments]]></summary>
+        <author>
+            <name>Hacker News</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Wisdom, believed to be the oldest wild bird, spotted on Hawaiian island]]></title>
+        <id>https://apnews.com/article/albatross-oldest-bird-hawaiian-islands-646731ead82f0d3abb03ade0481284b4</id>
+        <link href="https://apnews.com/article/albatross-oldest-bird-hawaiian-islands-646731ead82f0d3abb03ade0481284b4"/>
+        <updated>2026-12-12T21:46:23.000Z</updated>
         <summary type="html"><![CDATA[Comments]]></summary>
         <author>
             <name>Hacker News</name>
@@ -2444,6 +2766,16 @@ CircleCI 更宏观的观点是：更快的代码生成速度必须配以更高�
         </author>
     </entry>
     <entry>
+        <title type="html"><![CDATA[Show HN: QR Torture Lab – 112 simulated QR code stress tests]]></title>
+        <id>https://threedollarqrcode.com/qr-print-lab/</id>
+        <link href="https://threedollarqrcode.com/qr-print-lab/"/>
+        <updated>2026-12-12T17:53:55.000Z</updated>
+        <summary type="html"><![CDATA[Comments]]></summary>
+        <author>
+            <name>Hacker News</name>
+        </author>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more]]></title>
         <id>https://www.openwall.com/lists/oss-security/2026/12/12/5</id>
         <link href="https://www.openwall.com/lists/oss-security/2026/12/12/5"/>
@@ -2468,6 +2800,16 @@ CircleCI 更宏观的观点是：更快的代码生成速度必须配以更高�
         <id>https://github.com/McFredward/TableTop-Beamer</id>
         <link href="https://github.com/McFredward/TableTop-Beamer"/>
         <updated>2026-12-12T17:02:50.000Z</updated>
+        <summary type="html"><![CDATA[Comments]]></summary>
+        <author>
+            <name>Hacker News</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA["Christmascene": A Christmas tree illuminated by quantum physics]]></title>
+        <id>https://www.admin.ch/en/newnsb/zxLuwCDmpUy5</id>
+        <link href="https://www.admin.ch/en/newnsb/zxLuwCDmpUy5"/>
+        <updated>2026-12-12T16:13:28.000Z</updated>
         <summary type="html"><![CDATA[Comments]]></summary>
         <author>
             <name>Hacker News</name>
@@ -3394,6 +3736,16 @@ Ragi 强调，这种设计允许逐步采用，而且不需要重写现有的基
         <id>https://lasergrid.app/?from=rd-hn2</id>
         <link href="https://lasergrid.app/?from=rd-hn2"/>
         <updated>2026-12-11T15:41:03.000Z</updated>
+        <summary type="html"><![CDATA[Comments]]></summary>
+        <author>
+            <name>Hacker News</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[How to get P-384 certificates from Let's Encrypt]]></title>
+        <id>https://sslboard.com/blog/p384-certificates-lets-encrypt.md/</id>
+        <link href="https://sslboard.com/blog/p384-certificates-lets-encrypt.md/"/>
+        <updated>2026-12-11T15:14:40.000Z</updated>
         <summary type="html"><![CDATA[Comments]]></summary>
         <author>
             <name>Hacker News</name>
