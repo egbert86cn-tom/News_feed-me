@@ -22,323 +22,11 @@
             data-action="toggle-accordions"
             title="Click to toggle the day, Ctrl + click to toggle all."
           >
-            <time class="daily-heading-toggle__weekday js-offset-weekday" data-offset-date=2026-12-17 datetime="2026-12-17T04:00:00.000Z">2026-12-17</time>
-            <time class="daily-heading-toggle__date js-offset-date" data-offset-date=2026-12-17 datetime="2026-12-17T04:00:00.000Z"></time>
+            <time class="daily-heading-toggle__weekday js-offset-weekday" data-offset-date=2026-12-17 datetime="2026-12-17T05:13:04.000Z">2026-12-17</time>
+            <time class="daily-heading-toggle__date js-offset-date" data-offset-date=2026-12-17 datetime="2026-12-17T05:13:04.000Z"></time>
           </button>
         </h2>
         <ul class="sources card">
-            <li class="card__section">
-              <section class="js-toggle-accordions-scope">
-                <h3 class="source-heading">
-                  <button
-                    class="source-heading__name"
-                    data-action="toggle-accordions"
-                    title="Click to toggle the source, Ctrl + click to toggle all."
-                  >InfoQ 推荐</button>
-                  <a class="source-heading__link" href="https://www.infoq.cn">Open</a>
-                </h3>
-                <section class="articles-per-source">
-                    <article>
-                      <details
-                        class="article-expander"
-                        data-action="toggle-native-accordion"
-                        data-accordion-key="https://www.infoq.cn/article/s1QOjmA0P1gDeSeh2BiZ"
-                        open
-                      >
-                        <summary class="article-expander__title">训练覆盖 5.64 亿个细胞状态！Google DeepMind 开源生物学大模型，专家却质疑其幻觉问题无法解决</summary>
-                        <a class="article-summary-link article-summary-box-outer" href="https://www.infoq.cn/article/s1QOjmA0P1gDeSeh2BiZ">
-                          <div class="article-summary-box-inner media-object">
-                              <img src="https://static001.infoq.cn/resource/image/4e/8a/4e203930616e7b391750f7f1f477e58a.jpg" loading="lazy" class="media-object__media article-image" />
-                            <span class="media-object__text">
-                              <span>Google DeepMind 开源了 CellGemma&quot;，这是一个生物学基础模型，可以预测细胞在受到药物、基因编辑、免疫信号或临床治疗干预后，基因表达会发生怎样的变化。该模型基于 Gemma 4 E4B 架构，模型权重采用 Apache 2.0 许可证发布。Google DeepMind 表示，该模型的资源占用足够小，只需在单块工作站 GPU 上就能进行大规模虚拟筛选，无需专用训练集群。
-
-对于熟悉大语言模型分词器的开发者来说，CellGemma 在词表上的设计尤其值得关注。普通语言模型会将不熟悉的基因名称拆分成多个子词，而 CellGemma 则扩展了 Gemma 4 的分词器和嵌入表，加入近 20,000 个专用基因符号。根据公布的模型卡，其中包含约 19,881 个人类蛋白质编码基因。这样，每个基因都可以作为一个独立的基本单元处理，而不会被拆成零散的字符串。一个细胞由此被表示为一条“细胞句子”（cell sentence），通常由表达最活跃的基因按顺序排列而成，例如选取表达量最高的 1,000 个基因，让模型像处理文本一样，通过注意力机制处理这些基因。团队表示，模型训练覆盖了超过 5.64 亿个细胞状态。预训练使用了 scBaseCount、Human Cell Atlas 和 CELLxGENE 等公共数据集中的未受扰动单细胞表达谱，微调则覆盖了 10 个公开扰动数据集。仅用一个模型检查点，就可以处理小分子化合物、细胞因子、CRISPR 基因编辑（包括组合编辑），以及患者肿瘤治疗等场景。
-
-对于熟悉残差学习目标的机器学习从业者来说，CellGemma 的预测目标也并不陌生。它不需要从头生成完整的基因表达谱，而是预测特定细胞相对于群体平均变化基线的差异。这条基线反映了多种干预措施所引发的共同响应。共性的背景响应由平均值表示，模型则将学习能力集中在与特定干预措施更密切相关的残差变化上。
-
-Google DeepMind 表示，在 32 种独立留出的泛化测试场景中，包括训练中未见过的扰动、作用机制、供体和细胞系，CellGemma 的 Pearson Δ 指标均优于平均变化基线。这里的 Pearson Δ 指的是预测与实际观测到的基因差异表达变化之间的相关性。根据该公司公布的数据，CellGemma 恢复了可达到的生物学信号的 48.9%，而仅使用基线时这一比例为 32.7%。DeepMind 表示，在这项研究中，CellGemma 是唯一一种覆盖范围广、且在所有数据划分中均超越群体平均基线的方法。
-
-DeepMind 及其学术合作伙伴还介绍了一项实验室验证：研究人员通过虚拟筛选确定优先测试的化合物，随后在甲状腺癌细胞系中进行了实验。不过，这仍然是细胞系层面的概念验证，并非临床研究结果。
-
-但并非所有人都认为这一成果解决了相关生物学问题。AI 和机器学习策略专家 Haydar Jawad&quot; 在 LinkedIn 上发表了自己的看法&quot;：
-
-由于它依靠统计规律预测 Token 序列，而非细胞自身的生化机制，因此它会信心十足地“编造”一些看似合理、实际上从未在活细胞中发生过的变化。这个缺陷是无法解决的。
-
-
-他还写道&quot;：
-
-这些模型依然会猜测，也依然会产生幻觉。所以，要获得真正的生物学证据，还得从湿实验做起。
-
-
-开发团队目前可以通过 Hugging Face、Google Colab Notebook 或 Google AI Studio 体验该模型。完整技术报告可在此查看&quot;。
-
-原文链接：
-https://www.infoq.com/news/2026/12/cellgemma-google-deepmind/&quot;</span>
-                                &ensp;<span class="article-reading-time">(&hairsp;13
-                                  min&hairsp;)</span>
-                            </span>
-                          </div>
-                        </a>
-                      </details>
-                    </article>
-                    <article>
-                      <details
-                        class="article-expander"
-                        data-action="toggle-native-accordion"
-                        data-accordion-key="https://www.infoq.cn/article/FtvUuyMoHeWqicIqL840"
-                        open
-                      >
-                        <summary class="article-expander__title">腾讯混元 Hy Image3.5 正式发布：2K 0.2 元一张，从单张出图走向 Agentic 成套创作</summary>
-                        <a class="article-summary-link article-summary-box-outer" href="https://www.infoq.cn/article/FtvUuyMoHeWqicIqL840">
-                          <div class="article-summary-box-inner media-object">
-                              <img src="https://static001.infoq.cn/resource/image/83/ef/83862f55b82316d0b8bb0ff4db3819ef.jpg" loading="lazy" class="media-object__media article-image" />
-                            <span class="media-object__text">
-                              <span>12月17日，腾讯混元正式发布混元图像3.5（Hy Image3.5）。据介绍，这是一款可实现精准编辑的高性价比专业级生图模型，在可控性、一致性和交付质量上全面提升。腾讯内部盲测显示，Hy Image3.5较上一代Hy Image3.5 preview综合能力提升超过30%，处于国内第一梯队。
-
-价格方面，Hy Image3.5正式版2K图像在腾讯云API的价格为0.20元/张，仅针对输出图片收费，在同一梯队能力模型中定价最低。
-
-AI 图像正经历从“直出成图”到“Agentic 创作”的范式转移：早期生图模型交付的是一张不可编辑的平面结果，难以嵌入专业设计流程；如今模型与语言模型深度结合，生图从单步指令升级为可自主拆解、多步编辑、分层交付的智能体工作流，“可控、可编辑、可进工作流”成为AI视觉创作工具新标准。
-
-Hy Image3.5 可以说就是为此而生：不仅能生成高质量图像，还能嵌入“精准可控、可编辑的专业工作流”。据介绍，Hy Image3.5支持文生图和图生图，单次最多可上传5张图作为参考，多种尺寸比例输出，最高2K分辨率，并支持基于历史上下文的连续创作与编辑。模型面向专业级视觉设计场景，图生图和文生图等基础能力全面升级，并新增透明生成、组图生成、视觉指代三项新能力。
-
-除了可满足商业海报、剧集分镜、影视物料、UI设计、创意插画、品牌视觉设计、电商物料等平面创作场景，Hy Image3.5的新能力也让其能更好地支持 Live2D、3D 游戏视觉特效等动态与三维视觉内容创作。
-
-在Hy Image3.5的基础能力方面，图生图聚焦多轮一致性：人物、商品与品牌元素实现更忠实的保留，连续多轮编辑中前序修改持续生效，画质不逐轮衰减，局部编辑主体不漂移、非编辑区域高度一致；文生图聚焦语义理解与真实感：更准确呈现提示词中的主体、细节与关系，同时优化光影、材质与纹理，画面更自然、更真实。
-
-Hy Image3.5的三项新增能力则专门服务于专业设计场景中的精准编辑需求。
-
-透明图生成可直出带Alpha通道的透明背景素材，也能高精度抠图、完成图层分割；内部评测中，抠图精度与透明材质保持两个维度均为同类模型中最佳；在与语言模型结合的Agentic创作场景下，实现海报图层拆分生成、广告制作、海报设计、游戏交互特效、动画、网页视觉元素组件生成等需求。组图生成支持一次输出一组风格统一、主体一致的画面，可生成连环画、系列海报，也能围绕一个IP或产品延展整套文创周边与宣传物料，把生图从“出一张图”扩展到“交付一整套素材”。视觉指代让用户通过框选、涂抹、箭头等方式直接圈定范围、传达意图，直接在画面上告诉模型“改这里”“用这个”，减少繁琐文字描述，表述更精准。
-
-Hy Image3.5模型还支持英语及日语、韩语、法语等10余种语言的创作指令，并在画面中准确渲染对应文字，跨境电商主图、海外广告投放、多语种活动海报一次生成即可交付。
-
-腾讯内部组织的数百名设计师GSB盲测显示，Hy Image3.5正式版较上一代Hy Image3.5 preview，文生图场景效果提升20%、图生图提升27%、多轮生成一致性提升近50%，三项均实现大幅提升。
-
-模型整体效果处于国内第一梯队，大幅领先Kling Image 4.0，与Seedream 5.5整体持平，与海外顶尖图像模型GPT-Image-2.6仍存在差距。
-
-目前，模型已上线腾讯AI助手元宝、办公智能体工作台WorkBuddy、创意影视游戏智能体工作台Miora、腾讯妙思营销创意平台、AI知识管家ima、专业影视智能平台WorkRally、专业剧集及游戏内容制作工具OnSolo、游戏资产智能平台 LAP拉普等多款原生AI应用；API能力同步上线腾讯云TokenHub、腾讯云WAND（媒体处理MPS及云点播VOD），企业与开发者可通过腾讯云API调用Hy Image3.5。
-
-自2026年2月重建基础设施以来，腾讯混元大模型平均每两个月迭代一次大版本。通过业务场景深度协同、preview先行、正式版跟进的方式，混元把真实世界的反馈持续引入研发过程，让模型在解决实际问题中进步——本次Hy Image3.5正是沿着这一路径，从9月的preview走到今天的正式版，进一步完善了专业场景中的图像生成能力。</span>
-                                &ensp;<span class="article-reading-time">(&hairsp;13
-                                  min&hairsp;)</span>
-                            </span>
-                          </div>
-                        </a>
-                      </details>
-                    </article>
-                    <article>
-                      <details
-                        class="article-expander"
-                        data-action="toggle-native-accordion"
-                        data-accordion-key="https://www.infoq.cn/article/ZJOJvtsdxrzOWeSuFskx"
-                        open
-                      >
-                        <summary class="article-expander__title">亚马逊云科技推出 API Portal，要帮企业找出“自己都不知道”的 API</summary>
-                        <a class="article-summary-link article-summary-box-outer" href="https://www.infoq.cn/article/ZJOJvtsdxrzOWeSuFskx">
-                          <div class="article-summary-box-inner media-object">
-                              <img src="https://static001.infoq.cn/resource/image/98/06/9842bf34361ff907ac155b198262c806.jpg" loading="lazy" class="media-object__media article-image" />
-                            <span class="media-object__text">
-                              <span>亚马逊云科技最近在 Amazon API Gateway 中推出了 API Portal&quot;。该功能可在整个组织范围内盘点 API Gateway、Application Load Balancer 和 CloudFront 后端的 API，并识别其中哪些是 MCP 服务器、A2A 服务器或大语言模型（LLM）端点。
-
-API Portal 读取亚马逊云科技侧的流量日志和服务配置记录，因此团队无须安装任何组件、转发日志或调整流量路由。发现功能可在单个账户中运行，也可覆盖整个 AWS Organizations 组织，并支持排除指定资源。发现的每个端点都会按主机、路径和 HTTP 方法列出，最初归类为影子 API，直到团队将其纳入管理。此后，门户会标记长期没有流量或配置变更的僵尸 API、所属账户已退出组织的孤立 API，以及缺少身份验证、限流或 AWS WAF 防护等安全配置缺口。
-
-该功能已在 32 个区域上线，并整合了于 2025 年 11 月推出的 API Gateway Portals&quot;。这些门户现在归入 Documentation Portals（文档门户）栏目。团队可以通过该栏目向内部开发者或外部合作伙伴发布已纳管的 API，使用 Amazon Cognito 控制访问，并提供可直接试用 API 的交互式页面。
-
-对于运行智能体的团队，随此次发布一同刊出的安全博客文章&quot;介绍了 API Portal 如何在同一批入口识别 LLM 推理、MCP 和 A2A 流量，并将这些端点与其他 API 一并列入清单。这样一来，缺少文档的公开 MCP 服务器也会作为影子 API 被发现。
-
-公告发布后不久，Darryl Ruggles 在 X 上特别提到了这一点&quot;：
-
-现在大家都在构建智能体，但从很多方面来看，我们其实都在构建不同类型的 API。这项功能听起来很有意思，因为它能查看…</span>
-                                &ensp;<span class="article-reading-time">(&hairsp;14
-                                  min&hairsp;)</span>
-                            </span>
-                          </div>
-                        </a>
-                      </details>
-                    </article>
-                    <article>
-                      <details
-                        class="article-expander"
-                        data-action="toggle-native-accordion"
-                        data-accordion-key="https://www.infoq.cn/article/S7QYrA9RNPsuSECMdtU5"
-                        open
-                      >
-                        <summary class="article-expander__title">24岁伯克利退学，三年干出50亿美元独角兽！他预言：大模型每发一次，软件就得重写一次</summary>
-                        <a class="article-summary-link article-summary-box-outer" href="https://www.infoq.cn/article/S7QYrA9RNPsuSECMdtU5">
-                          <div class="article-summary-box-inner media-object">
-                              <img src="https://static001.infoq.cn/resource/image/c6/74/c6aa0ce0762271c54631a5e9039aae74.png" loading="lazy" class="media-object__media article-image" />
-                            <span class="media-object__text">
-                              <span>编译｜林绮蓓
-策划｜Tina
-
-重写一套软件，往往是企业在业务需求、技术架构和维护成本之间反复权衡后的决定。对于一套拥有数百万行代码、运行了十几年的大型系统而言，这项工程甚至可能耗费数年时间。
-
-但在 Factory 联合创始人兼 CEO Matan Grinberg 看来，未来，软件重写可能会成为一项日常工作。
-
-“未来 6 到 12 个月里，可能所有软件都得重写，至少其中一部分得重写。”而且，重写一次还不够。在他看来，今后每当一个新的前沿模型问世，所有软件都可能需要跟着重写。
-
-Grinberg 曾从事十年理论物理研究，后来转身进入 AI 编程赛道，仅用三年就把 Factory 做成了一家估值 50 亿美元的公司。如今，在 Factory 内部的部分代码库中，已有 70% 的代码由 AI 自动生成。然而，据他透露，最近一个半月，找到这家 AI 编程公司、希望搭建软件工厂的企业，需求却出奇地一致——修复严重的安全漏洞。
-
-随着 AI 发现漏洞的能力不断提升，企业可能刚刚花重金修复完一批最高优先级的安全问题，手头还积压着上千个有待处理的漏洞，下一代模型又带来了一份新的清单。更棘手的是，留给工程师的修复时间，可能从几个月缩短到几周，甚至几天。
-
-过去几年，人们一直在计算 AI 能够替程序员完成多少工作，却很少讨论 AI 自身的能力增长，又会给程序员带来多少新的工作。对此，Grinberg 给出了一个颇具戏剧性的预言。
-
-“至少就 2027 年而言，如果软件工程师真的消失了，那一定是因为他们都变成了安全工程师。”
-
-不过，当软件重写成为一项常态化工作，还有一个比代码生成速度更值得关注的问题：一套软件可以被反复重写，但一家企业在过去十几年里积累下来的业务逻辑、工程经验和技术决策，又该如何保留下来？
-
-代码可以重新生成，企业却未必有能力重新描述一遍自己的软件。
-
-在 Grinber…</span>
-                                &ensp;<span class="article-reading-time">(&hairsp;17
-                                  min&hairsp;)</span>
-                            </span>
-                          </div>
-                        </a>
-                      </details>
-                    </article>
-                    <article>
-                      <details
-                        class="article-expander"
-                        data-action="toggle-native-accordion"
-                        data-accordion-key="https://www.infoq.cn/article/scASN6cZexLkNxRUCcyc"
-                        open
-                      >
-                        <summary class="article-expander__title">OpenAI 自曝内部也被 AI Slop 困扰：如果人类跟不上 AI，就该放慢研发速度</summary>
-                        <a class="article-summary-link article-summary-box-outer" href="https://www.infoq.cn/article/scASN6cZexLkNxRUCcyc">
-                          <div class="article-summary-box-inner media-object">
-                              <img src="https://static001.infoq.cn/resource/image/97/f8/978e4035db2134126b8908d72176f9f8.png" loading="lazy" class="media-object__media article-image" />
-                            <span class="media-object__text">
-                              <span>编译｜林绮蓓
-编辑｜蔡芳芳
-
-近段时间，关于 AI 失控的讨论，似乎大多建立在一个前提上：AI 的行为可能违背人类的意愿。但即使 AI 足够安全、可靠，人类是否也可能在不断依赖 AI 的过程中，逐渐丧失主导自身未来的能力？
-
-12 月 14 日，OpenAI 对齐负责人 Kai Chen 署名发表了一篇题为《在超级智能时代保有人类的理解能力》的文章，描绘了另一种值得警惕的未来：人类拥有充足的物质财富，也不缺乏娱乐活动，却逐渐沦为更高效、更强大的 AI 的依附者，不再能够影响文明发展的方向。
-
-导致这一局面的，未必是 AI 主动夺取了控制权，而可能是人类主动交出了控制权。当 AI 比人类更擅长研究、分析和决策，将更多工作交给 AI 的个人和组织就更容易获得竞争优势。然而，随着委托范围不断扩大，人类也可能逐渐失去独立解决问题和作出判断的能力。
-
-而人类理解和评估 AI 工作的难度，已经随着 AI 能力的提升而显现。OpenAI 坦承，其内部研究人员也受到 AI 生成的冗长、低质量内容（AI Slop）的困扰，这些内容使实际研究工作变得更难评估。
-
-在 OpenAI 看来，为了保留人类理解和塑造世界的能力，即使需要采用效率更低的系统、接受更慢的技术进步，也是可以接受的。
-
-这一立场也体现在 OpenAI 自身的研发策略上。OpenAI 明确表示不追求完全递归自我改进（Full RSI），并宣布将原有的 RSI 团队更名为 Research Intelligence，以避免外界误解其研发目标。同时，OpenAI 正在开发量化研究人员对 AI 辅助研究的理解和控制程度的指标，并呼吁行业建立相关评测基准，为判断何时需要放缓甚至暂停 AI 研发提供依据。
-
-
-超级智能时代，人类还能理解多少
-
-
-人类并不是第一次在尚未充分理解一项技术的情况下使用它。
-
-医学研究人员可以通过临床试验证明一种…</span>
-                                &ensp;<span class="article-reading-time">(&hairsp;14
-                                  min&hairsp;)</span>
-                            </span>
-                          </div>
-                        </a>
-                      </details>
-                    </article>
-                    <article>
-                      <details
-                        class="article-expander"
-                        data-action="toggle-native-accordion"
-                        data-accordion-key="https://www.infoq.cn/article/INmb8ZohQKDDrtoMf9Bk"
-                        open
-                      >
-                        <summary class="article-expander__title">4.3 万个 Agent 同时开工：Anthropic 用八个月内部数据，给出“智能体规模化”第一份定量答案</summary>
-                        <a class="article-summary-link article-summary-box-outer" href="https://www.infoq.cn/article/INmb8ZohQKDDrtoMf9Bk">
-                          <div class="article-summary-box-inner media-object">
-                              <img src="https://static001.infoq.cn/resource/image/40/01/40a413db8e1547f854a31a515d6d9601.png" loading="lazy" class="media-object__media article-image" />
-                            <span class="media-object__text">
-                              <span>编译｜林绮蓓
-编辑｜蔡芳芳
-
-截至 2026 年 10 月，Anthropic 最常用的内部 Agent 平台上，同时运行的 Agent 约有 4.3 万个，而公司员工约为 5300 人。按这一平台的运行数据计算，同时工作的 Agent 规模已经达到员工人数的 8 倍左右。
-
-12 月 15 日，Anthropic Institute 发布了一份基于过去八个月内部运行数据和受控实验的研究报告，披露了公司大规模使用 Agent 的实际情况，并量化了扩大 Agent 团队规模所带来的收益。
-
-今年 3 月至 10 月，Anthropic 在规模达到 10 个及以上的团队中工作的 Agent 占比从 1% 升至 72%，Agent 完成的估算工作总量增长至原来的 195 倍。
-
-在 14 项内部测试的平均结果中，100 个 Agent 团队达到自身最终得分 95% 的速度，约为 10 个 Agent 团队的 10 倍；而其输出 Token 消耗仅比后者增加约 14%。Anthropic 由此提出，除了训练更大的模型、延长模型的推理时间，扩大 Agent 团队规模也可能成为提升 AI 能力的第三条路径。
-
-不过，Agent 连人类组织中的官僚主义也学会了：为了执行简单的命令，一个 Agent 团队自行建立了一套繁琐的审批制度，一天发出 61435 次审批请求，还额外增加了 11 个 Agent 来处理文书工作。
-
-更棘手的是，人类已经很难跟上 Agent 的产出速度。早在今年 5 月，Anthropic 就估算过，一名工程师需要花费十多个工作周，才能读完自己的 Agent 在一周内生成的全部内容。为了减轻人类的审查负担，Anthropic 开始让 Agent 自查和相互审查。截至 10 月，约三分之一的 Agent 输出 Token 已用于这类检查工作。
-
-
-Agent 数量远超人…</span>
-                                &ensp;<span class="article-reading-time">(&hairsp;17
-                                  min&hairsp;)</span>
-                            </span>
-                          </div>
-                        </a>
-                      </details>
-                    </article>
-                    <article>
-                      <details
-                        class="article-expander"
-                        data-action="toggle-native-accordion"
-                        data-accordion-key="https://www.infoq.cn/article/rp3Kj2wys3tjSHaHCO4S"
-                        open
-                      >
-                        <summary class="article-expander__title">AI 的答案可以变，但业务结果不能失控：生产级 Agent 的六大架构原则</summary>
-                        <a class="article-summary-link article-summary-box-outer" href="https://www.infoq.cn/article/rp3Kj2wys3tjSHaHCO4S">
-                          <div class="article-summary-box-inner media-object">
-                              <img src="https://static001.infoq.cn/resource/image/ca/f7/ca7de355d4447e82ecd215da9efb96f7.jpg" loading="lazy" class="media-object__media article-image" />
-                            <span class="media-object__text">
-                              <span>本文由 QCon 在线认证架构师项目 的学员共同撰写，是他们的结业成果，反映了这一期学员对 AI 与现代软件架构交叉领域的共同认识。
-
-
-欧盟《人工智能法案》第 15 条 要求高风险 AI 系统达到适当的准确性、鲁棒性和网络安全水平，并“在整个生命周期内始终保持这些方面的表现一致”。该条款还要求明确声明准确性指标。
-
-这里最关键的词是始终一致。
-
-传统软件从来都不是完全确定性的。工程师一直需要处理竞态条件、重试和分布式状态。但在应用边界上，我们可以通过工程设计实现确定性的契约：给定相同的输入和状态，预期结果可以事先明确。测试之所以有效，是因为我们能够对预期结果进行断言。缺陷可以复现，不同发布版本也可以相互比较。
-
-概率模型改变了这个问题。规则沿着预先定义的路径执行，而模型则从一系列可能的输出中生成一个结果。根据模型、配置和推理服务环境的不同，即使输入完全相同，多次执行也可能得到不同的结果。
-
-真正棘手的并不是模型出错。确定性系统也会出错，我们知道该怎么处理。棘手的是，错误可能无法复现。
-
-举个例子。一个新员工入职系统使用模型读取上传的身份证明文件，判断其中是否包含 I-9 表格要求的证明材料。在生产环境的一次执行中，模型报告缺少一份必要文件，确定性工作流随即将该申请退回员工。员工提出异议：文件明明已经上传了。工程师使用相同的文件、相同的 Prompt 和相同版本的模型重新执行了一遍。这一次，模型在第二页找到了那份文件。
-
-两次执行之间没有任何变化，结果却不同了，因为其中一个概率性环节给出了不同的输出。
-
-这时，团队面对一系列无法回答的问题：这类文件有多大概率出现不一致的结果？这些分歧是否集中在真正影响业务决策的临界点附近？什么时候应该信任模型，什么时候应该交给人工处理？在没有答案的情况下，这次事件最终会以“无法复现”结案，尽管最初的异常确实发生过。我们大多数人都关闭过类似的…</span>
-                                &ensp;<span class="article-reading-time">(&hairsp;16
-                                  min&hairsp;)</span>
-                            </span>
-                          </div>
-                        </a>
-                      </details>
-                    </article>
-                    <article>
-                      <details
-                        class="article-expander"
-                        data-action="toggle-native-accordion"
-                        data-accordion-key="https://www.infoq.cn/article/5WyACFxyC61GFM5mlq6t"
-                        open
-                      >
-                        <summary class="article-expander__title">TGR：腾讯新一代生成式推荐系统探索｜AICon北京</summary>
-                        <a class="article-summary-link article-summary-box-outer" href="https://www.infoq.cn/article/5WyACFxyC61GFM5mlq6t">
-                          <div class="article-summary-box-inner media-object">
-                              <img src="https://static001.infoq.cn/resource/image/94/d1/9499695dc22a76c363e6c23b878c56d1.jpg" loading="lazy" class="media-object__media article-image" />
-                            <span class="media-object__text">
-                              <span>AI 正在从回答问题的辅助工具，走向能够理解目标、调用系统并完成任务的工作承担者。当 Agent 真正进入企业流程，挑战不再只是「如何把 AI 做出来」，而是哪些工作可以交给 AI、如何验收结果，以及怎样管理它的权限、成本与风险。
-
-12 月 18 日-19 日，2026 年 AICon 人工智能开发与应用大会 · 北京站&quot;将在北京新云南皇冠假日酒店举办。本届大会以「探索 AI 应用边界」为主题，设置 13 大技术专题，全日程共计近 60 场演讲，覆盖大模型后训练、推理优化、Agent 工程、知识工程、智能体评测与安全、自进化系统、AI 软件交付、原生架构及组织变革等核心方向。来自阿里巴巴、腾讯、蚂蚁集团、快手、京东、淘天、微软、华为、火山引擎、荣耀、携程、货拉拉、商汤、网易、科大讯飞、飞猪，以及清华大学、北京大学等高校与科研机构等一线技术专家，将系统分享 AI 在真实生产环境中的系统规模、任务效果、人工介入、运行成本、失败经验与架构取舍。
-
-李裕东已确认出席 “AI × Industries ｜产业智能化&quot;” 专题，并发表题为《TGR：腾讯新一代生成式推荐系统探索&quot;》的主题分享。
-
-工业级推荐系统长期依赖&quot;召回–粗排–精排–重排&quot;级联架构，虽支撑了行业十年的高速发展，却面临三大结构性瓶颈：模型缺乏规模效应，数据、算力与参数增加后效果趋于饱和；逐条打分、逐级截断，难以刻画整屏质量；协同信号驱动的模型在冷启动、长尾与意图模糊场景效果欠佳。为此，腾讯 TRS 团队提出生成式推荐技术栈 TGR，沿生成式排序（GenRank）、端到端生成（GenRec）、推理增强（Reason）三个方向重塑推荐系统：GenRank 方向提出 CCFormer backbone 替代传统排序模型，GenRec 方向提出 BARGE、HiGR 实现端到端生成物品与整屏列表，Reason 方向将大模型的…</span>
-                                &ensp;<span class="article-reading-time">(&hairsp;13
-                                  min&hairsp;)</span>
-                            </span>
-                          </div>
-                        </a>
-                      </details>
-                    </article>
-                </section>
-              </section>
-            </li>
             <li class="card__section">
               <section class="js-toggle-accordions-scope">
                 <h3 class="source-heading">
@@ -350,6 +38,338 @@ Agent 数量远超人…</span>
                   <a class="source-heading__link" href="https://www.huxiu.com/article">Open</a>
                 </h3>
                 <section class="articles-per-source">
+                    <article>
+                      <details
+                        class="article-expander"
+                        data-action="toggle-native-accordion"
+                        data-accordion-key="huxiu-article-4914217"
+                        open
+                      >
+                        <summary class="article-expander__title">我的白大褂情结</summary>
+                        <a class="article-summary-link article-summary-box-outer" href="https://www.huxiu.com/article/4914217.html">
+                          <div class="article-summary-box-inner media-object">
+                            <span class="media-object__text">
+                              <span>傍晚办公室里安静下来，我拿起崭新白大褂套在身上，走到镜前。同事递过来时说，领导觉得我在医院里穿便装总欠些正式，特意申请了一件白大褂。衣服是新的，布料挺括，领口和袖口还带着刚拆封的折痕。我一个人站在镜子前，竟有些眼眶湿润。我的职业生涯从没离开过医疗行业，可这些年，多数时候更是个扒着窗户，羡慕穿白大褂的人。初为医......
+本文来自微信公众号：张琨随笔，作者：张琨，题图来自：视觉中国
+傍晚办公室里安静下来，我拿起崭新白大褂套在身上，走到镜前。
+同事递过来时说，领导觉得我在医院里穿便装总欠些正式，特意申请了一件白大褂。衣服是新的，布料挺括，领口和袖口还带着刚拆封的折痕。我一个人站在镜子前，竟有些眼眶湿润。
+我的职业生涯从没离开过医疗行业，可这些年，多数时候更是个扒着窗户，羡慕穿白大褂的人。
+初为医学生那几年，我最羡慕已经进了临床的师兄师姐。他们穿着白大褂从北医的校园里走过，脚步匆匆，我觉得他们学的才是真本事，干的是正事儿。我每天啃的生理、生化、遗传，不过是通往那件白衣服的台阶。那会儿总数着日子，盼着赶快把这些基础课读完，去临床上干点儿大事儿、正事儿。
+大二开始发白大褂，上解剖课、做实验用。开学前，几个同学在宿舍里一起试穿，一屋子白影晃来晃去。大家嘴上笑闹着互相打趣，可转过身去，有人对着门后的穿衣镜悄悄整了整领子，有人把衣摆往下拉平。那种不声张的郑重，谁也没挑明。
+我还记得第一次穿着它走过校园是个下午，阳光斜斜落在肩上，我脸烫得厉害——应该是兴奋带着一点儿害羞，头一回有人把“专业人士”的身份，放到了我们的头上。
+再后来进了临床，穿着白大褂在病房和走廊里行走，常被病人拦住，叫一声“大夫”。那声“大夫”通常很轻，有时还带着点发虚的颤音，可落在耳边却极沉，我的脊背不自觉挺直。一个陌生人在最慌乱、最没底的时候，把自己的疼、怕和活下去的指望，全交给了眼前这身白衣。那时我才明白，白大褂兜住的不只是书本里的知识和技术，还有别人走投无路时伸过来的那双手。
+再后来我做了管理，白大褂就成了稀客。仅有的几次是去欧洲肿瘤中心学习那段日子穿过，偶尔进手术室考察穿过，代表医院迎检时也穿过。那些时候更像临时借来的一件行头，事完脱下，交还给医院。
+我这二十多年，从医院病床边挪到写字楼会议室，丢掉的何止是一件衣服。我不再每天被人叫一声“大夫”，也不再天天在病床前见到最初那个自己。
+我知道，还在临床的同学们当年着衣仪式的兴奋感会磨钝，在不停的排班和无尽的协调里，把当年那股子热乎劲慢慢放凉，甚至把活生生的人看成指标和数字。
+白大褂不单是为了隔离污染。穿上它，你就不再只是你自己，而是走进了一个以照料人为业的群体——成了别人慌乱时能靠一靠的肩膀，成了某个人出事时喊出的第一声。白也是最容易沾上污渍的颜色，穿它的人也就不得不把脚步放轻、把心放细、爱护这白色的圣洁。
+仔细想想，被托付这件事在我身上并没有淡。只是以前托付在眼皮底下，是病床上睁着眼睛看你的人；后来托付在看不见的地方，是一整座医院里无数个具体的生命与家庭。我看不见他们，他们也未必认得我，可只要战略、制度、流程和每一次决策还守着对人的敬畏，那份分量就在。
+今天这件白大褂不会让我重新当回医生。它只是在我走过漫长的绕行之后，提醒我当年为什么想当医生。
+傍晚的镜子里，我看着眼眶发热的自己，忽然想起二十多年前那个下午，阳光照在北医的路上，第一次穿上白大褂时脸烫得厉害的年轻人。隔了这么多年，两个人总算在这件白衣服里，安静地照了个面。
+本文来自微信公众号：张琨随笔，作者：张琨</span>
+                            </span>
+                          </div>
+                        </a>
+                      </details>
+                    </article>
+                    <article>
+                      <details
+                        class="article-expander"
+                        data-action="toggle-native-accordion"
+                        data-accordion-key="huxiu-article-4914200"
+                        open
+                      >
+                        <summary class="article-expander__title">49元的酸奶卖不动了，Blueglass决定卖你一枚戒指</summary>
+                        <a class="article-summary-link article-summary-box-outer" href="https://www.huxiu.com/article/4914200.html">
+                          <div class="article-summary-box-inner media-object">
+                            <span class="media-object__text">
+                              <span>出品｜虎嗅商业消费组作者｜李佳琪编辑｜苗正卿题图｜Blueglass12月15日，有媒体“爆”出一条不算大的消息：Blueglass把员工的“国庆三薪”推迟发放，最晚2027年2月18日到账。不愿等的，可以换成2027年之后才能用的双倍调休。“吃瓜群......
+出品｜虎嗅商业消费组
+作者｜李佳琪
+编辑｜苗正卿
+题图｜Blueglass
+12月15日，有媒体“爆”出一条不算大的消息：Blueglass把员工的“国庆三薪”推迟发放，最晚2027年2月18日到账。不愿等的，可以换成2027年之后才能用的双倍调休。
+“吃瓜群众”们纷纷表示：连法定节假日加班工资都要排到十四个月后，说明企业不只是困难，是兜里真没钱了…
+虎嗅也在近几个月内随机探访了北京多家blueglass门店，以西直门凯德mall门店为例，作为三条地铁线路交汇，同时拥有一个高铁站的大交通枢纽，哪怕在不少商场门可罗雀的工作日，该商场也人满为患，餐饮生态更是“繁荣”。
+而哪怕在如此热闹之地，位于商场西4门入口处的blueglass仍然难见现场点单的顾客。与热闹的邻居喜茶相比，无论是门店面积、员工数，还是取餐的外卖员人数、点单的消费者数，都显得无比冷清。
+再来看线上，当前该公司线上小程序首页最显眼的位置，留给了AI健康管理、营养食谱和智能硬件。想买杯酸奶得往侧边找，和小游戏入口挨在一起。
+一个卖酸奶的，却把酸奶藏了起来？
+它曾经卖的不是酸奶
+Blueglass今年十四岁。2012年在北京华贸购物中心开出第一家店时，它叫“阿秋拉尕青藏酸奶”，一杯二十几块，门头是藏地木屋的质感，讲高原奶源。2018年改名Blueglass Yogurt，木屋换成白墙加金属线条，故事也换了：不再讲青藏的牛，改讲都市里的你。
+接下来那三年，是这套故事最值钱的三年。门店往一线城市核心商圈扎，八成开在商场，大量位置紧挨着星巴克，据说选址时真的会看附…</span>
+                            </span>
+                          </div>
+                        </a>
+                      </details>
+                    </article>
+                    <article>
+                      <details
+                        class="article-expander"
+                        data-action="toggle-native-accordion"
+                        data-accordion-key="huxiu-article-4914235"
+                        open
+                      >
+                        <summary class="article-expander__title">大瓶装涨到11.3%，谁拿走了这瓶水的红利</summary>
+                        <a class="article-summary-link article-summary-box-outer" href="https://www.huxiu.com/article/4914235.html">
+                          <div class="article-summary-box-inner media-object">
+                            <span class="media-object__text">
+                              <span>10月8日傍晚，微博话题“喝大水”爬上热搜。配图里没有奶茶，是一瓶1.5升的纯净水，墩在显示器旁。货架的变化比热搜早得多。新京报记者走访超市数过，2026年1至4月上市的90余款饮料新品里，迷你瓶和大瓶装等非常规规格占到近一半。尼尔森IQ的口径更冷静，600毫升至1249毫升大包装的销售占比，从2019年的6......
+本文来自微信公众号： 听风译码 ，作者：安申国
+10月8日傍晚，微博话题“喝大水”爬上热搜。
+配图里没有奶茶，是一瓶1.5升的纯净水，墩在显示器旁。
+货架的变化比热搜早得多。
+新京报记者走访超市数过，2026年1至4月上市的90余款饮料新品里，迷你瓶和大瓶装等非常规规格占到近一半。
+尼尔森IQ的口径更冷静，600毫升至1249毫升大包装的销售占比，从2019年的6.4%升到2023年的11.3%。
+同样一瓶水，换个规格，为什么值得产业链重新排一次队？
+⑴货架比热搜早动了三年
+“喝大水”这三个字进入公共讨论，是2026年9月底以后的事。
+抖音博主把1.5升的纯净水瓶举到镜头前，配上一句“弱者喝饮料，强者喝大水”，十天之内，“全网进入大水时代”进了热榜，“喝大水”上了微博热搜。
+到10月21日，抖音上“大水理论”相关话题的累计播放量到了2.4亿次。
+热搜里的水是几块钱的纯净水，货架上的变化却不止于水，也不止于这一个月。
+尼尔森IQ在《2024中国饮料行业趋势与展望》里给过一条更早的曲线，600毫升至1249毫升的大即饮规格，在全部规格中的销售额占比，从2019年的6.4%升到2023年的11.3%。
+四年时间，占比抬了4.9个百分点，接近翻了一倍。
+进入2025年，坡度更陡。
+截至2025年6月，容量大于等于1升的即饮饮料销售额占比升至18.7%，比上年同期提高7.4个百分点，是当时增速最快的细分赛道。
+也就是说，在年轻人开始用“大水”造句之前，大包装已经把自…</span>
+                            </span>
+                          </div>
+                        </a>
+                      </details>
+                    </article>
+                    <article>
+                      <details
+                        class="article-expander"
+                        data-action="toggle-native-accordion"
+                        data-accordion-key="huxiu-article-4914231"
+                        open
+                      >
+                        <summary class="article-expander__title">浙江如何“只报一次”？</summary>
+                        <a class="article-summary-link article-summary-box-outer" href="https://www.huxiu.com/article/4914231.html">
+                          <div class="article-summary-box-inner media-object">
+                            <span class="media-object__text">
+                              <span>浙南一名干部曾向媒体反映，他日常需对接38套系统，每月要填120张报表。有的中午接到通知，下午就得报上去。“牵扯了大量精力，一些重要工作反而没时间去干。”这不是孤例。基层填报负担重，这个问题说了多年，也治了多年。各地曾多次开展整治，但效果并不明显。2024年12月，国务院办公厅印发《基层报表数据“只报一次”工......
+本文来自微信公众号： 决策杂志 ，作者：孙俊成
+浙南一名干部曾向媒体反映，他日常需对接38套系统，每月要填120张报表。有的中午接到通知，下午就得报上去。“牵扯了大量精力，一些重要工作反而没时间去干。”
+这不是孤例。基层填报负担重，这个问题说了多年，也治了多年。各地曾多次开展整治，但效果并不明显。2024年12月，国务院办公厅印发《基层报表数据“只报一次”工作指引》，正式将这一问题提上国家层面的制度化解决议程。
+浙江是较早响应的省份之一。2025年1月，浙江省数据局组建专班，从镇街视角入手调研“报表之困”。一年半后，全省基层报表数据“一表通”系统进入常态化运行。
+这个探索的价值不在于技术先进，而在于它提供了一套“制度改+技术通”的组合打法：先扎制度的篱笆，再用技术提高效率，两者缺一不可。
+01
+先算账，再“砍表”
+浙江“只报一次”的第一步，不是像过往多次减负行动那样直接“砍表”，而是先彻底摸清存量底数。
+经过调研，浙江省数据局专班发现基层填报负担久治不愈的根源在于三个“缺失”。一是缺真实底数，各级部门到底有多少报表在让基层填，部门自己都没有一本账；二是缺监管手段，没有统一的数字化应用，报表通过微信、电话、邮件等各种渠道随意下发；三是缺制度依据，基层报表的准入退出机制基本空白，有的报表明明已经取消，基层因为惯性还在填。
+但问题远比想象中严重。“有的说要就要，上午10点发通知，下午3点前要报送完毕；有的要了还要，明明是同一件事，却被套上不同名目；有的多头在要，…</span>
+                            </span>
+                          </div>
+                        </a>
+                      </details>
+                    </article>
+                    <article>
+                      <details
+                        class="article-expander"
+                        data-action="toggle-native-accordion"
+                        data-accordion-key="huxiu-article-4914229"
+                        open
+                      >
+                        <summary class="article-expander__title">当一首AI 神曲有了“真人版”…</summary>
+                        <a class="article-summary-link article-summary-box-outer" href="https://www.huxiu.com/article/4914229.html">
+                          <div class="article-summary-box-inner media-object">
+                            <span class="media-object__text">
+                              <span>有一天晚上，我爸突然问我：「你听过《白日梦醒》吗，最近很火的。」我表示没听过，顺手打开网易云音乐搜了一下。演唱者叫「周太初」，一个完全陌生的名字。点进主页，最先跳出来的是一张带着明显AI生成痕迹的古风老头头像。往下拉，没有像样的专辑企划，排在热门最前面的几首，清一色是同一首歌的不同变体——原版、烟嗓版、节奏版......
+本文来自微信公众号： 爱范儿 ，作者：发现明日产品的，编辑：肖钦鹏，原文标题：《当一首 AI 神曲有了「真人版」…》
+有一天晚上，我爸突然问我：「你听过《白日梦醒》吗，最近很火的。」
+我表示没听过，顺手打开网易云音乐搜了一下。演唱者叫「周太初」，一个完全陌生的名字。
+点进主页，最先跳出来的是一张带着明显AI生成痕迹的古风老头头像。往下拉，没有像样的专辑企划，排在热门最前面的几首，清一色是同一首歌的不同变体——原版、烟嗓版、节奏版…
+
+图｜网易云音乐
+点开听了几句，那种熟悉的AI人声质感，让我很快有了判断：
+「这听起来是首AI歌。」
+就是这样一首带着明显AI痕迹的作品，已经堂堂正正地挤进了主流音乐平台的榜单。
+更有意思的是，在模仿陈小春声线的AI演唱版本流传开之后，12月12日，陈小春本人演唱的官方版《白日梦醒》也正式上线了。
+
+图｜广东电视台珠江频道，陈小春录制《白日梦醒》的报道画面
+神曲流水线的去人化
+在传统的唱片工业里，推出一首歌是一场重资产的决策。从收歌、编曲、进棚录制、混音母带，到企划包装、实体铺货以及电台和电视通告，每一个环节都需要真金白银的投入。
+更重要的是，传统时代的宣发与发行渠道——也就是「货架」——高度稀缺。
+唱片公司不可能同时把一百首半成品铺上货架去赌运气，有限的资源倒逼着A&amp;R和制作团队必须在前期优中选优。这种重前置投入的模式，天然要求行业在生产端完成筛选，也离不开词曲作者、制作人与签约歌手的深度参与。
+
+图｜Thomas J.O’H…</span>
+                            </span>
+                          </div>
+                        </a>
+                      </details>
+                    </article>
+                    <article>
+                      <details
+                        class="article-expander"
+                        data-action="toggle-native-accordion"
+                        data-accordion-key="huxiu-article-4914228"
+                        open
+                      >
+                        <summary class="article-expander__title">马斯克带火的太空算力，投资人抢着下注</summary>
+                        <a class="article-summary-link article-summary-box-outer" href="https://www.huxiu.com/article/4914228.html">
+                          <div class="article-summary-box-inner media-object">
+                            <span class="media-object__text">
+                              <span>去年以来，硅谷巨头们就开始筹备一件宏大工程：把算力送上太空。马斯克是最积极的，他多次公开推崇太空算力，引爆了这一赛道，甚至用这一叙事完成了SpaceX那场万亿级别的IPO。他的SpaceX计划打造全球首个太空AI数据中心集群，目标是实现每年1太瓦（1TW）的AI算力部署。瞄准太空算力的还有贝索斯，以及谷歌、英......
+本文来自微信公众号： 字母榜 ，作者：薛亚萍
+去年以来，硅谷巨头们就开始筹备一件宏大工程：把算力送上太空。
+马斯克是最积极的，他多次公开推崇太空算力，引爆了这一赛道，甚至用这一叙事完成了SpaceX那场万亿级别的IPO。他的SpaceX计划打造全球首个太空AI数据中心集群，目标是实现每年1太瓦（1TW）的AI算力部署。
+瞄准太空算力的还有贝索斯，以及谷歌、英伟达等硅谷巨头。谷歌有Project Suncatcher（太阳捕捉者）项目，蓝色起源有Project Sunrise（日出计划）。
+一年过去，他们的计划有了获批、小规模在轨验证和融资。
+SpaceX的Starmind（星脑）项目获批，将在太空部署百万颗算力卫星；谷歌完成了Project Suncatcher的一次小规模在轨验证；蓝色起源刚刚完成了26年以来的首轮外部融资，融资金额100亿美元，资金用途之一就是Project Sunrise，投资方中出现了英伟达和OpenAI。
+太空正成为AI算力竞争的新战场，国内也热闹起来了。
+不久前，成立于今年3月的观宇芯算完成了天使轮融资，吸引了43家机构投资，背后不乏高瓴、红杉、IDG等头部机构，以及雷军旗下的顺为资本，还有俞敏洪参与创办的洪泰基金，都出现在投资方名单中。
+类似快节奏的融资故事还有不少：轨道辰光半年内完成三轮融资，背后站着数十家投资机构；同样瞄准太空算力的深空矩阵，成立半年就已完成两轮融资。
+把算力搬上太空，正从宏大叙事变成一门资本追逐的热门生意…</span>
+                            </span>
+                          </div>
+                        </a>
+                      </details>
+                    </article>
+                    <article>
+                      <details
+                        class="article-expander"
+                        data-action="toggle-native-accordion"
+                        data-accordion-key="huxiu-article-4914227"
+                        open
+                      >
+                        <summary class="article-expander__title">如何不花钱、不费时间、不靠毅力，过上好日子？</summary>
+                        <a class="article-summary-link article-summary-box-outer" href="https://www.huxiu.com/article/4914227.html">
+                          <div class="article-summary-box-inner media-object">
+                            <span class="media-object__text">
+                              <span>前一阵子，GitHub上冒出来一个热门项目，Star数破7.7万，全网都在传，简书、抖音、B站、微博上到处有人搬运，网盘链接满天飞。你可能之前有听过：它叫“高性价比人生指南”（以下简称“指南”）。听起来像不像那种朋友圈里转发过一万次的“年轻人必看的50条人生建议”？但完全不是一回事。这个项目的作者eterni......
+本文来自微信公众号： 果壳 ，作者：谷子，编辑：斑斑
+前一阵子，GitHub上冒出来一个热门项目，Star数破7.7万，全网都在传，简书、抖音、B站、微博上到处有人搬运，网盘链接满天飞。
+你可能之前有听过：它叫“高性价比人生指南”（以下简称“指南”）。
+
+听起来像不像那种朋友圈里转发过一万次的“年轻人必看的50条人生建议”？但完全不是一回事。
+这个项目的作者eternity4719从2600余条原始文献里，提炼出772条人生建议（截至2026年11月），覆盖34个主题，从“不要早死”到“没钱的时候怎么活”，从急救注意到法律红线，从恋爱结婚到看病省钱，无所不包。
+它试图教你“怎么用最少的钱、时间和精力，换回最多的寿命、金钱和人身自由”。
+那么，这手册到底写了什么？
+不一样的成功学
+光说可能还是抽象，直接看一条内容。
+把家里的食盐换成低钠盐（钾盐）
+成本：一袋比普通盐贵几元。买的时候顺手换，不额外占时间。口味几乎不变。
+说人话：得过中风或60岁以上有高血压的人，把家里的盐换成低钠盐，五年内死亡的概率低约12%，中风低约14%。
+收益：一项把人随机分成两组的试验，在中国农村做的，20995人，都是得过卒中的人或者60岁以上的高血压病人，跟踪了4.74年。结果：用低钠盐的那组比用普通盐的那组，死亡风险低约12%（RR 0.88）。卒中低约14%（RR 0.86）。主要心血管事件低约13%（RR 0.87）。
+证据等级：A
+来源：Neal B等(2021).Effe…</span>
+                            </span>
+                          </div>
+                        </a>
+                      </details>
+                    </article>
+                    <article>
+                      <details
+                        class="article-expander"
+                        data-action="toggle-native-accordion"
+                        data-accordion-key="huxiu-article-4914226"
+                        open
+                      >
+                        <summary class="article-expander__title">国家战略与商业叙事：登月活动的政治经济学</summary>
+                        <a class="article-summary-link article-summary-box-outer" href="https://www.huxiu.com/article/4914226.html">
+                          <div class="article-summary-box-inner media-object">
+                            <span class="media-object__text">
+                              <span>《从投资驱动走向2C驱动——商业航天发展阶段的反思》专题目录第一部分商业航天的钱是什么钱第二部分商业航天的三条赛道第三部分我们还要不要星辰大海？第四部分解构马斯克4-1重新审视马斯克——深度思考商业航天的中国逻辑4-2马斯克收入构成：发射、星链、特斯拉与其他4-3订单即战略：美国政府如何托举SpaceX成为航......
+本文来自微信公众号： 太空与网络 ，作者：李刚，原文标题：《国家战略与商业叙事——登月活动的政治经济学【商业航天发展阶段的反思⑮】》
+《从投资驱动走向2C驱动——商业航天发展阶段的反思》
+专题目录
+第一部分商业航天的钱是什么钱
+第二部分商业航天的三条赛道
+第三部分我们还要不要星辰大海？
+第四部分解构马斯克
+4-1重新审视马斯克——深度思考商业航天的中国逻辑
+4-2马斯克收入构成：发射、星链、特斯拉与其他
+4-3订单即战略：美国政府如何托举SpaceX成为航天巨头
+4-4为什么成为中国偶像？
+4-5星链之后，马斯克的太空超级智能蓝图
+4-6算力上天：需求与技术风险
+4-7国家战略与商业叙事——登月活动的政治经济学
+4-8回顾：马斯克到底做了什么
+结语
+文末合集可查看本专题全部文章
+国家战略与商业叙事
+——登月活动的政治经济学
+文|李刚
+人类重返月球的进程正在被一套商业叙事重新包装：可回收火箭、太空船票、&quot;月球城市&quot;与&quot;新大陆&quot;的类比。登月确实具有真实的政府合同与真实的社会认同，但其经济属性并非消费市场，而是国家战略工程。以消费互联网的坐标为登月估值，是一次成本结构与客户结构的双重误读。
+01
+被误读的商业模式
+在关于人类重返月球的公共讨论中，有一类叙事正在成为共识：太空是下一片蓝海。火箭可以回收，复用摊薄了成本；星舰的运力远超阿波罗时代；随着票价下降，&quot;月球旅行&quot;乃至&quot;月球定居&quot;将走向大众。一些评论据此把登月企业的估值锚定在消费互联网的坐标系里——先占坑、先…</span>
+                            </span>
+                          </div>
+                        </a>
+                      </details>
+                    </article>
+                    <article>
+                      <details
+                        class="article-expander"
+                        data-action="toggle-native-accordion"
+                        data-accordion-key="huxiu-article-4914224"
+                        open
+                      >
+                        <summary class="article-expander__title">缠足已废百年，为什么鞋子反倒越做越小了？</summary>
+                        <a class="article-summary-link article-summary-box-outer" href="https://www.huxiu.com/article/4914224.html">
+                          <div class="article-summary-box-inner media-object">
+                            <span class="media-object__text">
+                              <span>鞋底窄得像一把饭勺，半个脚掌都悬在外面，站都站不稳，全靠脚趾疯狂抠地维持平衡，走两步像给脚上刑。为什么女鞋们非要做得这么窄？点击上方视频立即观看以下是本期视频脚本：你有没有觉得，现在的鞋，越来越不像给人脚穿的了。尤其是女鞋。裹小脚都废除很多年了，但穿小鞋依然流行至今。明明穿了很多年的鞋码，买回来却越来越挤脚。......
+本文来自微信公众号： 深氪新消费 ，作者：视频组
+鞋底窄得像一把饭勺，半个脚掌都悬在外面，站都站不稳，全靠脚趾疯狂抠地维持平衡，走两步像给脚上刑。
+为什么女鞋们非要做得这么窄？
+点击上方视频立即观看
+以下是本期视频脚本：
+你有没有觉得，现在的鞋，越来越不像给人脚穿的了。
+尤其是女鞋。
+裹小脚都废除很多年了，但穿小鞋依然流行至今。
+明明穿了很多年的鞋码，买回来却越来越挤脚。
+明明长度刚刚好，前掌却憋得生疼，走不了多久就磨出了水泡。
+难不成是自己长胖了？其实拿尺子量了才发现，不是脚宽了，是鞋变窄了。
+九成以上成年女性的足宽在8.2到9.8厘米之间，一半人足宽超过9厘米。
+但现在市面上大部分女鞋都什么样子？
+前掌宽度只有7到8厘米，连最宽处都达不到多数人的脚宽底线。
+甚至很多网红鞋，鞋跟只有一两厘米宽，和脚掌接触的内衬，宽度只有4厘米左右。
+鞋底窄得像一把饭勺，半个脚掌都悬在外面，站都站不稳，全靠脚趾疯狂抠地维持平衡，走两步像给脚上刑。
+一问就是，新鞋都这样，多磨磨就好了。
+仿佛脚疼不是鞋的问题，是自己的脚不配。
+为什么女鞋们非要做得这么窄？
+
+大家好，我是深氪主播，见微。深挖消费密码，氪定财富乾坤，欢迎收听深氪新消费。
+最典型的就是这几年翻红的那些什么尖头鞋、窄底玛丽珍，还有所谓的“芭蕾风”单鞋，
+长期穿这类窄底鞋，脚趾长期蜷缩无法舒展，就像给脚戴上了一副看不见的枷锁。
+买正常码，长度刚好，前掌挤得疼；买大一码，宽度勉强够了，鞋又长了一截，后跟挂不住，一走一掉。
+往前挤脚，往后掉跟，但凡宽一点、肉一点，就是“脚不好看”。
+很少有人科普，脚宽不是缺陷，是正常人的生理结构，鞋窄才是问题，为了审美强行扭曲。
+成年人的脚病，六成以上都是穿鞋不当引起的。
+女性患拇外翻的概率甚至是男性的6~8倍，差距的背后，就是一双双窄鞋、尖头鞋日积月累的挤压。
+
+再往下走，脚踝受力偏移，膝盖内扣，髋部和腰椎的力线跟着歪，时间久了，膝盖疼、腰疼、脊柱侧弯都会找上门。
+不可逆的骨骼变形和慢性伤痛，年轻的时候不明显，年纪大了往往就会越来越严重。
+很多人把这一切呢，都归罪于审美。
+但每一个行业的审美，也都是被“制造”出来的。
+制鞋的模具是鞋楦，一个款式如果只做一个肥瘦型号，那厂家就只需要开一套楦、一套鞋底模具、一套刀模。
+但如果要做宽、窄两个版本，那所有的模具数量就要加倍。
+但女鞋算是款式更新最快的品类了。
+一季几十上百个新款，
+两天打版，7天上新，每款的生命周期基本就只有几个月，多开一套楦的成本，未必能靠销量收回来。
+迭代越快，越不可能为了一款鞋去多开几套楦。
+
+对厂家来说，最省事省钱的做法，就是只做一个偏窄的标准楦。
+反正瘦脚肯定能穿，宽脚的人会自己买大一码，或者选择磨合一段时间，总有人妥协。
+所以你看，差异没有消失，只是被转移了。
+单一宽度让库存精简，结果由消费者，吸收了脚型之间的差距。
+这就形成了恶性循环。
+“窄”是卖点，“瘦”是高级。
+厂家只做窄鞋，消费者只能在窄鞋里选；穿的人多了，大家就默认脚就该这么窄；正常的脚型，反而成了“不正常”。
+“显脚小”“秀气”“纤细”，这些词像魔咒一样绑架着女性的审美。
+反观男鞋，就几乎没有这样的困扰。
+男鞋款式少、迭代慢，楦型稳定，厂家愿意做多个肥瘦版本。
+最重要还是，男性穿鞋优先讲舒适、讲功能，没人会用“脚秀气不秀气”来评价一双男鞋吧？
+所以同样是走路的脚，女性的脚，却要先过“审美”这一关，再谈舒不舒服。
+脚的使命是支撑我们走万里路，不是用来放进模具里供人观赏的。
+比起好看，我猜大家都更想舒服地走路吧？
+大家感觉现在的鞋码越来越小了吗，评论区聊起来！</span>
+                            </span>
+                          </div>
+                        </a>
+                      </details>
+                    </article>
                     <article>
                       <details
                         class="article-expander"
@@ -948,10 +968,420 @@ https://www.nature.com/articles/d41586-026-03752-2</span>
                     class="source-heading__name"
                     data-action="toggle-accordions"
                     title="Click to toggle the source, Ctrl + click to toggle all."
+                  >InfoQ 推荐</button>
+                  <a class="source-heading__link" href="https://www.infoq.cn">Open</a>
+                </h3>
+                <section class="articles-per-source">
+                    <article>
+                      <details
+                        class="article-expander"
+                        data-action="toggle-native-accordion"
+                        data-accordion-key="https://www.infoq.cn/article/HgbZ8jHOKNUcQp87RYVs"
+                        open
+                      >
+                        <summary class="article-expander__title">继 OpenAI 之后，Google 也押注决策型 AI 模型</summary>
+                        <a class="article-summary-link article-summary-box-outer" href="https://www.infoq.cn/article/HgbZ8jHOKNUcQp87RYVs">
+                          <div class="article-summary-box-inner media-object">
+                              <img src="https://static001.infoq.cn/resource/image/91/9f/91afb10a6af6cd3deb73333da6f74a9f.jpg" loading="lazy" class="media-object__media article-image" />
+                            <span class="media-object__text">
+                              <span>Google DeepMind&quot; 近日推出了 Gemini Decisions API&quot; 及其底层模型 Gemini Decision 1（gemini-decision-1）。该模型可以在一次请求中回答多达 1,000 个判断题、选择题和评分题，所有问题均基于同一份输入进行评估，输入内容可以包含文本、图像、音频、视频和 PDF。
+
+与逐个 Token 生成文本的方式不同，该模型通过一次前向传播对候选答案进行评分，并返回经过校准的概率及置信度分数。Google 表示&quot;，在处理多模态输入和长达 16K Token 的上下文时，其端到端延迟中位数为 150～250 毫秒，而且模型仅对输入 Token 收费。Decisions API 主要面向工具选择、模型路由、策略检查和上下文评分等选择范围明确的任务。在这些场景中，应用程序代码需要的是一个可以直接用于后续操作的结果，而非一段解释。
+
+共享输入和所有问题必须包含在 256K Token 的上下文窗口&quot;内。对于这些上下文，Google 公布的模型计算耗时中位数为 50～100 毫秒，单次请求的问题数量从 1 个增加到 100 个时，延迟几乎没有变化。定价为每百万输入 Token 0.10 美元，不收取输出 Token 费用，无论包含多少个问题，共享输入都只计费一次。Google 还表示，其成本约为 Gemini 3.5 Flash-Lite 的五分之一，并且在其基准测试中具有最低的校准误差。
+
+Gemini Decisions API 文档&quot;定义了三种问题类型。判断题（API 中的 noul）返回某个条件成立的概率；选择题从 2～255 个选项中选出一个答案，并返回每个选项的概率；评分题则根据一套有序的评分标准对输入进行评价，返回各评分等级按概率加权后的平均值。
+
+
+Gemini Decisions API 请求流程（来源：Goo…</span>
+                                &ensp;<span class="article-reading-time">(&hairsp;13
+                                  min&hairsp;)</span>
+                            </span>
+                          </div>
+                        </a>
+                      </details>
+                    </article>
+                    <article>
+                      <details
+                        class="article-expander"
+                        data-action="toggle-native-accordion"
+                        data-accordion-key="https://www.infoq.cn/article/aAfj7EudEXOOPKdR3RTp"
+                        open
+                      >
+                        <summary class="article-expander__title">re:Invent 2026《赛场内外》：从产品验证到 AI 赛场，两位中国 Builder 的 re:Invent 2026 探索之旅</summary>
+                        <a class="article-summary-link article-summary-box-outer" href="https://www.infoq.cn/article/aAfj7EudEXOOPKdR3RTp">
+                          <div class="article-summary-box-inner media-object">
+                              <img src="https://media001.geekbang.org/905811b5f9d171f1bf9be6f7d47a0102/snapshots/f579f7d7ad2d4c9fb14110f3cac3c14c-00001.jpg" loading="lazy" class="media-object__media article-image" />
+                            <span class="media-object__text">
+                              <span>当 AI 可以在一个下午将十几种想法变成原型，如何判断哪一个值得继续？当五名 Agent 进入实时比赛，什么模型才真正适合任务？
+re:Invent 2026《第一视角》纪录片《赛场内外》跟随两位中国 Builder，记录他们在大会与赛场中的真实经历：从产品验证、技术选择，到模型能力与任务需求的重新理解。
+比赛带他们来到这里，而关于技术、产品与真实问题的探索，还在继续。点击视频，走进他们的赛场内外。#亚马逊云科技 #生成式AI#出海#2026re:Invent #AgenticAl#中国Builder</span>
+                                &ensp;<span class="article-reading-time">(&hairsp;12
+                                  min&hairsp;)</span>
+                            </span>
+                          </div>
+                        </a>
+                      </details>
+                    </article>
+                    <article>
+                      <details
+                        class="article-expander"
+                        data-action="toggle-native-accordion"
+                        data-accordion-key="https://www.infoq.cn/article/NTxq8Uv8WvrSYGxUdrCH"
+                        open
+                      >
+                        <summary class="article-expander__title">从 2.74 万亿参数到 4 KiB，MiniMax 为什么要重做 Attention？</summary>
+                        <a class="article-summary-link article-summary-box-outer" href="https://www.infoq.cn/article/NTxq8Uv8WvrSYGxUdrCH">
+                          <div class="article-summary-box-inner media-object">
+                              <img src="https://static001.infoq.cn/resource/image/a6/65/a64d089f29a7b14efbfd19342cb84e65.png" loading="lazy" class="media-object__media article-image" />
+                            <span class="media-object__text">
+                              <span>设计一个拥有 2.74 万亿参数的大模型，需要考虑多小的技术细节？在 MiniMax M4 的架构设计中，答案甚至精确到了 SSD 的 4 KiB 读取粒度。
+
+12 月以来，MiniMax 的技术动作颇为密集。继发布新一代旗舰模型 M4、举办 2026 伙伴日之后，12 月 15 日，MiniMax 进一步披露了新一代稀疏注意力机制 MiniMax Sparse Attention 2（以下简称 MSA2）的架构设计与工程实践。
+作为 M4 的核心架构创新之一，MSA2 被应用于模型的全部 68 个注意力层。相较于上一代 MSA，其单 Token、单层主分支 KV Cache 的容量缩减至四分之一。论文中的测试数据显示，FP8 精度下的 Prefill 和 Decode 稀疏注意力算子吞吐分别达到上一代的 4.48 倍和 8 倍。
+这些性能提升在 Agent 时代尤为重要。随着 Agent 承担越来越复杂的长程任务，工具返回的结果、此前的执行记录以及反复尝试和纠错产生的信息，都可能在后续步骤中被频繁调用。当大模型的上下文窗口扩展至百万 Token，每一次任务执行所涉及的计算和存储开销也变得更加值得关注。毕竟，在有限的算力、存储容量和带宽条件下，长上下文的使用成本越低，长程 Agent 走向规模化应用的可能性也就越大。
+
+1 为什么 MiniMax 要重新设计稀疏注意力？
+
+从 2025 年初 MiniMax-01 采用线性注意力，到 M2 回归全量注意力，再到 M3 引入稀疏注意力，MiniMax 对 Attention 的几次调整，始终围绕着模型能力与计算效率之间的权衡。
+稀疏注意力（Sparse Attention）的基本思路并不复杂：模型不必每次都对全部历史信息执行完整的注意力计算，而是从中筛选与当前查询相关的内容，将计算资源集中在这些信息上。
+在上一代 MSA 中…</span>
+                                &ensp;<span class="article-reading-time">(&hairsp;16
+                                  min&hairsp;)</span>
+                            </span>
+                          </div>
+                        </a>
+                      </details>
+                    </article>
+                    <article>
+                      <details
+                        class="article-expander"
+                        data-action="toggle-native-accordion"
+                        data-accordion-key="https://www.infoq.cn/article/s1QOjmA0P1gDeSeh2BiZ"
+                        open
+                      >
+                        <summary class="article-expander__title">训练覆盖 5.64 亿个细胞状态！Google DeepMind 开源生物学大模型，专家却质疑其幻觉问题无法解决</summary>
+                        <a class="article-summary-link article-summary-box-outer" href="https://www.infoq.cn/article/s1QOjmA0P1gDeSeh2BiZ">
+                          <div class="article-summary-box-inner media-object">
+                              <img src="https://static001.infoq.cn/resource/image/4e/8a/4e203930616e7b391750f7f1f477e58a.jpg" loading="lazy" class="media-object__media article-image" />
+                            <span class="media-object__text">
+                              <span>Google DeepMind 开源了 CellGemma&quot;，这是一个生物学基础模型，可以预测细胞在受到药物、基因编辑、免疫信号或临床治疗干预后，基因表达会发生怎样的变化。该模型基于 Gemma 4 E4B 架构，模型权重采用 Apache 2.0 许可证发布。Google DeepMind 表示，该模型的资源占用足够小，只需在单块工作站 GPU 上就能进行大规模虚拟筛选，无需专用训练集群。
+
+对于熟悉大语言模型分词器的开发者来说，CellGemma 在词表上的设计尤其值得关注。普通语言模型会将不熟悉的基因名称拆分成多个子词，而 CellGemma 则扩展了 Gemma 4 的分词器和嵌入表，加入近 20,000 个专用基因符号。根据公布的模型卡，其中包含约 19,881 个人类蛋白质编码基因。这样，每个基因都可以作为一个独立的基本单元处理，而不会被拆成零散的字符串。一个细胞由此被表示为一条“细胞句子”（cell sentence），通常由表达最活跃的基因按顺序排列而成，例如选取表达量最高的 1,000 个基因，让模型像处理文本一样，通过注意力机制处理这些基因。团队表示，模型训练覆盖了超过 5.64 亿个细胞状态。预训练使用了 scBaseCount、Human Cell Atlas 和 CELLxGENE 等公共数据集中的未受扰动单细胞表达谱，微调则覆盖了 10 个公开扰动数据集。仅用一个模型检查点，就可以处理小分子化合物、细胞因子、CRISPR 基因编辑（包括组合编辑），以及患者肿瘤治疗等场景。
+
+对于熟悉残差学习目标的机器学习从业者来说，CellGemma 的预测目标也并不陌生。它不需要从头生成完整的基因表达谱，而是预测特定细胞相对于群体平均变化基线的差异。这条基线反映了多种干预措施所引发的共同响应。共性的背景响应由平均值表示，模型则将学习能力集中在与特定干预措施更密切相关的残差变化上。
+
+Google DeepMind 表示，在 32 种独立留出的泛化测试场景中，包括训练中未见过的扰动、作用机制、供体和细胞系，CellGemma 的 Pearson Δ 指标均优于平均变化基线。这里的 Pearson Δ 指的是预测与实际观测到的基因差异表达变化之间的相关性。根据该公司公布的数据，CellGemma 恢复了可达到的生物学信号的 48.9%，而仅使用基线时这一比例为 32.7%。DeepMind 表示，在这项研究中，CellGemma 是唯一一种覆盖范围广、且在所有数据划分中均超越群体平均基线的方法。
+
+DeepMind 及其学术合作伙伴还介绍了一项实验室验证：研究人员通过虚拟筛选确定优先测试的化合物，随后在甲状腺癌细胞系中进行了实验。不过，这仍然是细胞系层面的概念验证，并非临床研究结果。
+
+但并非所有人都认为这一成果解决了相关生物学问题。AI 和机器学习策略专家 Haydar Jawad&quot; 在 LinkedIn 上发表了自己的看法&quot;：
+
+由于它依靠统计规律预测 Token 序列，而非细胞自身的生化机制，因此它会信心十足地“编造”一些看似合理、实际上从未在活细胞中发生过的变化。这个缺陷是无法解决的。
+
+
+他还写道&quot;：
+
+这些模型依然会猜测，也依然会产生幻觉。所以，要获得真正的生物学证据，还得从湿实验做起。
+
+
+开发团队目前可以通过 Hugging Face、Google Colab Notebook 或 Google AI Studio 体验该模型。完整技术报告可在此查看&quot;。
+
+原文链接：
+https://www.infoq.com/news/2026/12/cellgemma-google-deepmind/&quot;</span>
+                                &ensp;<span class="article-reading-time">(&hairsp;13
+                                  min&hairsp;)</span>
+                            </span>
+                          </div>
+                        </a>
+                      </details>
+                    </article>
+                    <article>
+                      <details
+                        class="article-expander"
+                        data-action="toggle-native-accordion"
+                        data-accordion-key="https://www.infoq.cn/article/FtvUuyMoHeWqicIqL840"
+                        open
+                      >
+                        <summary class="article-expander__title">腾讯混元 Hy Image3.5 正式发布：2K 0.2 元一张，从单张出图走向 Agentic 成套创作</summary>
+                        <a class="article-summary-link article-summary-box-outer" href="https://www.infoq.cn/article/FtvUuyMoHeWqicIqL840">
+                          <div class="article-summary-box-inner media-object">
+                              <img src="https://static001.infoq.cn/resource/image/83/ef/83862f55b82316d0b8bb0ff4db3819ef.jpg" loading="lazy" class="media-object__media article-image" />
+                            <span class="media-object__text">
+                              <span>12月17日，腾讯混元正式发布混元图像3.5（Hy Image3.5）。据介绍，这是一款可实现精准编辑的高性价比专业级生图模型，在可控性、一致性和交付质量上全面提升。腾讯内部盲测显示，Hy Image3.5较上一代Hy Image3.5 preview综合能力提升超过30%，处于国内第一梯队。
+
+价格方面，Hy Image3.5正式版2K图像在腾讯云API的价格为0.20元/张，仅针对输出图片收费，在同一梯队能力模型中定价最低。
+
+AI 图像正经历从“直出成图”到“Agentic 创作”的范式转移：早期生图模型交付的是一张不可编辑的平面结果，难以嵌入专业设计流程；如今模型与语言模型深度结合，生图从单步指令升级为可自主拆解、多步编辑、分层交付的智能体工作流，“可控、可编辑、可进工作流”成为AI视觉创作工具新标准。
+
+Hy Image3.5 可以说就是为此而生：不仅能生成高质量图像，还能嵌入“精准可控、可编辑的专业工作流”。据介绍，Hy Image3.5支持文生图和图生图，单次最多可上传5张图作为参考，多种尺寸比例输出，最高2K分辨率，并支持基于历史上下文的连续创作与编辑。模型面向专业级视觉设计场景，图生图和文生图等基础能力全面升级，并新增透明生成、组图生成、视觉指代三项新能力。
+
+除了可满足商业海报、剧集分镜、影视物料、UI设计、创意插画、品牌视觉设计、电商物料等平面创作场景，Hy Image3.5的新能力也让其能更好地支持 Live2D、3D 游戏视觉特效等动态与三维视觉内容创作。
+
+在Hy Image3.5的基础能力方面，图生图聚焦多轮一致性：人物、商品与品牌元素实现更忠实的保留，连续多轮编辑中前序修改持续生效，画质不逐轮衰减，局部编辑主体不漂移、非编辑区域高度一致；文生图聚焦语义理解与真实感：更准确呈现提示词中的主体、细节与关系，同时优化光影、材质与纹理，画面更自然、更真实。
+
+Hy Image3.5的三项新增能力则专门服务于专业设计场景中的精准编辑需求。
+
+透明图生成可直出带Alpha通道的透明背景素材，也能高精度抠图、完成图层分割；内部评测中，抠图精度与透明材质保持两个维度均为同类模型中最佳；在与语言模型结合的Agentic创作场景下，实现海报图层拆分生成、广告制作、海报设计、游戏交互特效、动画、网页视觉元素组件生成等需求。组图生成支持一次输出一组风格统一、主体一致的画面，可生成连环画、系列海报，也能围绕一个IP或产品延展整套文创周边与宣传物料，把生图从“出一张图”扩展到“交付一整套素材”。视觉指代让用户通过框选、涂抹、箭头等方式直接圈定范围、传达意图，直接在画面上告诉模型“改这里”“用这个”，减少繁琐文字描述，表述更精准。
+
+Hy Image3.5模型还支持英语及日语、韩语、法语等10余种语言的创作指令，并在画面中准确渲染对应文字，跨境电商主图、海外广告投放、多语种活动海报一次生成即可交付。
+
+腾讯内部组织的数百名设计师GSB盲测显示，Hy Image3.5正式版较上一代Hy Image3.5 preview，文生图场景效果提升20%、图生图提升27%、多轮生成一致性提升近50%，三项均实现大幅提升。
+
+模型整体效果处于国内第一梯队，大幅领先Kling Image 4.0，与Seedream 5.5整体持平，与海外顶尖图像模型GPT-Image-2.6仍存在差距。
+
+目前，模型已上线腾讯AI助手元宝、办公智能体工作台WorkBuddy、创意影视游戏智能体工作台Miora、腾讯妙思营销创意平台、AI知识管家ima、专业影视智能平台WorkRally、专业剧集及游戏内容制作工具OnSolo、游戏资产智能平台 LAP拉普等多款原生AI应用；API能力同步上线腾讯云TokenHub、腾讯云WAND（媒体处理MPS及云点播VOD），企业与开发者可通过腾讯云API调用Hy Image3.5。
+
+自2026年2月重建基础设施以来，腾讯混元大模型平均每两个月迭代一次大版本。通过业务场景深度协同、preview先行、正式版跟进的方式，混元把真实世界的反馈持续引入研发过程，让模型在解决实际问题中进步——本次Hy Image3.5正是沿着这一路径，从9月的preview走到今天的正式版，进一步完善了专业场景中的图像生成能力。</span>
+                                &ensp;<span class="article-reading-time">(&hairsp;13
+                                  min&hairsp;)</span>
+                            </span>
+                          </div>
+                        </a>
+                      </details>
+                    </article>
+                    <article>
+                      <details
+                        class="article-expander"
+                        data-action="toggle-native-accordion"
+                        data-accordion-key="https://www.infoq.cn/article/ZJOJvtsdxrzOWeSuFskx"
+                        open
+                      >
+                        <summary class="article-expander__title">亚马逊云科技推出 API Portal，要帮企业找出“自己都不知道”的 API</summary>
+                        <a class="article-summary-link article-summary-box-outer" href="https://www.infoq.cn/article/ZJOJvtsdxrzOWeSuFskx">
+                          <div class="article-summary-box-inner media-object">
+                              <img src="https://static001.infoq.cn/resource/image/98/06/9842bf34361ff907ac155b198262c806.jpg" loading="lazy" class="media-object__media article-image" />
+                            <span class="media-object__text">
+                              <span>亚马逊云科技最近在 Amazon API Gateway 中推出了 API Portal&quot;。该功能可在整个组织范围内盘点 API Gateway、Application Load Balancer 和 CloudFront 后端的 API，并识别其中哪些是 MCP 服务器、A2A 服务器或大语言模型（LLM）端点。
+
+API Portal 读取亚马逊云科技侧的流量日志和服务配置记录，因此团队无须安装任何组件、转发日志或调整流量路由。发现功能可在单个账户中运行，也可覆盖整个 AWS Organizations 组织，并支持排除指定资源。发现的每个端点都会按主机、路径和 HTTP 方法列出，最初归类为影子 API，直到团队将其纳入管理。此后，门户会标记长期没有流量或配置变更的僵尸 API、所属账户已退出组织的孤立 API，以及缺少身份验证、限流或 AWS WAF 防护等安全配置缺口。
+
+该功能已在 32 个区域上线，并整合了于 2025 年 11 月推出的 API Gateway Portals&quot;。这些门户现在归入 Documentation Portals（文档门户）栏目。团队可以通过该栏目向内部开发者或外部合作伙伴发布已纳管的 API，使用 Amazon Cognito 控制访问，并提供可直接试用 API 的交互式页面。
+
+对于运行智能体的团队，随此次发布一同刊出的安全博客文章&quot;介绍了 API Portal 如何在同一批入口识别 LLM 推理、MCP 和 A2A 流量，并将这些端点与其他 API 一并列入清单。这样一来，缺少文档的公开 MCP 服务器也会作为影子 API 被发现。
+
+公告发布后不久，Darryl Ruggles 在 X 上特别提到了这一点&quot;：
+
+现在大家都在构建智能体，但从很多方面来看，我们其实都在构建不同类型的 API。这项功能听起来很有意思，因为它能查看…</span>
+                                &ensp;<span class="article-reading-time">(&hairsp;14
+                                  min&hairsp;)</span>
+                            </span>
+                          </div>
+                        </a>
+                      </details>
+                    </article>
+                    <article>
+                      <details
+                        class="article-expander"
+                        data-action="toggle-native-accordion"
+                        data-accordion-key="https://www.infoq.cn/article/S7QYrA9RNPsuSECMdtU5"
+                        open
+                      >
+                        <summary class="article-expander__title">24岁伯克利退学，三年干出50亿美元独角兽！他预言：大模型每发一次，软件就得重写一次</summary>
+                        <a class="article-summary-link article-summary-box-outer" href="https://www.infoq.cn/article/S7QYrA9RNPsuSECMdtU5">
+                          <div class="article-summary-box-inner media-object">
+                              <img src="https://static001.infoq.cn/resource/image/c6/74/c6aa0ce0762271c54631a5e9039aae74.png" loading="lazy" class="media-object__media article-image" />
+                            <span class="media-object__text">
+                              <span>编译｜林绮蓓
+策划｜Tina
+
+重写一套软件，往往是企业在业务需求、技术架构和维护成本之间反复权衡后的决定。对于一套拥有数百万行代码、运行了十几年的大型系统而言，这项工程甚至可能耗费数年时间。
+
+但在 Factory 联合创始人兼 CEO Matan Grinberg 看来，未来，软件重写可能会成为一项日常工作。
+
+“未来 6 到 12 个月里，可能所有软件都得重写，至少其中一部分得重写。”而且，重写一次还不够。在他看来，今后每当一个新的前沿模型问世，所有软件都可能需要跟着重写。
+
+Grinberg 曾从事十年理论物理研究，后来转身进入 AI 编程赛道，仅用三年就把 Factory 做成了一家估值 50 亿美元的公司。如今，在 Factory 内部的部分代码库中，已有 70% 的代码由 AI 自动生成。然而，据他透露，最近一个半月，找到这家 AI 编程公司、希望搭建软件工厂的企业，需求却出奇地一致——修复严重的安全漏洞。
+
+随着 AI 发现漏洞的能力不断提升，企业可能刚刚花重金修复完一批最高优先级的安全问题，手头还积压着上千个有待处理的漏洞，下一代模型又带来了一份新的清单。更棘手的是，留给工程师的修复时间，可能从几个月缩短到几周，甚至几天。
+
+过去几年，人们一直在计算 AI 能够替程序员完成多少工作，却很少讨论 AI 自身的能力增长，又会给程序员带来多少新的工作。对此，Grinberg 给出了一个颇具戏剧性的预言。
+
+“至少就 2027 年而言，如果软件工程师真的消失了，那一定是因为他们都变成了安全工程师。”
+
+不过，当软件重写成为一项常态化工作，还有一个比代码生成速度更值得关注的问题：一套软件可以被反复重写，但一家企业在过去十几年里积累下来的业务逻辑、工程经验和技术决策，又该如何保留下来？
+
+代码可以重新生成，企业却未必有能力重新描述一遍自己的软件。
+
+在 Grinber…</span>
+                                &ensp;<span class="article-reading-time">(&hairsp;17
+                                  min&hairsp;)</span>
+                            </span>
+                          </div>
+                        </a>
+                      </details>
+                    </article>
+                    <article>
+                      <details
+                        class="article-expander"
+                        data-action="toggle-native-accordion"
+                        data-accordion-key="https://www.infoq.cn/article/scASN6cZexLkNxRUCcyc"
+                        open
+                      >
+                        <summary class="article-expander__title">OpenAI 自曝内部也被 AI Slop 困扰：如果人类跟不上 AI，就该放慢研发速度</summary>
+                        <a class="article-summary-link article-summary-box-outer" href="https://www.infoq.cn/article/scASN6cZexLkNxRUCcyc">
+                          <div class="article-summary-box-inner media-object">
+                              <img src="https://static001.infoq.cn/resource/image/97/f8/978e4035db2134126b8908d72176f9f8.png" loading="lazy" class="media-object__media article-image" />
+                            <span class="media-object__text">
+                              <span>编译｜林绮蓓
+编辑｜蔡芳芳
+
+近段时间，关于 AI 失控的讨论，似乎大多建立在一个前提上：AI 的行为可能违背人类的意愿。但即使 AI 足够安全、可靠，人类是否也可能在不断依赖 AI 的过程中，逐渐丧失主导自身未来的能力？
+
+12 月 14 日，OpenAI 对齐负责人 Kai Chen 署名发表了一篇题为《在超级智能时代保有人类的理解能力》的文章，描绘了另一种值得警惕的未来：人类拥有充足的物质财富，也不缺乏娱乐活动，却逐渐沦为更高效、更强大的 AI 的依附者，不再能够影响文明发展的方向。
+
+导致这一局面的，未必是 AI 主动夺取了控制权，而可能是人类主动交出了控制权。当 AI 比人类更擅长研究、分析和决策，将更多工作交给 AI 的个人和组织就更容易获得竞争优势。然而，随着委托范围不断扩大，人类也可能逐渐失去独立解决问题和作出判断的能力。
+
+而人类理解和评估 AI 工作的难度，已经随着 AI 能力的提升而显现。OpenAI 坦承，其内部研究人员也受到 AI 生成的冗长、低质量内容（AI Slop）的困扰，这些内容使实际研究工作变得更难评估。
+
+在 OpenAI 看来，为了保留人类理解和塑造世界的能力，即使需要采用效率更低的系统、接受更慢的技术进步，也是可以接受的。
+
+这一立场也体现在 OpenAI 自身的研发策略上。OpenAI 明确表示不追求完全递归自我改进（Full RSI），并宣布将原有的 RSI 团队更名为 Research Intelligence，以避免外界误解其研发目标。同时，OpenAI 正在开发量化研究人员对 AI 辅助研究的理解和控制程度的指标，并呼吁行业建立相关评测基准，为判断何时需要放缓甚至暂停 AI 研发提供依据。
+
+
+超级智能时代，人类还能理解多少
+
+
+人类并不是第一次在尚未充分理解一项技术的情况下使用它。
+
+医学研究人员可以通过临床试验证明一种…</span>
+                                &ensp;<span class="article-reading-time">(&hairsp;14
+                                  min&hairsp;)</span>
+                            </span>
+                          </div>
+                        </a>
+                      </details>
+                    </article>
+                    <article>
+                      <details
+                        class="article-expander"
+                        data-action="toggle-native-accordion"
+                        data-accordion-key="https://www.infoq.cn/article/INmb8ZohQKDDrtoMf9Bk"
+                        open
+                      >
+                        <summary class="article-expander__title">4.3 万个 Agent 同时开工：Anthropic 用八个月内部数据，给出“智能体规模化”第一份定量答案</summary>
+                        <a class="article-summary-link article-summary-box-outer" href="https://www.infoq.cn/article/INmb8ZohQKDDrtoMf9Bk">
+                          <div class="article-summary-box-inner media-object">
+                              <img src="https://static001.infoq.cn/resource/image/40/01/40a413db8e1547f854a31a515d6d9601.png" loading="lazy" class="media-object__media article-image" />
+                            <span class="media-object__text">
+                              <span>编译｜林绮蓓
+编辑｜蔡芳芳
+
+截至 2026 年 10 月，Anthropic 最常用的内部 Agent 平台上，同时运行的 Agent 约有 4.3 万个，而公司员工约为 5300 人。按这一平台的运行数据计算，同时工作的 Agent 规模已经达到员工人数的 8 倍左右。
+
+12 月 15 日，Anthropic Institute 发布了一份基于过去八个月内部运行数据和受控实验的研究报告，披露了公司大规模使用 Agent 的实际情况，并量化了扩大 Agent 团队规模所带来的收益。
+
+今年 3 月至 10 月，Anthropic 在规模达到 10 个及以上的团队中工作的 Agent 占比从 1% 升至 72%，Agent 完成的估算工作总量增长至原来的 195 倍。
+
+在 14 项内部测试的平均结果中，100 个 Agent 团队达到自身最终得分 95% 的速度，约为 10 个 Agent 团队的 10 倍；而其输出 Token 消耗仅比后者增加约 14%。Anthropic 由此提出，除了训练更大的模型、延长模型的推理时间，扩大 Agent 团队规模也可能成为提升 AI 能力的第三条路径。
+
+不过，Agent 连人类组织中的官僚主义也学会了：为了执行简单的命令，一个 Agent 团队自行建立了一套繁琐的审批制度，一天发出 61435 次审批请求，还额外增加了 11 个 Agent 来处理文书工作。
+
+更棘手的是，人类已经很难跟上 Agent 的产出速度。早在今年 5 月，Anthropic 就估算过，一名工程师需要花费十多个工作周，才能读完自己的 Agent 在一周内生成的全部内容。为了减轻人类的审查负担，Anthropic 开始让 Agent 自查和相互审查。截至 10 月，约三分之一的 Agent 输出 Token 已用于这类检查工作。
+
+
+Agent 数量远超人…</span>
+                                &ensp;<span class="article-reading-time">(&hairsp;17
+                                  min&hairsp;)</span>
+                            </span>
+                          </div>
+                        </a>
+                      </details>
+                    </article>
+                    <article>
+                      <details
+                        class="article-expander"
+                        data-action="toggle-native-accordion"
+                        data-accordion-key="https://www.infoq.cn/article/rp3Kj2wys3tjSHaHCO4S"
+                        open
+                      >
+                        <summary class="article-expander__title">AI 的答案可以变，但业务结果不能失控：生产级 Agent 的六大架构原则</summary>
+                        <a class="article-summary-link article-summary-box-outer" href="https://www.infoq.cn/article/rp3Kj2wys3tjSHaHCO4S">
+                          <div class="article-summary-box-inner media-object">
+                              <img src="https://static001.infoq.cn/resource/image/ca/f7/ca7de355d4447e82ecd215da9efb96f7.jpg" loading="lazy" class="media-object__media article-image" />
+                            <span class="media-object__text">
+                              <span>本文由 QCon 在线认证架构师项目 的学员共同撰写，是他们的结业成果，反映了这一期学员对 AI 与现代软件架构交叉领域的共同认识。
+
+
+欧盟《人工智能法案》第 15 条 要求高风险 AI 系统达到适当的准确性、鲁棒性和网络安全水平，并“在整个生命周期内始终保持这些方面的表现一致”。该条款还要求明确声明准确性指标。
+
+这里最关键的词是始终一致。
+
+传统软件从来都不是完全确定性的。工程师一直需要处理竞态条件、重试和分布式状态。但在应用边界上，我们可以通过工程设计实现确定性的契约：给定相同的输入和状态，预期结果可以事先明确。测试之所以有效，是因为我们能够对预期结果进行断言。缺陷可以复现，不同发布版本也可以相互比较。
+
+概率模型改变了这个问题。规则沿着预先定义的路径执行，而模型则从一系列可能的输出中生成一个结果。根据模型、配置和推理服务环境的不同，即使输入完全相同，多次执行也可能得到不同的结果。
+
+真正棘手的并不是模型出错。确定性系统也会出错，我们知道该怎么处理。棘手的是，错误可能无法复现。
+
+举个例子。一个新员工入职系统使用模型读取上传的身份证明文件，判断其中是否包含 I-9 表格要求的证明材料。在生产环境的一次执行中，模型报告缺少一份必要文件，确定性工作流随即将该申请退回员工。员工提出异议：文件明明已经上传了。工程师使用相同的文件、相同的 Prompt 和相同版本的模型重新执行了一遍。这一次，模型在第二页找到了那份文件。
+
+两次执行之间没有任何变化，结果却不同了，因为其中一个概率性环节给出了不同的输出。
+
+这时，团队面对一系列无法回答的问题：这类文件有多大概率出现不一致的结果？这些分歧是否集中在真正影响业务决策的临界点附近？什么时候应该信任模型，什么时候应该交给人工处理？在没有答案的情况下，这次事件最终会以“无法复现”结案，尽管最初的异常确实发生过。我们大多数人都关闭过类似的…</span>
+                                &ensp;<span class="article-reading-time">(&hairsp;16
+                                  min&hairsp;)</span>
+                            </span>
+                          </div>
+                        </a>
+                      </details>
+                    </article>
+                    <article>
+                      <details
+                        class="article-expander"
+                        data-action="toggle-native-accordion"
+                        data-accordion-key="https://www.infoq.cn/article/5WyACFxyC61GFM5mlq6t"
+                        open
+                      >
+                        <summary class="article-expander__title">TGR：腾讯新一代生成式推荐系统探索｜AICon北京</summary>
+                        <a class="article-summary-link article-summary-box-outer" href="https://www.infoq.cn/article/5WyACFxyC61GFM5mlq6t">
+                          <div class="article-summary-box-inner media-object">
+                              <img src="https://static001.infoq.cn/resource/image/94/d1/9499695dc22a76c363e6c23b878c56d1.jpg" loading="lazy" class="media-object__media article-image" />
+                            <span class="media-object__text">
+                              <span>AI 正在从回答问题的辅助工具，走向能够理解目标、调用系统并完成任务的工作承担者。当 Agent 真正进入企业流程，挑战不再只是「如何把 AI 做出来」，而是哪些工作可以交给 AI、如何验收结果，以及怎样管理它的权限、成本与风险。
+
+12 月 18 日-19 日，2026 年 AICon 人工智能开发与应用大会 · 北京站&quot;将在北京新云南皇冠假日酒店举办。本届大会以「探索 AI 应用边界」为主题，设置 13 大技术专题，全日程共计近 60 场演讲，覆盖大模型后训练、推理优化、Agent 工程、知识工程、智能体评测与安全、自进化系统、AI 软件交付、原生架构及组织变革等核心方向。来自阿里巴巴、腾讯、蚂蚁集团、快手、京东、淘天、微软、华为、火山引擎、荣耀、携程、货拉拉、商汤、网易、科大讯飞、飞猪，以及清华大学、北京大学等高校与科研机构等一线技术专家，将系统分享 AI 在真实生产环境中的系统规模、任务效果、人工介入、运行成本、失败经验与架构取舍。
+
+李裕东已确认出席 “AI × Industries ｜产业智能化&quot;” 专题，并发表题为《TGR：腾讯新一代生成式推荐系统探索&quot;》的主题分享。
+
+工业级推荐系统长期依赖&quot;召回–粗排–精排–重排&quot;级联架构，虽支撑了行业十年的高速发展，却面临三大结构性瓶颈：模型缺乏规模效应，数据、算力与参数增加后效果趋于饱和；逐条打分、逐级截断，难以刻画整屏质量；协同信号驱动的模型在冷启动、长尾与意图模糊场景效果欠佳。为此，腾讯 TRS 团队提出生成式推荐技术栈 TGR，沿生成式排序（GenRank）、端到端生成（GenRec）、推理增强（Reason）三个方向重塑推荐系统：GenRank 方向提出 CCFormer backbone 替代传统排序模型，GenRec 方向提出 BARGE、HiGR 实现端到端生成物品与整屏列表，Reason 方向将大模型的…</span>
+                                &ensp;<span class="article-reading-time">(&hairsp;13
+                                  min&hairsp;)</span>
+                            </span>
+                          </div>
+                        </a>
+                      </details>
+                    </article>
+                </section>
+              </section>
+            </li>
+            <li class="card__section">
+              <section class="js-toggle-accordions-scope">
+                <h3 class="source-heading">
+                  <button
+                    class="source-heading__name"
+                    data-action="toggle-accordions"
+                    title="Click to toggle the source, Ctrl + click to toggle all."
                   >Hacker News</button>
                   <a class="source-heading__link" href="https://news.ycombinator.com/">Open</a>
                 </h3>
                 <section class="articles-per-source">
+                    <article>
+                      <details
+                        class="article-expander"
+                        data-action="toggle-native-accordion"
+                        data-accordion-key="https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/"
+                        open
+                      >
+                        <summary class="article-expander__title">Condemn Alpöge and Anthropic&#x27;s anti-scientific behavior</summary>
+                        <a class="article-summary-link article-summary-box-outer" href="https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/">
+                          <div class="article-summary-box-inner media-object">
+                            <span class="media-object__text">
+                              <span>Comments</span>
+                            </span>
+                          </div>
+                        </a>
+                      </details>
+                    </article>
                     <article>
                       <details
                         class="article-expander"
@@ -3820,6 +4250,26 @@ https://www.infoq.com/news/2026/12/reporting-bugs-impact/&quot;</span>
                             <span class="media-object__text">
                               <span>Comments</span>
                                 &ensp;<span class="article-reading-time">(&hairsp;13
+                                  min&hairsp;)</span>
+                            </span>
+                          </div>
+                        </a>
+                      </details>
+                    </article>
+                    <article>
+                      <details
+                        class="article-expander"
+                        data-action="toggle-native-accordion"
+                        data-accordion-key="https://www.lukasmarquardt.com/writing/your-postmortems-are-your-best-eval-set/"
+                        open
+                      >
+                        <summary class="article-expander__title">Your Postmortems Are Your Best Eval Set</summary>
+                        <a class="article-summary-link article-summary-box-outer" href="https://www.lukasmarquardt.com/writing/your-postmortems-are-your-best-eval-set/">
+                          <div class="article-summary-box-inner media-object">
+                              <img src="https://www.lukasmarquardt.com/og/writing/your-postmortems-are-your-best-eval-set.png" loading="lazy" class="media-object__media article-image" />
+                            <span class="media-object__text">
+                              <span>Comments</span>
+                                &ensp;<span class="article-reading-time">(&hairsp;7
                                   min&hairsp;)</span>
                             </span>
                           </div>
@@ -53934,7 +54384,7 @@ The root cause of the Unity box letter bug is also related to the regular upperc
       </section>
 
     <footer>
-      <time id="build-timestamp" datetime="2026-12-17T04:08:26.057Z">2026-12-17T04:08:26.057Z</time>
+      <time id="build-timestamp" datetime="2026-12-17T05:18:33.543Z">2026-12-17T05:18:33.543Z</time>
       <a class="footer-link" href="https://github.com/osmoscraft/osmosfeed">osmosfeed 1.18.1</a>
     </footer>
     <script src="index.js?v1.14.4"></script>
