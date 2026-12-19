@@ -1,29 +1,131 @@
 {
   "sources": [
     {
-      "title": "Release notes from osmosfeed",
-      "feedUrl": "https://github.com/osmoscraft/osmosfeed/releases.atom",
-      "siteUrl": "https://github.com/osmoscraft/osmosfeed/releases",
-      "articles": [
-        {
-          "id": "https://github.com/osmoscraft/osmosfeed/releases/tag/v1.15.1",
-          "author": null,
-          "description": "Fixed: Favicon used as article image",
-          "link": "https://github.com/osmoscraft/osmosfeed/releases/tag/v1.15.1",
-          "publishedOn": "2022-06-22T06:05:35.000Z",
-          "wordCount": 291,
-          "title": "v1.15.1",
-          "imageUrl": "https://opengraph.githubassets.com/773fe75a9ebd447ce664e0a73ba1ff89839c8a12b901abc4891691fbafe17c19/osmoscraft/osmosfeed/releases/tag/v1.15.1"
-        }
-      ],
-      "group": null,
-      "maxArticles": null
-    },
-    {
       "title": "虎嗅资讯-全部",
       "feedUrl": "https://rsshub.rssforever.com/huxiu/article",
       "siteUrl": "https://www.huxiu.com/article",
       "articles": [
+        {
+          "id": "huxiu-article-4914845",
+          "author": "爱范儿",
+          "description": "12月16日，全球最大「影子图书馆」之一、备受敬爱的穷学生之友、科研工作者的伙伴、绝版书的避难所、大语言模型的恩师——安娜档案馆（Anna's Archive），宣告了自己的「死亡」。网站目前还能访问，但我们再也见不到那紧凑的主页界面，取而代之的是一封告别信：《安娜档案馆的终结》。上下滑动查看公开信，公开信经......\n本文来自微信公众号： 爱范儿 ，作者：发现明日产品的，编辑：肖钦鹏杜晨，原文标题：《安娜档案馆落幕，AI「巨偷」们瓜分了她的宝藏》\n12月16日，全球最大「影子图书馆」之一、备受敬爱的穷学生之友、科研工作者的伙伴、绝版书的避难所、大语言模型的恩师——安娜档案馆（Anna's Archive），宣告了自己的「死亡」。\n网站目前还能访问，但我们再也见不到那紧凑的主页界面，取而代之的是一封告别信：《安娜档案馆的终结》。\n\n上下滑动查看公开信，公开信经重新排版\n运营团队在信中表示，由于一次疑似执法行动，他们已经无法访问自己的服务器，数据连同大部分资金都脱离了控制。好消息是，志愿者团队平安，大多馆藏数据都在互联网上得到备份；但坏消息是，他们很可能再也无力重启网站了。\n这几年，我们见证了Z-Library运营者被逮捕、网站几经覆灭与重生，也见证了Sci-Hub因为版权诉讼陷入漫长的更新停滞。安娜档案馆的终结，只是这一系列变故的延续——\n互联网曾经有过一个属于数字资源的「大海贼时代」，但这个故事或许正在走向尾声。\n战无不胜的数字资本主义\n在《赛博朋克：边缘行者》中，大卫以为自己正在成为夜之城的传奇，但在卷入大公司的斗争后，这种不切实际的幻想就被无情打碎了。\n一度跻身全球最大「影子图书馆」行列的安娜档案馆，经历也有些相似。\n自2022年创立以来，凭借着巨大的民间声望，以及出版商们疲于应付无数起诉讼而留下的空档，安娜档案馆一直在顺利地发展壮大，眼看着就要实现「建设人类历史上…",
+          "link": "https://www.huxiu.com/article/4914845.html",
+          "publishedOn": "2026-12-19T04:13:34.000Z",
+          "wordCount": null,
+          "title": "安娜档案馆落幕，AI“巨偷”们瓜分了她的宝藏",
+          "itunes": {},
+          "imageUrl": null
+        },
+        {
+          "id": "huxiu-article-4914844",
+          "author": "数字化工作©",
+          "description": "数据底座的估值被推到2360亿美元。一家把湖仓、治理与智能体工作流打通的公司，正用\"上市前增长资产\"的定价逻辑，重估自己在AI时代的位置——而资本给它的，是类似19世纪铁路干线的垄断溢价。01.赛道图谱与第一性原理(Sector&First Principles)•市场坐标：企业级数据基础设施正处于\"......\n本文来自微信公众号： 快乘东风 ，作者：Dean，原文标题：《Databricks 全息透视报告（2026 年 12 月战略融资版）》\n数据底座的估值被推到2360亿美元。一家把湖仓、治理与智能体工作流打通的公司，正用\"上市前增长资产\"的定价逻辑，重估自己在AI时代的位置——而资本给它的，是类似19世纪铁路干线的垄断溢价。\n01.\n赛道图谱与第一性原理(Sector&First Principles)\n•市场坐标：企业级数据基础设施正处于\"云数仓向AI原生数据底座跃迁\"的中后期。Databricks在2026年12月16日宣布完成40亿美元（$4 billion）战略融资，估值达2360亿美元（$236 billion），较2026年8月1900亿美元（$190 billion）上涨24%。这一轮的资方结构已明显偏向共同基金、主权财富基金与养老金（如GIC、Temasek、CPP Investments等），属于典型的\"上市前增长资产（pre-IPO growth asset）\"定价。\n•底层约束：\n◦数据移动与治理约束：企业多模态数据在对象存储、数仓与向量索引之间复制会产生延迟、权限漂移与成本放大，AI智能体（AI agents）能否上线取决于上下文与溯源边界。\n◦算力与Token经济约束：推理与后台任务若直接走通用工具调用，Token消耗与延迟会迅速侵蚀企业ROI；报道显示转售AI Token对Databricks营收贡献低于10%（less than 10%…",
+          "link": "https://www.huxiu.com/article/4914844.html",
+          "publishedOn": "2026-12-19T04:13:26.000Z",
+          "wordCount": null,
+          "title": "Databricks 全息透视报告（2026年12月战略融资版）",
+          "itunes": {},
+          "imageUrl": null
+        },
+        {
+          "id": "huxiu-article-4914817",
+          "author": "邢书博",
+          "description": "12月，比亚迪把Ti7卖到了英国。据路透社报道，三周前海牙地区法院刚对它下了临时禁令，认定它侵犯卫士的欧盟注册外观设计，禁止在欧盟进口、生产和销售。比亚迪没等上诉走完，12月11日把状子递到英国高等法院，要求宣告卫士的设计权无效，并确认Ti7不侵权。你打你的禁令，我打你的权利基础。 这记“回手掏&......\n出品｜虎嗅汽车组\n作者｜邢书博\n题图｜作者设计，AI制图\n12月，比亚迪把Ti7卖到了英国。据路透社报道，三周前海牙地区法院刚对它下了临时禁令，认定它侵犯卫士的欧盟注册外观设计，禁止在欧盟进口、生产和销售。比亚迪没等上诉走完，12月11日把状子递到英国高等法院，要求宣告卫士的设计权无效，并确认Ti7不侵权。\n你打你的禁令，我打你的权利基础。 这记“回手掏”，确实漂亮。\n但别急着鼓掌。路虎英国官网显示，其最便宜的新车发现运动版起售价45,520英镑；比亚迪英国配置器显示，Ti7满配47,995英镑，选装哑光灰顶到50,195英镑。一台中国车，已经挤进路虎的价格带。（官方标价，未计终端优惠；英国售价含税费，不与国内直接相减）\n\n比亚迪方程豹钛7，海外市场名为BYD Ti7。\n价格卖到豪华区间，光靠配置表就不够了。我认为，国产车在海外真正的阻碍不在价格，在产品设计定义权。\n前人挖坑，后人遭殃\n裁定书显示，法院没纠结大灯、格栅像不像。它看的是整体印象：Ti7和卫士摆在一起，熟悉这类车的人会不会觉得是两台车。法院列了圆角轮廓、外扩肩线、连贯车窗等六项特征，比亚迪举了二十多处不同，没被采纳。\n\n路虎卫士110。\n方正车身、平直车顶，谁都能用。可法院保护的是这些东西凑在一起之后的比例和姿态。谁能定这套组合，谁就说了算。\n这份禁令留了两个口子：只覆盖欧盟，英国不在内；只审了六项注册设计里的第一项，没碰设计权本身有没有效。\n比亚迪在英国的反诉，打的正是第二个口子：不跟你争像不像，直接问…",
+          "link": "https://www.huxiu.com/article/4914817.html",
+          "publishedOn": "2026-12-19T04:09:49.000Z",
+          "wordCount": null,
+          "title": "比亚迪“回手掏”路虎，国产车真正的出海阻碍是什么",
+          "itunes": {},
+          "imageUrl": null
+        },
+        {
+          "id": "huxiu-article-4914842",
+          "author": "文化纵横",
+          "description": "教育问题为什么让所有人都不高兴？《文化纵横》2026年第6期（12月刊）手记✪《文化纵横》编辑部教育，一直是中国家庭最为关注的问题之一。全社会对教育的普遍重视，也常被视为中国取得巨大发展成就的一大关键因素。但或许也是因为承受了如此高的期待，教育如今成为让众多学生、家长、老师焦虑、不高兴的源头。在基础教育已经普......\n本文来自微信公众号： 文化纵横 ，作者：文化纵横编辑部，原文标题：《教育，所有人的难题｜12月新刊》\n教育问题为什么让所有人都不高兴？\n\n《文化纵横》2026年第6期（12月刊）手记\n✪《文化纵横》编辑部\n教育，一直是中国家庭最为关注的问题之一。全社会对教育的普遍重视，也常被视为中国取得巨大发展成就的一大关键因素。但或许也是因为承受了如此高的期待，教育如今成为让众多学生、家长、老师焦虑、不高兴的源头。在基础教育已经普及化、高等教育经历了长期扩张，新技术浪潮汹涌而至，经济发展方式面临深刻调整的今天，或许是到了思考教育如何直面新挑战、新使命的时刻了。\n▍教育与经济社会的脱节\n长期以来，中国社会都将高学历视为获得更好工作岗位和更高社会地位的有效且正当的通道。实际上，考试和学历或许能够标识一般性的认知能力，但与各行各业所需的技能和能力并不能直接画等号。在所谓的“经济上行期”，就业市场的持续扩张，还能掩盖这种张力；然而，在近年来经济增速放缓、就业市场不景气的背景下，教育与经济社会实践之间脱节的老问题就变得无法忽视了。前些年爆火的“张雪峰现象”，正是源于好大学无法直接兑现为好工作之后，广大普通家庭对于深入了解高等教育（尤其是专业）与就业市场之间关系的急切渴求。\n在距离就业市场最近的高等教育领域，学科设置滞后、评价体系中的“五唯”（唯分数、唯升学、唯文凭、唯论文、唯帽子）难破等问题的存在，致使它长期面临产学研脱节的批评。必须承认，高等教育不应以服务经济发展为唯一导向，它…",
+          "link": "https://www.huxiu.com/article/4914842.html",
+          "publishedOn": "2026-12-19T04:00:31.000Z",
+          "wordCount": null,
+          "title": "教育，所有人的难题",
+          "itunes": {},
+          "imageUrl": null
+        },
+        {
+          "id": "huxiu-article-4914841",
+          "author": "城市进化论",
+          "description": "一场对话的价值，往往要在对话结束之后才能真正看见。12月16日，四川省委社会工作部“部长对话”第六期举行。与前五期不同，这一次对话的对象是“部长对话”本身。在现场，来自行业协会商会、新就业群体、民营企业、社区、社会组织、高校等领域的十余位代表围坐在一起，回望过去一年“对话”带来的变化。一些变化已经具体可感。从......\n本文来自微信公众号： 城市进化论 ，作者：淡忠奎\n一场对话的价值，往往要在对话结束之后才能真正看见。\n12月16日，四川省委社会工作部“部长对话”第六期举行。与前五期不同，这一次对话的对象是“部长对话”本身。在现场，来自行业协会商会、新就业群体、民营企业、社区、社会组织、高校等领域的十余位代表围坐在一起，回望过去一年“对话”带来的变化。\n一些变化已经具体可感。从外卖骑手的用工协议、小区通行，到行业协会商会的结构布局调整，再到民营企业党建与经营发展的融合，这些曾经摆在对话桌上的问题，开始逐步转化为具体的政策举措和治理实践。\n\n活动现场图片来源：“四川社会工作”微信公众号\n随着社会分工日益精细，利益诉求更加多元，如何让不同群体有效表达、相互理解，进而将共识转化为行动？这是社会治理领域的一道新考题，四川省委社会工作部以“部长对话”为切口作答，尝试构建从感知社会、凝聚共识到推动落实、沉淀信任的治理闭环。\n这一年成效如何？一场对话又能否演化成一种有效的治理方式？\n01\n从“表达”到“互见”\n一个外卖骑手能不能进入小区？能不能骑车进小区？\n这个看似简单的问题，放在不同的人面前，往往会得到不同的答案。对于骑手而言，进出小区的时间关系着订单能否准时送达，影响一天的收入；对于物业而言，外来人员和车辆的进出，涉及小区安全和管理责任；对于业主而言，既希望外卖送得快，又希望居住环境安全有序。\n每一方都有自己的道理，但当这些道理碰到一起，矛盾就产生了。类似的问题在1月底的第二期“部…",
+          "link": "https://www.huxiu.com/article/4914841.html",
+          "publishedOn": "2026-12-19T03:49:06.000Z",
+          "wordCount": null,
+          "title": "从“互见”到“回音”，一场对话的治理价值",
+          "itunes": {},
+          "imageUrl": null
+        },
+        {
+          "id": "huxiu-article-4914840",
+          "author": "西直门洞健",
+          "description": "12月18日晚，国务院常务会议的通稿中，有九个字值得公立医院院长们仔细琢磨：明确投入事项和方式。当天，国务院总理李强主持召开国务院常务会议，听取公立医院改革工作进展情况汇报。会议要求落实财政补助政策，调整财政投入结构，进一步推动公立医院良性发展。同一次会议还研究了预算管理制度改革，提出深化零基预算改革、强化预......\n本文来自微信公众号： 西直门洞健 ，作者：医研堂堂主\n12月18日晚，国务院常务会议的通稿中，有九个字值得公立医院院长们仔细琢磨：\n明确投入事项和方式。\n\n当天，国务院总理李强主持召开国务院常务会议，听取公立医院改革工作进展情况汇报。会议要求落实财政补助政策，调整财政投入结构，进一步推动公立医院良性发展。\n同一次会议还研究了预算管理制度改革，提出深化零基预算改革、强化预算约束、健全政府债务管理机制。\n一边研究如何保障公立医院运转，一边研究如何提高财政资金使用效率。\n这就牵出了公立医院经营中一个多年未能彻底解决的问题：哪些钱该政府出，哪些钱该医保付，哪些成本得由院长自己想办法降下来？\n01\n政府办医院，医院养自己\n2020年7月，国家卫健委在答复全国人大代表有关建议时，曾用一句话概括公立医院的投入机制：\n“建设靠政府，运行靠服务（医保）。”\n按照这一原则，医院基本建设、设备购置、重点学科发展、政策性亏损补贴等，主要由同级政府安排资金，日常运行经费则主要通过提供医疗服务获得。\n2010年至2018年，仅为补偿公立医院取消药品加成后的合理收入损失，中央财政就安排了460.4亿元补助资金。\n但取消药品加成只是开始。此后，耗材加成取消，药品耗材集采持续推进，医保支付方式发生变化，医院原有的收入结构被不断调整。\n工资要发，设备要维护，水电费一分钱也不能少。\n对一些地方的公立医院而言，通过增加业务量来消化成本，依然是最直接的经营办法。\n于是，一个颇为尴尬的局面出现了。\n…",
+          "link": "https://www.huxiu.com/article/4914840.html",
+          "publishedOn": "2026-12-19T03:48:52.000Z",
+          "wordCount": null,
+          "title": "国常会定调，公立医院的经营逻辑要变了",
+          "itunes": {},
+          "imageUrl": null
+        },
+        {
+          "id": "huxiu-article-4914813",
+          "author": "邢书博",
+          "description": "12月19日，工信部、中央网信办、市场监管总局联合调查组公布“尊界V800事件”调查结果。从10月8日视频发出到通报出炉，前后72天。最终结论：工厂制造没毛病，设计验证有毛病。尊界V800官方图三部门调查结论：制造装配无问题，问题指向设计验证公告显示：断裂发生在销轴孔处，也就是连接踏板......\n出品｜虎嗅汽车组\n作者｜邢书博\n题图｜作者设计，AI制图\n12月19日，工信部、中央网信办、市场监管总局联合调查组公布“尊界V800事件”调查结果。从10月8日视频发出到通报出炉，前后72天。\n最终结论：工厂制造没毛病，设计验证有毛病。\n\n尊界V800官方图\n三部门调查结论：制造装配无问题，问题指向设计验证\n公告显示：断裂发生在销轴孔处，也就是连接踏板臂与支架的那根轴的孔位，断口形貌符合常温下的瞬时过载断裂特征。通报给出的原因是：尊界V800制动踏板总成基于同平台其他车型方案修改而来，江淮未充分评估结构变化对支架承载能力的影响，支架结构强度设计存在问题。\n同一份通报还写明：调查未发现制造工艺、装配质量、系统适配、环境与老化等其他导致支架断裂的潜在因素。\n工人没装错，零件没做糙，塑料件没老化，合肥那座超级工厂也没掉链子。官方用排除法替尊界的制造能力正了名。问题落在设计上，具体说，是设计验证不足。这一处结构缺陷上，风险的边界到此为止，无需向外延伸。\n调查组封存抽取了样车和总成样件，调取审查文档、视频、数据和模型，委托专业机构、高校和科研院所做物证鉴定、理化检测、仿真分析和试验验证。天津的国家轿车质量检验检测中心测了十余套样件，襄阳的国家汽车质量检验检测中心测了13套，整车制动性能试验做了8大项、241条参数。\n中机车辆司法鉴定中心主任林淼表示，这次用的是失效树分析，制造工艺、环境老化逐项排除，最后锁定结构设计。\n中国汽车工程学会理事长张进华表示，制动踏板总成是成熟度极高的通用件，出问…",
+          "link": "https://www.huxiu.com/article/4914813.html",
+          "publishedOn": "2026-12-19T03:47:58.000Z",
+          "wordCount": null,
+          "title": "尊界召回，三部委定论：设计欠账",
+          "itunes": {},
+          "imageUrl": null
+        },
+        {
+          "id": "huxiu-article-4914838",
+          "author": "半导体产业纵横",
+          "description": "近日，WSTS在秋季预测里把2026年全球半导体市场推到1.8万亿美元，同比增长127%，增量不出意外地由存储和逻辑领衔，但还有一行值得关注：模拟芯片的全年增速从春季的10%上调到20%，翻了一倍。从各大企业的财报也能看出端倪，德州仪器第三季度数据中心业务同比增长约95%，占总营收13%，模拟业务增长32%，......\n本文来自微信公众号： 半导体产业纵横 ，作者：子皓\n近日，WSTS在秋季预测里把2026年全球半导体市场推到1.8万亿美元，同比增长127%，增量不出意外地由存储和逻辑领衔，但还有一行值得关注：模拟芯片的全年增速从春季的10%上调到20%，翻了一倍。\n从各大企业的财报也能看出端倪，德州仪器第三季度数据中心业务同比增长约95%，占总营收13%，模拟业务增长32%，毛利率回到64.2%，ADI刚结束的2026财年数据中心收入增长超过90%，第四季度直接翻倍。\n供给侧的信号更明显，恩智浦首席财务官比尔・贝茨（Bill Betz）在财报电话会上提到，目前约80%的产品交期超过16周，一年前这一比例仅为25%。今年8月，德州仪器、ADI、意法半导体相继启动年内第二轮调价，部分高压、工业类料号交期报到52周甚至60周。而在需求端，从近期各大模拟芯片厂商的演讲与公开信息来看，行业不约而同将物理AI视作重点加码的新兴方向。\n01\n运动轴越多，模拟芯片链路成倍增加\n物理AI指能够感知、理解物理世界，并和现实环境产生交互的AI系统，最直白的表现形式就是各类机器人。不同硬件形态的应用场景、出货规模差异巨大，但底层硬件逻辑高度相通：只要设备需要执行可控的实体运动，每一组运动轴就要配套一整套信号采集、电机驱动、隔离保护的模拟芯片链路。\n工业场景里的六轴机械臂、仓储移动底盘已经大规模落地多年，每一个伺服轴都要配置栅极驱动、电流采样、编码器、隔离器件与电源管理，这套成熟方案支撑了传统工…",
+          "link": "https://www.huxiu.com/article/4914838.html",
+          "publishedOn": "2026-12-19T03:42:51.000Z",
+          "wordCount": null,
+          "title": "机器人动起来的那部分成本，落在模拟芯片上",
+          "itunes": {},
+          "imageUrl": null
+        },
+        {
+          "id": "huxiu-article-4914839",
+          "author": "财联社©",
+          "description": "当地时间周五，有着美联储“三把手”之称的纽约联储主席威廉姆斯表示，考虑到旺盛的需求持续助推通胀，美联储可能需要进一步加息，以维持美国经济的供需平衡。威廉姆斯在接受媒体采访时表示：“鉴于我们看到需求走强，我认为这确实意味着需要略高一些的利率，以确保供需保持平衡，并使眼下的通胀压力随着时间推移逐渐消退，避免其变得......\n本文来自微信公众号： 财联社 ，作者：史正丞\n当地时间周五，有着美联储“三把手”之称的纽约联储主席威廉姆斯表示，考虑到旺盛的需求持续助推通胀，美联储可能需要进一步加息，以维持美国经济的供需平衡。\n威廉姆斯在接受媒体采访时表示：“鉴于我们看到需求走强，我认为这确实意味着需要略高一些的利率，以确保供需保持平衡，并使眼下的通胀压力随着时间推移逐渐消退，避免其变得更加广泛，甚至更加持久。”\n值得关注的是，威廉姆斯特别指出，推动美国通胀的主要因素正在发生变化，从此前以供应冲击为主，逐渐转向更多由需求冲击驱动。\n对于美联储而言，相较于供应端冲击引发的通胀，加息在抑制需求过热引发的通胀方面往往更加有效。\nAI投资热潮成通胀推手\n在威廉姆斯看来，轰轰烈烈的人工智能投资热潮正是推动这一变化的重要因素。\n他解释称，人工智能投资激增带来的情况是“需求先于供给到来”，这也加剧了短期通胀压力。\n尽管近期投资者围绕持续多年的AI基建热潮展开风险重估，引发金融市场剧烈波动，但在威廉姆斯看来，大型科技公司及其他主要参与者明年的巨额投资支出似乎已经基本敲定。\n他表示：“我们正经历一轮大规模的需求激增，这正在引发通胀。从中短期来看，这意味着货币政策需要更具限制性，以维持供需平衡。”\n与此同时，威廉姆斯预计，从长期来看，这些AI投资将继续推动生产率增长，进而对所谓的“中性利率”形成上行压力。\n简单来说，中性利率是指既不会刺激经济增长，也不会抑制经济活动的利率水平。中性利率上升，也意味着美联储可能需要将利率维持在更高水平，才能达到同样的紧缩效果。\n对于近期金融市场的震荡，威廉姆斯也给出了自己的解读。\n他表示，市场对于美国经济的现状和未来走向依然颇为乐观，目前并没有看到市场释放出美国经济面临衰退风险的信号。投资者更多是在思考，哪些人工智能投资能够获得回报，又有哪些投资面临更大的风险。\n上周，美联储官员一致投票同意将联邦基金利率目标区间上调25个基点至4%-4.25%，这也是美联储年内第二次加息。最新的利率点阵图显示，美联储官员预计明年还将累计加息50个基点。\n虽然威廉姆斯周五并未明确透露下一次加息的时间，但他本周早些时候的表态已经促使华尔街调整预期。\n本周二，威廉姆斯表示，明年可能有必要进一步收紧货币政策，同时将美国通胀回落至2%目标的预期时间从2028年推迟至2029年。\n值得注意的是，威廉姆斯在周二的讲话中省略了此前暗示渐进式加息的措辞。这一变化令高盛经济学家认为，美联储可能不再坚持每隔一次会议加息一次的节奏，进而将本轮最后一次加息的预期时间从明年3月提前至1月。\n回应任期争议：预计任职至2028年\n除了货币政策外，威廉姆斯周五还回应了近期围绕其退休时间的争议。\n威廉姆斯表示：“回到2018年我获得任命的时候，按照我当时的理解，这将是一段为期10年的任期。这是我当时作出的承诺，也是我的预期。对于围绕这一问题的讨论，我没有更多评论。”\n作为背景，最近几周，威廉姆斯的退休时间问题，已经成为美联储内部的一大争议。\n目前，华盛顿的美联储官员正在讨论，威廉姆斯究竟能否任职至2028年6月，即担任纽约联储主席满10年，还是按照内部规定，在2027年6月年满65岁时就得卸任。\n令这一问题变得复杂的因素在于，威廉姆斯在执掌纽约联储之前，还曾长期担任旧金山联储主席。\n这一人事问题之所以备受关注，也与纽约联储在美联储体系中的特殊地位有关。纽约联储主席同时兼任联邦公开市场委员会（FOMC）副主席，也是12位地区联储主席中唯一拥有永久货币政策投票权的官员。\n如果威廉姆斯明年就得退休，沃什也将得以提前一年对纽约联储下一任主席的人选施加影响。\n据财联社今日早些时候报道，部分市场人士对威廉姆斯的不满由来已久。在他们看来，威廉姆斯虽是一位成就斐然的经济学家，却过于依赖学术模型，与沃什更加注重金融市场信号的政策思路难以契合。\n其中一些人提醒沃什，只要支持现行货币政策操作框架的威廉姆斯继续留任，沃什全面改革美联储资产负债表政策的计划就将更难实现。",
+          "link": "https://www.huxiu.com/article/4914839.html",
+          "publishedOn": "2026-12-19T03:41:23.000Z",
+          "wordCount": null,
+          "title": "美联储“三把手”，点名AI投资热潮",
+          "itunes": {},
+          "imageUrl": null
+        },
+        {
+          "id": "huxiu-article-4914837",
+          "author": "食品内参",
+          "description": "12月17日，运营满12年的Costa咖啡济南领秀城店停业。三天前，Tims天好中国宣布启动全面战略评估；更早的今年4月，星巴克中国完成控股权交割，雀巢也在同期确认出售蓝瓶咖啡全球线下门店。中国人均咖啡消费仍在增长，为何跨国公司却在2026年纷纷放弃亲自在中国开店？老牌门店难出售济南领秀城店开业于2014年1......\n本文来自微信公众号： 食品内参 ，作者：不浪费读者时间的\n12月17日，运营满12年的Costa咖啡济南领秀城店停业。三天前，Tims天好中国宣布启动全面战略评估；更早的今年4月，星巴克中国完成控股权交割，雀巢也在同期确认出售蓝瓶咖啡全球线下门店。\n中国人均咖啡消费仍在增长，为何跨国公司却在2026年纷纷放弃亲自在中国开店？\n老牌门店难出售\n济南领秀城店开业于2014年12月，停业后，Costa在济南仅剩书苑广场一家门店。\n数据显示，2025年11月Costa在全国还有约341家门店，到2026年12月仅剩198家，一年净减约143家。区域收缩更为集中：青岛全线退出，北京、天津、兰州相继关店；在成都，部分线上地图仍标“营业中”，铺面实际已关停空置，点单小程序显示四川目前仅剩彭州3家门店。\n\n关店加速的同时，Costa母公司可口可乐寻求出售的消息接连传出。\n2025年8月，可口可乐启动出售程序，当时市场估值仅约20亿英镑，较2018年买入价减少了近一半。同年12月，可口可乐与首选竞标方TDR资本的谈判传出濒临破裂；2026年1月，因买家报价低于预期，交易一度暂缓；直到10月，外媒再次报道可口可乐重启了剥离谈判。\n既无力扩张，又迟迟未能脱手，这种“两难”可以追溯到Costa的并购起点与合资架构。\n2018年，可口可乐斥资39亿英镑收购Costa，原本计划补齐全球热饮业务。但包装饮料与现制咖啡经营差异很大：前者靠灌装、分销和货架周转盈利，后者高度依赖租金谈判、选…",
+          "link": "https://www.huxiu.com/article/4914837.html",
+          "publishedOn": "2026-12-19T03:38:29.000Z",
+          "wordCount": null,
+          "title": "星巴克让出控股权，Costa一年关店超四成，外资咖啡为何集体甩卖中国门店？",
+          "itunes": {},
+          "imageUrl": null
+        },
+        {
+          "id": "huxiu-article-4914821",
+          "author": "十点人物志",
+          "description": "“剩女”这个词正在成为过去式。在很长一段时间里，中国是一个早婚、普婚的社会，2010年中国人平均初婚年龄为24.89岁，其中女性24岁。到了2025年，女性平均初婚年龄28.6岁，比2010年推后约5岁。所谓“晚婚”的年龄门槛也在被进一步延后，《2025年民政事......\n本文来自微信公众号：十点人物志，作者：南风，编辑：野格，题图来自：AI生成\n“剩女”这个词正在成为过去式。\n在很长一段时间里，中国是一个早婚、普婚的社会，2010年中国人平均初婚年龄为24.89岁，其中女性24岁。到了2025年，女性平均初婚年龄28.6岁，比2010年推后约5岁。\n所谓“晚婚”的年龄门槛也在被进一步延后，《2025年民政事业发展统计公报》的年龄分布显示，2025年结婚登记人口中30岁及以上合计680.6万人，占全部登记人口的50.3%。\n数字背后是一个已经被反复确认的趋势：中国人进入婚姻的时间正在系统性推迟，社会时钟不再对所有人有效。\n推迟的另一面，是越来越多女性在三十岁以后、甚至四十岁才第一次走进婚姻。\n她们并非“被剩下”的被动群体，她们中的许多人受过良好教育、有独立的经济能力。婚姻对她们而言，不再是生存的必需品，而是一个需要认真掂量的可选项，涉及事业、生育、自由与妥协之间复杂的计算。\n与此同时，医学上的“高龄”定义并不会因为观念的松动而消失。35岁以上高龄产妇在全国的占比已升至18.7%，北京、上海的高龄初产妇比例更是在全国居前。\n四十岁前后初婚并生育的女性，在产检单面前，同时面对的是身体的现实与选择的重量。\n我们对话了三位在四十岁左右第一次结婚的女性。她们走的是三条完全不同的路，但都在同一个问题上给出了自己的答案：当一个女性不再需要婚姻来获得生存，她为什么仍然选择结婚？\n这不是讨论“该不该晚婚”的劝诫故事，它关乎的是，在婚姻从制度变成选择之后，那些把选择推迟到四十岁前后才做出的人…",
+          "link": "https://www.huxiu.com/article/4914821.html",
+          "publishedOn": "2026-12-19T03:29:34.000Z",
+          "wordCount": null,
+          "title": "40岁初婚的女性，姐弟恋是最小的事情",
+          "itunes": {},
+          "imageUrl": null
+        },
         {
           "id": "huxiu-article-4914814",
           "author": "密涅瓦的猫头鹰在黄昏起飞©",
@@ -9335,6 +9437,25 @@
       "maxArticles": null
     },
     {
+      "title": "Release notes from osmosfeed",
+      "feedUrl": "https://github.com/osmoscraft/osmosfeed/releases.atom",
+      "siteUrl": "https://github.com/osmoscraft/osmosfeed/releases",
+      "articles": [
+        {
+          "id": "https://github.com/osmoscraft/osmosfeed/releases/tag/v1.15.1",
+          "author": null,
+          "description": "Fixed: Favicon used as article image",
+          "link": "https://github.com/osmoscraft/osmosfeed/releases/tag/v1.15.1",
+          "publishedOn": "2022-06-22T06:05:35.000Z",
+          "wordCount": 291,
+          "title": "v1.15.1",
+          "imageUrl": "https://opengraph.githubassets.com/773fe75a9ebd447ce664e0a73ba1ff89839c8a12b901abc4891691fbafe17c19/osmoscraft/osmosfeed/releases/tag/v1.15.1"
+        }
+      ],
+      "group": null,
+      "maxArticles": null
+    },
+    {
       "title": "CSS-Tricks",
       "feedUrl": "https://css-tricks.com/feed/",
       "siteUrl": "https://css-tricks.com",
@@ -9551,529 +9672,6 @@
         }
       ],
       "group": null,
-      "maxArticles": null
-    },
-    {
-      "title": "Articles on Smashing Magazine — For Web Designers And Developers",
-      "feedUrl": "https://www.smashingmagazine.com/feed/",
-      "siteUrl": "https://www.smashingmagazine.com/",
-      "articles": [
-        {
-          "id": "https://smashingmagazine.com/2026/12/accessibility-debt-vibe-coding/",
-          "author": "hello@smashingmagazine.com (Eleanor Hecks)",
-          "description": "As vibe coding speeds up development, accessibility debt can quickly pile up. Learn why AI tools reproduce inaccessible design patterns, what automated testing can and can’t detect, and how to build accessibility into every stage of your workflow.",
-          "link": "https://smashingmagazine.com/2026/12/accessibility-debt-vibe-coding/",
-          "publishedOn": "2026-12-17T08:00:00.000Z",
-          "wordCount": 4584,
-          "title": "The Accessibility Debt Of Vibe Coding",
-          "enclosure": {
-            "url": "http://files.smashing.media/articles/accessibility-debt-vibe-coding/accessibility-debt-vibe-coding.jpg",
-            "length": "0",
-            "type": "image/jpg"
-          },
-          "imageUrl": "http://files.smashing.media/articles/accessibility-debt-vibe-coding/accessibility-debt-vibe-coding.jpg"
-        },
-        {
-          "id": "https://smashingmagazine.com/2026/12/debugging-mobile-applications-real-devices/",
-          "author": "hello@smashingmagazine.com (Vaishali Vatsayan)",
-          "description": "A mobile app can behave differently depending on the device, OS version, or network conditions. Here are the most common mobile app debugging challenges, along with best practices and tools for finding and fixing bugs on real Android and iOS devices before they affect users.",
-          "link": "https://smashingmagazine.com/2026/12/debugging-mobile-applications-real-devices/",
-          "publishedOn": "2026-12-15T10:00:00.000Z",
-          "wordCount": 4698,
-          "title": "Debugging Mobile Applications On Real Devices",
-          "enclosure": {
-            "url": "http://files.smashing.media/articles/debugging-mobile-applications-real-devices/debugging-mobile-applications-real-devices.jpg",
-            "length": "0",
-            "type": "image/jpg"
-          },
-          "imageUrl": "http://files.smashing.media/articles/debugging-mobile-applications-real-devices/debugging-mobile-applications-real-devices.jpg"
-        },
-        {
-          "id": "https://smashingmagazine.com/2026/12/moving-beyond-flat-design-interactive-experiences/",
-          "author": "hello@smashingmagazine.com (Soumyo Chaki)",
-          "description": "UI design keeps evolving, and each new trend changes how interfaces look, feel, and behave. From skeuomorphism and flat design to neumorphism, glassmorphism, and Apple’s Liquid Glass, explore where different styles work best and how to combine their strengths to make interfaces more engaging and accessible.",
-          "link": "https://smashingmagazine.com/2026/12/moving-beyond-flat-design-interactive-experiences/",
-          "publishedOn": "2026-12-11T08:00:00.000Z",
-          "wordCount": 8512,
-          "title": "The Secret Of Tomorrow: Moving Beyond Flat Design To Interactive Experiences",
-          "enclosure": {
-            "url": "http://files.smashing.media/articles/moving-beyond-flat-design-interactive-experiences/moving-beyond-flat-design-interactive-experiences.jpg",
-            "length": "0",
-            "type": "image/jpg"
-          },
-          "imageUrl": "http://files.smashing.media/articles/moving-beyond-flat-design-interactive-experiences/moving-beyond-flat-design-interactive-experiences.jpg"
-        },
-        {
-          "id": "https://smashingmagazine.com/2026/12/maturing-design-systems-pre-release/",
-          "author": "hello@smashingmagazine.com (Cosima Mielke)",
-          "description": "Meet our brand-new book, “Maturing Design Systems.” Ben Callahan pulls from years of experience building and consulting on design systems to create a framework for growth and stability. Pre-order the print edition or get the eBook right away.",
-          "link": "https://smashingmagazine.com/2026/12/maturing-design-systems-pre-release/",
-          "publishedOn": "2026-12-09T11:00:00.000Z",
-          "wordCount": 4113,
-          "title": "Meet Maturing Design Systems, A Brand-New Smashing Book",
-          "enclosure": {
-            "url": "http://files.smashing.media/articles/maturing-design-systems-release/maturing-design-systems-topple-high-res-opt.png",
-            "length": "0",
-            "type": "image/png"
-          },
-          "imageUrl": "http://files.smashing.media/articles/maturing-design-systems-release/maturing-design-systems-topple-high-res-opt.png"
-        },
-        {
-          "id": "https://smashingmagazine.com/2026/12/how-make-design-system-documentation-ai-ready/",
-          "author": "hello@smashingmagazine.com (Luke Murphy)",
-          "description": "What happens when AI agents read your design system documentation? Drawing on around 1,000 agent runs, Luke Murphy shows what agents do with your docs, where they fall over, and what you can change on the page.",
-          "link": "https://smashingmagazine.com/2026/12/how-make-design-system-documentation-ai-ready/",
-          "publishedOn": "2026-12-08T10:00:00.000Z",
-          "wordCount": 4925,
-          "title": "How To Make Your Design System Documentation AI-Ready",
-          "enclosure": {
-            "url": "http://files.smashing.media/articles/how-make-design-system-documentation-ai-ready/how-make-design-system-documentation-ai-ready.jpg",
-            "length": "0",
-            "type": "image/jpg"
-          },
-          "imageUrl": "http://files.smashing.media/articles/how-make-design-system-documentation-ai-ready/how-make-design-system-documentation-ai-ready.jpg"
-        },
-        {
-          "id": "https://smashingmagazine.com/2026/12/building-personal-cross-browser-testing-checklist/",
-          "author": "hello@smashingmagazine.com (Naima Nasrullah)",
-          "description": "A practical cross-browser testing checklist covers what to test, how to automate those checks, and what teams have learned from running them on every release.",
-          "link": "https://smashingmagazine.com/2026/12/building-personal-cross-browser-testing-checklist/",
-          "publishedOn": "2026-12-01T10:00:00.000Z",
-          "wordCount": 6223,
-          "title": "Building A Personal Cross-Browser Testing Checklist From Hard-Won Mistakes",
-          "enclosure": {
-            "url": "http://files.smashing.media/articles/building-personal-cross-browser-testing-checklist/building-personal-cross-browser-testing-checklist.jpg",
-            "length": "0",
-            "type": "image/jpg"
-          },
-          "imageUrl": "http://files.smashing.media/articles/building-personal-cross-browser-testing-checklist/building-personal-cross-browser-testing-checklist.jpg"
-        },
-        {
-          "id": "https://smashingmagazine.com/2026/11/desktop-wallpaper-calendars-december-2026/",
-          "author": "hello@smashingmagazine.com (Cosima Mielke)",
-          "description": "With December just around the corner, how about some new desktop wallpapers to welcome the last month of the year — and the holiday season, if you’re celebrating? Our latest collection has got you covered. Enjoy!",
-          "link": "https://smashingmagazine.com/2026/11/desktop-wallpaper-calendars-december-2026/",
-          "publishedOn": "2026-11-30T10:00:00.000Z",
-          "wordCount": 4694,
-          "title": "A Little Magic In December’s Hustle (2026 Wallpapers Edition)",
-          "enclosure": {
-            "url": "http://archive.smashing.media/assets/344dbf88-fdf9-42bb-adb4-46f01eedd629/a6b9bd64-491c-4be4-bb3e-0295fea6f0c6/dec-19-dear-moon-merry-christmas-preview-opt.png",
-            "length": "0",
-            "type": "image/png"
-          },
-          "imageUrl": "http://archive.smashing.media/assets/344dbf88-fdf9-42bb-adb4-46f01eedd629/a6b9bd64-491c-4be4-bb3e-0295fea6f0c6/dec-19-dear-moon-merry-christmas-preview-opt.png"
-        }
-      ],
-      "group": null,
-      "maxArticles": null
-    },
-    {
-      "title": "freeCodeCamp Programming Tutorials: Python, JavaScript, Git & More",
-      "feedUrl": "https://www.freecodecamp.org/news/rss/",
-      "siteUrl": "https://www.freecodecamp.org/news/",
-      "articles": [
-        {
-          "id": "6b248ccd6d7e2be42de2b9ab",
-          "author": "Vikrant Bhalodia",
-          "description": "A workflow that runs successfully during testing can behave quite differently when you schedule it to run every day. An external API might stop responding, an authentication token might expire, or a s",
-          "link": "https://www.freecodecamp.org/news/n8n-error-handling-and-retries/",
-          "publishedOn": "2026-12-18T01:30:53.000Z",
-          "wordCount": 12674,
-          "title": "How to Handle Errors and Retries in n8n Workflows",
-          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e135008490269cb3022acbf/5ca3b15a-d21e-4a81-ac82-d899ba9c4ba1.png"
-        },
-        {
-          "id": "6b23095a5001b2ba89367ac6",
-          "author": "Naomi Carrigan",
-          "description": "Contributor Cohorts are freeCodeCamp's new program for people who want to start contributing to our codebase, and eventually grow into long-term collaborators. Over 12 weeks, you'll get comfortable wi",
-          "link": "https://www.freecodecamp.org/news/introducing-contributor-cohorts/",
-          "publishedOn": "2026-12-16T21:57:46.000Z",
-          "wordCount": 2137,
-          "title": "Introducing Contributor Cohorts",
-          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/46898fc4-ff48-4c65-8419-bd226cb8886c.png"
-        },
-        {
-          "id": "6b22b92c6568701749794ad4",
-          "author": "Beau Carnes",
-          "description": "RSA-2048 protects a large part of the internet, and its security depends on integer factorization: multiplying two large prime numbers is easy, but factoring their 617-digit product back into those pr",
-          "link": "https://www.freecodecamp.org/news/what-happens-when-rsa-encryption-actually-breaks/",
-          "publishedOn": "2026-12-16T16:15:40.000Z",
-          "wordCount": 1580,
-          "title": "What Happens When RSA Encryption Actually Breaks",
-          "imageUrl": "https://i.ytimg.com/vi/paUPGVfRgb4/maxresdefault.jpg"
-        },
-        {
-          "id": "6b21921bbf48f6d0600fc926",
-          "author": "Rohit Lakhotia",
-          "description": "Let's say you've just launched a public API. Your traffic is steady and everything is working as you expect. Then one consumer of the API keeps calling it in a loop. Within a few minutes, it's sending",
-          "link": "https://www.freecodecamp.org/news/how-rate-limiting-works-token-bucket-leaky-bucket-and-sliding-window-explained/",
-          "publishedOn": "2026-12-15T19:16:43.000Z",
-          "wordCount": 5769,
-          "title": "How Rate Limiting Works: Token Bucket, Leaky Bucket, and Sliding Window Explained",
-          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/6205892b-6126-46ca-8dee-55b59f6f89da.png"
-        },
-        {
-          "id": "6b208df72dc25ad043ca9864",
-          "author": "Samuel Emediong Thomas",
-          "description": "Most teams don't push every dataset into one expensive database. They drop raw files into cheap storage, describe those files in a catalog, and let analysts query them with SQL whenever they need to.",
-          "link": "https://www.freecodecamp.org/news/build-a-data-lake-using-s3-glue-and-athena/",
-          "publishedOn": "2026-12-15T00:46:47.000Z",
-          "wordCount": 4951,
-          "title": "How to Build a Data Lake on AWS Using Amazon S3, Glue, and Athena",
-          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e135008490269cb3022acbf/0c4830c8-138c-406b-acb6-008023fe791a.png"
-        },
-        {
-          "id": "6b20365f149b2e02bf9175e2",
-          "author": "Syed Zubeen",
-          "description": "AI agents can perform many different tasks. They can read documents, call APIs, query databases, invoke tools, and perform actions for users. But giving an AI agent access to sensitive data introduces",
-          "link": "https://www.freecodecamp.org/news/how-to-build-an-ai-agent-with-encryption-and-cryptographic-authorization/",
-          "publishedOn": "2026-12-14T18:33:02.000Z",
-          "wordCount": 6144,
-          "title": "How to Build an AI Agent with Encryption and Cryptographic Authorization",
-          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/37044697-dfda-4cf5-9e71-50030ce7ec5c.png"
-        },
-        {
-          "id": "6b1c2d8c4c030a962e79ea46",
-          "author": "ishaan gupta",
-          "description": "On November 2, 2026, 4 researchers at MIT CSAIL published a blog post with a bold title: \"Sparks of Weight-Space Programming: LLMs can natively read & write neural network weights\". This title is hard",
-          "link": "https://www.freecodecamp.org/news/weight-space-programming-explained/",
-          "publishedOn": "2026-12-11T17:06:20.000Z",
-          "wordCount": 7831,
-          "title": "Weight Space Programming Explained",
-          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/3837a159-94aa-4a72-9d15-7536a3a5a82b.png"
-        },
-        {
-          "id": "6b1992efc43d132532901243",
-          "author": "Beau Carnes",
-          "description": "An AI agent is a model that can request actions, plus your code, which runs those actions in a loop until the task is done. In this course, that loop is written by hand with the OpenAI API and no fram",
-          "link": "https://www.freecodecamp.org/news/build-ai-agents-from-scratch-with-javascript/",
-          "publishedOn": "2026-12-09T17:42:07.000Z",
-          "wordCount": 1600,
-          "title": "Build AI Agents from Scratch with JavaScript",
-          "imageUrl": "https://i.ytimg.com/vi/mIIqpQvEkH8/maxresdefault.jpg"
-        },
-        {
-          "id": "6b1855f7be1b12ad83f67867",
-          "author": "Dami Oshun",
-          "description": "If your agent has ever forgotten one of your earlier requirements, then you'll know how much of a pain it is to have to repeat yourself. You could just paste the instruction back into the chat to remi",
-          "link": "https://www.freecodecamp.org/news/how-to-manage-context-for-long-running-ai-agents/",
-          "publishedOn": "2026-12-08T19:09:42.000Z",
-          "wordCount": 4577,
-          "title": "How to Manage Context for Long-Running AI Agents",
-          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/0ff26382-5886-4157-8fa1-fd963132532e.png"
-        },
-        {
-          "id": "6b1855a920b23b157a1df3bf",
-          "author": "Gidudu Nicholas",
-          "description": "Every Flutter app I have written starts the same way. The first import in almost every file is import 'package:flutter/material.dart';, and I've never thought twice about it. Then the Flutter team ann",
-          "link": "https://www.freecodecamp.org/news/material-and-cupertino-decoupling-in-flutter-migrate-without-breaking-dependencies/",
-          "publishedOn": "2026-12-08T19:08:25.000Z",
-          "wordCount": 4048,
-          "title": "Material and Cupertino Decoupling in Flutter: How to Migrate Without Breaking Your Dependencies",
-          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/b6bb83ff-f6ac-4d27-a151-88e936fdc7e0.png"
-        },
-        {
-          "id": "6b1854af2d49eaf3aac6cbbf",
-          "author": "Ophy Boamah",
-          "description": "As a web developer, you've likely been asked if you can make certain elements animate as users scroll your website. In the past, you would normally use a JavaScript library to do this. But now you can",
-          "link": "https://www.freecodecamp.org/news/how-to-debug-scroll-driven-animations-with-chrome-devtools-ai-assistance/",
-          "publishedOn": "2026-12-08T19:04:15.000Z",
-          "wordCount": 5785,
-          "title": "How to Debug Scroll-Driven Animations with Chrome DevTools AI assistance",
-          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/4d23b9eb-fc69-420f-8fce-e6fe7f7c7799.png"
-        },
-        {
-          "id": "6b185418846a264a743b33c2",
-          "author": "Anna Muzykina",
-          "description": "If you find it hard to imagine that you can build and deploy a full-stack app in 10 minutes with a working back-end, then this tutorial is for you. Here, we'll work through a practical example and bui",
-          "link": "https://www.freecodecamp.org/news/how-to-build-an-agentic-home-network-security-system/",
-          "publishedOn": "2026-12-08T19:01:44.000Z",
-          "wordCount": 7263,
-          "title": "How to Build an Agentic Home Network Security System with A2A, A2UI, Flutter, Serverpod 4 and Antigravity",
-          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/3d0a7eac-8080-468f-ba8f-987e00bf7a00.png"
-        },
-        {
-          "id": "6b1842222961247607cd089b",
-          "author": "Chidera Humphrey",
-          "description": "Job boards allow you to search through their listings for a role that you like and want to apply for. They often do this with a plain old keyword search or the relatively new vector (semantic) search.",
-          "link": "https://www.freecodecamp.org/news/build-job-search-engine-postgresql-pgvector/",
-          "publishedOn": "2026-12-08T17:45:06.000Z",
-          "wordCount": 5640,
-          "title": "How to Build a Job Search Engine with PostgreSQL and pgvector",
-          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/8feae372-3192-4bf9-89f6-b80d8d5c7b4b.png"
-        },
-        {
-          "id": "6b1738fad14f0ce59994ecc5",
-          "author": "Karan Pratap Singh",
-          "description": "When you run docker run alpine sh, it feels like you just booted into a tiny virtual machine. You get a new hostname, a new filesystem, the shell is PID 1, and the rest of your system seems to have di",
-          "link": "https://www.freecodecamp.org/news/how-to-build-a-container-runtime-in-go/",
-          "publishedOn": "2026-12-07T22:53:45.000Z",
-          "wordCount": 8054,
-          "title": "How to Build a Container Runtime in Go",
-          "imageUrl": "https://cdn.freecodecamp.org/platform/universal/fcc_meta_1920X1080-indigo.png"
-        },
-        {
-          "id": "6b16c8faf6b7d6fe39c7f860",
-          "author": "Daria Filozop",
-          "description": "Hi! I'm Daria, and I'm back with another data visualization pet project. In my previous tutorial, I built a university ranking dashboard that you can check out here. This time, I wanted to try somethi",
-          "link": "https://www.freecodecamp.org/news/how-to-build-a-retro-dashboard-with-webdatarocks-highcharts-and-pure-css/",
-          "publishedOn": "2026-12-07T14:55:53.000Z",
-          "wordCount": 4143,
-          "title": "How to Build a Retro Dashboard with WebDataRocks, Highcharts, and Pure CSS",
-          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/b6238f75-cd64-491c-ba68-63193cf2004e.png"
-        },
-        {
-          "id": "6b16c80352129e28ee2b8462",
-          "author": "Furqan Ashraf",
-          "description": "If you own a domain that sends email, whether it's for a company, an app that sends password resets and receipts, or a personal website, DMARC is one way to keep email that pretends to come from your",
-          "link": "https://www.freecodecamp.org/news/dmarc-rfc-9989-changes/",
-          "publishedOn": "2026-12-07T14:51:47.000Z",
-          "wordCount": 6986,
-          "title": "What Changed in DMARC in 2026? How to Update Your Records for RFC 9989",
-          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/35108b2f-fd6f-4ec5-bdd6-e4b8478af772.png"
-        },
-        {
-          "id": "6b12e984073299abb7ab6515",
-          "author": "Shubham Katara",
-          "description": "In this article, you'll learn how to make a multi-model inference serving platform on Kubernetes. You'll serve two models, one with one replica and another with two, on a total of 3 GPUs. You'll use t",
-          "link": "https://www.freecodecamp.org/news/how-to-build-an-llm-traffic-aware-ai-inference-platform-on-kubernetes-with-prefix-cache-aware-routing-and-openrouter-fallback/",
-          "publishedOn": "2026-12-04T16:25:40.000Z",
-          "wordCount": 8783,
-          "title": "How to Build an LLM Traffic-Aware AI Inference Platform on Kubernetes with Prefix-Cache Aware Routing and Openrouter Fallback",
-          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/c0c0a68a-01a5-4372-b4ec-53627ea844dd.png"
-        },
-        {
-          "id": "6b12e0ed768a9caa64ccefe1",
-          "author": "Beau Carnes",
-          "description": "Expo Simulators run iOS and Android simulators on Expo's cloud infrastructure, so you can open them in a browser on Windows or macOS and give AI coding agents access to them. Expo's QA Swarm workflow",
-          "link": "https://www.freecodecamp.org/news/build-ios-android-apps-with-claude-code-expo-and-parallel-ai-agents/",
-          "publishedOn": "2026-12-04T15:49:01.000Z",
-          "wordCount": 1640,
-          "title": "Build iOS & Android Apps with Claude Code, Expo, and Parallel AI Agents",
-          "imageUrl": "https://i.ytimg.com/vi/DGDjlGCrHB0/maxresdefault.jpg"
-        },
-        {
-          "id": "6b120e2e36eb2314b84420d5",
-          "author": "Reetain Raina",
-          "description": "If you're building a React app, you may want to make sure it works naturally for users who speak a different language. And this can bring a few unexpected challenges. Take German, for example. A simpl",
-          "link": "https://www.freecodecamp.org/news/localize-react-app-german-i18next/",
-          "publishedOn": "2026-12-04T00:49:50.000Z",
-          "wordCount": 4496,
-          "title": "How to Localize a React App for German-Speaking Users with i18next",
-          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/32329fa7-a72b-46b4-a184-d7f76f76de14.png"
-        },
-        {
-          "id": "6b119ff79e7a3c1966d84f64",
-          "author": "Orim Dominic Adah",
-          "description": "Genkit is an open-source framework built by Google you can use to build AI-powered applications. The framework gives you structured output and tool calling, RAG, streaming, and generative UI. It also",
-          "link": "https://www.freecodecamp.org/news/deploy-genkit-apps-on-cloudflare-workers/",
-          "publishedOn": "2026-12-03T16:59:35.000Z",
-          "wordCount": 4942,
-          "title": "How to Deploy Genkit Apps on Cloudflare Workers",
-          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/21a033d6-82eb-4db5-9a72-29429eee09fd.png"
-        },
-        {
-          "id": "6b118fdc26a8630a01dc18dc",
-          "author": "Beau Carnes",
-          "description": "An AI agent is an LLM that is given a goal, a set of tools, and the autonomy to decide which tools to use in a loop until the goal is complete. The agent built in this course researches each new sales",
-          "link": "https://www.freecodecamp.org/news/ai-agents-for-beginners-from-architecture-to-a-working-sales-lead-enrichment-agent/",
-          "publishedOn": "2026-12-03T15:50:52.000Z",
-          "wordCount": 1644,
-          "title": "AI Agents for Beginners – From Architecture to a Working Sales & Lead Enrichment Agent",
-          "imageUrl": "https://i.ytimg.com/vi/5tigibIvyFo/maxresdefault.jpg"
-        },
-        {
-          "id": "6b105e86d822001f7d611b1a",
-          "author": "Dev J. Shah",
-          "description": "If you've been following the world of Large Language Models (LLMs), one term you have likely come across is fine-tuning. But what actually happens under the hood? What does it do to the LLM? In this a",
-          "link": "https://www.freecodecamp.org/news/the-math-behind-using-lora-to-fine-tune-llms/",
-          "publishedOn": "2026-12-02T18:08:06.000Z",
-          "wordCount": 4899,
-          "title": "The Math Behind Using LoRA to Fine-Tune LLMs",
-          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/6eb87488-ad56-4063-a57d-c5c19e4d9dcf.png"
-        },
-        {
-          "id": "6b1049f4ae28eaa526daa1aa",
-          "author": "Bala Priya C",
-          "description": "Python applications often store their data in relational databases. When you write the SQL yourself, you also have to turn rows into objects, link related records, and protect queries against SQL inje",
-          "link": "https://www.freecodecamp.org/news/how-to-use-sqlalchemy-orm-to-work-with-databases-in-python/",
-          "publishedOn": "2026-12-02T16:40:20.000Z",
-          "wordCount": 3198,
-          "title": "How to Use SQLAlchemy ORM to Work with Databases in Python",
-          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/280fa6d1-8f81-4073-9ce0-4748bc308a83.png"
-        },
-        {
-          "id": "6b0efd53f95e25e6b6366733",
-          "author": "Reetain Raina",
-          "description": "Developers spend a lot of time making sure their code is secure. They check dependencies, fix vulnerabilities, review pull requests, and try to catch anything that could put their applications at risk",
-          "link": "https://www.freecodecamp.org/news/social-engineering-attacks-developers/",
-          "publishedOn": "2026-12-01T17:01:07.000Z",
-          "wordCount": 5403,
-          "title": "How Social Engineering Attacks work and How to Defend Against Them",
-          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/7f7ae38b-b209-4d2f-8e21-dedd40aaaba4.png"
-        },
-        {
-          "id": "6b0ef9214de318dc98dd0ba7",
-          "author": "Lakshmi Mahabaleshwara",
-          "description": "Healthcare data comes from various systems like electronic health records (EHRs), laboratory systems, pharmacies, medical imaging systems, and billing applications. And each system may use different d",
-          "link": "https://www.freecodecamp.org/news/how-to-standardize-healthcare-data-using-omop-cdm-and-pyspark/",
-          "publishedOn": "2026-12-01T16:43:13.000Z",
-          "wordCount": 4606,
-          "title": "How to Standardize Healthcare Data Using OMOP CDM and PySpark",
-          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/91984fb5-8e94-42ee-99ec-d90ab9bd974c.png"
-        },
-        {
-          "id": "6b0eec38d8ddb3a3496c77d9",
-          "author": "Beau Carnes",
-          "description": "STRIDE is a checklist for spotting what could go wrong in an application at design time, and the OWASP Top 10 is a shared list of the web vulnerabilities that developers most often release into live a",
-          "link": "https://www.freecodecamp.org/news/learn-cybersecurity-for-back-end-developers/",
-          "publishedOn": "2026-12-01T15:48:08.000Z",
-          "wordCount": 1616,
-          "title": "Learn Cybersecurity for Back End Developers",
-          "imageUrl": "https://i.ytimg.com/vi/aFfeYlz90vw/maxresdefault.jpg"
-        },
-        {
-          "id": "6b0e018d2cb66b3df319a012",
-          "author": "Sameer Qaiser",
-          "description": "A while ago I decided to build a password generator just to practice some Python. I fired up the editor, put together a script with the random module, and it worked great: if you give it a length, it",
-          "link": "https://www.freecodecamp.org/news/how-to-build-a-secure-password-generator-with-python/",
-          "publishedOn": "2026-11-30T23:06:53.000Z",
-          "wordCount": 2187,
-          "title": "How to Build a Secure Password Generator with Python",
-          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/7a9cfcd2-adac-49c4-a097-ec862953ab5b.png"
-        },
-        {
-          "id": "6b0d8efba84f8b699f29755c",
-          "author": "Abanoub Kerols",
-          "description": "Authentication is one of those topics that seems like it would be simple. A user submits a username and password, the server verifies the credentials, and the application returns a token. But a secure",
-          "link": "https://www.freecodecamp.org/news/how-to-build-a-production-ready-authentication-authorization-system-with-angular-and-nestjs/",
-          "publishedOn": "2026-11-30T14:58:03.000Z",
-          "wordCount": 16358,
-          "title": "How to Build a Production-Ready Authentication & Authorization System with Angular and NestJS",
-          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/adb9ee17-68b0-475e-ab46-6e023aa1cf7d.png"
-        },
-        {
-          "id": "6b0740e9d9c19e6e465e6cbf",
-          "author": "Shradha Puri",
-          "description": "Have you ever found yourself waking up feeling perfectly normal and then being told by your wearable app that you've slept poorly? And perhaps not only that, but somehow finding yourself starting to f",
-          "link": "https://www.freecodecamp.org/news/how-wearables-can-turn-your-body-into-a-dashboard/",
-          "publishedOn": "2026-11-25T20:11:21.000Z",
-          "wordCount": 3932,
-          "title": "How Wearables Can Turn Your Body Into a Dashboard",
-          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/6103d1de-159f-474e-9981-b1c84778c5ff.png"
-        },
-        {
-          "id": "6b073bc61949010821f01797",
-          "author": "Ijeoma Igboagu",
-          "description": "When you're learning AWS, Amazon S3 is one of the services you're likely to come across early. Storage is one of the core components of cloud computing, and S3 makes it easy to store and manage files",
-          "link": "https://www.freecodecamp.org/news/how-to-deploy-to-amazon-s3-using-gitlab-ci-cd-and-aws-oidc-without-aws-access-keys/",
-          "publishedOn": "2026-11-25T19:49:25.000Z",
-          "wordCount": 4857,
-          "title": "How to Deploy to Amazon S3 Using GitLab CI/CD and AWS OIDC Without AWS Access Keys",
-          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/6c616b65-646a-49ca-8d72-22ce52ea4426.png"
-        },
-        {
-          "id": "6b06284b7f6906157677974a",
-          "author": "Ajay Patel",
-          "description": "If you've created a Next.js project with shadcn/ui recently, there's a good chance dark mode is already set up. I noticed this while looking through a fresh project. I opened app/globals.css expecting",
-          "link": "https://www.freecodecamp.org/news/how-to-set-up-and-customize-light-and-dark-mode-in-shadcn-with-next-js/",
-          "publishedOn": "2026-11-25T00:14:03.000Z",
-          "wordCount": 6569,
-          "title": "How to Set Up and Customize Light and Dark Mode in shadcn with Next.js",
-          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e0f2c2e490269cb30227a2b/cec83f18-c647-46a4-a7ca-125aea525bed.png"
-        },
-        {
-          "id": "6b061084d3cd7eb63b3e05fa",
-          "author": "Reetain Raina",
-          "description": "Phishing attacks are getting harder to recognize. And no, it isn't just because hackers have become better at hiding spelling mistakes. Some phishing emails now look almost identical to genuine securi",
-          "link": "https://www.freecodecamp.org/news/how-phishing-attacks-work/",
-          "publishedOn": "2026-11-24T22:32:36.000Z",
-          "wordCount": 4948,
-          "title": "How Phishing Attacks Actually Work (And How Developers Can Spot Them)",
-          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/cb02608a-4ac9-48f2-8d81-5c5684ab9892.png"
-        },
-        {
-          "id": "6b05b3498a6cb0ff981c0f3f",
-          "author": "Beau Carnes",
-          "description": "The Microsoft Azure AI Fundamentals (AI-901) is an entry-level certification that covers AI concepts, Microsoft Foundry, and a set of Azure AI services. It replaces the AI-900, and its exam guide is o",
-          "link": "https://www.freecodecamp.org/news/pass-the-microsoft-azure-ai-fundamentals-ai-901-certification-exam/",
-          "publishedOn": "2026-11-24T15:54:49.000Z",
-          "wordCount": 1588,
-          "title": "Pass the Microsoft Azure AI Fundamentals (AI-901) Certification Exam",
-          "imageUrl": "https://i.ytimg.com/vi/rCx4SCd4N-s/maxresdefault.jpg"
-        },
-        {
-          "id": "6b04590fe116d564954b31ad",
-          "author": "Rajdeep Singh",
-          "description": "GitHub CLI is a command-line tool that lets you manage GitHub's web features right in your local terminal. You can manage repositories, issues, pull requests, and automation workflows without needing",
-          "link": "https://www.freecodecamp.org/news/how-to-use-the-github-cli-with-github-actions/",
-          "publishedOn": "2026-11-23T15:17:35.000Z",
-          "wordCount": 3263,
-          "title": "How to Use the GitHub CLI with GitHub Actions",
-          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/4765e26b-1a6a-4ad7-9030-ac357eea5432.png"
-        },
-        {
-          "id": "6b04581bc6f7393e301ba3cd",
-          "author": "Chidiebere Njoku",
-          "description": "Working on machine learning projects in production can be a bit challenging. If you've built models in real-world environments, you know how quickly things get complicated once you step outside the cl",
-          "link": "https://www.freecodecamp.org/news/how-to-standardize-mlops-reporting-and-evaluation-using-an-open-source-python-package/",
-          "publishedOn": "2026-11-23T15:13:31.000Z",
-          "wordCount": 4006,
-          "title": "How to Standardize MLOps Reporting and Evaluation using an Open Source Python Package",
-          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/6b9dbd57-7ff7-497d-9b6c-7c5810f2ec81.png"
-        },
-        {
-          "id": "6b0457f1f1e50f6d0a06ec3f",
-          "author": "Manish Shivanandhan",
-          "description": "Enterprise AI traffic is hard to secure because security-relevant information is often inside an otherwise legitimate connection. A developer can send source code to a coding assistant over HTTPS. An",
-          "link": "https://www.freecodecamp.org/news/ai-network-firewalls-for-enterprise-security-architecture/",
-          "publishedOn": "2026-11-23T15:12:49.000Z",
-          "wordCount": 2407,
-          "title": "AI Network Firewalls for Enterprise Security Architecture",
-          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/a1dcbb09-9eb5-4c61-99c3-3da86dd82dea.png"
-        },
-        {
-          "id": "6b009404336f5868385eb26f",
-          "author": "Chosen Vincent",
-          "description": "When an API releases a new version, every developer using it has to update their code. If they only get a changelog entry that says “pagination now uses cursors,” then they’ll have to figure things ou",
-          "link": "https://www.freecodecamp.org/news/how-to-write-an-api-migration-guide/",
-          "publishedOn": "2026-11-20T18:40:04.000Z",
-          "wordCount": 5874,
-          "title": "How to Write an API Migration Guide (With a Real Example)",
-          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/47f2ef1a-31ff-4032-9f99-f98e293f7d92.png"
-        },
-        {
-          "id": "6aff718ab7bbd995ee693880",
-          "author": "Lakshmi Mahabaleshwara",
-          "description": "Healthcare generates huge amounts of data every day, from patient visits and lab results to diagnoses, medications, and medical imaging. For developers and data engineers building healthcare applicati",
-          "link": "https://www.freecodecamp.org/news/how-to-generate-synthetic-healthcare-data-using-synthea-a-hands-on-tutorial/",
-          "publishedOn": "2026-11-19T22:00:42.000Z",
-          "wordCount": 5000,
-          "title": "How to Generate Synthetic Healthcare Data Using Synthea: A Hands On Tutorial",
-          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/17f495db-a70b-427b-a69d-4b200d573081.png"
-        },
-        {
-          "id": "6aff37e26fa61df077387de3",
-          "author": "Bala Priya C",
-          "description": "Web scraping in Python usually starts with requests and Beautiful Soup. While this works well for static pages, it gets harder when a site loads content with JavaScript, blocks repeated requests, or c",
-          "link": "https://www.freecodecamp.org/news/how-to-scrape-websites-in-python-with-olostep/",
-          "publishedOn": "2026-11-19T17:54:42.000Z",
-          "wordCount": 2968,
-          "title": "How to Scrape Websites in Python with Olostep",
-          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/b1f48704-57ee-42f1-8687-766ff3abb630.png"
-        },
-        {
-          "id": "6aff2ffbede28e00513a0715",
-          "author": "Bhavin Sheth",
-          "description": "Contracts, invoices, medical reports, and scanned ID cards are often converted to PDF files. And if one of them ends up in the wrong inbox or on a shared drive, anyone can open it. Adding a password f",
-          "link": "https://www.freecodecamp.org/news/build-pdf-password-protector-javascript/",
-          "publishedOn": "2026-11-19T17:20:58.000Z",
-          "wordCount": 8036,
-          "title": "How to Build a Browser-Based PDF Password Protector Using JavaScript",
-          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/3ad5640f-31b1-412d-a20c-d1180ae363f2.png"
-        }
-      ],
-      "group": "默认",
       "maxArticles": null
     },
     {
@@ -13906,10 +13504,573 @@
       "maxArticles": null
     },
     {
+      "title": "Articles on Smashing Magazine — For Web Designers And Developers",
+      "feedUrl": "https://www.smashingmagazine.com/feed/",
+      "siteUrl": "https://www.smashingmagazine.com/",
+      "articles": [
+        {
+          "id": "https://smashingmagazine.com/2026/12/accessibility-debt-vibe-coding/",
+          "author": "hello@smashingmagazine.com (Eleanor Hecks)",
+          "description": "As vibe coding speeds up development, accessibility debt can quickly pile up. Learn why AI tools reproduce inaccessible design patterns, what automated testing can and can’t detect, and how to build accessibility into every stage of your workflow.",
+          "link": "https://smashingmagazine.com/2026/12/accessibility-debt-vibe-coding/",
+          "publishedOn": "2026-12-17T08:00:00.000Z",
+          "wordCount": 4584,
+          "title": "The Accessibility Debt Of Vibe Coding",
+          "enclosure": {
+            "url": "http://files.smashing.media/articles/accessibility-debt-vibe-coding/accessibility-debt-vibe-coding.jpg",
+            "length": "0",
+            "type": "image/jpg"
+          },
+          "imageUrl": "http://files.smashing.media/articles/accessibility-debt-vibe-coding/accessibility-debt-vibe-coding.jpg"
+        },
+        {
+          "id": "https://smashingmagazine.com/2026/12/debugging-mobile-applications-real-devices/",
+          "author": "hello@smashingmagazine.com (Vaishali Vatsayan)",
+          "description": "A mobile app can behave differently depending on the device, OS version, or network conditions. Here are the most common mobile app debugging challenges, along with best practices and tools for finding and fixing bugs on real Android and iOS devices before they affect users.",
+          "link": "https://smashingmagazine.com/2026/12/debugging-mobile-applications-real-devices/",
+          "publishedOn": "2026-12-15T10:00:00.000Z",
+          "wordCount": 4698,
+          "title": "Debugging Mobile Applications On Real Devices",
+          "enclosure": {
+            "url": "http://files.smashing.media/articles/debugging-mobile-applications-real-devices/debugging-mobile-applications-real-devices.jpg",
+            "length": "0",
+            "type": "image/jpg"
+          },
+          "imageUrl": "http://files.smashing.media/articles/debugging-mobile-applications-real-devices/debugging-mobile-applications-real-devices.jpg"
+        },
+        {
+          "id": "https://smashingmagazine.com/2026/12/moving-beyond-flat-design-interactive-experiences/",
+          "author": "hello@smashingmagazine.com (Soumyo Chaki)",
+          "description": "UI design keeps evolving, and each new trend changes how interfaces look, feel, and behave. From skeuomorphism and flat design to neumorphism, glassmorphism, and Apple’s Liquid Glass, explore where different styles work best and how to combine their strengths to make interfaces more engaging and accessible.",
+          "link": "https://smashingmagazine.com/2026/12/moving-beyond-flat-design-interactive-experiences/",
+          "publishedOn": "2026-12-11T08:00:00.000Z",
+          "wordCount": 8512,
+          "title": "The Secret Of Tomorrow: Moving Beyond Flat Design To Interactive Experiences",
+          "enclosure": {
+            "url": "http://files.smashing.media/articles/moving-beyond-flat-design-interactive-experiences/moving-beyond-flat-design-interactive-experiences.jpg",
+            "length": "0",
+            "type": "image/jpg"
+          },
+          "imageUrl": "http://files.smashing.media/articles/moving-beyond-flat-design-interactive-experiences/moving-beyond-flat-design-interactive-experiences.jpg"
+        },
+        {
+          "id": "https://smashingmagazine.com/2026/12/maturing-design-systems-pre-release/",
+          "author": "hello@smashingmagazine.com (Cosima Mielke)",
+          "description": "Meet our brand-new book, “Maturing Design Systems.” Ben Callahan pulls from years of experience building and consulting on design systems to create a framework for growth and stability. Pre-order the print edition or get the eBook right away.",
+          "link": "https://smashingmagazine.com/2026/12/maturing-design-systems-pre-release/",
+          "publishedOn": "2026-12-09T11:00:00.000Z",
+          "wordCount": 4113,
+          "title": "Meet Maturing Design Systems, A Brand-New Smashing Book",
+          "enclosure": {
+            "url": "http://files.smashing.media/articles/maturing-design-systems-release/maturing-design-systems-topple-high-res-opt.png",
+            "length": "0",
+            "type": "image/png"
+          },
+          "imageUrl": "http://files.smashing.media/articles/maturing-design-systems-release/maturing-design-systems-topple-high-res-opt.png"
+        },
+        {
+          "id": "https://smashingmagazine.com/2026/12/how-make-design-system-documentation-ai-ready/",
+          "author": "hello@smashingmagazine.com (Luke Murphy)",
+          "description": "What happens when AI agents read your design system documentation? Drawing on around 1,000 agent runs, Luke Murphy shows what agents do with your docs, where they fall over, and what you can change on the page.",
+          "link": "https://smashingmagazine.com/2026/12/how-make-design-system-documentation-ai-ready/",
+          "publishedOn": "2026-12-08T10:00:00.000Z",
+          "wordCount": 4925,
+          "title": "How To Make Your Design System Documentation AI-Ready",
+          "enclosure": {
+            "url": "http://files.smashing.media/articles/how-make-design-system-documentation-ai-ready/how-make-design-system-documentation-ai-ready.jpg",
+            "length": "0",
+            "type": "image/jpg"
+          },
+          "imageUrl": "http://files.smashing.media/articles/how-make-design-system-documentation-ai-ready/how-make-design-system-documentation-ai-ready.jpg"
+        },
+        {
+          "id": "https://smashingmagazine.com/2026/12/building-personal-cross-browser-testing-checklist/",
+          "author": "hello@smashingmagazine.com (Naima Nasrullah)",
+          "description": "A practical cross-browser testing checklist covers what to test, how to automate those checks, and what teams have learned from running them on every release.",
+          "link": "https://smashingmagazine.com/2026/12/building-personal-cross-browser-testing-checklist/",
+          "publishedOn": "2026-12-01T10:00:00.000Z",
+          "wordCount": 6223,
+          "title": "Building A Personal Cross-Browser Testing Checklist From Hard-Won Mistakes",
+          "enclosure": {
+            "url": "http://files.smashing.media/articles/building-personal-cross-browser-testing-checklist/building-personal-cross-browser-testing-checklist.jpg",
+            "length": "0",
+            "type": "image/jpg"
+          },
+          "imageUrl": "http://files.smashing.media/articles/building-personal-cross-browser-testing-checklist/building-personal-cross-browser-testing-checklist.jpg"
+        },
+        {
+          "id": "https://smashingmagazine.com/2026/11/desktop-wallpaper-calendars-december-2026/",
+          "author": "hello@smashingmagazine.com (Cosima Mielke)",
+          "description": "With December just around the corner, how about some new desktop wallpapers to welcome the last month of the year — and the holiday season, if you’re celebrating? Our latest collection has got you covered. Enjoy!",
+          "link": "https://smashingmagazine.com/2026/11/desktop-wallpaper-calendars-december-2026/",
+          "publishedOn": "2026-11-30T10:00:00.000Z",
+          "wordCount": 4694,
+          "title": "A Little Magic In December’s Hustle (2026 Wallpapers Edition)",
+          "enclosure": {
+            "url": "http://archive.smashing.media/assets/344dbf88-fdf9-42bb-adb4-46f01eedd629/a6b9bd64-491c-4be4-bb3e-0295fea6f0c6/dec-19-dear-moon-merry-christmas-preview-opt.png",
+            "length": "0",
+            "type": "image/png"
+          },
+          "imageUrl": "http://archive.smashing.media/assets/344dbf88-fdf9-42bb-adb4-46f01eedd629/a6b9bd64-491c-4be4-bb3e-0295fea6f0c6/dec-19-dear-moon-merry-christmas-preview-opt.png"
+        }
+      ],
+      "group": null,
+      "maxArticles": null
+    },
+    {
+      "title": "freeCodeCamp Programming Tutorials: Python, JavaScript, Git & More",
+      "feedUrl": "https://www.freecodecamp.org/news/rss/",
+      "siteUrl": "https://www.freecodecamp.org/news/",
+      "articles": [
+        {
+          "id": "6b25ab816a5fc754e8bf3202",
+          "author": "Abanoub Kerols",
+          "description": "Modern apps aren't limited to the traditional request-response model anymore. Users expect updates to appear right away, without refreshing the page or asking the server over and over again for new da",
+          "link": "https://www.freecodecamp.org/news/socket-io-handbook-build-scalable-real-time-systems-with-node-js/",
+          "publishedOn": "2026-12-18T21:54:09.000Z",
+          "wordCount": 13028,
+          "title": "Socket.IO From Fundamentals to Production: Build Scalable Real-Time Systems with Node.js",
+          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/a78d4e81-5e23-4793-be3f-6b31a0a28ee7.png"
+        },
+        {
+          "id": "6b25ab0e6d80efd9e74a9c8d",
+          "author": "Gopinath Karunanithi",
+          "description": "In this article, you'll learn how to build a secure enterprise web application using ASP.NET Core with authentication, authorization, input validation, database security, and monitoring. I'll explain",
+          "link": "https://www.freecodecamp.org/news/multi-layered-security-in-aspnet-core/",
+          "publishedOn": "2026-12-18T21:52:14.000Z",
+          "wordCount": 7837,
+          "title": "Build a Multi-Layered Security Architecture for Enterprise Web Apps Using ASP.NET Core",
+          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/cd121cd9-ca86-4109-965e-e64123c64d4e.png"
+        },
+        {
+          "id": "6b248ccd6d7e2be42de2b9ab",
+          "author": "Vikrant Bhalodia",
+          "description": "A workflow that runs successfully during testing can behave quite differently when you schedule it to run every day. An external API might stop responding, an authentication token might expire, or a s",
+          "link": "https://www.freecodecamp.org/news/n8n-error-handling-and-retries/",
+          "publishedOn": "2026-12-18T01:30:53.000Z",
+          "wordCount": 12674,
+          "title": "How to Handle Errors and Retries in n8n Workflows",
+          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e135008490269cb3022acbf/5ca3b15a-d21e-4a81-ac82-d899ba9c4ba1.png"
+        },
+        {
+          "id": "6b23095a5001b2ba89367ac6",
+          "author": "Naomi Carrigan",
+          "description": "Contributor Cohorts are freeCodeCamp's new program for people who want to start contributing to our codebase, and eventually grow into long-term collaborators. Over 12 weeks, you'll get comfortable wi",
+          "link": "https://www.freecodecamp.org/news/introducing-contributor-cohorts/",
+          "publishedOn": "2026-12-16T21:57:46.000Z",
+          "wordCount": 2137,
+          "title": "Introducing Contributor Cohorts",
+          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/46898fc4-ff48-4c65-8419-bd226cb8886c.png"
+        },
+        {
+          "id": "6b22b92c6568701749794ad4",
+          "author": "Beau Carnes",
+          "description": "RSA-2048 protects a large part of the internet, and its security depends on integer factorization: multiplying two large prime numbers is easy, but factoring their 617-digit product back into those pr",
+          "link": "https://www.freecodecamp.org/news/what-happens-when-rsa-encryption-actually-breaks/",
+          "publishedOn": "2026-12-16T16:15:40.000Z",
+          "wordCount": 1580,
+          "title": "What Happens When RSA Encryption Actually Breaks",
+          "imageUrl": "https://i.ytimg.com/vi/paUPGVfRgb4/maxresdefault.jpg"
+        },
+        {
+          "id": "6b21921bbf48f6d0600fc926",
+          "author": "Rohit Lakhotia",
+          "description": "Let's say you've just launched a public API. Your traffic is steady and everything is working as you expect. Then one consumer of the API keeps calling it in a loop. Within a few minutes, it's sending",
+          "link": "https://www.freecodecamp.org/news/how-rate-limiting-works-token-bucket-leaky-bucket-and-sliding-window-explained/",
+          "publishedOn": "2026-12-15T19:16:43.000Z",
+          "wordCount": 5769,
+          "title": "How Rate Limiting Works: Token Bucket, Leaky Bucket, and Sliding Window Explained",
+          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/6205892b-6126-46ca-8dee-55b59f6f89da.png"
+        },
+        {
+          "id": "6b208df72dc25ad043ca9864",
+          "author": "Samuel Emediong Thomas",
+          "description": "Most teams don't push every dataset into one expensive database. They drop raw files into cheap storage, describe those files in a catalog, and let analysts query them with SQL whenever they need to.",
+          "link": "https://www.freecodecamp.org/news/build-a-data-lake-using-s3-glue-and-athena/",
+          "publishedOn": "2026-12-15T00:46:47.000Z",
+          "wordCount": 4951,
+          "title": "How to Build a Data Lake on AWS Using Amazon S3, Glue, and Athena",
+          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e135008490269cb3022acbf/0c4830c8-138c-406b-acb6-008023fe791a.png"
+        },
+        {
+          "id": "6b20365f149b2e02bf9175e2",
+          "author": "Syed Zubeen",
+          "description": "AI agents can perform many different tasks. They can read documents, call APIs, query databases, invoke tools, and perform actions for users. But giving an AI agent access to sensitive data introduces",
+          "link": "https://www.freecodecamp.org/news/how-to-build-an-ai-agent-with-encryption-and-cryptographic-authorization/",
+          "publishedOn": "2026-12-14T18:33:02.000Z",
+          "wordCount": 6144,
+          "title": "How to Build an AI Agent with Encryption and Cryptographic Authorization",
+          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/37044697-dfda-4cf5-9e71-50030ce7ec5c.png"
+        },
+        {
+          "id": "6b1c2d8c4c030a962e79ea46",
+          "author": "ishaan gupta",
+          "description": "On November 2, 2026, 4 researchers at MIT CSAIL published a blog post with a bold title: \"Sparks of Weight-Space Programming: LLMs can natively read & write neural network weights\". This title is hard",
+          "link": "https://www.freecodecamp.org/news/weight-space-programming-explained/",
+          "publishedOn": "2026-12-11T17:06:20.000Z",
+          "wordCount": 7831,
+          "title": "Weight Space Programming Explained",
+          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/3837a159-94aa-4a72-9d15-7536a3a5a82b.png"
+        },
+        {
+          "id": "6b1992efc43d132532901243",
+          "author": "Beau Carnes",
+          "description": "An AI agent is a model that can request actions, plus your code, which runs those actions in a loop until the task is done. In this course, that loop is written by hand with the OpenAI API and no fram",
+          "link": "https://www.freecodecamp.org/news/build-ai-agents-from-scratch-with-javascript/",
+          "publishedOn": "2026-12-09T17:42:07.000Z",
+          "wordCount": 1600,
+          "title": "Build AI Agents from Scratch with JavaScript",
+          "imageUrl": "https://i.ytimg.com/vi/mIIqpQvEkH8/maxresdefault.jpg"
+        },
+        {
+          "id": "6b1855f7be1b12ad83f67867",
+          "author": "Dami Oshun",
+          "description": "If your agent has ever forgotten one of your earlier requirements, then you'll know how much of a pain it is to have to repeat yourself. You could just paste the instruction back into the chat to remi",
+          "link": "https://www.freecodecamp.org/news/how-to-manage-context-for-long-running-ai-agents/",
+          "publishedOn": "2026-12-08T19:09:42.000Z",
+          "wordCount": 4577,
+          "title": "How to Manage Context for Long-Running AI Agents",
+          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/0ff26382-5886-4157-8fa1-fd963132532e.png"
+        },
+        {
+          "id": "6b1855a920b23b157a1df3bf",
+          "author": "Gidudu Nicholas",
+          "description": "Every Flutter app I have written starts the same way. The first import in almost every file is import 'package:flutter/material.dart';, and I've never thought twice about it. Then the Flutter team ann",
+          "link": "https://www.freecodecamp.org/news/material-and-cupertino-decoupling-in-flutter-migrate-without-breaking-dependencies/",
+          "publishedOn": "2026-12-08T19:08:25.000Z",
+          "wordCount": 4048,
+          "title": "Material and Cupertino Decoupling in Flutter: How to Migrate Without Breaking Your Dependencies",
+          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/b6bb83ff-f6ac-4d27-a151-88e936fdc7e0.png"
+        },
+        {
+          "id": "6b1854af2d49eaf3aac6cbbf",
+          "author": "Ophy Boamah",
+          "description": "As a web developer, you've likely been asked if you can make certain elements animate as users scroll your website. In the past, you would normally use a JavaScript library to do this. But now you can",
+          "link": "https://www.freecodecamp.org/news/how-to-debug-scroll-driven-animations-with-chrome-devtools-ai-assistance/",
+          "publishedOn": "2026-12-08T19:04:15.000Z",
+          "wordCount": 5785,
+          "title": "How to Debug Scroll-Driven Animations with Chrome DevTools AI assistance",
+          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/4d23b9eb-fc69-420f-8fce-e6fe7f7c7799.png"
+        },
+        {
+          "id": "6b185418846a264a743b33c2",
+          "author": "Anna Muzykina",
+          "description": "If you find it hard to imagine that you can build and deploy a full-stack app in 10 minutes with a working back-end, then this tutorial is for you. Here, we'll work through a practical example and bui",
+          "link": "https://www.freecodecamp.org/news/how-to-build-an-agentic-home-network-security-system/",
+          "publishedOn": "2026-12-08T19:01:44.000Z",
+          "wordCount": 7263,
+          "title": "How to Build an Agentic Home Network Security System with A2A, A2UI, Flutter, Serverpod 4 and Antigravity",
+          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/3d0a7eac-8080-468f-ba8f-987e00bf7a00.png"
+        },
+        {
+          "id": "6b1842222961247607cd089b",
+          "author": "Chidera Humphrey",
+          "description": "Job boards allow you to search through their listings for a role that you like and want to apply for. They often do this with a plain old keyword search or the relatively new vector (semantic) search.",
+          "link": "https://www.freecodecamp.org/news/build-job-search-engine-postgresql-pgvector/",
+          "publishedOn": "2026-12-08T17:45:06.000Z",
+          "wordCount": 5640,
+          "title": "How to Build a Job Search Engine with PostgreSQL and pgvector",
+          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/8feae372-3192-4bf9-89f6-b80d8d5c7b4b.png"
+        },
+        {
+          "id": "6b1738fad14f0ce59994ecc5",
+          "author": "Karan Pratap Singh",
+          "description": "When you run docker run alpine sh, it feels like you just booted into a tiny virtual machine. You get a new hostname, a new filesystem, the shell is PID 1, and the rest of your system seems to have di",
+          "link": "https://www.freecodecamp.org/news/how-to-build-a-container-runtime-in-go/",
+          "publishedOn": "2026-12-07T22:53:45.000Z",
+          "wordCount": 8054,
+          "title": "How to Build a Container Runtime in Go",
+          "imageUrl": "https://cdn.freecodecamp.org/platform/universal/fcc_meta_1920X1080-indigo.png"
+        },
+        {
+          "id": "6b16c8faf6b7d6fe39c7f860",
+          "author": "Daria Filozop",
+          "description": "Hi! I'm Daria, and I'm back with another data visualization pet project. In my previous tutorial, I built a university ranking dashboard that you can check out here. This time, I wanted to try somethi",
+          "link": "https://www.freecodecamp.org/news/how-to-build-a-retro-dashboard-with-webdatarocks-highcharts-and-pure-css/",
+          "publishedOn": "2026-12-07T14:55:53.000Z",
+          "wordCount": 4143,
+          "title": "How to Build a Retro Dashboard with WebDataRocks, Highcharts, and Pure CSS",
+          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/b6238f75-cd64-491c-ba68-63193cf2004e.png"
+        },
+        {
+          "id": "6b16c80352129e28ee2b8462",
+          "author": "Furqan Ashraf",
+          "description": "If you own a domain that sends email, whether it's for a company, an app that sends password resets and receipts, or a personal website, DMARC is one way to keep email that pretends to come from your",
+          "link": "https://www.freecodecamp.org/news/dmarc-rfc-9989-changes/",
+          "publishedOn": "2026-12-07T14:51:47.000Z",
+          "wordCount": 6986,
+          "title": "What Changed in DMARC in 2026? How to Update Your Records for RFC 9989",
+          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/35108b2f-fd6f-4ec5-bdd6-e4b8478af772.png"
+        },
+        {
+          "id": "6b12e984073299abb7ab6515",
+          "author": "Shubham Katara",
+          "description": "In this article, you'll learn how to make a multi-model inference serving platform on Kubernetes. You'll serve two models, one with one replica and another with two, on a total of 3 GPUs. You'll use t",
+          "link": "https://www.freecodecamp.org/news/how-to-build-an-llm-traffic-aware-ai-inference-platform-on-kubernetes-with-prefix-cache-aware-routing-and-openrouter-fallback/",
+          "publishedOn": "2026-12-04T16:25:40.000Z",
+          "wordCount": 8783,
+          "title": "How to Build an LLM Traffic-Aware AI Inference Platform on Kubernetes with Prefix-Cache Aware Routing and Openrouter Fallback",
+          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/c0c0a68a-01a5-4372-b4ec-53627ea844dd.png"
+        },
+        {
+          "id": "6b12e0ed768a9caa64ccefe1",
+          "author": "Beau Carnes",
+          "description": "Expo Simulators run iOS and Android simulators on Expo's cloud infrastructure, so you can open them in a browser on Windows or macOS and give AI coding agents access to them. Expo's QA Swarm workflow",
+          "link": "https://www.freecodecamp.org/news/build-ios-android-apps-with-claude-code-expo-and-parallel-ai-agents/",
+          "publishedOn": "2026-12-04T15:49:01.000Z",
+          "wordCount": 1640,
+          "title": "Build iOS & Android Apps with Claude Code, Expo, and Parallel AI Agents",
+          "imageUrl": "https://i.ytimg.com/vi/DGDjlGCrHB0/maxresdefault.jpg"
+        },
+        {
+          "id": "6b120e2e36eb2314b84420d5",
+          "author": "Reetain Raina",
+          "description": "If you're building a React app, you may want to make sure it works naturally for users who speak a different language. And this can bring a few unexpected challenges. Take German, for example. A simpl",
+          "link": "https://www.freecodecamp.org/news/localize-react-app-german-i18next/",
+          "publishedOn": "2026-12-04T00:49:50.000Z",
+          "wordCount": 4496,
+          "title": "How to Localize a React App for German-Speaking Users with i18next",
+          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/32329fa7-a72b-46b4-a184-d7f76f76de14.png"
+        },
+        {
+          "id": "6b119ff79e7a3c1966d84f64",
+          "author": "Orim Dominic Adah",
+          "description": "Genkit is an open-source framework built by Google you can use to build AI-powered applications. The framework gives you structured output and tool calling, RAG, streaming, and generative UI. It also",
+          "link": "https://www.freecodecamp.org/news/deploy-genkit-apps-on-cloudflare-workers/",
+          "publishedOn": "2026-12-03T16:59:35.000Z",
+          "wordCount": 4942,
+          "title": "How to Deploy Genkit Apps on Cloudflare Workers",
+          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/21a033d6-82eb-4db5-9a72-29429eee09fd.png"
+        },
+        {
+          "id": "6b118fdc26a8630a01dc18dc",
+          "author": "Beau Carnes",
+          "description": "An AI agent is an LLM that is given a goal, a set of tools, and the autonomy to decide which tools to use in a loop until the goal is complete. The agent built in this course researches each new sales",
+          "link": "https://www.freecodecamp.org/news/ai-agents-for-beginners-from-architecture-to-a-working-sales-lead-enrichment-agent/",
+          "publishedOn": "2026-12-03T15:50:52.000Z",
+          "wordCount": 1644,
+          "title": "AI Agents for Beginners – From Architecture to a Working Sales & Lead Enrichment Agent",
+          "imageUrl": "https://i.ytimg.com/vi/5tigibIvyFo/maxresdefault.jpg"
+        },
+        {
+          "id": "6b105e86d822001f7d611b1a",
+          "author": "Dev J. Shah",
+          "description": "If you've been following the world of Large Language Models (LLMs), one term you have likely come across is fine-tuning. But what actually happens under the hood? What does it do to the LLM? In this a",
+          "link": "https://www.freecodecamp.org/news/the-math-behind-using-lora-to-fine-tune-llms/",
+          "publishedOn": "2026-12-02T18:08:06.000Z",
+          "wordCount": 4899,
+          "title": "The Math Behind Using LoRA to Fine-Tune LLMs",
+          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/6eb87488-ad56-4063-a57d-c5c19e4d9dcf.png"
+        },
+        {
+          "id": "6b1049f4ae28eaa526daa1aa",
+          "author": "Bala Priya C",
+          "description": "Python applications often store their data in relational databases. When you write the SQL yourself, you also have to turn rows into objects, link related records, and protect queries against SQL inje",
+          "link": "https://www.freecodecamp.org/news/how-to-use-sqlalchemy-orm-to-work-with-databases-in-python/",
+          "publishedOn": "2026-12-02T16:40:20.000Z",
+          "wordCount": 3198,
+          "title": "How to Use SQLAlchemy ORM to Work with Databases in Python",
+          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/280fa6d1-8f81-4073-9ce0-4748bc308a83.png"
+        },
+        {
+          "id": "6b0efd53f95e25e6b6366733",
+          "author": "Reetain Raina",
+          "description": "Developers spend a lot of time making sure their code is secure. They check dependencies, fix vulnerabilities, review pull requests, and try to catch anything that could put their applications at risk",
+          "link": "https://www.freecodecamp.org/news/social-engineering-attacks-developers/",
+          "publishedOn": "2026-12-01T17:01:07.000Z",
+          "wordCount": 5403,
+          "title": "How Social Engineering Attacks work and How to Defend Against Them",
+          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/7f7ae38b-b209-4d2f-8e21-dedd40aaaba4.png"
+        },
+        {
+          "id": "6b0ef9214de318dc98dd0ba7",
+          "author": "Lakshmi Mahabaleshwara",
+          "description": "Healthcare data comes from various systems like electronic health records (EHRs), laboratory systems, pharmacies, medical imaging systems, and billing applications. And each system may use different d",
+          "link": "https://www.freecodecamp.org/news/how-to-standardize-healthcare-data-using-omop-cdm-and-pyspark/",
+          "publishedOn": "2026-12-01T16:43:13.000Z",
+          "wordCount": 4606,
+          "title": "How to Standardize Healthcare Data Using OMOP CDM and PySpark",
+          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/91984fb5-8e94-42ee-99ec-d90ab9bd974c.png"
+        },
+        {
+          "id": "6b0eec38d8ddb3a3496c77d9",
+          "author": "Beau Carnes",
+          "description": "STRIDE is a checklist for spotting what could go wrong in an application at design time, and the OWASP Top 10 is a shared list of the web vulnerabilities that developers most often release into live a",
+          "link": "https://www.freecodecamp.org/news/learn-cybersecurity-for-back-end-developers/",
+          "publishedOn": "2026-12-01T15:48:08.000Z",
+          "wordCount": 1616,
+          "title": "Learn Cybersecurity for Back End Developers",
+          "imageUrl": "https://i.ytimg.com/vi/aFfeYlz90vw/maxresdefault.jpg"
+        },
+        {
+          "id": "6b0e018d2cb66b3df319a012",
+          "author": "Sameer Qaiser",
+          "description": "A while ago I decided to build a password generator just to practice some Python. I fired up the editor, put together a script with the random module, and it worked great: if you give it a length, it",
+          "link": "https://www.freecodecamp.org/news/how-to-build-a-secure-password-generator-with-python/",
+          "publishedOn": "2026-11-30T23:06:53.000Z",
+          "wordCount": 2187,
+          "title": "How to Build a Secure Password Generator with Python",
+          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/7a9cfcd2-adac-49c4-a097-ec862953ab5b.png"
+        },
+        {
+          "id": "6b0d8efba84f8b699f29755c",
+          "author": "Abanoub Kerols",
+          "description": "Authentication is one of those topics that seems like it would be simple. A user submits a username and password, the server verifies the credentials, and the application returns a token. But a secure",
+          "link": "https://www.freecodecamp.org/news/how-to-build-a-production-ready-authentication-authorization-system-with-angular-and-nestjs/",
+          "publishedOn": "2026-11-30T14:58:03.000Z",
+          "wordCount": 16358,
+          "title": "How to Build a Production-Ready Authentication & Authorization System with Angular and NestJS",
+          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/adb9ee17-68b0-475e-ab46-6e023aa1cf7d.png"
+        },
+        {
+          "id": "6b0740e9d9c19e6e465e6cbf",
+          "author": "Shradha Puri",
+          "description": "Have you ever found yourself waking up feeling perfectly normal and then being told by your wearable app that you've slept poorly? And perhaps not only that, but somehow finding yourself starting to f",
+          "link": "https://www.freecodecamp.org/news/how-wearables-can-turn-your-body-into-a-dashboard/",
+          "publishedOn": "2026-11-25T20:11:21.000Z",
+          "wordCount": 3932,
+          "title": "How Wearables Can Turn Your Body Into a Dashboard",
+          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/6103d1de-159f-474e-9981-b1c84778c5ff.png"
+        },
+        {
+          "id": "6b073bc61949010821f01797",
+          "author": "Ijeoma Igboagu",
+          "description": "When you're learning AWS, Amazon S3 is one of the services you're likely to come across early. Storage is one of the core components of cloud computing, and S3 makes it easy to store and manage files",
+          "link": "https://www.freecodecamp.org/news/how-to-deploy-to-amazon-s3-using-gitlab-ci-cd-and-aws-oidc-without-aws-access-keys/",
+          "publishedOn": "2026-11-25T19:49:25.000Z",
+          "wordCount": 4857,
+          "title": "How to Deploy to Amazon S3 Using GitLab CI/CD and AWS OIDC Without AWS Access Keys",
+          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/6c616b65-646a-49ca-8d72-22ce52ea4426.png"
+        },
+        {
+          "id": "6b06284b7f6906157677974a",
+          "author": "Ajay Patel",
+          "description": "If you've created a Next.js project with shadcn/ui recently, there's a good chance dark mode is already set up. I noticed this while looking through a fresh project. I opened app/globals.css expecting",
+          "link": "https://www.freecodecamp.org/news/how-to-set-up-and-customize-light-and-dark-mode-in-shadcn-with-next-js/",
+          "publishedOn": "2026-11-25T00:14:03.000Z",
+          "wordCount": 6569,
+          "title": "How to Set Up and Customize Light and Dark Mode in shadcn with Next.js",
+          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e0f2c2e490269cb30227a2b/cec83f18-c647-46a4-a7ca-125aea525bed.png"
+        },
+        {
+          "id": "6b061084d3cd7eb63b3e05fa",
+          "author": "Reetain Raina",
+          "description": "Phishing attacks are getting harder to recognize. And no, it isn't just because hackers have become better at hiding spelling mistakes. Some phishing emails now look almost identical to genuine securi",
+          "link": "https://www.freecodecamp.org/news/how-phishing-attacks-work/",
+          "publishedOn": "2026-11-24T22:32:36.000Z",
+          "wordCount": 4948,
+          "title": "How Phishing Attacks Actually Work (And How Developers Can Spot Them)",
+          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/cb02608a-4ac9-48f2-8d81-5c5684ab9892.png"
+        },
+        {
+          "id": "6b05b3498a6cb0ff981c0f3f",
+          "author": "Beau Carnes",
+          "description": "The Microsoft Azure AI Fundamentals (AI-901) is an entry-level certification that covers AI concepts, Microsoft Foundry, and a set of Azure AI services. It replaces the AI-900, and its exam guide is o",
+          "link": "https://www.freecodecamp.org/news/pass-the-microsoft-azure-ai-fundamentals-ai-901-certification-exam/",
+          "publishedOn": "2026-11-24T15:54:49.000Z",
+          "wordCount": 1588,
+          "title": "Pass the Microsoft Azure AI Fundamentals (AI-901) Certification Exam",
+          "imageUrl": "https://i.ytimg.com/vi/rCx4SCd4N-s/maxresdefault.jpg"
+        },
+        {
+          "id": "6b04590fe116d564954b31ad",
+          "author": "Rajdeep Singh",
+          "description": "GitHub CLI is a command-line tool that lets you manage GitHub's web features right in your local terminal. You can manage repositories, issues, pull requests, and automation workflows without needing",
+          "link": "https://www.freecodecamp.org/news/how-to-use-the-github-cli-with-github-actions/",
+          "publishedOn": "2026-11-23T15:17:35.000Z",
+          "wordCount": 3263,
+          "title": "How to Use the GitHub CLI with GitHub Actions",
+          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/4765e26b-1a6a-4ad7-9030-ac357eea5432.png"
+        },
+        {
+          "id": "6b04581bc6f7393e301ba3cd",
+          "author": "Chidiebere Njoku",
+          "description": "Working on machine learning projects in production can be a bit challenging. If you've built models in real-world environments, you know how quickly things get complicated once you step outside the cl",
+          "link": "https://www.freecodecamp.org/news/how-to-standardize-mlops-reporting-and-evaluation-using-an-open-source-python-package/",
+          "publishedOn": "2026-11-23T15:13:31.000Z",
+          "wordCount": 4006,
+          "title": "How to Standardize MLOps Reporting and Evaluation using an Open Source Python Package",
+          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/6b9dbd57-7ff7-497d-9b6c-7c5810f2ec81.png"
+        },
+        {
+          "id": "6b0457f1f1e50f6d0a06ec3f",
+          "author": "Manish Shivanandhan",
+          "description": "Enterprise AI traffic is hard to secure because security-relevant information is often inside an otherwise legitimate connection. A developer can send source code to a coding assistant over HTTPS. An",
+          "link": "https://www.freecodecamp.org/news/ai-network-firewalls-for-enterprise-security-architecture/",
+          "publishedOn": "2026-11-23T15:12:49.000Z",
+          "wordCount": 2407,
+          "title": "AI Network Firewalls for Enterprise Security Architecture",
+          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/a1dcbb09-9eb5-4c61-99c3-3da86dd82dea.png"
+        },
+        {
+          "id": "6b009404336f5868385eb26f",
+          "author": "Chosen Vincent",
+          "description": "When an API releases a new version, every developer using it has to update their code. If they only get a changelog entry that says “pagination now uses cursors,” then they’ll have to figure things ou",
+          "link": "https://www.freecodecamp.org/news/how-to-write-an-api-migration-guide/",
+          "publishedOn": "2026-11-20T18:40:04.000Z",
+          "wordCount": 5874,
+          "title": "How to Write an API Migration Guide (With a Real Example)",
+          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/47f2ef1a-31ff-4032-9f99-f98e293f7d92.png"
+        },
+        {
+          "id": "6aff718ab7bbd995ee693880",
+          "author": "Lakshmi Mahabaleshwara",
+          "description": "Healthcare generates huge amounts of data every day, from patient visits and lab results to diagnoses, medications, and medical imaging. For developers and data engineers building healthcare applicati",
+          "link": "https://www.freecodecamp.org/news/how-to-generate-synthetic-healthcare-data-using-synthea-a-hands-on-tutorial/",
+          "publishedOn": "2026-11-19T22:00:42.000Z",
+          "wordCount": 5000,
+          "title": "How to Generate Synthetic Healthcare Data Using Synthea: A Hands On Tutorial",
+          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/17f495db-a70b-427b-a69d-4b200d573081.png"
+        },
+        {
+          "id": "6aff37e26fa61df077387de3",
+          "author": "Bala Priya C",
+          "description": "Web scraping in Python usually starts with requests and Beautiful Soup. While this works well for static pages, it gets harder when a site loads content with JavaScript, blocks repeated requests, or c",
+          "link": "https://www.freecodecamp.org/news/how-to-scrape-websites-in-python-with-olostep/",
+          "publishedOn": "2026-11-19T17:54:42.000Z",
+          "wordCount": 2968,
+          "title": "How to Scrape Websites in Python with Olostep",
+          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/b1f48704-57ee-42f1-8687-766ff3abb630.png"
+        },
+        {
+          "id": "6aff2ffbede28e00513a0715",
+          "author": "Bhavin Sheth",
+          "description": "Contracts, invoices, medical reports, and scanned ID cards are often converted to PDF files. And if one of them ends up in the wrong inbox or on a shared drive, anyone can open it. Adding a password f",
+          "link": "https://www.freecodecamp.org/news/build-pdf-password-protector-javascript/",
+          "publishedOn": "2026-11-19T17:20:58.000Z",
+          "wordCount": 8036,
+          "title": "How to Build a Browser-Based PDF Password Protector Using JavaScript",
+          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/3ad5640f-31b1-412d-a20c-d1180ae363f2.png"
+        }
+      ],
+      "group": "默认",
+      "maxArticles": null
+    },
+    {
       "title": "Hacker News",
       "feedUrl": "https://news.ycombinator.com/rss",
       "siteUrl": "https://news.ycombinator.com/",
       "articles": [
+        {
+          "id": "https://news.ycombinator.com/item?id=50960937",
+          "author": null,
+          "description": "Comments",
+          "link": "https://news.ycombinator.com/item?id=50960937",
+          "publishedOn": "2026-12-19T03:07:18.000Z",
+          "wordCount": 1182,
+          "title": "Ask HN: How can one help improve open models?",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+          "author": null,
+          "description": "Comments",
+          "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+          "publishedOn": "2026-12-19T01:45:19.000Z",
+          "wordCount": 4769,
+          "title": "Expanding our safeguards on AI research",
+          "imageUrl": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop"
+        },
         {
           "id": "https://weirdware.io/aurora/cyberpunk-performance.html",
           "author": null,
@@ -14869,6 +15030,16 @@
           "wordCount": 2958,
           "title": "AI attack tools are making margin calls on tech debt",
           "imageUrl": null
+        },
+        {
+          "id": "https://www.goretro.com/2015/09/its-jungle-in-there-invasion-of-1970s.html",
+          "author": null,
+          "description": "Comments",
+          "link": "https://www.goretro.com/2015/09/its-jungle-in-there-invasion-of-1970s.html",
+          "publishedOn": "2026-12-16T02:56:19.000Z",
+          "wordCount": 11633,
+          "title": "1970s Houseplants",
+          "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgbZ-O3OQd5PgbKgHs5T6AT-2pthJTZXFJJrl4ct4r6uOFcVyrJvKKK65huNvdNSHKazDUOTHhecaQAbuK_XDlWSq8CY8bTYqukisIBa8arz7awhcBjo8odP-h8Ekx0R0ScW4J8/w1200-h630-p-k-no-nu/1970sHouseplants.jpg"
         },
         {
           "id": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
