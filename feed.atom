@@ -2,10 +2,101 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://egbert86cn-tom.github.io/News_feed-me/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-20T03:05:25.230Z</updated>
+    <updated>2026-12-20T04:26:55.209Z</updated>
     <generator>osmosfeed 1.18.1</generator>
     <link rel="alternate" href="https://egbert86cn-tom.github.io/News_feed-me/index.html"/>
     <link rel="self" href="https://egbert86cn-tom.github.io/News_feed-me/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[大疆影石涨价接力，AI账单传给了Vlog神器]]></title>
+        <id>https://www.huxiu.com/article/4915039.html</id>
+        <link href="https://www.huxiu.com/article/4915039.html"/>
+        <updated>2026-12-20T04:03:02.000Z</updated>
+        <summary type="html"><![CDATA[记录生活、旅行的云台相机，成了AI算力账单的一部分，短期看是元器件涨价，长远看是供应链博弈。年轻人用来记录旅行和日常生活的Vlog神器云台相机，正被AI算力热潮推高的存储成本裹挟。11月18日起，大疆正式上调云台相机产品零售价，部分套装最高涨价560元；12月15日，影石跟进，Luna Ultra和Luna ......
+本文来自微信公众号： 豹变 ，作者：张经纬，编辑：邢昀
+记录生活、旅行的云台相机，成了AI算力账单的一部分，短期看是元器件涨价，长远看是供应链博弈。
+年轻人用来记录旅行和日常生活的Vlog神器云台相机，正被AI算力热潮推高的存储成本裹挟。
+11月18日起，大疆正式上调云台相机产品零售价，部分套装最高涨价560元；12月15日，影石跟进，Luna Ultra和Luna Pro标准套餐分别上涨200元和170元。短短一个月，手持影像双龙头完成了一轮“涨价接力”。
+到了12月19日，大疆又将涨价范围扩展到无人机、运动相机等更多产品条线。
+短期来看，这是两家硬件厂商对元器件涨价的被动财务反应。长远来看，这场涨价背后跨越多层供应链的博弈，可能正在重塑消费电子的竞争格局。
+错位调价与定价玄机
+如果拉出一条时间轴，可以看到，大疆与影石的涨价呈现出微妙的错位跟进。
+首先开枪的是大疆。早在2026年6月底，社交平台就曾流传一份大疆全系涨价通知，随后被大疆迅速辟谣。但仅仅五个月后，狼真的来了。11月13日，大疆官网发布说明，于11月18日零时正式执行调价，并将原因总结为“全球半导体及存储等多项关键零部件成本持续大幅上涨”。
+这是大疆新一代主力机型Osmo Pocket 4系列上市以来的首次官方涨价。从产品来看，涨价主要源于存储。
+与传统运动相机普遍依赖可插拔MicroSD卡不同，云台相机为了在有限的机身内实现“开箱即拍”并简化结构，部分机型转向以内置存储为主或作为默认存储方案…]]></summary>
+        <author>
+            <name>豹变</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[中国经济已经发生根本性的变化]]></title>
+        <id>https://www.huxiu.com/article/4915038.html</id>
+        <link href="https://www.huxiu.com/article/4915038.html"/>
+        <updated>2026-12-20T03:59:02.000Z</updated>
+        <summary type="html"><![CDATA[引言关于中国经济，时下最流行的叙事是“困难重重”“非常困难”“非常危险”：以往经济增长的三驾马车只剩下出口，房地产市场还在调整、投资下滑、地方财政捉襟见肘、社零增长缓慢、大量企业经营困难等等。这些表面现象都是真实的，但如果仅仅停留在现象层面，就会对中国经济的真实处境产生严重误判。本文的核心论点是：中国经济当前......
+本文来自微信公众号： 纯科学 ，作者：纯科学
+引言
+关于中国经济，时下最流行的叙事是“困难重重”“非常困难”“非常危险”：以往经济增长的三驾马车只剩下出口，房地产市场还在调整、投资下滑、地方财政捉襟见肘、社零增长缓慢、大量企业经营困难等等。这些表面现象都是真实的，但如果仅仅停留在现象层面，就会对中国经济的真实处境产生严重误判。本文的核心论点是：中国经济当前出现的种种问题，在很大程度上不是“衰退的症状”，而是“转型的阵痛”。中国经济学家们太过于健忘了，这种转型正是十几年前他们天天唠叨的事情，但当今天这种转型快成功的时候，他们却把这事全忘了，同时整天唠叨怀念过去土地财政的日子。我们当然需要批评，但一定要清楚自己“是否具备批评的能力”以及为什么批评，而不是处于一种如同习惯性流产一样的仅仅是追求“习惯性批评状态”的自我陶醉。以2026年财政部最新公布的财政收支数据为标志，中国经济已经从“土地财政”驱动转向以实体经济税收为基础的发展模式，这一根本性转变已经接近完成。判断这一转变是否完成的最硬指标，不是GDP增速，不是房价，而是财政收入的结构——因为财政是经济的镜子，是政府行为的指挥棒，更是发展方式最诚实的记录者。
+一、中国经济表面上的问题是经济发展方式转变的阵痛
+过去二十年间，中国经济增长模式的一个关键特征是高度依赖房地产和土地财政。在相当长的时间内，地方政府的运转逻辑可以概括为“经营城市”：以土地收储和出让为杠杆，撬动基础设施建设、城市扩张和招商引资，再通过地价房…]]></summary>
+        <author>
+            <name>汪涛_纯科学</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[AMD's Venice SoC: Navigating the Data Canals]]></title>
+        <id>https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data</id>
+        <link href="https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data"/>
+        <updated>2026-12-20T03:36:13.000Z</updated>
+        <summary type="html"><![CDATA[Comments]]></summary>
+        <author>
+            <name>Hacker News</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[“理解公司难处，我们也要生活”，美特斯邦威员工爆料欠薪数月、补偿打折]]></title>
+        <id>https://www.huxiu.com/article/4915034.html</id>
+        <link href="https://www.huxiu.com/article/4915034.html"/>
+        <updated>2026-12-20T03:26:57.000Z</updated>
+        <summary type="html"><![CDATA[“从5月份开始，公司就按2400多元的最低工资标准发放工资，公积金也没有正常缴纳。”12月18日，美特斯邦威总部离职员工陈浩（化名）向观察者网反映，由于工资无法满足生活所需，他选择在10月16日离职。离职约一个月后，公司结清了此前的工资，但10月份的工资至今仍未结算。“HR说流程在老板那边，还没有批。”陈浩还......
+本文来自微信公众号： 大橘财经 ，作者：周琦
+“从5月份开始，公司就按2400多元的最低工资标准发放工资，公积金也没有正常缴纳。”
+12月18日，美特斯邦威总部离职员工陈浩（化名）向观察者网反映，由于工资无法满足生活所需，他选择在10月16日离职。
+离职约一个月后，公司结清了此前的工资，但10月份的工资至今仍未结算。
+“HR说流程在老板那边，还没有批。”陈浩还称，部分在职员工目前也按照上述标准领取工资。
+他的经历并非个例。
+近日，多名美邦员工向观察者网反映，公司部分后台员工经历了工资延迟发放、未足额发放等情况。与此同时，一些员工被约谈“优化”，但对补偿金额和支付时间存在异议。
+
+此外，还有供应商在社交平台公开追讨款项，称拍摄服务费及项目取消产生的损失长期未结清。
+12月17日，美特斯邦威通过公众号“美邦人”发布《致全体同事的一封信——关于2027转型》。
+这封信用近乎自我检讨的方式承认，过去那套办法已经走不下去，产品企划慢了半拍，版型工艺没有跟上，工作模式拖累效率，成本费用越背越重。
+“问题根源不在外部，而在我们自身的滞后。”公司在信中写道。“今年终于看清问题不在外面，是自己滞后了。再按老路走下去，员工、供应商、消费者都会更承压。”
+12月18日，美邦服饰股价收跌9.71%，报0.93元/股，首次收盘低于1元，总市值降至23.37亿元。
+员工爆料欠薪、供应商公开催款、股价跌破1元，将这家曾经的“步行街之王”重新推至聚光灯下。
+“公司有难处，我们也要生活”
+…]]></summary>
+        <author>
+            <name>观网财经©</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[从董明珠到库里之歌、大黑哥，创始人IP为何重要？]]></title>
+        <id>https://www.huxiu.com/article/4915033.html</id>
+        <link href="https://www.huxiu.com/article/4915033.html"/>
+        <updated>2026-12-20T03:21:43.000Z</updated>
+        <summary type="html"><![CDATA[这篇是2025年度最佳案例推荐。我本来想选的是“董明珠健康家”，但到了年终改选了“库里之歌”，不过要说的主题都是一个——创始人IP。2025年1月起，格力大量线下门店开始从“格力电器”更名为“董明珠健康家”。我不是说这个案例做得有多好，但它反映了两点很有价值的信息。其一，格力电器的品牌重塑。格力多年来一直是品......
+本文来自微信公众号： 空手 ，作者：空手
+这篇是2025年度最佳案例推荐。我本来想选的是“董明珠健康家”，但到了年终改选了“库里之歌”，不过要说的主题都是一个——创始人IP。
+2025年1月起，格力大量线下门店开始从“格力电器”更名为“董明珠健康家”。我不是说这个案例做得有多好，但它反映了两点很有价值的信息。
+其一，格力电器的品牌重塑。
+格力多年来一直是品类定位的典范，“好空调=格力造”的心智认知非常强大，这与格力的最大竞争对手美的的品牌战略完全不同。
+但是随着房地产业的没落，空调品类的增长已经到头。据奥维云网数据，2025年中国空调市场零售额2356.6亿元，同比下降0.4%，零售量7604.3万台，同比上涨4.7%[1]。很显然，这是靠价格战和国补在刺激销量，空调已经进入下行通道。
+要想继续获得增长，格力就需要拓展其他家电品类，找到第二增长曲线。因此，格力计划通过全年升级改造3000家“董明珠健康家”门店来推动消费者建立“格力=全品类健康家电”的认知，推动多元化战略的顺利实施。其门店中，有近一半的产品都是冰箱、洗衣机，以及全屋智能解决方案，意图为消费者搭建一个更全面的智能产品展示平台。
+2025年2月，格力正式发布“董明珠健康家”战略时，董明珠本人就在直播间表示过，“格力专卖店它就是一个空调，但董明珠健康家是一整个家庭全屋的电器产品，以健康为中心设计的各类产品，消费者可以到线下去体验去看。”[2]
+而在2026年6月举行的格力电器2025年度股东会上，…]]></summary>
+        <author>
+            <name>空手同学</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Uber 通过模块化架构和隔离式集群重构广告市场]]></title>
         <id>https://www.infoq.cn/article/7QwoNFONhuBDGP4amrPW</id>
@@ -206,6 +297,26 @@ AI产业链融资分布
 机器人精细操作能力的提升，正在改变触觉传感器厂商在产业链中的位置。人…]]></summary>
         <author>
             <name>曼谈AI©</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s]]></title>
+        <id>https://compute.cheap/models/deepseek-v4-1-flash</id>
+        <link href="https://compute.cheap/models/deepseek-v4-1-flash"/>
+        <updated>2026-12-20T02:44:21.000Z</updated>
+        <summary type="html"><![CDATA[Comments]]></summary>
+        <author>
+            <name>Hacker News</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip]]></title>
+        <id>https://github.com/gianklug/esp-dect</id>
+        <link href="https://github.com/gianklug/esp-dect"/>
+        <updated>2026-12-20T02:43:03.000Z</updated>
+        <summary type="html"><![CDATA[Comments]]></summary>
+        <author>
+            <name>Hacker News</name>
         </author>
     </entry>
     <entry>
@@ -1773,6 +1884,16 @@ API定价与上一代Hydrogen保持一致，每百万输入token为1.5美元，�
         <id>https://github.com/V3sr/chonk.cpp</id>
         <link href="https://github.com/V3sr/chonk.cpp"/>
         <updated>2026-12-18T19:57:18.000Z</updated>
+        <summary type="html"><![CDATA[Comments]]></summary>
+        <author>
+            <name>Hacker News</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[What Were the Squinkies?]]></title>
+        <id>https://bckomix.substack.com/p/what-were-the-squinkies</id>
+        <link href="https://bckomix.substack.com/p/what-were-the-squinkies"/>
+        <updated>2026-12-18T18:52:37.000Z</updated>
         <summary type="html"><![CDATA[Comments]]></summary>
         <author>
             <name>Hacker News</name>
@@ -36525,18 +36646,6 @@ Entire 只是源码管理赛道里的新玩家之一，其他还包括 Zed Delta
         <summary type="html"><![CDATA[When an API releases a new version, every developer using it has to update their code. If they only get a changelog entry that says “pagination now uses cursors,” then they’ll have to figure things ou]]></summary>
         <author>
             <name>Chosen Vincent</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Andy Clarke answers six questions about Standout Designs for the Web]]></title>
-        <id>https://css-tricks.com/?p=397535</id>
-        <link href="https://css-tricks.com/andy-clarke-standout-designs-for-the-web-interview/"/>
-        <updated>2026-11-20T15:03:47.000Z</updated>
-        <summary type="html"><![CDATA[Web designer, author, and Stuff & Nonsense founder Andy Clarke has released Standout Designs for the Web, a new e-book that encourages designers to move beyond familiar templates and conventional layouts to create more personality-driven websites.
-The book draws …
-Andy Clarke answers six questions about Standout Designs for the Web originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
-        <author>
-            <name>Geoff Graham</name>
         </author>
     </entry>
     <entry>
