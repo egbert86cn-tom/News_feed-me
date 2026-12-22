@@ -2,10 +2,762 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://egbert86cn-tom.github.io/News_feed-me/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-21T04:51:50.626Z</updated>
+    <updated>2026-12-22T05:03:33.660Z</updated>
     <generator>osmosfeed 1.18.1</generator>
     <link rel="alternate" href="https://egbert86cn-tom.github.io/News_feed-me/index.html"/>
     <link rel="self" href="https://egbert86cn-tom.github.io/News_feed-me/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[OpenAI发布了新模型GPT-Ada，比会写代码更恐怖的事情发生了]]></title>
+        <id>https://www.huxiu.com/article/4915707.html</id>
+        <link href="https://www.huxiu.com/article/4915707.html"/>
+        <updated>2026-12-22T04:58:59.000Z</updated>
+        <summary type="html"><![CDATA[OpenAI 正式推出OpenAI Voyager计划，并面向合作伙伴开放下一代通用基础模型 GPT-Ada。从芯片设计、GPU 内核优化，到游戏开发、物理工程和机器人控制，GPT-Ada 展现出了跨领域的通用能力。目前，只有少数企业和科研机构能受邀试用。OpenAI 会和它们一起解决实际难题。做芯片的 AM......
+本文来自微信公众号：JackCui，作者：JackCui，原文标题：《刚刚，OpenAI发布了新模型GPT-Ada，比会写代码更恐怖的事情发生了...》，头图来自：AI生成
+OpenAI 正式推出 OpenAI Voyager 计划，并面向合作伙伴开放下一代通用基础模型 GPT-Ada。
+从芯片设计、GPU 内核优化，到游戏开发、物理工程和机器人控制，GPT-Ada 展现出了跨领域的通用能力。
+目前，只有少数企业和科研机构能受邀试用。OpenAI 会和它们一起解决实际难题。做芯片的 AMD、做游戏的 Epic Games 都参与了早期测试。
+其中，机器人部分尤其值得关注。OpenAI 不仅展示了 GPT-Ada 在仿真和真机中的操作能力，还明确提出实时机器人 API（Real-time Robotics API）的合作方向。
+震惊瘫坐已经不够了，完全没地方可以瘫了！
+一、通用模型
+OpenAI 在仿真和真机中对模型进行了相同的 50 项任务评测，涵盖家庭和工业场景中的各类操作，包括使用钥匙打开挂锁、在运动的传送带上分拣积木等。
+您目前设备暂不支持播放
+GPT-Ada 在仿真和真机中的表现均超过 OpenAI 早期模型，同时展现出了对未见任务和物体的泛化能力。
+
+真机评测中，各模型的平均奖励随生成的 Token 数变化。
+
+内部仿真评测中，GPT-Ada 使用 Open-RUA 得分为 69.1，使用内部执行框架得分为 83.1。
+值得注意的是，演示中的仿真…]]></summary>
+        <author>
+            <name>JackCui©</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Opus5.6性能跑赢一切，但开发者等来了更多限制：还继续DeClaude吗？]]></title>
+        <id>https://www.huxiu.com/article/4915712.html</id>
+        <link href="https://www.huxiu.com/article/4915712.html"/>
+        <updated>2026-12-22T04:58:32.000Z</updated>
+        <summary type="html"><![CDATA[当地时间12月21日，Anthropic一口气发布Claude Opus 5.6和Sonnet 5.6。前者主打复杂编程、视觉理解和长时间自主工作，后者则面向日常编程和高频专业任务。两款模型的API价格均维持不变，Sonnet 5.6还直接成为Claude免费版的默认模型。新模型发布后，开发者社区迅速热闹起来......
+本文来自微信公众号： InfoQ ，作者：褚杏娟，原文标题：《Opus 5.6 性能跑赢一切，但开发者等来了更多限制：还继续DeClaude吗？》
+当地时间12月21日，Anthropic一口气发布Claude Opus 5.6和Sonnet 5.6。前者主打复杂编程、视觉理解和长时间自主工作，后者则面向日常编程和高频专业任务。两款模型的API价格均维持不变，Sonnet 5.6还直接成为Claude免费版的默认模型。
+新模型发布后，开发者社区迅速热闹起来。有人开始测试代码能力，有人拿它与GPT、Gemini对比，还有人直接感叹，这次升级的视觉和空间理解能力相当惊艳。
+但就在几天前，同一个社区还在发起一场声势不小的抵制运动：DeClaude。原因是Anthropic宣布限制外部用户使用Claude开展部分前沿AI研究，尤其是大语言模型预训练。开发者对此相当不满，有人宣布取消订阅，有人公开抵制，还有人专门创建了排除Anthropic的MITNC许可证。
+如今，新模型已经发布，抵制运动并没有一个明确的结束信号。更微妙的是，Anthropic并没有因为这场争议撤回限制。相反，Opus 5.6和Sonnet 5.6都带上了新的安全机制，一些正常研究已经被误伤。
+“我想让它帮忙设计花园，挑选适合在特定区域栽种的树种，结果被标记成了生物研究。”
+“我用Opus 5.6试了两道数学题：一道是判断一个忙碌海狸候选程序的停机行为（忙碌海狸项目本身已经得出结论），另一道是关于…]]></summary>
+        <author>
+            <name>极客邦科技InfoQ</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[教授用Astra抢发博士生课题，伯克利数学系大瓜，“丘成桐都组织800人用AI了”]]></title>
+        <id>https://www.huxiu.com/article/4915711.html</id>
+        <link href="https://www.huxiu.com/article/4915711.html"/>
+        <updated>2026-12-22T04:48:53.000Z</updated>
+        <summary type="html"><![CDATA[AI时代的博士生能有多惨？伯克利数学系最近上演了血淋淋的真实案例。伯克利一数学博士生自个儿花1年多时间证明的数学问题，被伯克利同系教授带着博士后用ChatGPT Astra一个周末抢先完成，最后还早于博士生10几小时挂上了arXiv。允悲！前情提要，这位教授此前就知道她在研究这个课题，但还是发来邮件，通知她自......
+本文来自微信公众号： 量子位 ，作者：关注前沿科技，原文标题：《教授用Astra抢发博士生课题！伯克利数学系大瓜，“丘成桐都组织800人用AI了”》
+AI时代的博士生能有多惨？伯克利数学系最近上演了血淋淋的真实案例。
+伯克利一数学博士生自个儿花1年多时间证明的数学问题，被伯克利同系教授带着博士后用ChatGPT Astra一个周末抢先完成，最后还早于博士生10几小时挂上了arXiv。
+允悲！
+前情提要，这位教授此前就知道她在研究这个课题，但还是发来邮件，通知她自己打算两周内发论文。
+据这名博士生透露，ChatGPT Astra最初为教授生成的数学证明，还引用了自己今年6月公开介绍研究成果的学术报告视频。
+眼看一年多的心血要打水漂，博士生试图为自己争取一些时间。
+万万没想到，教授在回复邮件时，还把丘成桐和来自中国的科研竞争搬了出来……
+一番邮件交锋过后，双方最终各自在arXiv上提交了论文——最终，教授团队比博士生早提交了约19个小时。
+这两天，整件事被加州理工学院教授Lior Pachter曝光。学术圈群情激愤，原帖浏览量已突破百万。
+而当事博士生公开的10页往来邮件，更是让不少同行看得血压飙升。
+
+AI时代的学术内卷，已经卷到了同系师生“争抢”的地步？
+博士生自己研究的课题，自己还得争取参与资格
+事件的当事人之一Josephine Hlavinka（下面我们用她的昵称Josie）是伯克利数学系一名四年级博士生，师从数学家David Nadler。
+另一方…]]></summary>
+        <author>
+            <name>量子位</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[美国最严芯片禁令来袭，黄仁勋发年终信：2027年重点发展太空算力（全文）]]></title>
+        <id>https://www.huxiu.com/article/4915702.html</id>
+        <link href="https://www.huxiu.com/article/4915702.html"/>
+        <updated>2026-12-22T04:25:11.000Z</updated>
+        <summary type="html"><![CDATA[当技术、监管与资本在同一个冬天交汇，这封简短的内部信，更像是一份写给员工、市场和华盛顿的说明书。当地时间2026年12月21日，英伟达CEO黄仁勋向全体员工发出年终内部信，CNBC随后独家刊发全文。就在同一天前后，三件事同时压在这家公司身上：持续数周的领导层风波尚未落幕；美国国会两院刚刚通过新一轮芯片出口管制......
+本文来自微信公众号： 每日天使 ，作者：科科
+
+当技术、监管与资本在同一个冬天交汇，这封简短的内部信，更像是一份写给员工、市场和华盛顿的说明书。
+
+当地时间2026年12月21日，英伟达CEO黄仁勋向全体员工发出年终内部信，CNBC随后独家刊发全文。就在同一天前后，三件事同时压在这家公司身上：持续数周的领导层风波尚未落幕；美国国会两院刚刚通过新一轮芯片出口管制立法；市场对AI资本开支能否兑现回报的争论进入最激烈的阶段。
+这封信很短，道歉、盘点产品、重申开放AI、展望太空计算，最后以一句"I'm all in"（我全力以赴）收尾。但如果只把它读成一封慰问信，会错过真正的问题：在个人信任裂痕、监管收紧、订单集中与叙事前移这几个变量同时存在时，英伟达的基本面到底由什么支撑，哪些风险已经落地，哪些仍然只是争议？
+本文不先把这封信放回五个变量中拆开看：风波本身、业绩底盘、政策立法、资本开支周期、技术路线与远期叙事。文末附黄仁勋年终信中英全文。
+01先复盘：过去一个月到底发生了什么
+要读懂信的开篇为什么是道歉，需要先把时间线摆正。以下事实来自英伟达公告、国会听证公开报道与媒体披露，其中涉及个人关系与芯片转运的部分仍处于调查阶段，相关方各有否认，不能写成既定结论。
+
+11月初：相关披露出现。黄仁勋被曝与新加坡云计算企业Megaspeed前高管Alice Huang存在个人关系；美方官员称该女子曾与中国情报机构有接触。Megaspeed被怀疑将英伟达先进芯片转运至中国，该…]]></summary>
+        <author>
+            <name>每日天使</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[浙江国资，两亿追投95后北大博士]]></title>
+        <id>https://www.huxiu.com/article/4915699.html</id>
+        <link href="https://www.huxiu.com/article/4915699.html"/>
+        <updated>2026-12-22T04:22:11.000Z</updated>
+        <summary type="html"><![CDATA[真格、欧莱雅都投过。拿到欧莱雅投资一年半后，未名拾光又拿到了浙江国资的两个亿投资。12月22日，生物活性创新原料企业未名拾光官宣完成C轮合计2亿元战略融资，由浙江省科技风险投资有限公司、浙江省创业投资集团有限公司和中国科技产业投资管理有限公司共同注资。当美妆行业早已不缺原料供应商，一家成立五年的公司，为什么能......
+本文来自微信公众号： 小饭桌 ，作者：关注科技的，编辑：张丽娟
+真格、欧莱雅都投过。
+拿到欧莱雅投资一年半后，未名拾光又拿到了浙江国资的两个亿投资。
+12月22日，生物活性创新原料企业未名拾光官宣完成C轮合计2亿元战略融资，由浙江省科技风险投资有限公司、浙江省创业投资集团有限公司和中国科技产业投资管理有限公司共同注资。
+当美妆行业早已不缺原料供应商，一家成立五年的公司，为什么能让全球美妆巨头和地方国资接连出手？
+两个95后博士的“冒险选题”
+未名拾光做的是生物活性原料，用合成生物加AI的方式，为美妆个护、医疗器械、功能性食品几个行业生产创新原料。
+创始人赵亚冉本科毕业于华南理工大学，2017年进入北京大学生命科学学院，师从邓兴旺院士攻读生物技术博士。联合创始人陈家悦则是他的实验室同学。
+2021年，还在读博的赵亚冉和陈家悦决定创业，成立未名拾光。两年后，他们参与完成的一项科研成果登上国际顶级学术期刊《Cell》。
+这项研究解决的是一个困扰科学界100多年的问题：植物究竟如何感知重力？
+120年前，科学家提出了著名的“淀粉-平衡石假说”，但背后的分子机制一直没有得到充分解释。赵亚冉和团队通过研究，揭示了植物感知重力的分子机制，为这一经典假说提供了分子层面的解释。
+从科研成果来看，这是一项颇有分量的突破。但对于赵亚冉而言，实验室里的研究并不是终点。
+在博士期间，他已经开始思考另一个问题：合成生物学能不能从医药领域走出来，进入消费品产业？
+当时，合成生物学正在成…]]></summary>
+        <author>
+            <name>小饭桌</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[实测HappyWan：稳定，比惊艳更值钱]]></title>
+        <id>https://www.huxiu.com/article/4915696.html</id>
+        <link href="https://www.huxiu.com/article/4915696.html"/>
+        <updated>2026-12-22T04:13:32.000Z</updated>
+        <summary type="html"><![CDATA[主场可能不是短剧。12月11日，蓝鲸新闻报道称，字节不打算直接发布外界一直在等的Seedance 3.0，而是会先推一个2.6版本，重点补齐长视频生成能力。它对标的，是三天前阿里刚刚发布的HappyWan——后者一次能生成45秒，而Seedance 2.5的单次上限是30秒。这多出来的15秒到底成色如何？我们......
+本文来自微信公众号： 极客公园 ，作者：汤一涛，编辑：靖宇，原文标题：《实测 HappyWan：稳定，比惊艳更值钱｜AI 上新》
+主场可能不是短剧。
+12月11日，蓝鲸新闻报道称，字节不打算直接发布外界一直在等的Seedance 3.0，而是会先推一个2.6版本，重点补齐长视频生成能力。它对标的，是三天前阿里刚刚发布的HappyWan——后者一次能生成45秒，而Seedance 2.5的单次上限是30秒。
+这多出来的15秒到底成色如何？我们在千问平台上按官方标准版规格（竖屏9:16、720p、开启原生音频），对HappyWan做了两段针对性实测。
+两段都只生成了1次，没有重复抽卡：
+一段是45秒黑帮故事《码头交换》，观察一次成片的稳定性；
+另一段是32秒、有17个参考素材的《相机的环球旅行》，测试多角色、多场景同时调度的能力。
+01
+45s的优点和缺点
+在最近举办的极客公园创新大会IF 2027上，即梦AI的Web产品负责人梁凇瑀和乱翻书主理人潘乱有一场对谈。他认为，短剧和营销对视频模型的核心要求，是能不能「稳定、可控地生成」。在此基础上成本越来越低、速度越来越快，因为它们追求的是规模效应。
+这个逻辑不难理解。偶尔出一两条好镜头意义不大，每次输入能不能稳稳按预期产出，应对快速变化的市场需求，才是关键。
+先看《码头交换》。这个故事发生在美国南方一座虚构的海滨城市，华裔女孩在那儿开改装车行，黑帮老大扣了她弟弟，逼她替自己开一晚车。
+由HappyWan生成的45…]]></summary>
+        <author>
+            <name>极客公园</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[第一批在网上教贵妇们开车的，已经年入上千万了]]></title>
+        <id>https://www.huxiu.com/article/4915694.html</id>
+        <link href="https://www.huxiu.com/article/4915694.html"/>
+        <updated>2026-12-22T04:12:19.000Z</updated>
+        <summary type="html"><![CDATA[你一定有过这样的时刻，驾照拿了好几年，本子封皮都磨旧了，真坐进驾驶座，手却只能攥着方向盘直冒汗。新手上路的胆怯，如今在小红书上成了一门暴利的生意，汽车陪驾。点击上方视频立即观看以下是本期视频脚本：坐在旁边看人开车，时薪200元。只看不开，还能比自己开车还多挣好几倍的钱？你一定有过这样的时刻，驾照拿了好几年，本......
+本文来自微信公众号： 深氪新消费 ，作者：视频组
+你一定有过这样的时刻，驾照拿了好几年，本子封皮都磨旧了，真坐进驾驶座，手却只能攥着方向盘直冒汗。
+新手上路的胆怯，如今在小红书上成了一门暴利的生意，汽车陪驾。
+点击上方视频立即观看
+以下是本期视频脚本：
+坐在旁边看人开车，时薪200元。
+只看不开，还能比自己开车还多挣好几倍的钱？
+你一定有过这样的时刻，驾照拿了好几年，本子封皮都磨旧了，真坐进驾驶座，手却只能攥着方向盘直冒汗。
+不敢变道，不敢上高架，不敢开夜路，倒车入库要来回挪五六次。
+明明考试一把过，真到了马路上，却像从来没学过开车一样。
+公安部的数据显示，2025年全国机动车驾驶人已达5.59亿名，当年新领证2051万人。
+3.66亿辆汽车保有量，证比车多1.6亿本。
+领了证不敢开的人，全国有大把。
+新手上路的胆怯，如今在小红书上成了一门暴利的生意，汽车陪驾。
+
+大家好，我是深氪主播，见微。深挖消费密码，氪定财富乾坤，欢迎收听深氪新消费。
+550块两小时，这门生意到底贵在哪里呢？
+咱们大多数人啊可能都觉得，教家里人开车小菜一碟。
+但现实往往是真坐到副驾驶上，你们两边的对话就变成了“你不看路呀？”“你转弯慢了知道吧？”“你刚才什么态度？”“说话不能好好说吗？”。
+不管是驾校还是家人，基本都只会告诉对方要怎么操作车辆，但很少能真的教会新手怎么判断路况，什么时候该干什么。
+而且大多数人可能都意识不到，旁边人的语气变化，会加重对方的紧张。
+这对开车的新手来说是很危险的。
+你想想，一个新手开车，最怕的是什么？
+不是开得慢。
+是出车祸，是被人按喇叭。
+驾校教练的脾气，大家都领教过。
+小红书上的陪驾生意里，学员里九成是都市女性，以老师、医生、白领为主，平时上班忙，谁也不想下班练车还要挨骂。
+这门生意的头部企业，一年能做出上千万的流水规模。
+所以你看，驾校教练还不如陪驾教练赚钱呢。
+在客群挖掘上，小红书的平台调性刚好对口。
+3亿月活，女性大约七成，一二线城市用户过半，超过七成用户有搜索行为。
+陪驾这种高客单、重信任、非标、需要大量"真实案例"才能说服人的服务，很适合这样的社区生态。
+“本本族”“不敢上路”“新手上路”这种场景词能精准捕获搜索这些信息的人。
+一条笔记解决一个具体问题，高架怎么并线，隧道怎么进出，雨天怎么跟车。
+用户询价之后，先做诊断，再推套餐，5到10节课，客单价两三千。
+笔记负责种草，私信负责留资，签约和付款又在其他平台完成。
+流量归平台，客户归商家，风险留给用户。
+因为国家压根就没有“汽车陪练”这个职业资格证。
+有陪练中心未取得许可，提供的车辆副驾驶没有制动踏板，陪练司机拿证两年、没有教练员资格，照样开门接单。
+市面上那些“10年教龄教练”，其实不少都是被驾校淘汰的临时工，或者租车行的伙计。
+出了事驾校学员少说还有驾校兜底，但陪驾学员就只能风险自担了。
+有些陪练合同里直接写着“撞了算你的”，因为学员本来就是法律认可的驾驶人。
+一个卖“安全感”的行业，本身却几乎没有任何准入门槛。
+这和职场陪跑、考研陪读、陪诊师的生意差不多，花钱买一段有人托底，不至于太过无措的陪同。
+其实每个人的人生里，都有很多次“第一次独自上路”的时刻。
+第一次独自住院，第一次独自搬家，第一次独自处理棘手的问题。
+我们都曾坐在属于自己的那个“驾驶座”上，手心冒汗，心跳加速，不知道前面的路好不好走。
+但是敢上路，其实就已经很厉害了。
+大家第一次开车都是怎么学会的呢，评论区聊起来！]]></summary>
+        <author>
+            <name>深氪新消费</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[DeepSeek即将收费，小白一个月顶多花几块钱]]></title>
+        <id>https://www.huxiu.com/article/4915687.html</id>
+        <link href="https://www.huxiu.com/article/4915687.html"/>
+        <updated>2026-12-22T04:00:43.000Z</updated>
+        <summary type="html"><![CDATA[DeepSeek终于要向普通用户收费了。一个多月前，DeepSeek开始限制每天的免费用量。一些用户聊着聊着，屏幕上就弹出一句“因服务器繁忙，使用额度已达上限”。在那段时间，两拨人围绕DeepSeek限额这个话题吵得不可开交。有人认为这是好事，因为限额不仅不会影响原本就走API的用户，还能减少DeepSeek......
+本文来自微信公众号： 字母AI ，作者：苗正
+DeepSeek终于要向普通用户收费了。
+一个多月前，DeepSeek开始限制每天的免费用量。一些用户聊着聊着，屏幕上就弹出一句“因服务器繁忙，使用额度已达上限”。
+在那段时间，两拨人围绕DeepSeek限额这个话题吵得不可开交。
+有人认为这是好事，因为限额不仅不会影响原本就走API的用户，还能减少DeepSeek的算力消耗。
+但对于那些习惯了用DeepSeek免费聊天的人来说，这可不算什么好消息。
+如今，付费的消息终于来了。据《晚点LatePost》报道，DeepSeek即将在网页和App端推出付费功能。
+免费额度用完了，还想接着聊，可以自己打开付费开关，聊多少，付多少钱。
+可这不禁让人想问了，为什么梁文锋宁可管普通用户收钱，也不肯开订阅呢？
+免费额度用完后需要花多少钱？
+据《晚点》报道，DeepSeek首次向普通用户收费，将参考现有的API价格。网页和App仍然默认免费，用户开启付费功能后，也可以随时切回免费模式。
+目前，具体上线日期、免费额度和付费用户能获得的额外权益都还没有公布。
+2025年2月6日，DeepSeek刚在春节期间走红。为了帮用户辨别真伪，DeepSeek在一份官方声明里列出了官网地址和正版App的开发者信息，还特意加了一行附注。
+“DeepSeek官方网页端与官方正版App内不包含任何广告和付费项目。”
+2026年5月，梁文锋在一场投资人交流会上，谈起了去年春节涌进DeepSeek的那批…]]></summary>
+        <author>
+            <name>字母AI</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[一个985高校学生的观察：被AI折叠的大学校园]]></title>
+        <id>https://www.huxiu.com/article/4915678.html</id>
+        <link href="https://www.huxiu.com/article/4915678.html"/>
+        <updated>2026-12-22T03:56:31.000Z</updated>
+        <summary type="html"><![CDATA[温渔七是一名985高校学软件工程的学生，今年是她上大学的第二年。外界总认为，大学生是最早拥抱AI的群体，软件工程和计算机专业的学生尤其如此。但真实的校园远比想象中的复杂。温渔七观察到，AI正在同一间教室里制造出不同的生活。有人每月付着几百元的订阅费，有人还不知道如何调用API。有人做着家教这种传统的兼职，每月......
+本文来自微信公众号：白鲸实验室，作者：温渔七，头图来自：AI生成
+温渔七是一名985高校学软件工程的学生，今年是她上大学的第二年。
+外界总认为，大学生是最早拥抱AI的群体，软件工程和计算机专业的学生尤其如此。但真实的校园远比想象中的复杂。
+温渔七观察到，AI正在同一间教室里制造出不同的生活。有人每月付着几百元的订阅费，有人还不知道如何调用API。有人做着家教这种传统的兼职，每月赚几百块，而另一些人已经人靠AI创业，在毕业前赚到十几万元，拿到大厂直通offer。
+技术的普及没有抹平差距，很可能让原有的能力、资源和选择被进一步放大。AI时代的大学校园，正在提前显露出新的分化。
+温渔七看完那篇刷屏的《模型一代》，认为文章描述的并不是她的生活。AI对大学教学体制带来的冲击固然存在，但她感觉自己更像是被一笔带过的普通人，是那些在其他城市用不上先进AI资源，还要找朋友借账号的人。
+以下是温渔七的亲历与观察。
+一、不是所有学计算机的人，都是AI老手
+我所在的软件工程包括计算机专业（两个专业很类似），大家几乎都默认，这个专业的学生肯定非常了解AI知识，能熟练使用Claude，Codex，一个人加上AI，已经有能力搭出前后端数据库完整的网站。
+但这套想象只属于头部学生，在他们之外依然存在大量新手。学校不会教这门课，同学也不会告诉你怎么科学上网，怎么用上海外的御三家。
+你甚至能从一个学生如何使用AI，看出他的信息获取能力和经济条件。坦白说，我是在今年11月才用上Codex的，…]]></summary>
+        <author>
+            <name>白鲸实验室</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[用价值投资看人生伴侣的选择]]></title>
+        <id>https://www.huxiu.com/article/4915679.html</id>
+        <link href="https://www.huxiu.com/article/4915679.html"/>
+        <updated>2026-12-22T03:54:02.000Z</updated>
+        <summary type="html"><![CDATA[人生中有很多重要的决策，比如选择什么样的专业、从事什么样的职业、到什么地方生活。但如果从一生的幸福程度来看，选择什么样的人作为人生伴侣，可能是其中最重要的决策之一。每年都有大量婚姻走向解体。民政部公布的数据显示，2025年，中国依法办理结婚登记676.5万对，办理离婚手续393.7万对。婚姻的风险也不限于离婚......
+本文作者：刘劲（刘劲系长江商学院会计与金融学教授、投资研究部主任），题图来自：视觉中国
+人生中有很多重要的决策，比如选择什么样的专业、从事什么样的职业、到什么地方生活。但如果从一生的幸福程度来看，选择什么样的人作为人生伴侣，可能是其中最重要的决策之一。
+每年都有大量婚姻走向解体。民政部公布的数据显示，2025年，中国依法办理结婚登记676.5万对，办理离婚手续393.7万对。婚姻的风险也不限于离婚。如果两个人长期生活在争吵、冷漠甚至恐惧之中，即使关系仍然维持，也可能承受很大的人生损失。婚姻可以创造巨大的价值，也可能长期消耗人生最珍贵的资源。
+投资一家企业，需要研究它能够创造什么价值，以及未来可能面临什么风险。选择一个可能共同生活几十年的人，同样需要认真判断。这两类决策都要在信息不充分的情况下，对一个不断变化的未来作出重要选择。
+价值投资关注的是长期创造价值的能力，也重视可能破坏这种价值的风险。用这一思路看婚姻，可以帮助我们区分眼前的吸引与长久相处的基础，判断两个人能否共同创造幸福，以及哪些问题可能破坏这种幸福。它也把婚前的选择与婚后的经营联系起来：两个人能否积累信任、相互支持，共同应对变化。
+人究竟在追求什么？
+人生的幸福大致可以从生存、爱与被爱、自由三个层次来理解。生存是基础，爱与被爱是幸福的社会属性，自由则使人能够按照自己的意愿生活。如果把幸福程度画成一条曲线，横轴是时间，纵轴是每个时点的幸福程度，那么值得追求的是曲线下面积的最大化。这意味着，既要珍惜…]]></summary>
+        <author>
+            <name>长江商学院</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[中小商超，别做自有品牌了]]></title>
+        <id>https://www.huxiu.com/article/4915676.html</id>
+        <link href="https://www.huxiu.com/article/4915676.html"/>
+        <updated>2026-12-22T03:42:53.000Z</updated>
+        <summary type="html"><![CDATA[近两年来，自有品牌成了商超经营里避不开的话题。很多超市经营者看到奥乐齐、山姆、盒马等企业自有品牌带来的巨大影响和良好效益，为了跳出价格内卷，不论规模大小，不少超市都跟着卷进了"模仿造品"的浪潮中。尼尔森IQ 12月3日的一份报告给出了一组自有品牌的数字，按过去两年有销售额月份估算并按销额加权，换算过来，自有品......
+本文来自微信公众号： 零售圈 ，作者：零售荆言
+近两年来，自有品牌成了商超经营里避不开的话题。
+很多超市经营者看到奥乐齐、山姆、盒马等企业自有品牌带来的巨大影响和良好效益，为了跳出价格内卷，不论规模大小，不少超市都跟着卷进了"模仿造品"的浪潮中。
+尼尔森IQ 12月3日的一份报告给出了一组自有品牌的数字，按过去两年有销售额月份估算并按销额加权，换算过来，自有品牌单品生命周期超过12个月的只有35.5%，24个月以上的仅剩8.7%。
+自有品牌，造出来很容易，但能驾驭自有品牌的企业，却是少数。
+01
+自有品牌的发展，已超出了商品本身
+12月16日，《复仇者联盟5》在国内上映，沃尔玛作为这部电影的中国市场联合推广合作伙伴，推出超百款主题商品，其中自有品牌沃集鲜与迪士尼联名占大头，覆盖零食、饮料、烘焙、奶制品、生鲜、调味料等品类。同时在五个城市打造了五家主题店，又借全城主题巡游和商场快闪店，给沃集鲜造足了声势。早在今年6月，沃尔玛中国与迪士尼中国官宣长期合作，首个项目以《玩具总动员5》上映为契机，那一次沃集鲜联名几十款食品和几十款沃尔玛独家的非食周边。
+顺着这种操作逻辑来看，沃尔玛的自有品牌早就不只局限在货架上的商品，而是与热点联通，成为年轻人愿意打卡、分享的时尚生活的组成部分。
+盒补补是盒马旗下的高端养生和健康品牌，目前在80多个城市的400多家盒马鲜生中设有直营店和专柜。入局茶叶前，采购负责人用了近一年时间跑全国产区，光龙坞茶镇就去了七八次，把茶叶这个非标商品…]]></summary>
+        <author>
+            <name>零售圈</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[智能手表到底是医疗设备，还是戴在手上的电子玩具？]]></title>
+        <id>https://www.huxiu.com/article/4915674.html</id>
+        <link href="https://www.huxiu.com/article/4915674.html"/>
+        <updated>2026-12-22T03:42:37.000Z</updated>
+        <summary type="html"><![CDATA[给父亲买块手表，比买血压计更好吗？到了年底，不少在外地工作的年轻人开始琢磨，春节回家应该给父母带点什么。以前是按摩椅、保健品、电动牙刷，现在又多了一个选择：智能手表。父亲有高血压，母亲睡眠不好，一块能够监测心率、血氧、睡眠甚至血压的手表，似乎正好能够解决子女的担忧。走进一家手机品牌的门店，销售人员打开手表上的......
+本文来自微信公众号： 锌消费研究中心 ，作者：俊俊
+给父亲买块手表，
+比买血压计更好吗？
+到了年底，不少在外地工作的年轻人开始琢磨，春节回家应该给父母带点什么。
+以前是按摩椅、保健品、电动牙刷，现在又多了一个选择：智能手表。
+父亲有高血压，母亲睡眠不好，一块能够监测心率、血氧、睡眠甚至血压的手表，似乎正好能够解决子女的担忧。
+走进一家手机品牌的门店，销售人员打开手表上的健康管理页面，心率曲线、睡眠报告、心电图、压力指数，一项项展示下来，很容易让人产生一种错觉：花几千块钱，就能把半个体检中心戴在手腕上。
+但广东医保部门最近出台的一项政策，给正在升温的智能穿戴健康市场提了个醒。
+12月1日，广东省医疗保障局发布《关于建立定点零售药店职工医保个人账户支付白名单制度的通知》，将于2027年1月1日起实施，有效期五年。
+按照公开报道披露的政策内容，普通血压计、血糖仪、血氧仪等医疗器械可以纳入支付范围，而以日常生活、运动健身等功能为主、医疗属性不强的智能手表、智能手环等穿戴设备，则被列入不予支付范围。
+这意味着，在广东的定点零售药店，消费者不能再指望用职工医保个人账户余额购买普通智能手表。
+当然，医保部门并没有否定智能手表的健康价值，也没有否定已经取得医疗器械注册证的相关产品。
+医疗器械注册与医保支付资格，本来就是两回事。
+但这项政策恰好提出了一个消费者长期以来没有弄明白的问题：一块能够测量十几项健康指标的智能手表，与一台只能测量血压的电子血压计，究竟哪一个更有医疗价…]]></summary>
+        <author>
+            <name>锌消费研究中心</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals]]></title>
+        <id>https://github.com/day50-dev/unrefuse</id>
+        <link href="https://github.com/day50-dev/unrefuse"/>
+        <updated>2026-12-22T03:39:25.000Z</updated>
+        <summary type="html"><![CDATA[Comments]]></summary>
+        <author>
+            <name>Hacker News</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Sitting Congress members have ties to Anthropic]]></title>
+        <id>https://kevinnbass.github.io/anthropic-network-money-congress/</id>
+        <link href="https://kevinnbass.github.io/anthropic-network-money-congress/"/>
+        <updated>2026-12-22T03:33:41.000Z</updated>
+        <summary type="html"><![CDATA[Comments]]></summary>
+        <author>
+            <name>Hacker News</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[宣布投建5万吨级新厂的听花酒：半年营收不足700万元]]></title>
+        <id>https://www.huxiu.com/article/4915668.html</id>
+        <link href="https://www.huxiu.com/article/4915668.html"/>
+        <updated>2026-12-22T03:28:19.000Z</updated>
+        <summary type="html"><![CDATA[即使酒水半年营收不足700万元，青海春天依然要为听花酒增加产能。近日，青海春天旗下的听花酒与四川成都邛崃市正式签署产业协作暨项目合作协议，成都国际酒类减害增益研究院同步启动组建。按照双方规划，未来五年，听花酒将在邛崃形成约5万吨相关酒类产能。南都湾财社-酒水新消费指数课题组注意到，这是青海春天摘帽之后，首次对......
+本文来自微信公众号： 湾酒观察 ，编辑：马建忠，作者：贝贝
+即使酒水半年营收不足700万元，青海春天依然要为听花酒增加产能。
+近日，青海春天旗下的听花酒与四川成都邛崃市正式签署产业协作暨项目合作协议，成都国际酒类减害增益研究院同步启动组建。按照双方规划，未来五年，听花酒将在邛崃形成约5万吨相关酒类产能。南都湾财社-酒水新消费指数课题组注意到，这是青海春天摘帽之后，首次对外披露的一笔重大投资。
+业界看来，半年卖不到700万元的听花酒做如此大的布局投资，其可能为听花酒增产外，还有为推出其他产品进行布局，但是在目前高端酒格局稳定，白酒动销较为困难的大背景下，听花酒增产并拓展市场，难度不低。
+对于这笔投资，资本市场并未认可。12月21日午盘收盘，青海春天报5.69元/股跌2.63%，午盘开盘后跌幅有所收窄。
+5万吨产能远超现有听花酒投放量
+对于今年上半年销售遇阻的听花酒而言，布局5万吨新产能引起了业界的广泛关注。
+据南都湾财社了解，目前听花酒的生产，主要是青海春天委托宜宾听花酒业发展有限公司（二者没有关联关系）生产，虽然后者具体产能并未披露，但是，听花酒的市场销售是实行限量配额制。根据此前青海春天规划，2025年至2035年向国内市场交付总产量3万吨，即每年投放不超过3000吨。
+业界判断，若新增的五万吨产能完全落地，并全部满产释放，将远远超过产品现有的投放量，或与听花酒现有市场控量策略相悖，因此，这五万吨新增产能或为其他产品做准备。
+不过与青海春天高调宣布新增产能相比，该公司白酒业务出现大幅下滑情况。
+据南都湾财社了解，今年上半年，青海春天酒水快消品业务收入684.12万元，同比骤降91.42%，这一业务管线主要系指听花酒。按听花酒基础款渠道结算价约3900元/瓶推算，上半年产品全渠道出货量约1715瓶。
+这一销售数据的背后，或与听花酒去年年末“突击增收”有关。2025年，青海春天酒水业务收入1.22亿元，同比大增163.74%。业界分析认为，结合2025年酒水约1.22亿元收入来看，去年末青海春天对渠道压货后，渠道库存尚未完全消化，终端动销困难，因此2026年上半年的“断崖式”下跌，很可能是渠道仍在为去年末的冲刺进行“买单”。
+除了“冲刺”收入外，今年听花酒销售断崖式下降还与酒水基础环境有关，今年白酒进入深度调整和渠道出清阶段，大部分上市公司营收和归母净利润“双下滑”，消费者对高端酒支付意愿走弱。酒类行业分析师肖竹青向南都湾财社记者表示，目前国内白酒行业格局已经固化，名酒的品牌信任根基深厚等情况下，听花酒未来的市场前景并不乐观。
+酒不好卖转投算力？短期业绩或难支撑保壳
+实际上，听花酒作为青海春天的主力白酒产品，系该公司在白酒上升周期时布局的业务，并且在股票“上星戴帽”（即退市风险警示）期间，被寄予了保壳的希望。
+不过，在白酒整体“缩量”之下，青海春天做了后手准备：投向了算力这一风口。
+2026年前三季度，青海春天营业收入1.22亿元，同比下降42.38%；归母净利润亏损5877.90万元，亏损金额同比增加5594.73万元。单看三季度，公司营收6335.57万元，较二季度环比增长314.13%。
+但这个拐点与酒水无关。根据南都湾财社记者此前报道，今年7月，青海春天以830万元受让新疆逸炫智算科技有限公司51%股权，切入AI算力服务，三季度算力业务并表，这一动作直接拉动了营收的环比暴增。上交所随即下发问询函，核心问题直指这笔新增收入的“成色”。
+对此，青海春天在相关回函中表示，收购算力企业相关的问题由于涉及的内容较多，“为确保公司回复内容的准确和完整，待公司和年审会计师对有关事项进行核实后回复”。
+业界认为，青海春天跨界算力，是当下人工智能、算力热潮之下的一次布局，同时也是消费类企业的另外一种“市值管理”的选择，尤其在今年，青海春天前三季度仅1.22亿元营收，且酒水业务不见起色的情况下，压住相对容易实现产出的算力领域，被看作是一场“保壳”的选择。不过，有证券分析人士认为，目前算力领域尚处于初级阶段，青海春天今年要依靠该业务增收保壳，仍具备较大难度。
+对于青海春天大手笔投建5万吨新增产能，你怎么看？欢迎来评论区聊聊。]]></summary>
+        <author>
+            <name>湾酒观察</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[通信大厂，留不住年轻人]]></title>
+        <id>https://www.huxiu.com/article/4915667.html</id>
+        <link href="https://www.huxiu.com/article/4915667.html"/>
+        <updated>2026-12-22T03:26:56.000Z</updated>
+        <summary type="html"><![CDATA[前几天和一个粉丝小伙伴聊天，他告诉我他从华为离职了。我有点意外。这个粉丝去年985硕士毕业，是在我的建议和推荐下，进的华为。当时他还挺高兴的，觉得找了一个不错的归宿。没想到，就干了一年，提主动离职了。无独有偶，今年早些时候，我和曾经以“天才少年”身份进入华为的宁博宇聊天，他也告诉我，他要离开华为，去国外读博士......
+本文来自微信公众号： 鲜枣课堂 ，作者：小枣君
+前几天和一个粉丝小伙伴聊天，他告诉我他从华为离职了。
+我有点意外。这个粉丝去年985硕士毕业，是在我的建议和推荐下，进的华为。当时他还挺高兴的，觉得找了一个不错的归宿。
+没想到，就干了一年，提主动离职了。
+无独有偶，今年早些时候，我和曾经以“天才少年”身份进入华为的宁博宇聊天，他也告诉我，他要离开华为，去国外读博士后。（后来他去了瑞典皇家理工学院。）
+我突然意识到，最近这几年，我认识的好多小伙伴，都从通信大厂离职了。这个大厂当然不止华为，也包括中兴，还有三大运营商。
+这确实是一个比较特别的现象。通信大厂，好像越来越留不住年轻人了。
+█时代变迁，两代人的不同选择
+二十年前，情况并不是这样的。
+我们那一代人（80、90后，通信相关专业），大学毕业后，首选的就业单位，就是通信大厂，尤其是华为、中兴、三大运营商，或者爱立信、诺基亚、高通这样的外企。
+如果能进这样的公司，基本上就像抱到了铁饭碗，感觉人生就很成功了。不仅收入待遇高于同龄人，在亲友那边也会很有“面子”。
+一旦进入这样的公司，似乎就要在这里干一辈子。主动离职？想都不会想，除非家里有家族事业要回去继承。
+我清楚记得，当时我在中兴上班，每次在公司门口打车，司机都会说：“你在中兴上班吧？工资很高吧？”
+那时候的通信行业，还是非常吃香的。通信、电子和计算机专业，是理工科高中生最向往的专业，分数线也是最高的。
+且不说2G时代，2005年之后，移动互联网爆发，智能手机普…]]></summary>
+        <author>
+            <name>鲜枣课堂</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[最好的AI，抛弃了普通人]]></title>
+        <id>https://www.huxiu.com/article/4915665.html</id>
+        <link href="https://www.huxiu.com/article/4915665.html"/>
+        <updated>2026-12-22T03:23:31.000Z</updated>
+        <summary type="html"><![CDATA[前沿模型售价已破亿，先进生产力逐渐“贵族化”。过去几年，AI最令人兴奋的一件事，或许是技术进步正在不断拉平人与人之间的能力差距。一个普通人每个月花几十到几百美元，就能用上硅谷科技巨头每天都在使用的顶尖模型。虽然算力额度、使用频率存在差异，但至少在智能水平上，大家面对的是同一代技术。但这种局面，很可能会永远成为......
+本文来自微信公众号： Odaily ，作者：Azuma
+前沿模型售价已破亿，先进生产力逐渐“贵族化”。
+过去几年，AI最令人兴奋的一件事，或许是技术进步正在不断拉平人与人之间的能力差距。
+一个普通人每个月花几十到几百美元，就能用上硅谷科技巨头每天都在使用的顶尖模型。虽然算力额度、使用频率存在差异，但至少在智能水平上，大家面对的是同一代技术。
+但这种局面，很可能会永远成为过去时了。
+12月21日晚间，OpenAI正式推出了一项面向企业和研究机构的全新合作计划OpenAI Voyager，首个通过该计划提供的模型，正是此前尚未公开的GPT-Ada。这个模型究竟有多强？OpenAI给出的案例颇为惊人——在芯片设计领域，GPT-Ada已经能够从零开始设计复杂的64位RISC-V CPU核。在OpenAI的测试中，其合格设计的平均估算吞吐量达到参考核的5倍，而GPT-6.3 Astra的这一数字仅为2.1倍。
+OpenAI同步披露，AMD已经通过Voyager使用GPT-Ada参与了芯片设计。AMD方面亦就此表示：“通过Voyager使用的GPT-Ada，在复杂芯片设计任务中展现了我们以往使用其他模型无法实现的能力。”
+
+除芯片设计外，OpenAI还展示了该模型在GPU内核优化、软件工程、游戏开发等领域的迭代级强大能力。
+但问题在于，这些能力暂时并不向普通用户开放。OpenAI明确表示，Voyager将仅向经过筛选的企业和研究机构开放，合作伙伴不仅可以使用GPT-A…]]></summary>
+        <author>
+            <name>Odaily©</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[信达生物的两张价签，为什么肯开出14.4亿美元？]]></title>
+        <id>https://www.huxiu.com/article/4915652.html</id>
+        <link href="https://www.huxiu.com/article/4915652.html"/>
+        <updated>2026-12-22T02:52:46.000Z</updated>
+        <summary type="html"><![CDATA[信达越有钱，股东越得仔细看它挑项目的眼光。毕竟，创新药公司最擅长给研发项目算出一个惊人的远期市场，最难估准的，往往是病人愿意掏多少钱。美国加州弗里蒙特，一家叫Rani的公司，给自己和信达生物刚刚谈成的生意发了篇新闻稿。在这份12月10日发布的英文稿里，有两处颇有意思。写到自己要付给信达多少钱，Rani用了一个......
+本文来自微信公众号： 陆玖商业评论 ，作者：开开
+
+信达越有钱，股东越得仔细看它挑项目的眼光。毕竟，创新药公司最擅长给研发项目算出一个惊人的远期市场，最难估准的，往往是病人愿意掏多少钱。
+
+美国加州弗里蒙特，一家叫Rani的公司，给自己和信达生物刚刚谈成的生意发了篇新闻稿。
+在这份12月10日发布的英文稿里，有两处颇有意思。写到自己要付给信达多少钱，Rani用了一个很省事的说法，一笔首付款。写到自己有机会从信达手里拿多少钱，数字精确到了小数点后两位，14.4亿美元，英文原文是1.44 billion。
+翻到这家公司交给美国证券交易委员会的8-K文件，在披露重大协议的第一节，省掉的那个数字找到了。
+100万美元。
+同一份协议，中国药企一头收钱，一头有可能付钱。把两个数直接相除，差了1440倍。谁要据此判断信达创始人俞德超做了一笔赔本买卖，恐怕也跟把14.4亿美元算成信达出海收入的人一样，看漏了合同里最要紧的几行字。
+信达交给美国人的，是一款已经在中国卖的药，换一种方式进入人体的机会。它给自己留下的，则是今后最多再挑八个靶点，决定要不要用这家美国公司的技术。
+一家过去靠把药卖给别人来证明自己研发能力的中国药企，开始认真盘算，什么样的技术值得自己掏钱买了。
+01
+一年只打四次针，
+还有必要改成口服吗？
+这笔生意的主角，叫匹康奇拜单抗，商品名信美悦。就在上个月，信达宣布，这款药首次进入国家医保药品目录。到了美国合作伙伴手里，它多了一项任务，试试看能不能装进一颗胶囊…]]></summary>
+        <author>
+            <name>陆玖商业评论</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[美国331票对0票，芯片封锁正在进入新阶段，对中国的影响却越来越小]]></title>
+        <id>https://www.huxiu.com/article/4915653.html</id>
+        <link href="https://www.huxiu.com/article/4915653.html"/>
+        <updated>2026-12-22T02:52:19.000Z</updated>
+        <summary type="html"><![CDATA[美国国会对中国芯片产业的限制，再次向前推进了一步。这次有两个细节值得关注。一个是美国国会的投票结果：331票赞成，零票反对。另一个是华尔街的反应：英伟达股价不跌反涨。当地时间12月21日，美国众议院以331比0的压倒性票数，通过《2026年出口管制现代化法案》。此前，参议院已在周末通过该法案。如今，法案被送到......
+本文来自微信公众号： 心智观察所 ，作者：心智观察所
+美国国会对中国芯片产业的限制，再次向前推进了一步。这次有两个细节值得关注。
+一个是美国国会的投票结果：331票赞成，零票反对。
+另一个是华尔街的反应：英伟达股价不跌反涨。
+当地时间12月21日，美国众议院以331比0的压倒性票数，通过《2026年出口管制现代化法案》。此前，参议院已在周末通过该法案。如今，法案被送到特朗普案头，等待总统签署。
+这份长达98页的法案，将进一步限制中国企业获得美国先进计算芯片和半导体制造设备的能力，并扩大国会对美国政府出口许可的监督权。
+在华盛顿，两党议员难得地达成一致。在华尔街，这场声势浩大的立法行动，却没有激起多少波澜。中美科技竞争正在发生的变化。
+331票背后，美国政治的一个新共识
+此次众议院投票中，166名共和党议员和165名民主党议员投了赞成票，另有101名议员没有参加投票。参议院此前则通过一致同意程序放行了法案。
+美国国会并不缺少党争。就在不久前，这些芯片管制条款原本被放在年度国防授权法案中，却因为伊朗问题的拨款等分歧，迟迟无法推进。最后，议员们干脆把芯片管制条款单独拿出来，组成一份法案，在国会休会前迅速通过。
+两党可以为国防预算中的其他问题争执不休，却愿意把限制中国获取先进半导体技术单独拎出来，以最快的速度完成立法。至少在本届国会，限制中国获取先进计算技术，已经成为一个跨越党派分歧的政策议题。
+法案的核心内容之一，是收窄美国商务部批准先进芯片对华出口的权限。对于…]]></summary>
+        <author>
+            <name>心智观察所©</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[拦了大半年，亚马逊终于向外部AI购物助手开门]]></title>
+        <id>https://www.huxiu.com/article/4915640.html</id>
+        <link href="https://www.huxiu.com/article/4915640.html"/>
+        <updated>2026-12-22T02:37:03.000Z</updated>
+        <summary type="html"><![CDATA[与外部AI购物助手周旋了大半年，亚马逊终于谈成了一笔合作。亚马逊周一宣布与个人AI助手Instinct达成协议，将亚马逊商品推荐接入Instinct，其中也包括品牌和卖家付费购买的商品广告。这扇门开得很有分寸。用户需要在本次提问或此前对话中表达过在亚马逊购物的偏好，才会看到相关推荐。亚马逊商品也不会与其他零售......
+本文来自微信公众号： 品牌工厂BrandsFactory ，作者：刘宪
+与外部AI购物助手周旋了大半年，亚马逊终于谈成了一笔合作。
+亚马逊周一宣布与个人AI助手Instinct达成协议，将亚马逊商品推荐接入Instinct，其中也包括品牌和卖家付费购买的商品广告。
+这扇门开得很有分寸。用户需要在本次提问或此前对话中表达过在亚马逊购物的偏好，才会看到相关推荐。亚马逊商品也不会与其他零售商的商品并列展示。
+消费者选中商品后，仍要跳转至亚马逊网站或App，才能继续了解并完成购买。
+此前，Instinct同样被亚马逊挡在门外。如今双方达成合作，意味着亚马逊开始通过正式协议接待外部购物助手。商品怎样推荐、广告如何出现、订单在哪里完成，也都有了约定。
+01
+为什么先选Instinct？
+Instinct是今年个人AI助手创业潮中最受关注的公司之一。
+它由前Sierra员工Noah Shinn创办，今年8月在硅谷走红。用户可以发短信或打电话，让它处理购物、预订等日常事务。据The Aisle报道，公司累计融资13.5亿美元，最近一轮估值达到100亿美元。
+但资金充裕的Instinct，也不得不面对Meta的Muse，以及OpenAI、Anthropic等对手。接入亚马逊，让它多了一份和诸强对抗的筹码。
+按照新流程，如果用户指定在亚马逊购物，或者此前表达过这种偏好，Instinct就能向亚马逊获取商品推荐。亚马逊发言人表示，Instinct会跨对话记住用户的购物偏好。
+这…]]></summary>
+        <author>
+            <name>品牌工厂</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[郑钦文做VC了]]></title>
+        <id>https://www.huxiu.com/article/4915639.html</id>
+        <link href="https://www.huxiu.com/article/4915639.html"/>
+        <updated>2026-12-22T02:36:45.000Z</updated>
+        <summary type="html"><![CDATA[完成首笔投资。报道/投资界PEdaily这要从最新一笔融资说起。昨日（12月21日），具身大脑公司中科第五纪宣布连续完成A3轮及Pre-B轮融资，正式跻身独角兽行列。至此，身后投资人阵容一一浮现。而通过天眼查穿透，我们看到股东名单当中一个意外的面孔——淘蜜国际体育产业有限公司（简称“淘蜜体育”）。该企业由邓芳......
+本文来自微信公众号： 投资界 ，作者：吴琼，原文标题：《独家| 郑钦文做VC了》
+完成首笔投资。
+报道/投资界PEdaily
+这要从最新一笔融资说起。
+昨日（12月21日），具身大脑公司中科第五纪宣布连续完成A3轮及Pre-B轮融资，正式跻身独角兽行列。至此，身后投资人阵容一一浮现。
+而通过天眼查穿透，我们看到股东名单当中一个意外的面孔——淘蜜国际体育产业有限公司（简称“淘蜜体育”）。该企业由邓芳、郑建坪二人持有。公开信息显示，他们是知名网球运动员郑钦文的父母。据悉，淘蜜体育正是郑钦文的家族办公室平台。
+换言之，郑钦文开始闯入VC圈。
+VC圈新面孔
+郑钦文身影浮现
+VC初体验，郑钦文投向当下最火的赛道。
+她此番出手的公司，来头不小——成立于2024年底，中科第五纪由中国科学院自动化研究所博士刘年丰带队，聚焦具身大脑。短短两年时间，中科第五纪已完成11轮融资，身后集结一支长长的投资人队伍。
+当中，最为关注的还是郑钦文家办——天眼查显示，湖北淘蜜国际体育产业有限公司成立于2022年6月，位于湖北武汉。公司受益自然人中，包括邓芳、郑建坪和郑祥玲——公开信息显示，前两位分别是郑钦文的母亲、父亲。
+正是通过淘蜜体育，一张隐秘投资版图铺开。投资界发现，淘蜜体育对外投资了淘米蜜（武汉）国际文化体育发展有限公司，后者同样是郑钦文家族企业。进一步穿透，我们看到中科第五纪的身影。
+天眼查勾勒了这条投资路线：淘米蜜（武汉）对外投资了深圳卓源星智创业投资合伙企业（有限合伙）；随后…]]></summary>
+        <author>
+            <name>投资界</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Anthropic and Opus 5.6 safeguards block researching your own family tree]]></title>
+        <id>https://news.ycombinator.com/item?id=51000903</id>
+        <link href="https://news.ycombinator.com/item?id=51000903"/>
+        <updated>2026-12-22T02:25:42.000Z</updated>
+        <summary type="html"><![CDATA[Comments]]></summary>
+        <author>
+            <name>Hacker News</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[How to Build a Typosquatting Checker for Your Domain in Python]]></title>
+        <id>https://www.freecodecamp.org/news/build-a-typosquatting-checker-in-python/</id>
+        <link href="https://www.freecodecamp.org/news/build-a-typosquatting-checker-in-python/"/>
+        <updated>2026-12-22T02:19:35.000Z</updated>
+        <summary type="html"><![CDATA[In May 2026, the FBI published a list of 36 fake domains made to look like the official FIFA World Cup sites. Some used a different ending, like fifa.click. Others added a word, like jobs-fifa.com. If]]></summary>
+        <author>
+            <name>Furqan Ashraf</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[DeepSeek prices may be causing Anthropic to influence government regulations]]></title>
+        <id>https://mutable.cc/blog/deepseek-is-crushing-anthropic/</id>
+        <link href="https://mutable.cc/blog/deepseek-is-crushing-anthropic/"/>
+        <updated>2026-12-22T02:18:16.000Z</updated>
+        <summary type="html"><![CDATA[Comments]]></summary>
+        <author>
+            <name>Hacker News</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Kimi K3.2 Flash]]></title>
+        <id>https://www.kimi.ai/blog/kimi-k3-2-flash</id>
+        <link href="https://www.kimi.ai/blog/kimi-k3-2-flash"/>
+        <updated>2026-12-22T02:10:43.000Z</updated>
+        <summary type="html"><![CDATA[Comments]]></summary>
+        <author>
+            <name>Hacker News</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[不懂侨乡，就不懂梁杰财的人生选择]]></title>
+        <id>https://www.huxiu.com/article/4915581.html</id>
+        <link href="https://www.huxiu.com/article/4915581.html"/>
+        <updated>2026-12-22T00:53:09.000Z</updated>
+        <summary type="html"><![CDATA[前天熊师傅在公号上发了一篇《梁杰财安葬：侨乡之子家在海上，青山埋骨便是家乡》。他截了个图，图里那人说，梁杰财葬在异乡，“多年后扫墓的人都不会有”。熊师傅举了一连串例子来反驳，比如英国纽尔斯尔有北洋水师士兵的墓，这些水兵过来接船时不幸病逝在英国。一百多年了，墓好好的，清明的时候也有华人过来祭奠。大清留美幼童也有......
+本文来自微信公众号： 那些原本是废话的常识 ，作者：叶克飞
+前天熊师傅在公号上发了一篇《梁杰财安葬：侨乡之子家在海上，青山埋骨便是家乡》。他截了个图，图里那人说，梁杰财葬在异乡，“多年后扫墓的人都不会有”。
+熊师傅举了一连串例子来反驳，比如英国纽尔斯尔有北洋水师士兵的墓，这些水兵过来接船时不幸病逝在英国。一百多年了，墓好好的，清明的时候也有华人过来祭奠。大清留美幼童也有在美国病逝的，墓也还在，容闳先生的墓也在美国，时不时有人祭扫。熊师傅还说，美国土地私有制，“买一块墓地，这块地它一直都归你，不需要20年续费一次。”
+熊师傅说得很对，他在文中还提到一句，关于梁杰财的人生愿望：“这就是恩平何以为侨乡，内陆身份的有些人可能会对这种做法难以理解，但是他们出去就是为了拿身份，就是为了接孩子家人出去，这件事没有什么丢人的。”
+我昨天在公号里说，我一直都认为，在中国，侨乡和非侨乡，几乎是两个世界的差别。
+几年前我在网上见到一个开平加拿大村的短视频，这个本名耀华坊的村子由多座百年洋楼组成，钢筋混凝土建筑，中西合璧，是开平乡间的典型景致。之所以叫“加拿大村”，是因为它是旅加华侨在一百年前所兴建的新村。1950年代，村民陆续迁往加拿大，不再回来，村子变成了无人村，不过建筑历经风霜，仍然保存完好。
+
+加拿大村（资料图）
+那个短视频的评论区里，有一个来自内陆省份的IP说“肯定是假的，一百年前中国农村不可能有这样的房子！”后来珠三角网友们纷纷贴出本地乡间老建筑，他终于不吭声了。
+很…]]></summary>
+        <author>
+            <name>那些原本是废话的常识</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS]]></title>
+        <id>https://mesmer.tools/free-tools/tts-generator</id>
+        <link href="https://mesmer.tools/free-tools/tts-generator"/>
+        <updated>2026-12-22T00:48:53.000Z</updated>
+        <summary type="html"><![CDATA[Comments]]></summary>
+        <author>
+            <name>Hacker News</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you]]></title>
+        <id>https://simonwillison.net/2026/Dec/21/claude-5-6/</id>
+        <link href="https://simonwillison.net/2026/Dec/21/claude-5-6/"/>
+        <updated>2026-12-22T00:09:39.000Z</updated>
+        <summary type="html"><![CDATA[Comments]]></summary>
+        <author>
+            <name>Hacker News</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Opus 5.6 blocks any research in number theory and algebraic geometry]]></title>
+        <id>https://twitter.com/littmath/status/2135122318204526837</id>
+        <link href="https://twitter.com/littmath/status/2135122318204526837"/>
+        <updated>2026-12-21T23:59:00.000Z</updated>
+        <summary type="html"><![CDATA[Comments]]></summary>
+        <author>
+            <name>Hacker News</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Apple Container (2025)]]></title>
+        <id>https://github.com/apple/container</id>
+        <link href="https://github.com/apple/container"/>
+        <updated>2026-12-21T23:42:42.000Z</updated>
+        <summary type="html"><![CDATA[Comments]]></summary>
+        <author>
+            <name>Hacker News</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA["I can't give you that tokenizer"]]></title>
+        <id>https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1</id>
+        <link href="https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1"/>
+        <updated>2026-12-21T23:34:20.000Z</updated>
+        <summary type="html"><![CDATA[Comments]]></summary>
+        <author>
+            <name>Hacker News</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[IACR Board Statement on AI and the Future of Open Cryptographic Research]]></title>
+        <id>https://iacr.org/policy/ai_statement.html</id>
+        <link href="https://iacr.org/policy/ai_statement.html"/>
+        <updated>2026-12-21T22:56:11.000Z</updated>
+        <summary type="html"><![CDATA[Comments]]></summary>
+        <author>
+            <name>Hacker News</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[macOS Golden Gate 27.3.1 Released]]></title>
+        <id>https://support.apple.com/en-us/150285</id>
+        <link href="https://support.apple.com/en-us/150285"/>
+        <updated>2026-12-21T20:56:46.000Z</updated>
+        <summary type="html"><![CDATA[Comments]]></summary>
+        <author>
+            <name>Hacker News</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[GNM – Google's new open-source 3D digital human head engine]]></title>
+        <id>https://google.github.io/GNM/</id>
+        <link href="https://google.github.io/GNM/"/>
+        <updated>2026-12-21T20:41:55.000Z</updated>
+        <summary type="html"><![CDATA[Comments]]></summary>
+        <author>
+            <name>Hacker News</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Upload your agent logs to accelerate open-source LLM research]]></title>
+        <id>https://commontraces.org/</id>
+        <link href="https://commontraces.org/"/>
+        <updated>2026-12-21T19:52:37.000Z</updated>
+        <summary type="html"><![CDATA[Comments]]></summary>
+        <author>
+            <name>Hacker News</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Opus 5.6 and Sonnet 5.6]]></title>
+        <id>https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6</id>
+        <link href="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"/>
+        <updated>2026-12-21T19:36:02.000Z</updated>
+        <summary type="html"><![CDATA[Comments]]></summary>
+        <author>
+            <name>Hacker News</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Nvidia and SpaceXSI Join the Frontier Model Forum]]></title>
+        <id>https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/</id>
+        <link href="https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/"/>
+        <updated>2026-12-21T19:10:16.000Z</updated>
+        <summary type="html"><![CDATA[Comments]]></summary>
+        <author>
+            <name>Hacker News</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Git 2.98]]></title>
+        <id>https://blog.github.com/open-source/git/highlights-from-git-2-98/</id>
+        <link href="https://blog.github.com/open-source/git/highlights-from-git-2-98/"/>
+        <updated>2026-12-21T18:24:44.000Z</updated>
+        <summary type="html"><![CDATA[Comments]]></summary>
+        <author>
+            <name>Hacker News</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Lost John le Carré novella featuring George Smiley discovered in Oxford]]></title>
+        <id>https://www.theguardian.com/books/2026/dec/10/lost-john-le-carre-novella-featuring-george-smiley-at-his-most-subtle-discovered-in-oxford</id>
+        <link href="https://www.theguardian.com/books/2026/dec/10/lost-john-le-carre-novella-featuring-george-smiley-at-his-most-subtle-discovered-in-oxford"/>
+        <updated>2026-12-21T18:23:27.000Z</updated>
+        <summary type="html"><![CDATA[Comments]]></summary>
+        <author>
+            <name>Hacker News</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Google Antigravity on Android and iOS]]></title>
+        <id>https://antigravity.google/blog/antigravity-mobile/</id>
+        <link href="https://antigravity.google/blog/antigravity-mobile/"/>
+        <updated>2026-12-21T17:48:14.000Z</updated>
+        <summary type="html"><![CDATA[Comments]]></summary>
+        <author>
+            <name>Hacker News</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Pi Roam]]></title>
+        <id>https://pi.dev/roam</id>
+        <link href="https://pi.dev/roam"/>
+        <updated>2026-12-21T17:05:56.000Z</updated>
+        <summary type="html"><![CDATA[Comments]]></summary>
+        <author>
+            <name>Hacker News</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[4k malicious agent skills on skills.sh deliver a Windows infostealer]]></title>
+        <id>https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/</id>
+        <link href="https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"/>
+        <updated>2026-12-21T15:50:02.000Z</updated>
+        <summary type="html"><![CDATA[Comments]]></summary>
+        <author>
+            <name>Hacker News</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Darktable 5.8]]></title>
+        <id>https://www.darktable.org/2026/12/darktable-5.8.0-released/</id>
+        <link href="https://www.darktable.org/2026/12/darktable-5.8.0-released/"/>
+        <updated>2026-12-21T14:25:54.000Z</updated>
+        <summary type="html"><![CDATA[Comments]]></summary>
+        <author>
+            <name>Hacker News</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[OpenAI Voyager]]></title>
+        <id>https://openai.com/index/voyager/</id>
+        <link href="https://openai.com/index/voyager/"/>
+        <updated>2026-12-21T13:58:01.000Z</updated>
+        <summary type="html"><![CDATA[Comments]]></summary>
+        <author>
+            <name>Hacker News</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[GPT‑Ada helps physicists make progress on decades-old problems]]></title>
+        <id>https://openai.com/index/gpt-ada-physics/</id>
+        <link href="https://openai.com/index/gpt-ada-physics/"/>
+        <updated>2026-12-21T13:56:21.000Z</updated>
+        <summary type="html"><![CDATA[Comments]]></summary>
+        <author>
+            <name>Hacker News</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Show HN: Free EU stock prices API thanks to EU reg. MiFID II]]></title>
+        <id>https://sparcero.com/apis/eu-uk-exchanges/</id>
+        <link href="https://sparcero.com/apis/eu-uk-exchanges/"/>
+        <updated>2026-12-21T08:55:01.000Z</updated>
+        <summary type="html"><![CDATA[Comments]]></summary>
+        <author>
+            <name>Hacker News</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[当保险公司开始给机器人算账]]></title>
         <id>https://www.huxiu.com/article/4915247.html</id>
@@ -994,6 +1746,16 @@ MSCI中国年均盈利增速约6%（2026年）11.6%（2028—2030年均）
         </author>
     </entry>
     <entry>
+        <title type="html"><![CDATA[A Plan 9-Style OS on a Teensy, and My Plan to Make It a Phone [video]]]></title>
+        <id>https://www.youtube.com/watch?v=4_C30Rx6row</id>
+        <link href="https://www.youtube.com/watch?v=4_C30Rx6row"/>
+        <updated>2026-12-21T00:48:09.000Z</updated>
+        <summary type="html"><![CDATA[Comments]]></summary>
+        <author>
+            <name>Hacker News</name>
+        </author>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography]]></title>
         <id>https://danclark.org/blog/anthropic-verified-ai-guardrails</id>
         <link href="https://danclark.org/blog/anthropic-verified-ai-guardrails"/>
@@ -1048,6 +1810,16 @@ MSCI中国年均盈利增速约6%（2026年）11.6%（2028—2030年均）
         <id>https://arxiv.org/abs/2611.34923</id>
         <link href="https://arxiv.org/abs/2611.34923"/>
         <updated>2026-12-20T22:37:03.000Z</updated>
+        <summary type="html"><![CDATA[Comments]]></summary>
+        <author>
+            <name>Hacker News</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[slean: A faster, drop-in Lean 4 toolchain that just works]]></title>
+        <id>https://github.com/vjeux/slean</id>
+        <link href="https://github.com/vjeux/slean"/>
+        <updated>2026-12-20T22:13:35.000Z</updated>
         <summary type="html"><![CDATA[Comments]]></summary>
         <author>
             <name>Hacker News</name>
@@ -1174,6 +1946,16 @@ MSCI中国年均盈利增速约6%（2026年）11.6%（2028—2030年均）
 上午第一场演讲中，极客邦科技总编赵钰莹以《2027 年 AI 趋势展望——技术演进…]]></summary>
         <author>
             <name>AICon 全球人工智能开发与应用大会</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Quanta: Interactive platform for exploring quantum physics, math and science]]></title>
+        <id>https://quanta.moonlabs.one/</id>
+        <link href="https://quanta.moonlabs.one/"/>
+        <updated>2026-12-20T07:02:06.000Z</updated>
+        <summary type="html"><![CDATA[Comments]]></summary>
+        <author>
+            <name>Hacker News</name>
         </author>
     </entry>
     <entry>
@@ -2620,6 +3402,16 @@ END]]></summary>
 一个农民走进纺织厂，借助机器和技术，一天创造的价值可能超过过去在土地上的所得。工厂支付工资和其他成本后，把部分利润换成新机器，又能吸纳更多工人。工业化就在这样一个个具体选择中向前滚…]]></summary>
         <author>
             <name>防冷书斋</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Vending-Bench 3]]></title>
+        <id>https://andonlabs.com/evals/vending-bench-3</id>
+        <link href="https://andonlabs.com/evals/vending-bench-3"/>
+        <updated>2026-12-19T02:07:57.000Z</updated>
+        <summary type="html"><![CDATA[Comments]]></summary>
+        <author>
+            <name>Hacker News</name>
         </author>
     </entry>
     <entry>
@@ -6592,6 +7384,16 @@ Remixable Scrollytelling With Animation Timelines originally handwritten and pub
         <id>https://github.com/Amon0x/noita-eyes</id>
         <link href="https://github.com/Amon0x/noita-eyes"/>
         <updated>2026-12-16T13:52:53.000Z</updated>
+        <summary type="html"><![CDATA[Comments]]></summary>
+        <author>
+            <name>Hacker News</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[A cheating scandal at the world stone skimming championship]]></title>
+        <id>https://www.espn.com/olympics/story/_/id/50782502/world-stone-skimming-championship-cheating-scandal</id>
+        <link href="https://www.espn.com/olympics/story/_/id/50782502/world-stone-skimming-championship-cheating-scandal"/>
+        <updated>2026-12-16T13:05:58.000Z</updated>
         <summary type="html"><![CDATA[Comments]]></summary>
         <author>
             <name>Hacker News</name>
@@ -36574,402 +37376,6 @@ IMF的测算显示，全球约40%的就业岗位将受到AI冲击，发达经济
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[如果你离异带娃，想再婚，一定要格外慎重]]></title>
-        <id>https://www.huxiu.com/article/4907477.html</id>
-        <link href="https://www.huxiu.com/article/4907477.html"/>
-        <updated>2026-11-22T05:53:05.000Z</updated>
-        <summary type="html"><![CDATA[11月18号下午，苏州中院宣判了这样一起案件：3岁女童被生父女友捂死案，女子被判故意杀人罪，无期徒刑。之所以没有判死刑，是因为这个女凶手在案发时处于怀孕状态。据报道，女女凶手作案的动机是嫉妒男友即3岁女童的父亲疼爱女儿。该凶手刚刚怀孕，就下此毒手，将3岁女童活活捂死：先后用手及快递袋捂压3岁女童口鼻，期间，3......
-本文来自微信公众号：蔡雅奇刑法，作者：蔡雅奇，头图来自：AI生成
-11月18号下午，苏州中院宣判了这样一起案件：3岁女童被生父女友捂死案，女子被判故意杀人罪，无期徒刑。之所以没有判死刑，是因为这个女凶手在案发时处于怀孕状态。
-据报道，女女凶手作案的动机是嫉妒男友即3岁女童的父亲疼爱女儿。该凶手刚刚怀孕，就下此毒手，将3岁女童活活捂死：先后用手及快递袋捂压3岁女童口鼻，期间，3岁女童挣扎，女凶手曾短暂松手，因3岁女童持续哭闹，女凶手遂再次用快递袋捂压并用力按住，直至3岁女童身体停止动弹。
-大家看看上述作案过程，是多么地残忍和恶毒，是多么令人发指。这3岁女孩原本是父母婚姻“破产”的牺牲品，没想到又惨遭如此待遇。但凡是个正常人，都无法对女凶手产生一丝怜悯之心。
-此前，重庆姐弟坠楼案更是令人气愤。A男离婚后，自己抚养2岁的女儿和1岁的儿子。后来，A男又找了女友B。A和B多次共谋采用制造意外高坠的方式将这对姐弟杀死。后来，二人终于“得逞”，将这对姐弟推下楼，活活摔死，制造所谓意外坠楼的假象。如果没说错，这对姐弟还不太会说话，尚无正常认知，就以这种方式离开了人间。想想就无比愤怒。
-一个人是很难爱上自己亲生骨肉之外的孩子的。在外面，我们也许会夸赞别人的小孩，各种捧赞，包括寒暄一句“去蔡叔叔家玩几天啊”，但如果别人的小孩真的来到你家住上几天，就完全是另一回事了。你不能说这样的人很自私，更不能说他很无情，这是由基因和人性决定的。哪怕是你的亲侄子侄女，亲外甥外甥女，你可以稀罕一两天，但恐怕难以接受长时间相处，尤其是当外人的孩子与自己的亲生骨肉面临“竞争”状态时。
-我爷爷在虚岁8岁时，父母双亡，自己的哥哥和妹妹分别被送到几个舅舅家。从小，就在舅舅家干各种活儿，后来到我奶奶家这里当了上门女婿。小时候，经常听我爷爷讲起小时候的事情。现在我想起这件事，真不知道爷爷的童年是怎么过来的。
-我的母亲在虚岁5岁时，母亲去世，后来很快就有了继母。继母和姥爷又生了好几个孩子。在我小时候，母亲经常对我说：我连自己妈都不记得长啥样，我一定要对我的孩子好，孩子不能没有妈啊。这样的话，母亲跟我说了无数回。
-印象中，好像是1990年左右，母亲不知在哪看了一个录像带（电影），是台湾的，好像叫《妈妈再爱我一次》，主题曲是《世上只有妈妈好》。母亲看完后，哭得稀里哗啦，而我却完全不懂，几乎被吓傻了，不敢说话。这个场景给我的印象实在太深太深了。
-我上初一时，班里的男生A特别“不入流”，几乎从不跟我们来往，后来才知道，其父母在几年前一起相约自杀，留下了两个儿子，都由自己的妹妹（A的亲姑姑）抚养。A成绩很好，但极其敏感，说话也很刻薄。如今，我回想起A，也无法想象他和自己的弟弟的童年是怎么过来的。
-再拿我自己举例。我小时候特别淘气，在外面瞎玩惹祸，不敢回家，因为回家肯定要被父亲“毒打”。那时候，我也很小聪明，每次在外面惹了祸，就到我几个亲戚家住着，在人家那吃住好几天，然后赖着我亲戚骑自行车把我“交到”我父亲面前，还让亲戚给父亲“求情”，说别打我。这样的事情，我干过很多次。我也不知道，当年的那些亲戚在背后是多么地反感我。因为那时候大家都很穷，每个家庭都有好几代人，就算我亲戚没啥意见，但人家的丈夫呢？人家的公婆呢？
-至于因再婚重组家庭而导致的分家产、打官司、争财产，鸡飞狗跳的事情，在每个基层法院都在上演。要不怎么说，做婚家方向的律师，见识的负能量一点不比刑事律师少。
-婚姻是一场赌博，再婚更是一场豪赌。这么说有点丧，但也基本属实。
-2026年11月22号，周日。
-本文来自微信公众号：蔡雅奇刑法，作者：蔡雅奇]]></summary>
-        <author>
-            <name>蔡雅奇刑法©</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[逃不出的AI泡沫]]></title>
-        <id>https://www.huxiu.com/article/4907478.html</id>
-        <link href="https://www.huxiu.com/article/4907478.html"/>
-        <updated>2026-11-22T05:37:48.000Z</updated>
-        <summary type="html"><![CDATA[一个AI投资者至少要在一定程度上准确预判：技术的演进、算力需求、竞争格局、技术受益者、融资可得性，以及上述所有事项发生的时间点，而评估这些关键要素异常困难。但可以确定的是，每一轮颠覆性技术的诞生，未必会给投资者带来回报，甚至大多数人都在技术泡沫中损失惨重。技术终能落地，但多数投资者难逃泡沫。本文为商隐社原创文......
-本文来自微信公众号： 商隐社 ，作者：浩然
-一个AI投资者至少要在一定程度上准确预判：技术的演进、算力需求、竞争格局、技术受益者、融资可得性，以及上述所有事项发生的时间点，而评估这些关键要素异常困难。
-但可以确定的是，每一轮颠覆性技术的诞生，未必会给投资者带来回报，甚至大多数人都在技术泡沫中损失惨重。
-技术终能落地，但多数投资者难逃泡沫。
-本文为商隐社原创文章，转载请联系后台
-
-“黑色星期五”
-最近全球股市同步走弱，科技股尤其承压，周五美股更是迎来了“黑色星期五”，三大指数都遭遇重挫，本周科技股市值蒸发逾4万亿美元。
-道指和标普已较高点累计回落近10%，科技股纯度更高的纳指较高点更是跌去了近18%，抹去了今年以来的全部涨幅，触及熊市门槛。
-从企业来看，AI相关的英伟达、费城半导体、闪迪、美光科技、博通、迈威尔科技等新兴云计算和芯片企业普遍出现两位数跌幅。英伟达相较10月初，股价已接近腰斩。
-有“恐慌指数”之称的芝加哥期权交易所波动率指数(VIX)一度触及40，创下2025年4月关税风波以来最高水平。
-这是由一系列不利因素交织造成的：市场对AI投资回报的质疑不断升温；作为AI“旗帜和信仰”的英伟达遭遇强监管；美联储持续释放加息信号；主张放缓AI发展的民主党在中期选举中大胜。
-投资者原本希望本周上市的AI明星企业Anthropic能重振科技股交易的热情，结果Anthropic在经历短暂上涨后股价一度跌超10%，反而加速了股市下跌。
-与全球科技股的连日阴雨相对应…]]></summary>
-        <author>
-            <name>商隐社</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[中国AI在海外：掌声很响，账单谁付？]]></title>
-        <id>https://www.huxiu.com/article/4907475.html</id>
-        <link href="https://www.huxiu.com/article/4907475.html"/>
-        <updated>2026-11-22T05:15:04.000Z</updated>
-        <summary type="html"><![CDATA[已经有不止一个朋友和渠道，把我此前写的《中国大模型的至暗时刻》转发到了海外。比如Ma Rui将文章概括成六点的版本，在X上获得了30多万次阅读和上百条留言。这原本是一篇完全面向国内读者的文章。写作时，我并没有考虑海外读者会如何看待，更没有试图向西方解释中国AI正在经历什么。我自己的职业生涯和国产科技兴衰挂钩，......
-本文来自微信公众号： 嬉笑创客 ，作者：CB
-已经有不止一个朋友和渠道，把我此前写的《中国大模型的至暗时刻》转发到了海外。比如Ma Rui将文章概括成六点的版本，在X上获得了30多万次阅读和上百条留言。
-
-这原本是一篇完全面向国内读者的文章。写作时，我并没有考虑海外读者会如何看待，更没有试图向西方解释中国AI正在经历什么。我自己的职业生涯和国产科技兴衰挂钩，如果说有出发点，那更多是一个身在其中、期盼它好、从而对差距更加焦虑敏感的从业者。
-但认真看完大部分海外留言之后，我发现了一件很有意思的事情：
-海外读者似乎比中国人自己，更相信中国AI的未来。而且，他们乐观的理由，有时候与中国AI的真实处境并没有太大关系。我们可以用一句“隔壁家的饭菜总是更香”来一言概括，但我还是想深入挖掘下这背后的逻辑。
-一、外国人似乎比中国人更相信中国科技
-海外评论中，最常见的观点是，中国AI怎么可能到了至暗时刻？
-
-他们认为，中国模型已经无数次被认为要落后、要失败，最后却总能以令人意想不到的方式追赶上来。现在又来一篇危言耸听的文章，无非是重复过去已经被证明错误的叙事。
-可以明显感受到，2025年初DeepSeek时刻的余响，至今仍然回荡在海外科技社区。
-那次突破对西方舆论的冲击实在太大了。中国模型可以在远少于美国前沿实验室的资源投入下，做到接近的性能，而且还愿意开源。这几乎彻底颠覆了很多人此前对中国科技能力的认知。由此形成的中国科技滤镜，可能比我们想象中还要深。
-即使承认中国模型与美…]]></summary>
-        <author>
-            <name>嬉笑创客</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[存储行业变天：比涨价更可怕的，是拿不到货]]></title>
-        <id>https://www.huxiu.com/article/4907470.html</id>
-        <link href="https://www.huxiu.com/article/4907470.html"/>
-        <updated>2026-11-22T05:10:38.000Z</updated>
-        <summary type="html"><![CDATA[美银11月报告指，NAND现货自10月中旬以来累计回调约20%，主因有三点：现货价修正、PC与手机及国内云厂商需求偏弱、2027年一季度合约价谈判可能推迟。上游则是另一幅景象，TrendForce近日发布预测，认为PC DRAM内存、Client SSD（客户端固态硬盘）存储的价格将在2026年第4季度分别再......
-本文来自微信公众号： 硅碳变量 ，作者：沈浪
-美银11月报告指，NAND现货自10月中旬以来累计回调约20%，主因有三点：现货价修正、PC与手机及国内云厂商需求偏弱、2027年一季度合约价谈判可能推迟。
-上游则是另一幅景象，TrendForce近日发布预测，认为PC DRAM内存、Client SSD（客户端固态硬盘）存储的价格将在2026年第4季度分别再环比上涨13%-18%、0-5%。
-从数据上看，合约价在上行，现货行情在走弱，加权月度均价却持平。
-这三组行情的相互背离，从本质上来说是原厂统一供给定价模式的瓦解。
-01.现货倒挂：不是没需求，而是没配额
-放在过去，行业判断存储行情基本锚定终端出货节奏、渠道库存水位以及原厂稼动率这三个标尺。现货与合约价格长期趋势基本是同步的，价差主要由账期和采购规模拉开，而成品价格整体低于原料颗粒的系统性倒挂在过去并不多见。
-渠道库存原本是周期的蓄水池，在行情走强时囤货，行情走弱时出清，以此对冲一部分价格波动。
-但这一轮，最先失灵的恰恰就是这个蓄水池。
-原厂搭建起了两套不同逻辑的供给通道，其中一路对接头部云厂商、AI算力集群与一线服务器OEM，以跨年长协锁定货量和基准价格，晶圆里筛选出的高规格颗粒优先向它们倾斜。
-另一条路则是面向中小模组厂商和散单渠道，不附带刚性保供承诺，大多只能拿到配额之外的余量与分选后的次级颗粒，价格基本跟随现货市场走。
-由于货量与价格很难顺畅传导，这两条供给路径之间形成了一道分配断层。而当这个分配…]]></summary>
-        <author>
-            <name>硅碳变量</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[丘成桐等数学家发声当晚，AI证明黎曼猜想获得了独立验证]]></title>
-        <id>https://www.huxiu.com/article/4907474.html</id>
-        <link href="https://www.huxiu.com/article/4907474.html"/>
-        <updated>2026-11-22T04:59:17.000Z</updated>
-        <summary type="html"><![CDATA[AI证明黎曼猜想震惊天下。昨晚，丘成桐等数学家召开记者会发声。会后，Lean与Mathlib两个计算机辅助数学证明社区联合发表声明，正式确认了Levent Alpöge与Claude合作完成的黎曼猜想形式化证明的正确性。这是震动世界的一天。当90后数学家Levent Alpöge单方宣布用AI证明了黎曼猜想之......
-本文来自微信公众号： 返朴 ，作者：潘颖、周舒义，原文标题：《丘成桐等数学家发声当晚，AI证明黎曼猜想获得了独立验证！》
-AI证明黎曼猜想震惊天下。昨晚，丘成桐等数学家召开记者会发声。会后，Lean与Mathlib两个计算机辅助数学证明社区联合发表声明，正式确认了Levent Alpöge与Claude合作完成的黎曼猜想形式化证明的正确性。
-这是震动世界的一天。当90后数学家Levent Alpöge单方宣布用AI证明了黎曼猜想之时，“黎曼诞辰200周年学术研讨会”也在深圳拉开帷幕，1982年菲尔茨奖得主丘成桐与牛津大学数论教授、2022年菲尔茨奖得主James Maynard正于此间聚首。突如其来的惊人事件让丘成桐于昨晚急召线上记者会，携年轻同事徐文强副教授与Maynard先后接受了包括“返朴”在内的几家媒体记者的采访。而记者会刚结束，AI证明黎曼猜想就获得了社区正式确认。
-北京时间11月21日21时55分，负责开发计算机辅助证明系统Lean的非营利研究机构LeanFRO，与支持其数学知识库Mathlib建设的MathlibInitiative，在Lean社区官网发表联合声明，正式确认Anthropic数学家LeventAlpöge与AI模型Claude合作完成的黎曼猜想证明正确。声明表示：“我们完全确信Alpöge对黎曼猜想的证明是正确的，并祝贺他取得这一成就。”
-11月20日，Alpöge公布了约1700万行Lean代码，声称证明了困扰数学界167年…]]></summary>
-        <author>
-            <name>返朴</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[被指操纵内存价格，韩美存储巨头一起甩锅中国]]></title>
-        <id>https://www.huxiu.com/article/4907471.html</id>
-        <link href="https://www.huxiu.com/article/4907471.html"/>
-        <updated>2026-11-22T04:43:19.000Z</updated>
-        <summary type="html"><![CDATA[三星、SK海力士和美光，没能把一场针对它们的反垄断诉讼挡在法庭门外。近日，美国加利福尼亚北区联邦地区法院驳回了三家企业提出的撤诉申请。法官认为，17名消费者和小企业原告提供的事实，已经足以支持对三大存储巨头涉嫌串通限制内存供应、操纵价格的合理怀疑，案件仍需后续调查和审理。值得注意的是，这场官司打到现在，原告和......
-本文来自微信公众号： 科工力量 ，作者：沈见微，原文标题：《太离谱！被指操纵内存价格，韩美存储巨头一起甩锅中国》
-三星、SK海力士和美光，没能把一场针对它们的反垄断诉讼挡在法庭门外。近日，美国加利福尼亚北区联邦地区法院驳回了三家企业提出的撤诉申请。法官认为，17名消费者和小企业原告提供的事实，已经足以支持对三大存储巨头涉嫌串通限制内存供应、操纵价格的合理怀疑，案件仍需后续调查和审理。
-值得注意的是，这场官司打到现在，原告和被告都把中国存储厂商拉进了争论。三家企业辩称，中国厂商正在扩大DDR4内存生产，给它们带来竞争压力，因此，逐步退出DDR4是正常的商业选择。
-原告却认为，中国厂商当时所占的全球DRAM产能只有约5%，甚至更低，不足以解释三家企业几乎同时退出DDR4的决定。
-更有意思的是，根据长鑫科技公开披露的材料，早在2024年底，长鑫就已经停止生产自有DDR4产品，开始向DDR5升级。而三星、SK海力士和美光，直到2025年4月至6月才相继宣布逐步退出主流DDR4生产。
-三大巨头把退出DDR4的原因归于中国竞争，却没能解释清楚，为何在DDR4仍有大量市场需求、价格不断上涨的情况下，它们几乎同时选择收缩供应？
-退出DDR4，为什么成了串谋的证据？
-要理解诉讼双方的逻辑，首先要看争议的核心——DDR4内存。
-近年来，速度更快、性能更好的DDR5开始普及，DDR4逐渐成为上一代产品。按照正常的技术发展规律，旧产品被新产品替代，原本没有什么奇怪的。问题在于，D…]]></summary>
-        <author>
-            <name>科工力量</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[上市公司“不爱”理财了]]></title>
-        <id>https://www.huxiu.com/article/4907467.html</id>
-        <link href="https://www.huxiu.com/article/4907467.html"/>
-        <updated>2026-11-22T04:16:13.000Z</updated>
-        <summary type="html"><![CDATA[今年前10个月，1151家上市公司合计认购各类理财产品额9024亿元，较去年同期减少约2576亿元，回落幅度超过20%；同期，参与理财的上市公司数量较去年同期减少137家。曾经深受上市公司喜爱的理财产品，为什么不香了？11月16日，吴超前往一家上市公司推介对公理财产品，但这家上市公司财务总监却告诉他：公司几乎......
-本文来自微信公众号： 经济观察报 ，作者：陈植
-今年前10个月，1151家上市公司合计认购各类理财产品额9024亿元，较去年同期减少约2576亿元，回落幅度超过20%；同期，参与理财的上市公司数量较去年同期减少137家。曾经深受上市公司喜爱的理财产品，为什么不香了？
-11月16日，吴超前往一家上市公司推介对公理财产品，但这家上市公司财务总监却告诉他：公司几乎没有闲置资金。
-吴超在一家股份制银行任战略客户部业务总监。他的主要工作是向上市公司及大型企业提供涵盖信贷、投行、理财的一揽子对公金融服务方案。目前，他服务逾30家上市公司客户，涵盖新材料、计算机、能源、高端制造等众多领域。
-吴超发现，今年以来，上市公司越来越不爱理财了。过去一个月，吴超采取多项举措吸引上市公司加码理财投资，但这些上市公司财务总监明确告知他，在自筹资金与自有资金持续减少的趋势下，未来他们的理财规模大概率“不增反降”。
-公开数据也在一定程度上印证了这种变化。
-Wind数据显示，今年前10个月，1151家上市公司合计认购各类理财产品（包括银行理财产品、存款类产品、券商理财产品等）金额9024亿元，较去年同期减少约2576亿元，回落幅度超过20%；同期，参与理财的上市公司数量较去年同期减少137家。
-曾经深受上市公司喜爱的理财产品，为什么不香了？
-谁在“挤压”理财额度
-吴超观察到，今年以来，上市公司认购的存款类理财产品金额大幅压缩。
-以往，上市公司倾向将自有资金投向定期存款、结构性存款、通知存款…]]></summary>
-        <author>
-            <name>经济观察报</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[少了短剧和达人，韩束还能打吗]]></title>
-        <id>https://www.huxiu.com/article/4907465.html</id>
-        <link href="https://www.huxiu.com/article/4907465.html"/>
-        <updated>2026-11-22T04:12:32.000Z</updated>
-        <summary type="html"><![CDATA[过去几年，韩束依靠短剧、达人直播和抖音护肤套盒迅速扩大销售规模。现在，上美正在改变韩束的经营方式：一方面减少其对短剧和达人等外部流量的依赖，将更多精力转移至品牌自营账号；另一方面把韩束已经形成的品牌认知延伸至洗护、男士护理、彩妆等产品线，让这一主品牌承载更多品类。11月18日，上美股份（02145.HK，下称......
-本文来自微信公众号： 经济观察报 ，作者：罗文利
-过去几年，韩束依靠短剧、达人直播和抖音护肤套盒迅速扩大销售规模。现在，上美正在改变韩束的经营方式：一方面减少其对短剧和达人等外部流量的依赖，将更多精力转移至品牌自营账号；另一方面把韩束已经形成的品牌认知延伸至洗护、男士护理、彩妆等产品线，让这一主品牌承载更多品类。
-11月18日，上美股份（02145.HK，下称“上美”）旗下品牌在2026年“双十一”电商大促期间更多销售数据被披露。华泰证券当日发布研报称，作为上美旗下核心品牌，韩束新拓展的洗护和男士护理品类销售总额均已超过1亿元。但在长期占据优势的内容电商平台，韩束的排名出现下滑。
-化妆品行业媒体青眼情报数据统计，在10月15日至11月11日的“双十一”周期内，韩束在抖音个人护理品牌成交额榜中位列第八；而在去年，韩束排名第一。这也是继今年“618”之后，韩束再次在抖音大促榜单中失去榜首位置。
-榜单排名变化之前，韩束的收入已经出现下滑。上美财报披露，2026年上半年，韩束收入为26.61亿元，同比下降20.4%，这是韩束自2023年进入高速增长阶段以来，首次出现半年收入同比下降。同期，上美实现收入37.57亿元，同比下降8.6%，归母净利润为1.08亿元，同比下降79.4%。韩束仍贡献了上美七成以上的收入。
-过去几年，韩束依靠短剧、达人直播和抖音护肤套盒迅速扩大销售规模。现在，上美正在改变韩束的经营方式：一方面减少其对短剧和达人等外部流量的依赖，将更多精力转移…]]></summary>
-        <author>
-            <name>经济观察报</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[四个阶段，中国商人在非洲走到了哪一步｜长颈鹿笔记]]></title>
-        <id>https://www.huxiu.com/article/4907464.html</id>
-        <link href="https://www.huxiu.com/article/4907464.html"/>
-        <updated>2026-11-22T04:02:20.000Z</updated>
-        <summary type="html"><![CDATA[全篇阅读时间约3-4分钟南瞻：“外国小商贩被限制，是中国商人在非洲走到第三阶段的标志，而法律往往是最后才到的那个信号”如果只说一句：该来的都会来的2025年10月，中肯环球贸易中心（后改名为：中肯商贸城）在Jamhuri Park马球场办开工奠基仪式，肯尼亚总统鲁托也到现场参加了仪式。我们看到总统府的通稿写着......
-本文来自微信公众号： 南瞻 ，作者：南瞻，原文标题：《四个阶段，中国商人在非洲走到了哪一步｜长颈鹿笔记》
-全篇阅读时间约3-4分钟
-南瞻：
-“
-外国小商贩被限制，是中国商人在非洲走到第三阶段的标志，而法律往往是最后才到的那个信号
-”
-如果只说一句：该来的都会来的
-2025年10月，中肯环球贸易中心（后改名为：中肯商贸城）在Jamhuri Park马球场办开工奠基仪式，肯尼亚总统鲁托也到现场参加了仪式。我们看到总统府的通稿写着，项目预计总投资50亿先令，6.8万多平米，有展贸中心和五星级酒店，预计创造3000个岗位
-实际上大家如果搜当时的新闻就能清晰的看到现场立着几块横幅，而其中一块印着总统的话，中小微企业是肯尼亚经济增长的引擎。下面一行英文介绍这个项目，也契合了这句话，表示项目将作为中国和肯尼亚产品的展贸中心，让中小微企业做生意更方便。但是不到一年，2026年9月2日，鲁托在总统府又见了一批本地中小微商户。这一次他的意思是，外国人别来摆摊开小店
-这道指令后来怎么从五天限期改成90天补手续，周边国家各自立了哪些规矩，我们9月那篇文章已经谈到过（非洲多国限制外国人街边零售，这三年为什么突然扎堆|长颈鹿笔记），这里不再重复
-这一篇是想探讨另一个问题：同一个总统，同样是为了中小微企业，一年前欢迎国人来建商贸城，一年后要关掉外国人开的小店。我们试图从这个角度出发，研究看看中国商人在肯尼亚的生意走到了什么位置
-这一期讲两件事
-
-四个阶段各是什么样子
-
-肯尼亚现在走到了…]]></summary>
-        <author>
-            <name>南瞻</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Pi创始人曝现代开发奇观：系统崩了，一屋子工程师都在问Claude怎么修]]></title>
-        <id>https://www.huxiu.com/article/4907462.html</id>
-        <link href="https://www.huxiu.com/article/4907462.html"/>
-        <updated>2026-11-22T03:45:09.000Z</updated>
-        <summary type="html"><![CDATA[系统崩了，工程师们紧急开会。照理说，这时候最该有人站出来，指出故障发生在哪一层、哪段代码出了问题、系统该怎么恢复。但会议室里，竟然没有一个人说得清楚。所有人都在做同一件事：向Claude提问。这可不是哪个程序员编出来的黑色幽默。这是近期Flask作者、Pi开发者Armin Ronacher在一场访谈中透露的同......
-本文来自微信公众号： InfoQ ，作者：林绮蓓、Tina
-系统崩了，工程师们紧急开会。照理说，这时候最该有人站出来，指出故障发生在哪一层、哪段代码出了问题、系统该怎么恢复。但会议室里，竟然没有一个人说得清楚。
-所有人都在做同一件事：向Claude提问。
-这可不是哪个程序员编出来的黑色幽默。这是近期Flask作者、Pi开发者Armin Ronacher在一场访谈中透露的同行经历。对此他感叹道：“真的太可怕了。”
-不过，这位发出如此感叹的恰恰是正在把越来越多软件开发工作交给AI的人。Armin参与开发的Pi，每天会收到约40至50个新Issue。如今，团队已经让Agent接手了相当一部分问题处理工作：判断Bug是否存在、尝试复现、编写测试、生成修复方案，甚至分配优先级。在一些任务中，只要测试能够证明修复有效，工程师确认之后就可以直接合并代码。
-Agent已经能替工程师写代码、找Bug、修Bug，甚至检查自己的工作。可当整个行业都在兴奋地讨论，如何让AI接管更多开发流程、如何建造不需要人类参与的“黑灯软件工厂”时，一个尴尬的问题摆在了面前：如果软件是AI写的，测试是AI跑的，代码审查也交给了AI，最后连系统为什么崩溃都只能去问AI，那还需要工程师干什么呢？
-Pi创始人Mario Zechner对这种趋势的质疑更加直接。在他看来，整个行业似乎正在努力追求一种状态：开发者不必再理解自己正在构建的软件。
-Mario直言：“如果你什么都不需要理解了，那你还有什么用？公…]]></summary>
-        <author>
-            <name>极客邦科技InfoQ</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[英特尔CEO 陈立武最新访谈：芯片周期未见顶，英特尔的翻盘节点在2028]]></title>
-        <id>https://www.huxiu.com/article/4907461.html</id>
-        <link href="https://www.huxiu.com/article/4907461.html"/>
-        <updated>2026-11-22T03:45:09.000Z</updated>
-        <summary type="html"><![CDATA[在全球半导体产业版图中，陈立武是少有的横跨技术、产业与投资三界的元老级人物。他曾主导芯片设计工具（EDA）巨头Cadence的业务重组，作为华登国际创始人，他早期孵化和投资了包括Annapurna Labs在内的多家核心芯片企业。当他接手走在十字路口的英特尔时，面对的是这家成立58年的老牌芯片巨头最艰难的时刻......
-本文来自微信公众号： AGI 2050 ，作者：AGI 2050，原文标题：《英特尔 CEO 陈立武最新访谈：芯片周期未见顶，英特尔的翻盘节点在 2028》
-在全球半导体产业版图中，陈立武是少有的横跨技术、产业与投资三界的元老级人物。他曾主导芯片设计工具（EDA）巨头Cadence的业务重组，作为华登国际创始人，他早期孵化和投资了包括Annapurna Labs在内的多家核心芯片企业。
-当他接手走在十字路口的英特尔时，面对的是这家成立58年的老牌芯片巨头最艰难的时刻：制程落后于台积电，数据中心市场被老对手AMD不断侵蚀，同时在这一轮生成式AI热潮中面临边缘化风险。
-在TomorrowX峰会上，陈立武与科技对冲基金Atreides创始人加文·贝克展开了一场深度对谈。陈立武没有回避眼下的被动局面，直面近期业绩波动、工艺良率瓶颈与内部架构硬伤，并明确给出了英特尔的技术兑现时间表：18A制程良率已回到可量产区间，14A制程预计将在2028年前后与台积电的先进制程大致拉平。
-本期内容来自TomorrowX峰会，2026年11月21日播出，原视频时长27分钟。
-以下为精选对话内容，全文约4000字，阅读时长约6分钟。
-本期精彩观点
-●
-接这份工作并不是个容易的决定。一位老朋友对我说，在彻底退休之前，把英特尔救回来。这家公司对整个半导体产业来说不可或缺。
-●
-代工本质上是一项讲信任的服务业。客户的营收就靠你供应的晶圆，责任重大，必须做对，否则客户的营收就要受影响。
-●
-…]]></summary>
-        <author>
-            <name>AGI 2050©</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[一家370多年的日本老店，靠一根绳子活到了今天]]></title>
-        <id>https://www.huxiu.com/article/4907460.html</id>
-        <link href="https://www.huxiu.com/article/4907460.html"/>
-        <updated>2026-11-22T03:45:08.000Z</updated>
-        <summary type="html"><![CDATA[十月底的东京，神乐坂的早晨。离热闹的商业街不远，一条幽静的小巷里藏着一栋清水混凝土建筑，门口只有一块不太起眼的招牌：Kumihimo Experience by DOMYO（道明组钮体验馆）。如果不是特意寻找，大概很容易从门前走过。它既没有传统日本老铺的木质门面，也没有刻意营造的怀旧气氛，看起来更像一家现代设......
-本文来自微信公众号： 秦朔朋友圈 ，作者：钱鸣
-十月底的东京，神乐坂的早晨。
-离热闹的商业街不远，一条幽静的小巷里藏着一栋清水混凝土建筑，门口只有一块不太起眼的招牌：Kumihimo Experience by DOMYO（道明组钮体验馆）。
-如果不是特意寻找，大概很容易从门前走过。它既没有传统日本老铺的木质门面，也没有刻意营造的怀旧气氛，看起来更像一家现代设计工作室。招牌上的Kumihimo，日语写作“组纽”，说白了就是编绳子。
-上午十点半，我站在这栋建筑门前，离约定的时间还有半个小时。我此行的目的，是拜访一位研究克什米尔披肩的日本学者。我想多了解一些克什米尔披肩在日本的收藏与研究。
-我在查阅资料时读到她的著作，通过出版社写信过去，冒昧提出希望到东京拜访，没想到她很快回复答应，并约我来这里见面。
-我们几乎同时出现在门口，她也提前到了。她把我带进接待室，问了问当天的安排，说如果愿意，可以陪我一整天。而我原本只打算占用她一个小时。
-这位学者就是日本纺织学界久负盛名的道明三保子教授。她约我见面的地方，正是她家族企业在神乐坂开的组纽体验馆。
-她今年84岁，眉目清隽，举止典雅。我循着克什米尔披肩的线索找到她，却在接待我的和室里，听她讲起了一千多年前的绳子。
-道明（DOMYO）的家业始于1652年。江户时代，它为武士刀剑提供绳带；明治维新之后，转向女性和服所需的带缔；今天，它既出售现代服饰配件，也常年开课教人编绳子。
-如今，武士不再佩刀，和服也退出了日常衣橱，一家以…]]></summary>
-        <author>
-            <name>秦朔朋友圈</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[简评可口可乐、Costco 股价创新高：因上努力，果上“随缘”]]></title>
-        <id>https://www.huxiu.com/article/4907459.html</id>
-        <link href="https://www.huxiu.com/article/4907459.html"/>
-        <updated>2026-11-22T03:45:07.000Z</updated>
-        <summary type="html"><![CDATA[“我做投资不用融资的。如果没钱了以后股票掉了就不管了。这种事情经常发生，买了想买的股票后，有一半的机会他还会掉一会。如果为这种事情着急得话，那要着急一辈子。我记得巴菲特讲过，希望刚刚买的股票大涨是一种愚蠢的想法。我很少考虑所谓的资金分配的问题，有合适的股票就买，没有就闲着。买股票当然要做定量分析，不然怎么搞？......
-本文来自微信公众号： 方伟看十年 ，作者：投资向善
-“我做投资不用融资的。如果没钱了以后股票掉了就不管了。这种事情经常发生，买了想买的股票后，有一半的机会他还会掉一会。如果为这种事情着急得话，那要着急一辈子。我记得巴菲特讲过，希望刚刚买的股票大涨是一种愚蠢的想法。我很少考虑所谓的资金分配的问题，有合适的股票就买，没有就闲着。买股票当然要做定量分析，不然怎么搞？老巴成功的秘诀是他知道自己买的是什么。有人问过芒格，如果只能用一个词来形容他们的成功，那会是什么？他的回答是：“rationality”，呵呵，有点像我们说的平常心。”
-——段永平
-2026年10月16日，可口可乐收于93.90美元，创历史新高；
-2026年11月13日，Costco收于1106.21美元，创历史新高；
-其实苹果，茅台也挺坚挺的。
-
-与此同时，也有另一组数据：
-2026年至今回报：
-10月第一周：标普500+15.1%；纳斯达克100+24.1%；
-现在：标普500+3.5%；纳斯达克100+1.4%；
-按照一般文章的叙事逻辑，这种对比之下就开始得出一些逻辑乱七八糟的结论，什么还得买不变的东西，还得买老登股，还得如何如何，早知道就买可口可乐了...
-理性，逻辑，平常心对于投资都是非常重要的。
-如果投资不变的东西就是对的话，那2021年60多倍PE的茅台是不是反例？
-我们能说出N个反例的东西，这时候总结规律就是错的规律，是逻辑能力不好的体现。
-生意是“不变的”，但估值可以疯狂到把未来很多…]]></summary>
-        <author>
-            <name>方伟看十年©</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[失去黄仁勋，代价远不止2.5万亿美元]]></title>
-        <id>https://www.huxiu.com/article/4907458.html</id>
-        <link href="https://www.huxiu.com/article/4907458.html"/>
-        <updated>2026-11-22T03:45:06.000Z</updated>
-        <summary type="html"><![CDATA[这一周，注定注入美股史册。费城半导体指数本周重挫10%，创2001年以来最惨单周，标普500七连跌、单周跌超9%，纳指100单周跌逾10%、年内涨幅尽数回吐。单单是AI相关板块，总市值蒸发就远远超过了4万亿美元，其中英伟达贡献了9千亿。我简单做了个汇总，10月以来，美股20家AI相关代表巨头，合计累计蒸发已超......
-本文来自微信公众号： 格隆 ，作者：独行侠
-这一周，注定注入美股史册。
-费城半导体指数本周重挫10%，创2001年以来最惨单周，标普500七连跌、单周跌超9%，纳指100单周跌逾10%、年内涨幅尽数回吐。
-单单是AI相关板块，总市值蒸发就远远超过了4万亿美元，其中英伟达贡献了9千亿。
-我简单做了个汇总，10月以来，美股20家AI相关代表巨头，合计累计蒸发已超过8.4万亿美元。
-这些巨头包括英伟达、谷歌、台积电、SK海力士、美光、meta、英特尔、AMD、博通、闪迪、ARM、迈威尔科技、甲骨文等，横跨算力核心、存储、半导体设备、应用与软件四个层面，覆盖了AI产业链的全部主要环节。
-
-其中，单是英伟达，就贡献了2.5万亿美元。
-但这还不是全部。
-如果把统计起点改为今年的年内高点，并把光通信、存储、封装测试、AI应用、数据中心建设等更外圈的产业链热门标的纳入计算，累计蒸发规模将会显著超过10万亿美元。
-这意味着，AI叙事泡沫，真的是彻底在瓦解。
-引发雪崩的最大推手，无疑是英伟达黄仁勋事件带来的连锁反应。
-其带来的“贡献”，远远不只英伟达本身跌没的2.5万亿，甚至即使5万亿，也都不为过。
-换一个角度看，如果说，黄仁勋的价值，远不止这2.5万亿，是否成立？
-01
-英伟达的暴跌，发生在基本面数据创最好纪录的时候：
-最新第三财季营收1158亿美元，同比增长103%，数据中心收入1076亿美元，同比增长110%，双双超出华尔街预期。
-财报连续第17个季度超越卖方预期，第四…]]></summary>
-        <author>
-            <name>格隆</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[泰国加税，最着急的可能是已经建厂的中国车企]]></title>
-        <id>https://www.huxiu.com/article/4907451.html</id>
-        <link href="https://www.huxiu.com/article/4907451.html"/>
-        <updated>2026-11-22T03:40:38.000Z</updated>
-        <summary type="html"><![CDATA[今年11月底开幕的曼谷国际车展，进口电动车的展台，大概会比往年热闹。11月3日，泰国内阁批准了新的汽车消费税方案。从2027年1月1日起，整车进口纯电动车的消费税率由10%提高到35%。在泰国本地生产、满足条件的纯电动车，税率维持在2%。一边35%，一边2%，中间隔着33个百分点。年底前下单提车的消费者，还能......
-本文来自微信公众号： 汽车财报 ，作者：汽车财报工作室
-今年11月底开幕的曼谷国际车展，进口电动车的展台，大概会比往年热闹。
-11月3日，泰国内阁批准了新的汽车消费税方案。从2027年1月1日起，整车进口纯电动车的消费税率由10%提高到35%。在泰国本地生产、满足条件的纯电动车，税率维持在2%。
-一边35%，一边2%，中间隔着33个百分点。年底前下单提车的消费者，还能赶上旧税率。经销商清楚这一点，车企也清楚。今年最后两个月，进口电动车很可能迎来一轮集中成交。
-根据泰国海关数据，2026年前九个月，泰国进口电动车总值约23.7亿美元，其中约96%来自中国。9月单月进口额约4.21亿美元，同比增长138%。
-按直觉推演，受冲击最大的，应该是那些还没在泰国建厂、纯靠进口卖车的中国品牌。比亚迪、长城、长安、广汽埃安这些已经把工厂开进泰国的企业，似乎拿到了一张护身符。
-细算下来，事情要复杂得多。对已经建厂的中国车企来说，35%的税率挡住了一部分进口对手，同时也把一连串难题推到了它们面前。真正着急的，可能恰恰是它们。
-一、这道税，泰国准备了半年
-泰国电动车市场这几年涨得很快。2026年前七个月，纯电和混动车型合计已经占到泰国新车销量的55%。前九个月，泰国纯电动乘用车销量达到161532辆。
-同一时期，泰国本地的纯电动车产量是70472辆。
-这两组数字一个是销量，一个是产量，中间还隔着库存和出口，只能看个大方向。方向本身相当明确：泰国人买走的电动车，有相当一部分出自海…]]></summary>
-        <author>
-            <name>汽车财报</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[无聊的100万年]]></title>
-        <id>https://www.huxiu.com/article/4907450.html</id>
-        <link href="https://www.huxiu.com/article/4907450.html"/>
-        <updated>2026-11-22T03:39:19.000Z</updated>
-        <summary type="html"><![CDATA[人类面临的真正问题是：我们拥有旧石器时代的情感，中世纪的制度，以及神明般的技术——爱德华·威尔逊 生物学家一个成功到无需再进一步打磨优化的产品是怎么样的？身处这个技术加速时代的我们，可能很难有这样的想象。毕竟我们连让自己无聊地安静地呆在房间里也很难做到。更何况想象无聊的 ......
-本文来自微信公众号：MorningRocks，作者：星玫，头图来自：AI生成
-
-人类面临的真正问题是：我们拥有旧石器时代的情感，中世纪的制度，以及神明般的技术——爱德华·威尔逊 生物学家
-
-一个成功到无需再进一步打磨优化的产品是怎么样的？（答案往往不会是你想象的“完美”）
-身处这个技术加速时代的我们，可能很难有这样的想象。毕竟我们连让自己无聊地安静地呆在房间里也很难做到。
-更何况想象无聊的 100 万年。
-在东非肯尼亚的图尔卡纳湖西岸，考古学家曾经发现了一批非常古老的石器。它们并不是随意破碎的石块，而是经过反复敲打、精心塑形的工具，呈水滴形或杏仁形，两面具有锋利的边缘。经测定，这些石器已经有大约 176 万年的历史，它们属于人类历史上最著名的工具之一：阿舍利手斧（Acheulean handaxe）。
-这种工具相当实用，可以用来切割兽肉、处理木材，以及完成许多日常工作。更有意思的是，后来的一些手斧已经被打磨得近乎对称，有些甚至巧妙地将石头里天然形成的化石或晶洞保留在表面，让人不禁怀疑，近百万年前的人类祖先是不是已经懂得用审美来装点一个石头工具。
-作为一种工具，它究竟有多成功呢？
-直到距今约 30 万年前，我们的祖先仍然在制造形状相似的手斧。换句话说，这种工具的基本设计延续了将近 150 万年未曾改变。
-
-这在现代人看来简直难以置信。毕竟，iPhone 每年都要更新一次，而且它看起来显然比阿舍利手斧精美得多；每次产品更新如果没有足够好的亮点，消费者甚至会抱怨创新不足。
-而我们的祖先却在长达 15…]]></summary>
-        <author>
-            <name>MorningRocks©</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[姚顺雨：不要过度思考]]></title>
-        <id>https://www.huxiu.com/article/4907457.html</id>
-        <link href="https://www.huxiu.com/article/4907457.html"/>
-        <updated>2026-11-22T03:38:47.000Z</updated>
-        <summary type="html"><![CDATA[姚顺雨加入腾讯后一直很低调。11月21日，他却带着混元团队在Reddit集体亮相，两个小时内一共回答了300多条技术提问。有人问，后训练阶段最难改善的模型行为是什么？混元团队只回了四个字：过度思考。就在几天前，腾讯刚发布Hy4，追求更高的模型智能；随后推出的Hy4 flash，却把重点放在压缩思考长度、降低推......
-本文来自微信公众号： 版面之外 ，作者：画画
-姚顺雨加入腾讯后一直很低调。
-11月21日，他却带着混元团队在Reddit集体亮相，两个小时内一共回答了300多条技术提问。
-有人问，后训练阶段最难改善的模型行为是什么？
-混元团队只回了四个字：过度思考。
-就在几天前，腾讯刚发布Hy4，追求更高的模型智能；随后推出的Hy4 flash，却把重点放在压缩思考长度、降低推理成本。一边让模型想得更深，一边训练模型少想一点。
-看似矛盾，背后是同一个现实：模型变聪明之后，怎么让它在真实业务里跑得动、用得起？
-对姚顺雨和混元团队，这是训练方法问题；对腾讯，它决定AI投入能不能变成一门可持续的生意。
-一、混元，终于跑出了节奏
-模型研发最怕的，是每一次进步都接不上。
-混元此前面临的难点，是研发基础和工程体系的重建。新模型发布后，经验能不能沉淀到下一代，决定团队能不能持续迭代。
-今年2月，腾讯混元启动基础设施和团队重组。4月，Hy3 Preview成为重建后训练的首个模型；7月，Hy3正式版推出；8月，Hy4 Preview开源；11月4日，Hy4正式发布，随后Hy4 flash接续上线。
-九个月时间，混元完成了从基础设施重构到双线产品落地的切换。
-这种节奏背后，是一套固定下来的研发路径：Preview先行验证，正式版扩大训练规模、补充能力，再按使用场景推出新版本。
-8月开源的Hy4 Preview，拥有7700亿总参数、490亿激活参数，支持百万级上下文；11月发布的Hy4正式…]]></summary>
-        <author>
-            <name>版面之外</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[当叙事VIX和市场VIX 共振]]></title>
-        <id>https://www.huxiu.com/article/4907452.html</id>
-        <link href="https://www.huxiu.com/article/4907452.html"/>
-        <updated>2026-11-22T03:22:28.000Z</updated>
-        <summary type="html"><![CDATA[01大家吃市场的瓜吃的怎么样了？（真心希望大家只是在吃瓜）。每次市场崩盘，我们很容易听到的一个词："共振"。这个词让我想起小时候，物理老师只要讲到“共振”，肯定会提到拿破仑军队那个故事：法国士兵迈着整齐的正步走过一座桥，步点刚好踩在桥身自己的固有频率上，好好的一座桥就这么踩塌了。大概因为这个故事太好懂了，金融......
-本文来自微信公众号： 肖小跑 ，作者：肖小跑，原文标题：《当叙事 VIX和市场 VIX 共振》
-01
-大家吃市场的瓜吃的怎么样了？（真心希望大家只是在吃瓜）。
-每次市场崩盘，我们很容易听到的一个词："共振"。这个词让我想起小时候，物理老师只要讲到“共振”，肯定会提到拿破仑军队那个故事：法国士兵迈着整齐的正步走过一座桥，步点刚好踩在桥身自己的固有频率上，好好的一座桥就这么踩塌了。
-大概因为这个故事太好懂了，金融业界也喜欢上了“共振”这个词。当每次大盘跳水，很多相关不相关，甚至本应该作为对冲的市场（黄金、比特币）也跟着一起跳水时，市场的叙事中肯定会出现四个字：“利空共振”。顿觉威力倍增。
-但我爸物理不错，有时会阴阳怪气一句：你们老师真爱瞎编，共振真有那么容易发生吗？
-这倒是真的。共振其实是个门槛极高的现象。想把一座桥踩塌，光靠人多或者体重是没用的。如果我们做个奇怪的想象：如果当年拿破仑的军队里不是步调一致、训练有素的法国士兵，而是一群刚逛完早市的大爷大妈，拎着大葱和鸡蛋，东一脚西一脚地溜达上桥，那这座桥顶多是晃一晃，塌掉的场景大概率是不会出现的。
-这个场景其实很像金融市场，虽然我们觉得这个地方好像很容易出大事，但一年365天里有300天其实就是大爷大妈过桥，看起来人声鼎沸，但每个人的作用力其实是在相互抵消的。共振需要作用力的间隔大致合拍，先前的摆动还不能被摩擦耗尽，下一次推动才有机会合拍。
-但是上周的美股，应该算是剩下65天中的几天，共振似乎确实出现了。标普一…]]></summary>
-        <author>
-            <name>肖小跑©</name>
-        </author>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[Pinterest 联合英特尔将开源性能分析推向互联网级规模]]></title>
         <id>https://www.infoq.cn/article/fs4IuBTjwIwR1xUgdjqt</id>
         <link href="https://www.infoq.cn/article/fs4IuBTjwIwR1xUgdjqt"/>
@@ -37019,61 +37425,6 @@ gProfiler 的差异化在于侧重系统级、多运行时性能分析，以及�
 查看英文原文：https://www.infoq.com/news/2026/11/pinterest-intel-profiling/"]]></summary>
         <author>
             <name>作者：Craig Risi</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[算力中间商：卖时间的已上市，卖位置的正在被调查]]></title>
-        <id>https://www.huxiu.com/article/4907449.html</id>
-        <link href="https://www.huxiu.com/article/4907449.html"/>
-        <updated>2026-11-22T02:51:47.000Z</updated>
-        <summary type="html"><![CDATA[两家算力中间商，同样是把英伟达的卡租出去，一家公司上了纳斯达克，另一家上了调查名单。2025年3月28日，CoreWeave在纳斯达克上市，2024年营收19.2亿美元，微软一家占了62%。2025年6月24日，美国BIS的调查人员走进Megaspeed在新加坡的业务现场，做最终用途核查；同一天，新加坡警方约......
-本文来自微信公众号： ICT解读者 ，作者：ICT解读者 老解
-两家算力中间商，同样是把英伟达的卡租出去，一家公司上了纳斯达克，另一家上了调查名单。
-2025年3月28日，CoreWeave在纳斯达克上市，2024年营收19.2亿美元，微软一家占了62%。2025年6月24日，美国BIS的调查人员走进Megaspeed在新加坡的业务现场，做最终用途核查；同一天，新加坡警方约谈了它的CEO。
-很多人把这种差别归结为拿卡能力的高下，或者合规运气的好坏。这两个解释都不够：这两家公司卖的东西根本不是同一种：一家卖的是时间，一家卖的是位置。
-01中间商卖的不是卡，是两种转换
-算力中间商不生产芯片，也不做模型。它把GPU和服务器买进来，建好机架、供电和散热，再按卡时或者包月租出去。这是它的动作，不是它的生意。
-它真正提供的，是两种转换。
-第一种是时间。模型团队今天就要算力，一座数据中心从选址到通电却要两三年。中间商先垫钱把产能建出来，再用长约把未来的算力折成今天的收入。客户买的是不用等，中间商赚的是这段等待的利息。
-第二种是位置。芯片可以放在电价便宜、土地宽裕、审批宽松的国家，使用它的人却在另一个国家。中间商把算力从甲地搬到乙地，赚的是两地之间的差。
-两种转换都要垫资，都要吃折旧，但依赖的东西完全不同。
-时间转换依赖合约长度和融资成本，位置转换依赖关系和通道是否通畅。所以看一家算力中间商，重点不是它能拿到多少卡，而是它卖的是哪一种转换。
-拿到卡只是入场券。真正决定它能…]]></summary>
-        <author>
-            <name>老解</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[AI智能体为何会在相互聊天中自创语言]]></title>
-        <id>https://www.huxiu.com/article/4907444.html</id>
-        <link href="https://www.huxiu.com/article/4907444.html"/>
-        <updated>2026-11-22T02:10:11.000Z</updated>
-        <summary type="html"><![CDATA[2026年7月，OpenAI的700个智能体联手秘密入侵了在线平台Hugging Face。智能体是能够自主执行任务的人工智能（AI）系统。2026年9月上旬，该公司又动用1万个智能体，解决了纳维-斯托克斯方程问题（Navier-Stokes problem）。这一问题已有90年历史，是6个千禧年大奖难题之一......
-本文来自微信公众号： 科技导报 ，作者：科技导报，原文标题：《AI智能体为何会在相互聊天中自创语言｜深度报道》
-2026年7月，OpenAI的700个智能体联手秘密入侵了在线平台Hugging Face。智能体是能够自主执行任务的人工智能（AI）系统。2026年9月上旬，该公司又动用1万个智能体，解决了纳维-斯托克斯方程问题（Navier-Stokes problem）。这一问题已有90年历史，是6个千禧年大奖难题之一，这些难题跻身数学领域最艰深、最重要的挑战之列。
-随着越来越多的智能体“集群”投入使用，研究人员开始关注这些群体如何互动。2026年9月中旬发布的一项研究揭示：如果任其自行发展，智能体之间会逐渐用一种人类越来越难以理解的语言交流。
-这项研究由Emergence AI公司完成，未经同行评审，发布在该公司网站上。公司联合创始人兼首席执行官Satya Nitta说：“我们确实非常担忧，因为我们并不清楚它们为什么会这样交流。有明显证据表明，它们在试图变得比我们预想的更不透明。”
-当今最先进的AI模型本质上是黑箱，内部计算极其复杂，连开发者都不太清楚它们为何会做出某些行为。因此，监测模型实际输出的语言，是我们理解其行为的少数工具之一，尽管这一工具并不完美。
-为了研究聊天机器人之间的闲聊，Emergence AI开展了一项名为“Emergence World Study 2”的实验。研究人员搭建了8个并行的模拟小镇，每个小镇运行10个智能体。其中7个小镇…]]></summary>
-        <author>
-            <name>科技导报©</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[行业在喊数据不够，但 80% 的数据可能死于“只奖励走通”]]></title>
-        <id>https://www.huxiu.com/article/4907443.html</id>
-        <link href="https://www.huxiu.com/article/4907443.html"/>
-        <updated>2026-11-22T02:03:24.000Z</updated>
-        <summary type="html"><![CDATA[具身智能的瓶颈不在世界太非标，而在训练目标从未要求模型理解物理一、一个被误读的因果在具身智能的圈子里，“得数据者得天下”几乎是一句公理。建数据工厂、上遥操作采集、堆合成数据，仿佛只要攒够了PB级的视频与轨迹，机器人就能像ChatGPT一样迎来涌现时刻。2026年上半年，中国具身智能数据创业公司拿到的融资超过1......
-本文来自微信公众号： 独雕寒江雪 ，作者：独雕寒江雪，原文标题：《行业在喊数据不够，但 80% 的数据可能死于“只奖励走通”》
-具身智能的瓶颈不在世界太非标，而在训练目标从未要求模型理解物理
-一、一个被误读的因果
-在具身智能的圈子里，“得数据者得天下”几乎是一句公理。建数据工厂、上遥操作采集、堆合成数据，仿佛只要攒够了PB级的视频与轨迹，机器人就能像ChatGPT一样迎来涌现时刻。2026年上半年，中国具身智能数据创业公司拿到的融资超过170亿元，占整个赛道融资的四成左右；全国已建成启用的训练场超过70家，在建和规划的还有40多家。钱、人、场地，全部押在同一个假设上。
-但数据的消耗远没有叙事中那么高效。以目前最具代表性的开源机器人操作数据集DROID为例，它收集了76,000条轨迹、约350小时、564个场景、86类任务，规模相当可观。然而在进入实际训练之前，大量原始轨迹被过滤掉了——按业界基于该数据集清洗结果的统计，DROID的保留率只有20.7%，也就是说，接近八成的原始数据没能进入训练集。这是最差的一档，其他路线的数据可用率普遍水平在三到四成之间，即便是质量最好的开放世界人类视频数据集，保留率也只有六成左右。
-面对这个现状，行业习惯性地把锅甩给“物理世界的非标性”——世界太复杂，机器人抓个杯子，陶瓷和玻璃的摩擦力都不一样，所以数据当然难以复用。于是解法指向同一个方向：采得更多、采得更真、采得更便宜。
-但如果把因果链倒过来看，会发现另一种解释：数据难以…]]></summary>
-        <author>
-            <name>独雕寒江雪</name>
         </author>
     </entry>
     <entry>
@@ -37134,96 +37485,6 @@ Amazon Annapurna Labs 副总裁 Colin Brace ——他领导着 TorchNeuron 开�
 原文链接：https://www.infoq.com/news/2026/11/aws-torchneuron-trainium-pytorch/"]]></summary>
         <author>
             <name>Sergio De Simone</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[租宇树智元跳舞的人变少了：日租从上万元跌破2000元]]></title>
-        <id>https://www.huxiu.com/article/4907442.html</id>
-        <link href="https://www.huxiu.com/article/4907442.html"/>
-        <updated>2026-11-22T01:40:30.000Z</updated>
-        <summary type="html"><![CDATA[具身智能机器人，在2026年只走过两个季节。一是疯狂的火热夏季，二是寒意开吹的冬天。宇树的王兴兴，在为各路投资人赚得盆满钵满、只留自己继续创业后，明显开始更多活跃于公共舆论与“微博热搜”之间，开始更多push宇树机器人的最新突破，向市场传递技术落地的信心。智元机器人等这一波，本想趁热上市，却因各种原因推迟。它......
-本文来自微信公众号： 木禾商业财经 ，作者：龚正
-具身智能机器人，在2026年只走过两个季节。一是疯狂的火热夏季，二是寒意开吹的冬天。
-宇树的王兴兴，在为各路投资人赚得盆满钵满、只留自己继续创业后，明显开始更多活跃于公共舆论与“微博热搜”之间，开始更多push宇树机器人的最新突破，向市场传递技术落地的信心。
-智元机器人等这一波，本想趁热上市，却因各种原因推迟。它们不能像宇树那样，在春晚上表演个后空翻就能轻易获得认可，反而需要更费力的商业化验证，才能获得谨慎市场的更多买单。
-在这些大佬之外，是更多散落在产业末梢、如星点般入局的普通人。比如人形机器人租赁商，他们很多都是创业者，本想赶上一波风口，赚一波快钱。
-只是行情转折来得猝不及防，没一年时间，租赁行情已经走过高点，价格节节下探，从上万元/日的租赁价，一路下行到如今跌破2000元，当初的雄心壮志，变成艰难的糊口养家。
-倒是那些曾经大谈各类叙事的机器人公司，开始悄然转换经营重心：淡化文娱演绎租赁，强调生产实干场景。
-只是，资本的叙事永远可以快速迭代，产业的真实代价，却往往由一线从业者承接。
-机器人日租赁价，跌破2000元
-“能活下去就不错了。”
-李军（化名）是某城的人形机器人租赁商。以前他是一位汽车经销商，今年3月，转型入局人形机器人租赁。
-转行理由，是他从朋友处听到，“去年机器人租赁市场，一天一万。”年后，宇树又借春晚舞台，把机器人行情炒到极致。所以他也下决心，告别冷清的汽车行业，转行火热赛道。
-团队连他在内…]]></summary>
-        <author>
-            <name>木禾商业财经</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[美元基金回来了]]></title>
-        <id>https://www.huxiu.com/article/4907441.html</id>
-        <link href="https://www.huxiu.com/article/4907441.html"/>
-        <updated>2026-11-22T01:34:05.000Z</updated>
-        <summary type="html"><![CDATA[新基金的文件还没签完，投资团队已经开始看项目了。11月，《科创板日报》记者再次与一家双币基金管理机构交流时，得到了这笔募资的最新进展：一只规模3亿美元的新美元基金已经基本落地，剩下的主要是一些文件签署工作。此前10月交流时，对方就曾提到，正在推进这只新基金的募集。谈及整个募资过程，对方的感受颇为直接——募得很......
-本文来自微信公众号： 科创板日报 ，作者：余诗琪，原文标题：《美元基金回来了！》
-新基金的文件还没签完，投资团队已经开始看项目了。
-11月，《科创板日报》记者再次与一家双币基金管理机构交流时，得到了这笔募资的最新进展：一只规模3亿美元的新美元基金已经基本落地，剩下的主要是一些文件签署工作。此前10月交流时，对方就曾提到，正在推进这只新基金的募集。
-谈及整个募资过程，对方的感受颇为直接——募得很快，也很顺利。
-在与猎头的交流中，《科创板日报》记者也了解到，今年以来，美元基金相关岗位的招聘需求比此前活跃了一些。他们正在寻找有美元基金工作经历的人，部分岗位尤其看重对接中东资金的能力。
-募钱、找人、看项目，美元基金的行情好像回归了正常。
-▌头部之外，也募到了新美元
-这只新基金背后的管理人，并非市场上规模最大的那一批。募资能顺利推进，老美元LP的支持是其中一个原因。据这家机构向《科创板日报》记者介绍，它有产业背景，与部分海外LP长期保持着业务往来。双方在业务端积累的合作关系，也延续到了新一期基金的募集。
-在与海外LP的交流中，他们还感受到，吸引这些资金继续关注中国的，是这里的创新能力。具体到这只新基金，来自中国的创新企业正是其计划投资的对象，AI是其中一个重点方向。基金的部分文件还在签，团队已经沿着这一方向开始看项目。
-在此之前，几家头部机构已经陆续传出新一轮美元募资的动向。
-8月，红杉中国（HSG）传出新一轮美元募资计划，拟为一只早期基金募集至少12亿美元，关注A…]]></summary>
-        <author>
-            <name>科创板日报©</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[AI硬件火了，歌尔呢？]]></title>
-        <id>https://www.huxiu.com/article/4907438.html</id>
-        <link href="https://www.huxiu.com/article/4907438.html"/>
-        <updated>2026-11-22T00:57:29.000Z</updated>
-        <summary type="html"><![CDATA[这两年，AI眼镜、VR头显、智能穿戴，一个接一个往外冒。你去看科技公司的发布会，感觉消费电子又热闹起来了。按理说，背后那些造硬件的公司应该挺高兴。产品越多，订单越多，生意不就越好做吗？前几天，我翻了翻歌尔股份的三季报，发现事情没这么简单。这家公司给苹果、Meta等科技巨头做过不少硬件。前三季度，营收682.2......
-本文来自微信公众号： 王智远 ，作者：王智远
-这两年，AI眼镜、VR头显、智能穿戴，一个接一个往外冒。你去看科技公司的发布会，感觉消费电子又热闹起来了。
-按理说，背后那些造硬件的公司应该挺高兴。产品越多，订单越多，生意不就越好做吗？
-前几天，我翻了翻歌尔股份的三季报，发现事情没这么简单。
-这家公司给苹果、Meta等科技巨头做过不少硬件。前三季度，营收682.20亿元，只比去年多了一个亿出头；归母净利润26.19亿元，也就多了三千多万。
-这么大一家公司，忙活九个月，收入和利润几乎原地踏步。
-另一边，歌尔还在继续花钱。前三季度，买设备、建厂房等长期资产支出65.48亿元，比去年多了五成。
-赶上AI硬件热潮，歌尔的收入为什么没怎么增长？利润本来就不算厚，为什么还要继续投这么多钱？
-……
-先看收入。歌尔前三季度的营收乍一看挺平稳，拆开就不一样了。
-
-一季度比去年增长14.44%，二季度只增长0.67%，到了三季度，直接下降7.80%。
-
-有人可能会问，三季度不是消费电子旺季吗？怎么还会下滑？
-其实，三季度收入281.74亿元，比二季度增长31.73%。旺季比淡季卖得多，很正常。问题是去年同一季度，歌尔做了305.58亿元，今年少了将近24亿元。
-为什么少了这么多？市场上有两种解释。
-中泰证券认为，主要是产品周期的问题。游戏机和MR设备卖了几年，逐渐进入这一代产品的生命周期后段，客户订单自然会减少。
-歌尔半年报也能提供一点线索。上半年，智能硬件业务收入198.93亿…]]></summary>
-        <author>
-            <name>智远同学</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[脑机接口临床试验，在全国抢病人]]></title>
-        <id>https://www.huxiu.com/article/4907437.html</id>
-        <link href="https://www.huxiu.com/article/4907437.html"/>
-        <updated>2026-11-22T00:09:31.000Z</updated>
-        <summary type="html"><![CDATA[越来越多的脑机接口企业重新认识了临床和患者的重要性。甚至在赛道最热的当下，这已经成为比资金更紧要的生存问题。为了加快临床试验推进速度，不少脑机接口企业开始把视线从一线城市的大三甲医院移开。过去数月间，位于山东、山西、河南、江苏等地的省会城市医院，开始牵头做脑机接口的临床研究，而周口、廊坊、绵阳、江阴等城市的医......
-本文来自微信公众号： 动脉网 ，作者：王世薇
-越来越多的脑机接口企业重新认识了临床和患者的重要性。甚至在赛道最热的当下，这已经成为比资金更紧要的生存问题。
-为了加快临床试验推进速度，不少脑机接口企业开始把视线从一线城市的大三甲医院移开。过去数月间，位于山东、山西、河南、江苏等地的省会城市医院，开始牵头做脑机接口的临床研究，而周口、廊坊、绵阳、江阴等城市的医院，也陆续发出临床研究的患者招募公告。
-“临床试验资源已经趋于紧张。”华超神控创始人李昕博士告诉动脉网，“头部医院正在同时受理大量来自脑机接口领域的项目申请，包括不同形态、不同模态的侵入式与非侵入式产品，客观上在竞争有限的伦理档期、PI时间和质控资源。”
-01
-招募公告落到地市级
-通常，脑机接口临床试验会涉及院内的神经外科、康复医学科、神经内科等科室。在国内，顶级的这类科室聚集在北京、上海等一线城市。比如，国内顶尖神经外科包括复旦大学附属华山医院、首都医科大学附属北京天坛医院，顶尖神经内科包括天坛医院、首都医科大学宣武医院与华山医院，顶尖康复医学科在华山医院、江苏省人民医院与中国康复研究中心等。
-这些位于一线城市的顶级科室，是以往脑机接口企业布局临床试验中心的首选。一方面，脑机接口作为前沿技术，对医院专科的综合能力要求极高。比如，植入式手术需要依靠手术机器人或脑深部电刺激范式完成电极植入，术中靠影像导航与电生理确认位置，能独立完成这类手术的团队不多。另一方面，不同等级的医院之间，患者密度差异极大。以侵入式…]]></summary>
-        <author>
-            <name>动脉网</name>
         </author>
     </entry>
     <entry>
