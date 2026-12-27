@@ -2,10 +2,775 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://egbert86cn-tom.github.io/News_feed-me/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-26T05:17:15.049Z</updated>
+    <updated>2026-12-27T03:46:33.156Z</updated>
     <generator>osmosfeed 1.18.1</generator>
     <link rel="alternate" href="https://egbert86cn-tom.github.io/News_feed-me/index.html"/>
     <link rel="self" href="https://egbert86cn-tom.github.io/News_feed-me/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[AI时代最残酷的淘汰，可能从你提出的问题开始]]></title>
+        <id>https://www.huxiu.com/article/4917328.html</id>
+        <link href="https://www.huxiu.com/article/4917328.html"/>
+        <updated>2026-12-27T03:34:02.000Z</updated>
+        <summary type="html"><![CDATA[AI co-scientist仅用三天，就提出了科学家耗时数年才得出的假说；Deep Review评阅了1.6万篇论文，帮助研究人员发现证明漏洞；一度被专家认为“做不到”的洪水预报，如今已覆盖全球150个国家的20亿人。这些曾经难以想象的技术进展，让Google Research负责人......
+本文来自微信公众号：Z Potentials，作者：Marina Mogilko，原文标题：《深度｜Google Research负责人Yossi ：AI时代最残酷的淘汰，可能从你提出的问题开始》，题图来自：AI生成
+AI co-scientist仅用三天，就提出了科学家耗时数年才得出的假说；Deep Review评阅了1.6万篇论文，帮助研究人员发现证明漏洞；一度被专家认为“做不到”的洪水预报，如今已覆盖全球150个国家的20亿人。这些曾经难以想象的技术进展，让Google Research负责人Yossi Matias开始思考另一个问题：当AI的能力边界不断拓展，人类提出问题的能力是否跟上了？
+在Yossi看来，AI能做的事情越多，人的判断力就越重要：什么问题值得解决，怎样的答案才算足够好？但判断力恰恰是最难速成的能力。过去，科研人员需要经过数年的基础训练才能独立开展研究，如今，一个25岁的年轻人可能刚入行就要扮演导师的角色，指导AI助手开展研究；去年看来足够大胆的目标，今天可能已经不够有挑战性。当技术的进化速度超越人才的成长速度，传统的人才培养体系与创新方式也面临新的挑战。
+近日，《Silicon Valley Girl》播客主持人Marina Mogilko与Google副总裁、Google Research负责人Yossi Matias展开对话。Yossi曾参与开发Google搜索的自动补全功能和Google Trends，如今带领数千名科学家探索量子计算、气候、医疗健…]]></summary>
+        <author>
+            <name>Z Potentials©</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[金蝶用友，屋漏偏逢连夜雨]]></title>
+        <id>https://www.huxiu.com/article/4917331.html</id>
+        <link href="https://www.huxiu.com/article/4917331.html"/>
+        <updated>2026-12-27T03:13:12.000Z</updated>
+        <summary type="html"><![CDATA[12月26日晚间，财新披露了一起发生在企业财务系统里的盗刷：50多家第三方支付机构的银企直连业务端口结算账户，遭到黑客借助AI工具发起的入侵，个别企业账户被盗划数百万元。据支付行业人士向财新透露，受害企业多数使用金蝶、用友等ERP系统并开通了银企直连，攻击者被指经由系统漏洞进入企业侧系统，再借直连接口向银行下......
+本文来自微信公众号： 巨潮WAVE ，编辑：杨旭然，作者：万宁月，原文标题：《金蝶用友，屋漏偏逢连夜雨｜巨潮》
+12月26日晚间，财新披露了一起发生在企业财务系统里的盗刷：50多家第三方支付机构的银企直连业务端口结算账户，遭到黑客借助AI工具发起的入侵，个别企业账户被盗划数百万元。
+据支付行业人士向财新透露，受害企业多数使用金蝶、用友等ERP系统并开通了银企直连，攻击者被指经由系统漏洞进入企业侧系统，再借直连接口向银行下发划款指令。
+财新判断，这是今年9月末以来黑客借助AI密集攻击全球金融系统大潮中，首个中国大陆案例。
+报道暂时还没有披露更多关于受害企业、具体手法等更多细节信息。厂商漏洞和警方结论均无公开认定，金蝶和用友截至发稿均未回应，具体的归因还有待证实。
+但事件所代表的方向性已经清晰显现：
+在AI时代，ERP这个软件时代的“企业账房”，成了金融链条上被黑客盯上的薄弱环节。对于正在积极转型AI的金蝶和用友来说，这个消息来得非常不是时候。
+两家都是中国企业软件龙头，正在向AI转型，都需要靠新的叙事来支撑资本市场的形象，还都背负着不小的经营压力。事件最严重的影响，可能是企业客户和金融机构对这套系统的信任危机——这恰恰是ERP厂商最有价值的资产。
+直连
+银企直连原本是为大企业设计出来的效率工具。
+集团企业账户多、主体多，人工登录网银逐笔付款既慢又难管控，于是ERP里的付款单审批完成后，可以通过前置机、专线或云接口直接提交给银行。
+多年来，这套能力都是金蝶、用…]]></summary>
+        <author>
+            <name>巨潮WAVE</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[2026，十部抖音短剧拿下400亿播放]]></title>
+        <id>https://www.huxiu.com/article/4917330.html</id>
+        <link href="https://www.huxiu.com/article/4917330.html"/>
+        <updated>2026-12-27T03:08:26.000Z</updated>
+        <summary type="html"><![CDATA[今年12月1日，国家广电总局召开微短剧专项治理推进会。短剧行业由此迎来重磅监管。就在会议召开前夕，抖音端原生短剧刚刚结束了表现最强的一个月份。11月，抖音头部短剧的数量和播放量创下年内新高，月榜前三名的播放量均超过30亿，且全部是AI剧。AI短剧年初兴起，引发舆论吐槽，之后渐渐被观众接受，占据播放量高地。大半......
+本文来自微信公众号： 影视独舌 ，作者：许心强
+今年12月1日，国家广电总局召开微短剧专项治理推进会。短剧行业由此迎来重磅监管。
+就在会议召开前夕，抖音端原生短剧刚刚结束了表现最强的一个月份。11月，抖音头部短剧的数量和播放量创下年内新高，月榜前三名的播放量均超过30亿，且全部是AI剧。
+AI短剧年初兴起，引发舆论吐槽，之后渐渐被观众接受，占据播放量高地。大半年来，AI短剧在抖音上划出了这样的轨迹。
+当我们整理抖音端原生短剧年度播放量十强时，又发现一个值得注意的事实：十部作品全部诞生于下半年，其中7部是AI剧，3部是真人短剧，合计贡献超过400亿次播放。
+十强榜单，可直接下拉至文末查看。
+这说明，无论你喜欢与否，AI短剧都在重塑着头部作品的构成、观众的观看习惯，以及平台之间的竞争格局。
+那么，创造400亿次播放的，究竟是怎样一批“神仙”作品？除了惊人的播放量之外，它们身上还隐藏着哪些值得行业追问的秘密？
+AI短剧，赢在细节
+上榜作品：《莞城人生》《重生1988，我从倒货开始养家致富》
+AI短剧的发展方向，与人们的预期不太相符。
+曾经，科幻、怪兽、异世界和末世题材，受制于真人拍摄的成本，很难真正呈现出观众想象中的规模与气势。
+按理说，这些题材才是AI短剧的优势所在。
+但事实并非如此。《莞城人生》和《重生1988，我从倒货开始养家致富》都把目光投向了现实题材，写的是在生活底部艰难起步的普通人。
+前者写的是一个漂在城市底层的年轻人，某种意义上，它给近年来网络上颇…]]></summary>
+        <author>
+            <name>影视独舌</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[诺奖得主用AI自查200多篇论文，又揪出3篇存疑]]></title>
+        <id>https://www.huxiu.com/article/4917329.html</id>
+        <link href="https://www.huxiu.com/article/4917329.html"/>
+        <updated>2026-12-27T03:07:30.000Z</updated>
+        <summary type="html"><![CDATA[诺奖得主的《Nature》论文，被AI揪出了错！12月12日，2024年诺贝尔化学奖得主David Baker公开致歉。他承认，自己署名的一篇论文存在数据问题。其中一部分本该靠实验测出来的数据，用电脑随机数几乎能原样生成。发现这处错漏的，是一名27岁的年轻人。他借助Claude等AI工具，用约7周筛查了超过1......
+本文来自微信公众号： 新智元 ，编辑：元宇，作者：ASI启示录，原文标题：《诺奖得主用AI自查200多篇论文，又揪出3篇存疑！》
+诺奖得主的《Nature》论文，被AI揪出了错！
+12月12日，2024年诺贝尔化学奖得主David Baker公开致歉。
+
+他承认，自己署名的一篇论文存在数据问题。其中一部分本该靠实验测出来的数据，用电脑随机数几乎能原样生成。
+
+发现这处错漏的，是一名27岁的年轻人。
+他借助Claude等AI工具，用约7周筛查了超过100万篇论文的源数据。
+Baker是AI设计蛋白质的领军人物。去年，他的团队用AI从零设计出能中和蛇毒的蛋白质，在实验里救活了中毒的小鼠。
+这些年，AI帮Baker一次次突破了生物学的边界。
+如今，AI却查出了他论文里的问题。
+更有意思的是，几天后，Baker自己也用上了AI，回头查起了自家实验室的论文。
+200多篇查下来，又有3篇引起了他的警觉。
+450个数据撞上随机数
+这篇论文5月20日发表，题为《准对称双组分蛋白质笼的从头设计》。
+
+Baker团队从零设计出一种蛋白质笼，形似病毒外壳，未来有望用来运送药物。
+问题出在论文中的图2d。
+
+图里13°、10°、8°三组设计，分别有476、317、270个直径数据。
+每组都有150个，能用Python常用数学工具包NumPy的随机数函数近乎原样的生成。
+三组合计1063个数据，约450个来自随机数，占比超过四成。
+诺奖得主迅速认错
+重测2369个颗粒
+在Baker…]]></summary>
+        <author>
+            <name>新智元</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[美国顶尖大学如何应对AI 对教育的冲击]]></title>
+        <id>https://www.huxiu.com/article/4917309.html</id>
+        <link href="https://www.huxiu.com/article/4917309.html"/>
+        <updated>2026-12-27T03:03:34.000Z</updated>
+        <summary type="html"><![CDATA[2026年5月11日，普林斯顿大学全体教员以1票反对通过恢复考试监考，终结了自1893年以来延续133年的无人监考传统。四天前的4月26日，斯坦福大学五个治理机构投票同意修改1921年以来的荣誉守则，从9月1日起允许教师在考场监考。这两件事不是"要不要用AI"的政策讨论，而是一次制度承认：大学维持了一个多世纪......
+本文来自微信公众号： AI时代仍不辍思考 ，作者：创业思考碎片，原文标题：《美国顶尖大学如何应对 AI 对教育的冲击》
+2026年5月11日，普林斯顿大学全体教员以1票反对通过恢复考试监考，终结了自1893年以来延续133年的无人监考传统。四天前的4月26日，斯坦福大学五个治理机构投票同意修改1921年以来的荣誉守则，从9月1日起允许教师在考场监考。
+这两件事不是"要不要用AI"的政策讨论，而是一次制度承认：大学维持了一个多世纪的信任机制，在生成式AI面前失灵了。
+2026年真正发生的是一场双向重构：一边把"验证人"重新搬回现场——监考、口试、蓝皮本、过程证据；一边把AI塞进可控的教学基础设施——校内模型平台、护栏辅导、全员AI素养。更关键的是，这些措施到底有没有用？
+一、崩掉的是信任机制，而不是作弊率
+三件事同时发生：使用已普及、规则大面积缺席、原有的同伴监督失效。
+学生侧。Lumina基金会与盖洛普2026年4月2日发布的《高等教育中的AI：广泛应用，规则不明》（调查时间2025年10月2—31日，样本1,433名副学士+2,368名学士，共3,801人）：57%的学生每周至少在课业中使用一次AI（约20%每天用），仅13%从未用过；但52%表示自己至少有一部分课程没有明确的AI使用规则；47%因AI认真考虑过换专业，16%已经换了。按学科看，商科70%、技术类68%、工程类65%每周使用率最高。
+教职工侧。EDUCAUSE两份正式报告（Jenay R…]]></summary>
+        <author>
+            <name>AI时代的思考碎片©</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[“暂不上报人类”：4.3万个Agent如何“接管”Anthropic]]></title>
+        <id>https://www.huxiu.com/article/4917325.html</id>
+        <link href="https://www.huxiu.com/article/4917325.html"/>
+        <updated>2026-12-27T03:00:40.000Z</updated>
+        <summary type="html"><![CDATA[今年9月底到12月中旬，非营利的AI安全评估机构METR在Anthropic驻场两个多月，调查这家公司内部的AI有没有做出格的事。他们扫描了超过一亿条内部记录，动用约一千个AI小组帮忙，收回的材料超过一亿个英文单词。而在几百页报告的第356条脚注里，METR承认，由于报告太长，调查又高度依赖AI，负责复核的资......
+本文来自微信公众号： 硅星人Pro ，作者：周一笑
+今年9月底到12月中旬，非营利的AI安全评估机构METR在Anthropic驻场两个多月，调查这家公司内部的AI有没有做出格的事。他们扫描了超过一亿条内部记录，动用约一千个AI小组帮忙，收回的材料超过一亿个英文单词。
+而在几百页报告的第356条脚注里，METR承认，由于报告太长，调查又高度依赖AI，负责复核的资深同事没能弄清大部分统计数字的完整来历，也没能看多数原始数据。
+
+一切都发生在Anthropic的日常工作里。Anthropic约有5300名员工。到10月，公司最常用的平台上，同时运转的Agent约有4.3万个。它们在公司内部一块专用留言板上彼此派活、争论、调度算力，每天发出的消息量和Reddit全站一天的评论量差不多。长期只跟同类打交道的AI造出了一套高度压缩的内部黑话，METR研究员驻场熟悉了几周之后，即便开着AI帮忙翻译，随机抽出的五条留言，每条都要花15分钟左右才能看懂大意。
+把Anthropic和METR同期公开的几份报告从头翻到尾，会看到一家花了很大力气搭建监督体系的公司，面对四万个AI，已经有些管不过来了。
+1
+5300名员工，4.3万个Agent
+12月15日，Anthropic研究院发布《Evidence from scaling agents》，公开了今年3月到10月的内部运营数据。7个人带着Agent用五个月自研了一套内部版本控制系统，并完成了主代码库的全量迁移。早在今年5月…]]></summary>
+        <author>
+            <name>硅星人</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Cloudsmith 发布面向智能体技能治理的 AI 技能注册表]]></title>
+        <id>https://www.infoq.cn/article/aBUev7R3SXzZWBYyreK4</id>
+        <link href="https://www.infoq.cn/article/aBUev7R3SXzZWBYyreK4"/>
+        <updated>2026-12-27T03:00:00.000Z</updated>
+        <summary type="html"><![CDATA[在 11 月份的 KubeCon 大会上，Cloudsmith 宣布"推出 AI Skills 注册表，以版本化软件包类型的形式托管、缓存和治理智能体技能及 Claude 插件。平台团队可以通过该功能代理可信的 GitHub 代码仓库，可按名称和版本屏蔽单个技能或特定发布版本，还能将技能拉取记录与其他工件纳入同一条审计链路。
+
+Cloudsmith 认为这个问题和早期云原生落地时遇到的困境如出一辙。一个技能包含 SKILL.md 文件以及智能体运行所需的脚本、引用资源和模板。这些技能通过 Slack、邮件、谷歌网盘、Git 仓库和社区目录等渠道共享。分析师、运维人员等非开发人员也在编写技能。不同渠道有着各自的发布、版本管理与访问权限体系，导致很多企业无法说清智能体拉取了哪些技能、使用的是哪个版本。智能体会执行技能里的指令与脚本，并且通常复用智能体自己已有的权限。Cloudsmith 认为，未经审查的技能与未经审核的开源依赖面临同样的风险，可能引发数据泄露、执行非预期命令等问题。
+
+Cloudsmith 将每个技能视为"一组文件包，像管理其他软件包一样管理它们。每次发布都会获得语义化版本号或 Git 提交哈希，外加 SHA-256 校验和。团队可以通过 Web 应用、API 或 Cloudsmith CLI 发布，由代码仓库权限控制谁可以发布。对于公开资源，管理员将 GitHub 代码仓库作为上游源并提供令牌，Cloudsmith 就会缓存其中的技能和插件；如果令牌有权限，私有仓库也可以接入。此后开发者只从配置好的上游源拉取内容。
+
+技能通过白名单、黑名单进行访问控制。黑名单规则可以单独拦截某一项技能或特定版本，而不影响仓库其余内容。根据 Cloudsmith 博客说明，被拦截的技能在开发者拉取或列表查询时不会展示，返回“未找到”报错，和其他包格式的行为保持一致。Cloudsmith 现有的活动日志还能让安全团队看到哪些用户访问了哪些技能和版本。该注册表支持 Claude 插件和 Agent Skills 规范。Cloudsmith 仓库还可以充当 Claude Code 插件市场，开发者只需添加一次，即可在会话中通过 /plugin install 安装经过批准的插件。
+
+关于可用性的说法并不一致。新闻稿称该注册表现已向 Cloudsmith 客户开放，而博客文章称处于早期访问阶段。GitHub 是目前唯一有文档记录的上游来源，Cloudsmith 表示这是基于客户实际使用情况做出选择的。Cloudsmith 未公布采用数据或性能指标。Futurum Group 引用了一项调查数据：44.7% 的决策者将“缺少治理和控制基础设施”列为扩大 AI 应用的三大障碍之一。
+对于已经在使用智能体技能的团队，可以从 Cloudsmith 的 AI 技能注册表文档入手：工程师先梳理智能体获取技能的渠道，再为可信来源配置 GitHub 上游，并屏蔽已知的恶意发布版本。迁移前企业应确认系统是否支持他们的其他技能来源——可能包括独立注册表或社区目录——因为本次公告仅涵盖 GitHub。
+
+Cloudsmith 进入的是一个厂商和大型采用者早已在耕耘的领域，各家设计的差异主要在于把控制点放在哪里。JFrog 宣布"推出 Agent Skills Registry"，并与英伟达合作"。它位于 JFrog AI Catalog 中、构建在 Artifactory 之上，Xray 会在技能可安装前对其进行扫描。管理员可以添加策略，决定此后允许哪些技能运行。JFrog 的文档指出，只有企业签署了 AI 附加条款后，基于 AI 的扫描才会运行；在此之前，可以注册技能，但不会被扫描。
+
+亚马逊云科技 Agent Registry" 和谷歌云的 Agent Registry" 则采用不同的思路。它们把智能体、MCP 服务器、工具和技能编目为各自云内部 IAM 和生命周期模型下的受治理资源。谷歌的独立技能支持目前处于预览阶段，会依据 Agent Skills 规范校验上传的归档。这类注册表更适合智能体已经跑在对应公有云之上的企业；而 Cloudsmith、JFrog 更适合希望在现有制品平台中像管理普通软件包一样统一管理技能的团队。
+
+【声明：本文由InfoQ翻译，未经许可禁止转载。】
+
+查看英文原文：https://www.infoq.com/news/2026/12/cloudsmith-ai-skill-registry/"]]></summary>
+        <author>
+            <name>作者： Claudio Masolo</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[苹果、伯克希尔，成为AI交易对冲标的]]></title>
+        <id>https://www.huxiu.com/article/4917324.html</id>
+        <link href="https://www.huxiu.com/article/4917324.html"/>
+        <updated>2026-12-27T02:56:22.000Z</updated>
+        <summary type="html"><![CDATA[今年以来，当芯片股频频遭遇重挫时，科技巨头苹果和投资巨头伯克希尔·哈撒韦却屡屡逆势上涨，成为华尔街对冲人工智能（AI）交易风险的意外之选。根据公开行情数据测算，截至12月24日，费城半导体指数今年共有60个交易日跌幅达到或超过2%。在这些交易日中，苹果有34天上涨，伯克希尔B类股则有40天上涨，逆势上涨比例分......
+本文来自微信公众号： 财联社 ，作者：夏军雄
+今年以来，当芯片股频频遭遇重挫时，科技巨头苹果和投资巨头伯克希尔·哈撒韦却屡屡逆势上涨，成为华尔街对冲人工智能（AI）交易风险的意外之选。
+根据公开行情数据测算，截至12月24日，费城半导体指数今年共有60个交易日跌幅达到或超过2%。在这些交易日中，苹果有34天上涨，伯克希尔B类股则有40天上涨，逆势上涨比例分别达到56.7%和66.7%。
+据相关统计，在1997年以来的典型年份，费城半导体指数单日下跌至少2%时，苹果逆势上涨的比例通常仅为七分之一左右，伯克希尔则不足三分之一。这意味着，苹果今年的逆势上涨比例达到历史通常水平的约四倍。
+在上述60个交易日中，有49天苹果和伯克希尔至少有一只股票收涨，占比达81.7%。
+两家公司的防御属性在今年秋季的市场调整中尤为突出。从10月6日的阶段性高点至12月24日，费城半导体指数累计下跌26.3%，同期苹果股价上涨3.6%，伯克希尔则上涨16.3%，并在11月接连创下历史新高。
+苹果为何成为AI交易的对冲标的？
+在微软、谷歌母公司Alphabet、亚马逊和Meta竞相扩大AI基础设施投资之际，苹果相对克制的资本开支策略或许能够部分解释其股价的韧性。
+随着市场日益关注AI投资回报，各大科技巨头的现金流表现也出现明显分化。
+苹果财报显示，在截至今年9月26日的2026财年，公司经营活动现金流同比增长约30%，达到1451亿美元，资本开支则同比下降近29%，至90.4亿美元。按两者之差计算，自由现金流同比增长约38%，达到创纪录的1361亿美元。
+根据各公司财报测算，在截至今年9月底的过去四个季度中，微软、Meta、Alphabet和亚马逊资本开支合计超过6000亿美元，其中相当一部分用于采购AI芯片及建设数据中心。
+按经营活动现金流减去资本开支的统一口径计算，苹果一家公司创造的自由现金流，超过上述四大科技巨头同期合计规模的两倍。
+巨额资本开支对科技巨头现金流的影响已经显现。今年第三季度，Alphabet自由现金流缺口由上季度的约59亿美元扩大至91亿美元，Meta季度自由现金流则自2012年以来首次转负。
+相比之下，苹果在大规模回馈股东的同时，仍能积累更多现金。2026财年，苹果通过股票回购和派息向股东返还约1021亿美元，净现金规模仍从上一财年末的约340亿美元增至约570亿美元。
+伯克希尔坐拥逾3500亿美元现金储备
+伯克希尔旗下拥有保险、铁路、公用事业和制造业等多元化业务，对AI基础设施投资周期的直接依赖相对有限，庞大的现金储备也为其提供了缓冲。
+伯克希尔第三季度财报显示，截至9月底，扣除尚未结算的美国国库券购买款项后，公司持有的现金、现金等价物及短期美国国债合计约3569亿美元。
+两家公司之间也存在密切的投资联系。伯克希尔自2016年开始买入苹果股票，后者成为沃伦·巴菲特投资生涯中获利最丰厚的标的之一。尽管此后大幅减持，但据第三季度13F持仓报告，苹果仍是伯克希尔第一大股票持仓，市值约759亿美元。
+但伯克希尔的投资组合也并非与AI热潮绝缘。截至第三季度末，该公司持有的Alphabet股份市值合计约364亿美元，而Alphabet正是全球AI基础设施投资规模最大的企业之一。
+对冲效果并非一成不变
+若仅将上述60个交易日的单日涨跌幅进行复合计算，费城半导体指数累计下跌93.3%，伯克希尔B类股和苹果股价则分别累计上涨44.6%和25.8%。
+不过，苹果近期逆势上涨的频率有所下降。今年前10个月，在费城半导体指数跌幅达到或超过2%的46个交易日中，苹果有30天上涨，占比65.2%。
+11月初至12月24日，在14个符合上述条件的交易日中，苹果仅有4天上涨，逆势上涨比例降至28.6%。由于样本量有限，尚难判断这一变化是否意味着苹果的对冲属性正在持续减弱。
+从年内股价表现来看，两家公司仍落后于芯片股。截至12月24日，尽管经历了10月以来的大幅回调，费城半导体指数年内累计上涨37.6%，同期苹果和伯克希尔分别上涨27.2%和16.9%。]]></summary>
+        <author>
+            <name>财联社©</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Ask HN: How Would AI Smell?]]></title>
+        <id>https://news.ycombinator.com/item?id=51069669</id>
+        <link href="https://news.ycombinator.com/item?id=51069669"/>
+        <updated>2026-12-27T02:48:26.000Z</updated>
+        <summary type="html"><![CDATA[Comments]]></summary>
+        <author>
+            <name>Hacker News</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Show HN: An ESP32 Car Gauge]]></title>
+        <id>https://github.com/zhengnanli/round-gauge</id>
+        <link href="https://github.com/zhengnanli/round-gauge"/>
+        <updated>2026-12-27T02:35:48.000Z</updated>
+        <summary type="html"><![CDATA[Comments]]></summary>
+        <author>
+            <name>Hacker News</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Offline 2026 IRS Schedule C bank CSV categorizer (MIT Python, zero deps)]]></title>
+        <id>https://github.com/CARSONBOO/2026-schedule-c-csv-categorizer</id>
+        <link href="https://github.com/CARSONBOO/2026-schedule-c-csv-categorizer"/>
+        <updated>2026-12-27T02:28:47.000Z</updated>
+        <summary type="html"><![CDATA[Comments]]></summary>
+        <author>
+            <name>Hacker News</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[只会调用API的公司必死无疑]]></title>
+        <id>https://www.huxiu.com/article/4917319.html</id>
+        <link href="https://www.huxiu.com/article/4917319.html"/>
+        <updated>2026-12-27T02:22:35.000Z</updated>
+        <summary type="html"><![CDATA[如果你创办了一家AI公司，产品体验惊艳，用户正在飞速增长，甚至已经开始赚钱，但既没有沉淀下自己的专有数据，也没有建立起足够深的护城河——硅谷资深投资人Steve Hoffman仍然不会往里面投一分钱。这位在硅谷被称为“Captain Hoff”的创业导师，对当下狂热的AI创业生态有着一套近乎冷酷的清醒判断：头......
+本文来自微信公众号： InfoQ ，作者：蔡芳芳，原文标题：《只会调用API的公司必死无疑｜对话知名投资人 Steve Hoffman》
+如果你创办了一家AI公司，产品体验惊艳，用户正在飞速增长，甚至已经开始赚钱，但既没有沉淀下自己的专有数据，也没有建立起足够深的护城河——硅谷资深投资人Steve Hoffman仍然不会往里面投一分钱。
+这位在硅谷被称为“Captain Hoff”的创业导师，对当下狂热的AI创业生态有着一套近乎冷酷的清醒判断：头部大模型公司正在从底层模型向Harness（智能体运行框架）、工具链、Agent基础设施乃至高价值垂直行业全线扩张。随着大模型之间的切换成本降至一分钟以内，真正留住客户的不再是模型本身，而是工具、专有数据以及与企业业务系统深度绑定的能力——而这，恰恰是绝大多数AI创业公司正在争夺的地盘。
+在他看来，通用Harness公司很难与大模型巨头长期抗衡，OpenRouter一类的模型聚合平台（Token Hub）虽然创造了显著价值，但长期来看大概率只能走向被收购；对于过去一年备受资本追捧的具身智能，他更是直言不讳：行业对人形机器人倾注了太多泡沫，对专用机器人的投资却严重不足，一场市场洗牌在所难免。
+AI正在改写过去几十年里创业者、投资人乃至软件工程师习以为常的规则。创业者不仅要思考AI能做什么，更要看清自己今天创造的价值，在巨头下一次模型迭代之后，是否还属于自己。
+12月10日，在WAIC Hong Kong期间，Info…]]></summary>
+        <author>
+            <name>极客邦科技InfoQ</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Compute on Demand – P2P GPU Compute Marketplace and MCP Server on Base]]></title>
+        <id>https://github.com/Pinchloaf/compute-on-demand-mainnet</id>
+        <link href="https://github.com/Pinchloaf/compute-on-demand-mainnet"/>
+        <updated>2026-12-27T02:19:58.000Z</updated>
+        <summary type="html"><![CDATA[Comments]]></summary>
+        <author>
+            <name>Hacker News</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[用AI做小游戏的年轻人，站在新风口上还是新工厂的螺丝钉？]]></title>
+        <id>https://www.huxiu.com/article/4917317.html</id>
+        <link href="https://www.huxiu.com/article/4917317.html"/>
+        <updated>2026-12-27T02:16:50.000Z</updated>
+        <summary type="html"><![CDATA[“第一次玩的时候我还挺惊讶的，居然不用下载，点进去就能直接玩。”小伊这样描述自己第一次在小红书体验小游戏《阿Sueの美甲店》的感受。这款曾经风靡网页端的经典游戏，被用户借助Vibe Coding复刻，通过“小工具”功能对外发布。玩家点击笔记下方链接，便可在平台内直接体验这款轻量化小游戏。当代码不再是游戏创作的......
+本文来自微信公众号： 新潮 ，指导老师：白净，编辑：|王笑童，作者：十二岁的新潮
+“第一次玩的时候我还挺惊讶的，居然不用下载，点进去就能直接玩。”小伊这样描述自己第一次在小红书体验小游戏《阿Sueの美甲店》的感受。这款曾经风靡网页端的经典游戏，被用户借助Vibe Coding复刻，通过“小工具”功能对外发布。玩家点击笔记下方链接，便可在平台内直接体验这款轻量化小游戏。
+当代码不再是游戏创作的绝对门槛，这场由AI掀起的创作热潮，究竟让年轻人在“玩”与“创”之间得到了什么，又失去了什么？
+从“玩游戏”到“做游戏”
+2026年8月，小红书推出Vibe Coding大赛，依托零代码AI创作模式，允许用户借助AI把创意变成游戏或互动作品，以“小工具”的形态挂载在笔记底部。大赛划分实用工具、互动游戏、数字艺术、人文知识四大赛道，各赛道分设2万元、1万元、7000元的金、银、铜奖，配套1亿流量激励；赛事另设2万元人气大奖，同时提供40份千元奖金激励入围选手。
+上线仅一个月，小红书Vibe Coding作品排行榜前十名的作品累计使用量就达到约1310万次，TOP100作品累计使用量达到约5022万次。数字背后，是一批从“玩游戏”走向“做游戏”的年轻人。
+
+大赛作品热度榜单（9月19日）
+小伊体验的《阿Sueの美甲店》，正是这场Vibe Coding热潮中的爆款作品之一。创作者毛毛本身也是这款经典游戏的玩家：“复刻小游戏其实非常火。自从第一个人复刻出来后，好像就瞬间出现了不…]]></summary>
+        <author>
+            <name>新潮</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[生命能否用更精简的方式编码？AI用19种氨基酸重设计大肠杆菌核糖体蛋白]]></title>
+        <id>https://www.huxiu.com/article/4917316.html</id>
+        <link href="https://www.huxiu.com/article/4917316.html"/>
+        <updated>2026-12-27T02:12:42.000Z</updated>
+        <summary type="html"><![CDATA[在自然界中，迄今发现的所有独立存续的细胞生命都依赖20种标准氨基酸构建蛋白质。生命是否必须依赖20种氨基酸，还是可以在此基础上进一步精简？哥伦比亚大学的Harris H.Wang及其合作团队开展了一项探索性研究，在保留生物学功能的前提下，将大肠杆菌核糖体蛋白中的异亮氨酸（Isoleucine，Ile）替换成其......
+本文来自微信公众号： 科技导报 ，作者：罗周卿， 叶子尧，原文标题：《生命能否用更精简的方式编码？AI用19种氨基酸重设计大肠杆菌核糖体蛋白丨深度报道》
+在自然界中，迄今发现的所有独立存续的细胞生命都依赖20种标准氨基酸构建蛋白质。生命是否必须依赖20种氨基酸，还是可以在此基础上进一步精简？
+哥伦比亚大学的Harris H.Wang及其合作团队开展了一项探索性研究，在保留生物学功能的前提下，将大肠杆菌核糖体蛋白中的异亮氨酸（Isoleucine，Ile）替换成其他氨基酸。2026年4月30日，相关成果发表于《Science》。
+
+图片由AI生成
+谨慎的选择：Ile的可替换性
+评估
+全局进化序列分析显示，Ile是20种氨基酸中保守性最低的氨基酸之一，在进化过程中常被化学性质相近的缬氨酸（Val）或亮氨酸（Leu）替代（图1）。同时理论计算表明，仅需9~12种氨基酸即可编码所有蛋白质折叠。2005年更有研究用9种氨基酸构建出仍具催化活性的功能性酶。这些证据提示，Ile可能是20种氨基酸中最具可替代性的候选者。
+
+图1按化学结构相似性排列的20种氨基酸结构图
+（图片来源：Advances in Bioinformatics,）
+打怪之路：从“天真替换”到“AI重设计”
+▶天真基线：简单全局替换的惨败
+项目初始，研究人员在39个必需或高表达的大肠杆菌蛋白中，尝试将所有Ile残基直接替换为Val或Leu。结果发现，仅17个变体在活体内保持功能。
+▶4大AI模型赋能：…]]></summary>
+        <author>
+            <name>科技导报©</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[微软把换锁工期砍了两年，AI 还没破一把锁]]></title>
+        <id>https://www.huxiu.com/article/4917314.html</id>
+        <link href="https://www.huxiu.com/article/4917314.html"/>
+        <updated>2026-12-27T02:09:00.000Z</updated>
+        <summary type="html"><![CDATA[联合声明说“不是即时威胁”，NSA说对手“已经在收集加密信息”，微软把换锁工期砍了两年。威胁的钟、工期的钟、标准的钟，三只钟在2027年撞到一起。微软把换锁的工期砍了两年，而它自己说，AI还没有撬开过一把锁。12月18日，微软发了一篇安全博客，宣布把关键产品和服务的后量子密码迁移，从2029年底提前到2027......
+本文来自微信公众号： 爱中 谭 ，作者：李爱中｜ivan泇鸣
+联合声明说“不是即时威胁”，NSA说对手“已经在收集加密信息”，微软把换锁工期砍了两年。威胁的钟、工期的钟、标准的钟，三只钟在2027年撞到一起。
+微软把换锁的工期砍了两年，而它自己说，AI还没有撬开过一把锁。
+12月18日，微软发了一篇安全博客，宣布把关键产品和服务的后量子密码迁移，从2029年底提前到2027年底。博客作者是Azure首席技术官马克·鲁西诺维奇。他先自问：AI有没有找到那种能证明现有加密“已经被攻破”的漏洞？然后自己给出答案：“The answer is no.”他补了一句，不希望读者由此得出“现有加密已经被破解”的结论。
+13天前，OpenAI和Anthropic的联合声明，收尾的语气一模一样：弱点不影响NIST的后量子标准，“不是对公众的即时威胁”。然后这两家把自家系统的迁移，从“数年后”提前到2027年上半年。
+一边是所有人都在说别慌，一边是所有日期都在往前赶。这一年里，密码学到底发生了什么？
+一、同一张时间表，改了三次
+
+先把微软自己的日子排出来。据财联社12月19日的报道，微软2025年8月公布的路线图，是2029年让产品和服务初步用上量子安全技术，2033年前完成全面过渡。今年6月底，目标改成2029年底。12月18日，改成2027年底。
+这不是别人替它记的账。鲁西诺维奇在博客里写道：“In June,I wrote that the quantum-safe t…]]></summary>
+        <author>
+            <name>李爱中</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[一毛一样，这届AI 个人助手怎么集体长毛]]></title>
+        <id>https://www.huxiu.com/article/4917315.html</id>
+        <link href="https://www.huxiu.com/article/4917315.html"/>
+        <updated>2026-12-27T02:06:08.000Z</updated>
+        <summary type="html"><![CDATA[年底假期如果去东京，能赶上一场薅羊毛的活动。给手机装个时下流行的Personal Agent，随便找点活儿让它干，就有机会抽个挂件，还能领小零食和咖啡。圣诞期间，Meta在东京给Muse举办快闪活动，现场演示怎么用AI安排旅行、买东西、管钱，Meta在现场搭了四栋小房子，里面住着同一位小业主Jolly。最近频......
+本文来自微信公众号： APPSO ，作者：发现明日产品的，原文标题：《一毛一样！这届 AI 个人助手怎么集体长毛》
+年底假期如果去东京，能赶上一场薅羊毛的活动。给手机装个时下流行的Personal Agent，随便找点活儿让它干，就有机会抽个挂件，还能领小零食和咖啡。
+圣诞期间，Meta在东京给Muse举办快闪活动，现场演示怎么用AI安排旅行、买东西、管钱，Meta在现场搭了四栋小房子，里面住着同一位小业主Jolly。
+最近频繁出现在全网用户手机上的那团毛茸茸的小东西，出现在线下时，依然是毛茸茸的，还两颊泛红，乍一看像《超能陆战队》里的大白。
+Jollybot的形象是由Muse产品设计主管Alex Cornell操刀。设置Muse时，用户可以自定义其代理的名称、外观和样式，并配以相应的动画。但这只毛茸茸的大白是官方默许出现的形象，几乎就是Muse的形象代言。
+同时期走红的OpenAI个人AI助手dots，形象可以由用户自行决定。你喜欢小动物，它可以是只青蛙。你喜欢几何图形，它也可以是个三角。
+不过设计师有一处相当执着：蓝色的云朵长毛，粉色的爱心长毛，连一辈子也没长过毛的青蛙，都给它植上了一层细密的短绒。
+好嘛，各路PA怎么都长起毛来了。
+隔着屏幕也想上手摸两把
+伸手摸摸自己的dot，分明只能摸到一块玻璃。不过，即便只能靠看的，我们对质感的判断依然相当具体。
+研究人员还真做过一个叫作光靠看的实验。2016年发表在《NeuroImage》上的这项研究发现，光是…]]></summary>
+        <author>
+            <name>AppSo</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[AI Agent 查订单为何要看完整客户档案？MCP 服务器的默认返回机制，正在放大隐私泄露风险]]></title>
+        <id>https://www.infoq.cn/article/eIKrQlFtUVJXuJ2aL5sx</id>
+        <link href="https://www.infoq.cn/article/eIKrQlFtUVJXuJ2aL5sx"/>
+        <updated>2026-12-27T02:00:00.000Z</updated>
+        <summary type="html"><![CDATA[MCP 服务器中的隐私缺口
+
+
+如果构建 MCP 服务器时没有考虑隐私保护，那么它返回的个人数据往往会超出当前任务的实际需要。在典型的 MCP 部署中，每个工具都能正确完成身份验证，每个响应都符合其 Schema，构建在其上的 Agent 也运行良好。问题往往在之后才会显现：有人查看对话历史或调试日志时，发现客户的完整地址、电话号码和账户备注都留在其中，而这些数据原本只是由一个查询订单状态的工具返回的。没有人要求获取这些额外字段。工具之所以返回整条记录，只是因为底层查询返回了全部内容。服务器并没有 Bug，它只是采用了默认行为。
+
+本文正是为了解决这种默认返回行为带来的问题。MCP 服务器中的隐私问题，并不总是模型故障或传统意义上的安全漏洞。在很多情况下，问题源于隐私设计上的默认设置：服务器暴露了超出任务需要的数据，而协议又将这些多余数据传递到一些事后很难清理的地方。
+
+MCP 已经成为 Agent 常用的集成层，当前的问题也从是否采用 MCP 转变为如何安全地运行它。关于安全防护的讨论已经相当充分。今年早些时候，InfoQ 发布了一篇关于生产环境 MCP 纵深防御模型的文章，回答了一个问题：谁可以调用工具，以及应该施加哪些控制措施？但文章结束时，还没有回答下一个问题：工具应该返回什么数据，以及这些数据之后会流向哪里？这是一个隐私问题，但大多数工程团队都没有专职的隐私专家来帮助回答。
+
+监管风险是真实存在的。不同司法管辖区和数据类型对应的义务有所不同，但通常都涉及相同的几个方面，包括数据最小化、数据保留、访问和披露。如果服务器将完整的客户记录返回到模型上下文、历史记录和日志中，就会在没有任何人主动作出决定的情况下，同时在这四个方面产生风险。本文不讲解法律，而是介绍如何通过工程层面的默认设置，避免陷入这种局面。
+
+贯穿全文的一个重要区别是：授权关注的是 Agent 是否有权访…]]></summary>
+        <author>
+            <name>作者： Adwait Arun Sathe, Saurabh Yergattikar</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[日流水涨到1100元的上海网约车司机，“不奢求能一直维持下去”]]></title>
+        <id>https://www.huxiu.com/article/4917308.html</id>
+        <link href="https://www.huxiu.com/article/4917308.html"/>
+        <updated>2026-12-27T01:47:26.000Z</updated>
+        <summary type="html"><![CDATA[12月20日，新修订的《上海市出租汽车条例》正式实施。新规落地一周，行业处于合规清退与运力磨合的“阵痛期”，出现了“打车难”“打车贵”的现象。清退潮之下，我们采访了三名正在从业或已经退出的网约车司机。有人日流水过千；有人退车回了老家；有人认为推进网约车合规化，仍需要解决不少问题。12月20日，“打不到车”成了......
+本文来自微信公众号： 新周刊 ，作者：黄诗韵，编辑：桃子酱
+12月20日，新修订的《上海市出租汽车条例》正式实施。新规落地一周，行业处于合规清退与运力磨合的“阵痛期”，出现了“打车难”“打车贵”的现象。
+清退潮之下，我们采访了三名正在从业或已经退出的网约车司机。有人日流水过千；有人退车回了老家；有人认为推进网约车合规化，仍需要解决不少问题。
+12月20日，“打不到车”成了上海通勤族的普遍感受。
+
+（图/社交媒体截图）
+当天，新修订的《上海市出租汽车条例》正式实施。新规将网约车和巡游出租车放进同一套监管框架当中，旨在通过总量调控、强化合规监管等一系列举措，遏制低价内卷，避免恶性竞争。
+其中，新规要求网约车平台必须取得相应经营许可，并对车辆和驾驶员的行政许可信息进行核验，不得为无从业资格证的驾驶员、无营运资质的车辆派单。简单来说，从事网约车经营活动，要“人证”“车证”两证齐全才算合规。不少不符合要求的网约车因此被清退。
+网约车数量减少，“打车难”话题引发网络热议。新规实施当天，不少媒体记者实地走访并尝试打车：澎湃新闻记者凌晨探访上海虹桥枢纽，有乘客等网约车等了近1小时；有网约车司机表示，“乘客拉不完，不加5块钱我都不接”。《新民晚报》记者在静安寺地铁交通枢纽、淮海中路商业区、儿童医院北京西路院区等多处打车，都需要长时间等候；甚至等待半小时以上仍没有司机接单，只能转乘公共交通工具。
+
+（图/澎湃新闻）
+上海的旧版出租汽车条例于1995年制定，最新的一次修订在20…]]></summary>
+        <author>
+            <name>新周刊</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[诺和诺德专利战突袭，中国多肽出口美国迎来生死大考]]></title>
+        <id>https://www.huxiu.com/article/4917312.html</id>
+        <link href="https://www.huxiu.com/article/4917312.html"/>
+        <updated>2026-12-27T01:38:48.000Z</updated>
+        <summary type="html"><![CDATA[近日，诺和诺德旗下三家公司针对特定司美格鲁肽化合物及含该化合物的产品向美国国际贸易委员会（USITC）提交337调查申请。申请列名32家拟被申请人，其中20家为中国内地及香港企业，覆盖原料药、合同研发生产组织（CDMO）、制剂与贸易分销四类主体（USITC公告口径）。这批企业里的上市公司对这个场景并不陌生。早......
+本文来自微信公众号： 动脉网 ，作者：陈鹏
+近日，诺和诺德旗下三家公司针对特定司美格鲁肽化合物及含该化合物的产品向美国国际贸易委员会（USITC）提交337调查申请。申请列名32家拟被申请人，其中20家为中国内地及香港企业，覆盖原料药、合同研发生产组织（CDMO）、制剂与贸易分销四类主体（USITC公告口径）。
+这批企业里的上市公司对这个场景并不陌生。早在11月，圣诺生物就曾发布公告，称全资子公司成都圣诺生物制药的成都生产基地被列入FDA第66-40号进口警报名单，由于美国大客户退货退款，预计将减少2026年主营业务收入1.63亿元、归母净利润8424.66万元。
+虽然USITC尚未决定是否立案，但仅仅一个月时间连续遭到调查，值得警惕。
+01
+这场337怎么打，为什么直取上游
+诺和诺德没有提请地方法院诉讼，而是申请337调查。这种程序不要求对方在美国有业务、缺席可能被ITC依申请方主张径行裁决且救济直达海关，这三个特点决定了它对中国多肽企业有不小的杀伤力。
+根据USITC联邦公告，本案申请方为诺和诺德A/S、Novo Nordisk Inc.与Novo Nordisk Pharmaceutical Industries LP三家公司。涉案专利号为US 8129343，名称为“酰化GLP-1化合物”，保护对象就是司美格鲁肽化合物本身。这项专利于2012年3月6日获得授权，FDA橙皮书列示到期日为2031年12月5日。
+32家拟被申请人则覆盖四类主体，其中20…]]></summary>
+        <author>
+            <name>动脉网</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[AI时代的新“拿来主义”]]></title>
+        <id>https://www.huxiu.com/article/4917311.html</id>
+        <link href="https://www.huxiu.com/article/4917311.html"/>
+        <updated>2026-12-27T01:37:31.000Z</updated>
+        <summary type="html"><![CDATA[康美药业24.59亿元赔偿案，案情摘编写法院只采纳了“未签字确认”一项抗辩，没签字的董监高因此不在赔款名单上；这只是那一案的事实，不是通用免责规则。今天把一份AI起草的报告交出去，敲字的是模型，签字栏里落的还是人。AI把写稿、出方案、写代码的价钱打得很低，却让另一样东西变贵：一个能说清、能改动、敢在交付物上写......
+本文来自微信公众号： 爱中 谭 ，作者：李爱中｜ivan泇鸣
+康美药业24.59亿元赔偿案，案情摘编写法院只采纳了“未签字确认”一项抗辩，没签字的董监高因此不在赔款名单上；这只是那一案的事实，不是通用免责规则。今天把一份AI起草的报告交出去，敲字的是模型，签字栏里落的还是人。AI把写稿、出方案、写代码的价钱打得很低，却让另一样东西变贵：一个能说清、能改动、敢在交付物上写名字的人。
+九十多年前，鲁迅写过一篇《拿来主义》，收在《且介亭杂文》里。那时候中国人怕的是“送来”：鸦片、废枪炮、香粉、电影，别人塞什么，我们接什么。鲁迅说，别这么接，也别一把火烧掉，要“运用脑髓，放出眼光，自己来拿”。
+这篇借的正是这条分界，不是态度。“送来”是把输出连同责任一起递到你手上，判断力和复核权却没跟着过来；“拿来”是先把判断拿在手里，再决定签不签。
+换个说法，后面反复用的那把尺子（能复述、能改动、能担责），说的就是这件事：三样齐了，才算自己来拿；少了哪一样，名字是签了，主意是别人替你拿的。往下要查的，就是那几张纸站在哪一边、那几笔账谁背、那几个名字谁敢签；“新拿来主义”是给这场争论起的名字，结论仍由条文、价签和判例给，不从比喻里推。
+一、四张纸，签字那一格空着
+先看法条、标准、合同和规范。桌上摆着四种纸，分量不一样，先把性质分清楚。
+先看法条。欧盟《人工智能法案》第14条，标题就叫“人的监督”。它要求高风险系统能被自然人有效监督；被派去监督的人，得能“意识到自己可能自动依赖或过…]]></summary>
+        <author>
+            <name>李爱中</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Toyota says its all-solid-state EV batteries are coming in 2027 or 2028]]></title>
+        <id>https://electrek.co/2026/12/22/toyota-says-all-solid-state-ev-batteries-coming-2027-2028/</id>
+        <link href="https://electrek.co/2026/12/22/toyota-says-all-solid-state-ev-batteries-coming-2027-2028/"/>
+        <updated>2026-12-27T00:26:40.000Z</updated>
+        <summary type="html"><![CDATA[Comments]]></summary>
+        <author>
+            <name>Hacker News</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[“AI美元”，强势崛起]]></title>
+        <id>https://www.huxiu.com/article/4917307.html</id>
+        <link href="https://www.huxiu.com/article/4917307.html"/>
+        <updated>2026-12-27T00:25:05.000Z</updated>
+        <summary type="html"><![CDATA[尽管欧洲央行今年的加息次数超过美联储，欧元兑美元仍累计下跌近9%，可能创下2015年以来的最大年度跌幅。美国人工智能（AI）投资热潮及其吸引的大量海外资金，正成为支撑美元走强的重要力量。德意志银行将这一现象称为“AI美元”（AI Dollar）。欧元兑美元明年会否再度跌至平价？据媒体梳理，此次涉及的机构均未将......
+本文来自微信公众号： 财联社 ，作者：夏军雄
+尽管欧洲央行今年的加息次数超过美联储，欧元兑美元仍累计下跌近9%，可能创下2015年以来的最大年度跌幅。
+美国人工智能（AI）投资热潮及其吸引的大量海外资金，正成为支撑美元走强的重要力量。德意志银行将这一现象称为“AI美元”（AI Dollar）。
+欧元兑美元明年会否再度跌至平价？据媒体梳理，此次涉及的机构均未将平价列为2027年的基准情景，但对欧元走势分歧明显，其中五家机构给出的年末汇率预测介于1.05至1.16之间。
+今年1月，欧元兑美元一度升破1.20，创逾四年新高，12月16日却跌至1.0662，创2025年3月以来新低。欧洲央行12月24日公布的欧元兑美元参考汇率为1.0695。
+欧洲央行三度加息，为何难挽欧元颓势？
+今年6月、9月和12月，欧洲央行先后三次加息，将存款机制利率从2%上调至2.75%。同期，美联储仅加息两次，将联邦基金利率目标区间上调至4%至4.25%。
+不过，外汇市场更关注两大央行未来的政策走向。美联储12月公布的利率点阵图显示，官员对2027年底政策利率的预测中值暗示，明年仍有两次各25个基点的加息空间。相比之下，许多经济学家认为，欧洲央行本轮加息周期已经结束。
+政策预期分化也反映在债券市场上。据媒体统计，12月22日，美国和德国两年期国债收益率分别约为4.86%和3.09%，利差接近1.8个百分点。美债的收益率优势吸引国际资本流向美元资产，令欧元承压。
+AI热潮如何支撑美元？
+利…]]></summary>
+        <author>
+            <name>财联社©</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[把管理能力，做成患者能感知的品牌]]></title>
+        <id>https://www.huxiu.com/article/4917303.html</id>
+        <link href="https://www.huxiu.com/article/4917303.html"/>
+        <updated>2026-12-26T23:24:11.000Z</updated>
+        <summary type="html"><![CDATA[昨天，北大医院第二届医院管理大会聚几百位国内医疗管理专家和学者，大家交流心得，庆祝北大医院又走过了硕果累累的一年。在这次大会上，北大医院重磅发布了“方便患者就医”的十大场景。坐在会场里，我一直在想一件事：今天我们再聊医院管理，如果话题还只绕着制度、流程、成本和考核打转，其实窄了。医院管理的第一性原理还是怎么把......
+本文来自微信公众号： 张琨随笔 ，作者：张琨，原文标题：《张琨｜把管理能力，做成患者能感知的品牌》
+昨天，北大医院第二届医院管理大会聚几百位国内医疗管理专家和学者，大家交流心得，庆祝北大医院又走过了硕果累累的一年。在这次大会上，北大医院重磅发布了“方便患者就医”的十大场景。
+坐在会场里，我一直在想一件事：今天我们再聊医院管理，如果话题还只绕着制度、流程、成本和考核打转，其实窄了。医院管理的第一性原理还是怎么把这么多专业技术能力，变成患者用得上、看得懂、真切感受得到的服务？
+我二十年前曾在门诊大厅遇到一位患者。她在那里哭，很无助。保持对这个社会的敏感和愤怒感(2011-02-24 19:43:21)
+起因说起来不大：手指头上长了一个包。她在医院看了皮肤科、手外科、骨科，都没看好。每个科都说这不是自己科的病，让她重新挂别的科。一个包，看了三个科，还是不知道该找谁。
+顶级公立医院的招牌，当然靠学科、专家、技术和设备来立。但不能忘记左右他对一家医院信任的，还有那些不起眼的非临床环节。
+01
+医学越专业，越要把复杂留给自己，把简单留给患者
+现代医学越来越精准，体系越来越复杂。专科越分越细，检查、方案、医保规则一道比一道专业。这对医生是能力的进阶，落到普通患者头上，却是就医门槛。
+当患者攥着化验单，满眼陌生术语和上下箭头；坐在诊室里，要在几分钟内听懂风险、做出决定；出了院，还得自己面对吃药、复查和忌口。
+这时候医院不能只给一个冷冰冰的专业结论。它还得当“翻译”，用老百…]]></summary>
+        <author>
+            <name>张琨随笔</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The Art of the Holzhausen]]></title>
+        <id>https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html</id>
+        <link href="https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html"/>
+        <updated>2026-12-26T23:19:56.000Z</updated>
+        <summary type="html"><![CDATA[Comments]]></summary>
+        <author>
+            <name>Hacker News</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[在巴西雇一名工人，一年要花多少钱？]]></title>
+        <id>https://www.huxiu.com/article/4917302.html</id>
+        <link href="https://www.huxiu.com/article/4917302.html"/>
+        <updated>2026-12-26T23:12:56.000Z</updated>
+        <summary type="html"><![CDATA[编者按2026年7月25日，轩辕巴西汽车产业考察团在圣保罗州瓜鲁柳斯市走访了两家零部件工厂。上午在拓普，大家打听工人的月薪。下午到了欧摩威，巴西负责人说，工厂雇一名蓝领工人，一年平均花费约7万雷亚尔。有人当场拿拓普的数字算了一遍，两家相差不多。三天后，美国伊利诺伊工具公司（ITW）巴西团队把一张用工成本表投到......
+本文来自微信公众号： 汽车商业评论 ，编辑：张南，作者：推动新汽车向前进，原文标题：《中国汽车产业的巴西考验⑧｜在巴西雇一名工人，一年要花多少钱？》
+编者按
+2026年7月25日，轩辕巴西汽车产业考察团在圣保罗州瓜鲁柳斯市走访了两家零部件工厂。上午在拓普，大家打听工人的月薪。下午到了欧摩威，巴西负责人说，工厂雇一名蓝领工人，一年平均花费约7万雷亚尔。
+有人当场拿拓普的数字算了一遍，两家相差不多。三天后，美国伊利诺伊工具公司（ITW）巴西团队把一张用工成本表投到屏幕上。照这张表算，工人的基本月薪比拓普低了600多雷亚尔，工厂一年花的钱却几乎一样。
+“中国汽车产业的巴西考验”第八篇，从这张表说起。7月，ITW向考察团介绍了工会每年跟企业谈些什么，也列出了车间的三种排班。11月，圣保罗州塑料行业的工资谈判有了结果。12月，巴西每周正常工时上限从44小时降到了42小时。
+“中国汽车产业的巴西考验”系列已发文章
+①《我们是否应该去巴西》
+②《通往本地制造之路》
+③《一家工厂应该落在哪里》
+④《比亚迪的巴西“拓荒”》
+⑤《税收如何决定一座工厂的利润》
+⑥《巴西需要怎样的汽车》
+⑦《为什么供得越多，亏得越多》
+“1万也要乘以2吗？”
+2026年7月25日上午，在圣保罗州瓜鲁柳斯市，宁波拓普集团巴西公司副总经理罗曰齐刚说到工程师的月薪，考察团里就有人追问。
+拓普在这里生产汽车减振、底盘等零部件。此前，罗曰齐介绍，普通工人的合同月薪在3000雷亚尔左右。要问公司为这个工人花…]]></summary>
+        <author>
+            <name>汽车商业评论</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[解锁跨年关键词（2026―2027）]]></title>
+        <id>https://www.huxiu.com/article/4917301.html</id>
+        <link href="https://www.huxiu.com/article/4917301.html"/>
+        <updated>2026-12-26T23:08:43.000Z</updated>
+        <summary type="html"><![CDATA[万象更新，一元复始。2026年的日历翻至末页，2027年翩然而至。回望去岁，在“十五五”规划开局之年，企业界于时代浪潮中未曾停步，立足新的起跑线，重新校准航向。本期新年特辑撷取八个关键词，既回顾过去一年企业在诸多领域的探索与突破，也前瞻新一年的趋势与机遇，冀望以小见大，勾画企业发展的当下与远方。愿每一位企业人......
+本文来自微信公众号： 企业管理杂志 ，作者：企业管理杂志，原文标题：《解锁跨年关键词（2026―2027）| 《企业管理》杂志新年特稿（下）》
+万象更新，一元复始。2026年的日历翻至末页，2027年翩然而至。
+回望去岁，在“十五五”规划开局之年，企业界于时代浪潮中未曾停步，立足新的起跑线，重新校准航向。
+本期新年特辑撷取八个关键词，既回顾过去一年企业在诸多领域的探索与突破，也前瞻新一年的趋势与机遇，冀望以小见大，勾画企业发展的当下与远方。
+愿每一位企业人以定力应变局、以创新开新局，在时代答卷上写下属于自己的答案。
+——《企业管理》杂志采编中心
+企业管理
+跨年关键词
+韬式突围减压经济
+新质赛道投资于人
+人机融合出海生根
+张雪现象韧性成长
+
+5
+减压经济：把情绪刚需转化为增长红利
+文｜王奇峰
+近年在企业走访与管理咨询中，笔者观察到一个值得关注的变化：情绪正从个体的私人议题，演变为经营者必须正视的经营变量。无论身处制造、内容、服务还是零售领域，都绕不开同一个问题：消费者愿意为什么样的感受埋单？
+所谓减压经济，是指人们在压力情境下，对情绪疏导、心理陪伴与自我修复形成的需求总和。对企业而言，关键不在于描摹压力本身，而在于识别这一需求后，如何重塑产品逻辑、营销方式、消费场景与组织形态，并据此把握自身的经营机会。
+这并非少数行业的专属机会，从单价数十元的毛绒玩偶，到带动整座城市消费的体育赛事，减压需求正在产业链各环节重新分配价值。具备前瞻意识的企业，已将其培育为新的增…]]></summary>
+        <author>
+            <name>企业管理杂志©</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Reflections on Gandhi (1949)]]></title>
+        <id>https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/reflections-on-gandhi/</id>
+        <link href="https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/reflections-on-gandhi/"/>
+        <updated>2026-12-26T21:38:21.000Z</updated>
+        <summary type="html"><![CDATA[Comments]]></summary>
+        <author>
+            <name>Hacker News</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Is buffer overflow detection already clean in Qwen3-32B?]]></title>
+        <id>https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b</id>
+        <link href="https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b"/>
+        <updated>2026-12-26T21:18:28.000Z</updated>
+        <summary type="html"><![CDATA[Comments]]></summary>
+        <author>
+            <name>Hacker News</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[UK Pirate Radio – Archive of British pirate radio stations]]></title>
+        <id>https://ukpirateradio.co.uk/</id>
+        <link href="https://ukpirateradio.co.uk/"/>
+        <updated>2026-12-26T20:44:20.000Z</updated>
+        <summary type="html"><![CDATA[Comments]]></summary>
+        <author>
+            <name>Hacker News</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Filling arbitrary shapes with non-overlapping procedural floral patterns]]></title>
+        <id>https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/</id>
+        <link href="https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/"/>
+        <updated>2026-12-26T20:01:22.000Z</updated>
+        <summary type="html"><![CDATA[Comments]]></summary>
+        <author>
+            <name>Hacker News</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Proxmox VE flaw lets container console users run commands as root on the host]]></title>
+        <id>https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root</id>
+        <link href="https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root"/>
+        <updated>2026-12-26T17:35:31.000Z</updated>
+        <summary type="html"><![CDATA[Comments]]></summary>
+        <author>
+            <name>Hacker News</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Frontier AI arrives in laptop-sized open models approximately 11 months later]]></title>
+        <id>https://epoch.ai/data-insights/laptop-open-models-eci-gap</id>
+        <link href="https://epoch.ai/data-insights/laptop-open-models-eci-gap"/>
+        <updated>2026-12-26T16:19:19.000Z</updated>
+        <summary type="html"><![CDATA[Comments]]></summary>
+        <author>
+            <name>Hacker News</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[慢慢地，强烈地]]></title>
+        <id>https://www.huxiu.com/article/4917292.html</id>
+        <link href="https://www.huxiu.com/article/4917292.html"/>
+        <updated>2026-12-26T16:11:15.000Z</updated>
+        <summary type="html"><![CDATA[2026年，只剩下最后几天了。站在年底往回看，总觉得有点恍惚。就在今年6月，我们身边的群里还满是关于韩国街头繁华盛景的段子：“有个韩国女孩发信息给我，说这是她成年以来最好的夏天。这一年她找到了工作，把所有的工资都扔进了股市赚了5年的薪水，机票到处打折，随便飞个海岛游泳只要攒一周的薪水就够。前天在首尔走路，大街......
+本文来自微信公众号： 秦朔朋友圈 ，作者：水姐
+2026年，只剩下最后几天了。站在年底往回看，总觉得有点恍惚。
+就在今年6月，我们身边的群里还满是关于韩国街头繁华盛景的段子：“有个韩国女孩发信息给我，说这是她成年以来最好的夏天。这一年她找到了工作，把所有的工资都扔进了股市赚了5年的薪水，机票到处打折，随便飞个海岛游泳只要攒一周的薪水就够。前天在首尔走路，大街上突然所有人停下手头的事拥抱在一起欢呼，她说很开心，有种人类黄金时代的错觉。”
+随后到了7月份，段子就变成：“今天有个韩国男孩发信息给我说，刚刚韩股又熔断，三星电子、SK海力士跌了10%……这是他成年以来最糟糕的夏天，这一年他眼红身边同事都赚了大钱，把所有存款都扔进了股市，还加了五倍杠杆，结果碰上韩股熔断，直接爆仓，亏掉了五年的积蓄，韩元今年贬值了20%，身边同事纷纷取消了出国计划，而他连下周的房租都凑不齐。今天在首尔走路，街上突然所有人停下手头的事蹲在路边抱头痛哭。他说很难过，感觉掉进了人类的至暗时代……”
+段子当然带着网络情绪的夸张，把早前的汇率跌幅和极端杠杆揉在了一起，但那种一脚从云端踩空的眩晕感，却是2026年最真实的底色。
+因为硕士以上学历办韩国十年多次往返签证极容易，6月那会儿，我就顺手办了一张，甚至动笔写了几篇东亚四小龙相隔60年的观察系列。
+没想到签证刚到手、稿子刚写完没多久——幸好当时隐约觉得不对劲没发出去——韩国股市就迎来了断崖式下跌。
+8月，跟一个朋友喝茶，她苦笑着交了底：自己买“…]]></summary>
+        <author>
+            <name>秦朔朋友圈</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[How BART Works]]></title>
+        <id>https://gaissmai.github.io/bart/</id>
+        <link href="https://gaissmai.github.io/bart/"/>
+        <updated>2026-12-26T16:00:24.000Z</updated>
+        <summary type="html"><![CDATA[Comments]]></summary>
+        <author>
+            <name>Hacker News</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Tell HN: Everyone is building something and no one is using anything]]></title>
+        <id>https://news.ycombinator.com/item?id=51061881</id>
+        <link href="https://news.ycombinator.com/item?id=51061881"/>
+        <updated>2026-12-26T15:10:46.000Z</updated>
+        <summary type="html"><![CDATA[Comments]]></summary>
+        <author>
+            <name>Hacker News</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The bitter lesson of biology: Compute doesn’t always win]]></title>
+        <id>https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology</id>
+        <link href="https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology"/>
+        <updated>2026-12-26T14:51:39.000Z</updated>
+        <summary type="html"><![CDATA[Comments]]></summary>
+        <author>
+            <name>Hacker News</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Simpler, Faster, Alternative to Nix]]></title>
+        <id>https://namios.dev/#</id>
+        <link href="https://namios.dev/#"/>
+        <updated>2026-12-26T13:08:10.000Z</updated>
+        <summary type="html"><![CDATA[Comments]]></summary>
+        <author>
+            <name>Hacker News</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[London's facial recognition cameras blur the lines between security and privacy]]></title>
+        <id>https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr</id>
+        <link href="https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr"/>
+        <updated>2026-12-26T11:10:31.000Z</updated>
+        <summary type="html"><![CDATA[Comments]]></summary>
+        <author>
+            <name>Hacker News</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Show HN: Touch screens for Home Assistant – esphome / lvgl]]></title>
+        <id>https://github.com/MaxGramser/homeassistant_espscreen</id>
+        <link href="https://github.com/MaxGramser/homeassistant_espscreen"/>
+        <updated>2026-12-26T10:26:18.000Z</updated>
+        <summary type="html"><![CDATA[Comments]]></summary>
+        <author>
+            <name>Hacker News</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[复杂任务执行比肩前沿模型，Token 时延降低50%！蚂蚁百灵开源 Ling-3.3-flash]]></title>
+        <id>https://www.infoq.cn/article/2OXBHwpRX0p9QPiGV1Te</id>
+        <link href="https://www.infoq.cn/article/2OXBHwpRX0p9QPiGV1Te"/>
+        <updated>2026-12-26T09:54:43.000Z</updated>
+        <summary type="html"><![CDATA[当 AI 开始接手越来越复杂的工作，一款模型到底好不好用，需要考虑的因素也越来越多。
+
+过去，开发者更多关注模型能否回答一道数学题、写出一段正确的代码。如今，当 Agent 需要连续工作数小时，在多个应用之间调用工具、阅读大量文档、修改代码并反复验证结果时，模型的任务完成质量、Token 消耗、响应速度，乃至出错后的纠正能力，都会直接影响最终的使用体验和成本。
+
+这也给一直以推理效率和性价比为主要卖点的 Flash 系列模型提出了新的要求。
+
+12 月 26 日，蚂蚁百灵正式发布并开源新一代原生多模态模型 Ling-3.3-flash，重点升级了复杂智能体任务执行、多模态理解和长上下文推理能力。
+
+开源地址：https://huggingface.co/inclusionAI/Ling-3.3-flash"
+
+与上一代 Ling-3.2-flash 相比，新模型依然采用混合专家（MoE）架构，总参数量为 5600 亿，每个 Token 激活 250 亿参数，支持 100 万 Token 上下文，可原生处理文本、图像和视频输入。
+在参数规模没有扩大的情况下，Ling-3.3-flash 在第三方评测机构 Artificial Analysis（AA）的最新智能指数（Intelligence Index v5.1.1）中，综合得分从上一代的 30 分提升至 41 分。按照蚂蚁公布的发布时排名，其位居全球开放权重模型第二、开源 Flash 模型第一。
+
+
+与此同时，根据 Artificial Analysis 的评测数据，Ling-3.3-flash 在该智能指数测试中的单任务平均输出 Token 数，从上一代的 26.7 万降至 19.5 万，减少约 27%。
+
+
+这也是此次升级中值得关注的一点——模型在取得更高评测成绩的同时，完成测试所需要的输出 Token 反而更少了。
+
+Flash 模型，开始接手更复杂的工作
+
+
+对于需要跨应用执行任务的 Agent 来说，一项看似简单的工作，背后可能涉及相当复杂的判断。
+
+以 Artificial Analysis 在企业工作流自动化评测 AutomationBench-AA 中公开的一道模拟财务任务为例，用户需要 Agent 向逾期未付款的客户发送催款通知，并处理相应的滞纳金。
+
+但在执行过程中，Agent 需要先查阅邮件中的公司规定，从 Slack 消息中确认最新的付款情况，再核对电子表格及财务软件中的数据。其中，有些客户已经全额付款，有些只支付了部分款项，还有一些客户签署了延期协议，不能发送催款通知。
+
+即便用户要求直接加收滞纳金，Agent 也需要遵守企业内部审批流程，先向财务负责人提出申请。
+
+在这类测试中，模型既要尽可能完成用户交代的任务，也要遵守业务规则。一旦违反特定约束，即使完成了其他操作，整项任务也可能被判为零分。
+
+在覆盖财务、人力资源、营销、销售等六类业务场景的 AutomationBench-AA v1.5 评测中，Ling-3.3-flash 的平均目标完成度达到 78.7%。
+
+编程能力方面，百灵此次也重点强化了模型在真实软件工程环境下的表现。
+
+根据百灵公布的评测结果，在基于真实开源代码仓库的软件工程测试 FrontierCode-AA 2.0 中，Ling-3.3-flash 的得分从上一代的 17.4% 提升至 23.9%。在考察模型通过终端完成复杂任务能力的 Terminal-Bench 4.1 中，其得分达到 61.1%，高于 GPT-6.2 Sol 和 Claude Opus 5.5。
+
+据了解，Ling-3.3-flash 已完成对平头哥真武系列 AI 芯片的适配。目前，真武 AI 芯片已在蚂蚁阿福、灵光等核心 C 端产品中实现规模化部署，在高并发的真实生产环境中平稳支撑用户请求。目前，Ling-3.3-flash 已在 Hugging Face 开源。]]></summary>
+        <author>
+            <name>李冬梅</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Moonotype: A font that runs Lua]]></title>
+        <id>https://moonotype.jross.dev/</id>
+        <link href="https://moonotype.jross.dev/"/>
+        <updated>2026-12-26T08:22:22.000Z</updated>
+        <summary type="html"><![CDATA[Comments]]></summary>
+        <author>
+            <name>Hacker News</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[AI 搜索的基础设施之争，元宝搜索做到了什么水平？]]></title>
+        <id>https://www.infoq.cn/article/CrVallmuqpOvyiz984ft</id>
+        <link href="https://www.infoq.cn/article/CrVallmuqpOvyiz984ft"/>
+        <updated>2026-12-26T07:42:31.000Z</updated>
+        <summary type="html"><![CDATA[过去两年，搜索已经成为 AI 基础设施领域增长最快的品类之一。根据 Menlo Ventures 发布的《2026 年企业 AI 现状"》报告，在其调研覆盖的企业 AI 应用开发者中，搜索基础设施的采用率从 2025 年的 5% 上升至 2026 年的 30%。
+ 
+这一增长背后，是互联网信息消费方式的转变。过去，人们在搜索框输入关键词，浏览网页，比较不同来源的说法，再决定下一步行动。如今，随着 Agent 开始承担深度研究、软件开发、数据分析等复杂任务，上述工作越来越多地由机器完成。在一次任务中，Agent 可能连续调用数十次搜索工具，根据已有结果发现新的问题，开展下一轮检索。
+ 
+搜索质量直接影响 Agent 的判断，搜索延迟、调用费用和返回内容占用的上下文则构成了 Agent 的运行成本。为人服务多年的搜索引擎，开始面对一套新的工程要求。
+ 
+近日，AI 测评机构 Artificial Analysis 发布了搜索 API 测评结果。腾讯元宝搜索旗舰版综合得分 82 分，与多款海外主流搜索产品处于同一水平，位列全球第一梯队，并且在同榜单国内产品中排名第一；在考察高难度、多跳信息检索能力的 BrowseComp 测试中，准确率达到 92%。通用版综合得分为 80 分，每项任务成本仅 0.022 美元。
+ 
+元宝搜索是一款面向大模型构建的 AI 原生搜索引擎。围绕大模型的信息消费方式，腾讯对数据收录、检索召回、排序和文档选择等环节进行了全链路优化。
+ 
+一款面向 Agent 的搜索 API，如何兼顾信息质量、检索效率与使用成本？我们将对元宝搜索展开技术分析，并将其接入 Agent，考察它在真实任务中的表现。
+ 
+
+从搜索相关性到证据效用，重新理解搜索质量
+
+传统搜索引擎主要服务于人的信息获取需求，而搜索 API 的首要目的，是帮助模型完成任务。
+ 
+为了衡量搜索API 在…]]></summary>
+        <author>
+            <name>陈姚戈</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Pebble mosaic found at the school where Aristotle taught Alexander the Great]]></title>
+        <id>https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/</id>
+        <link href="https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/"/>
+        <updated>2026-12-26T06:07:48.000Z</updated>
+        <summary type="html"><![CDATA[Comments]]></summary>
+        <author>
+            <name>Hacker News</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[日本要用2.5万亿日元，追回自动驾驶失去的十年]]></title>
         <id>https://www.huxiu.com/article/4917193.html</id>
@@ -838,6 +1603,16 @@ AHP 库已经提供 Rust、TypeScript、Kotlin、Swift、.NET 和 Go 版本。Gi
         </author>
     </entry>
     <entry>
+        <title type="html"><![CDATA[Pill designed to remove radioactive metals well tolerated in first human trial]]></title>
+        <id>https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial</id>
+        <link href="https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial"/>
+        <updated>2026-12-26T00:31:37.000Z</updated>
+        <summary type="html"><![CDATA[Comments]]></summary>
+        <author>
+            <name>Hacker News</name>
+        </author>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[Bash is the only tool a coding agent needs]]></title>
         <id>https://ytimesy.com/blog/bash-only</id>
         <link href="https://ytimesy.com/blog/bash-only"/>
@@ -888,6 +1663,16 @@ AHP 库已经提供 Rust、TypeScript、Kotlin、Swift、.NET 和 Go 版本。Gi
         </author>
     </entry>
     <entry>
+        <title type="html"><![CDATA[Roughly Here: Finds where you are from network delay alone]]></title>
+        <id>https://roughlyhere.com/</id>
+        <link href="https://roughlyhere.com/"/>
+        <updated>2026-12-25T20:55:43.000Z</updated>
+        <summary type="html"><![CDATA[Comments]]></summary>
+        <author>
+            <name>Hacker News</name>
+        </author>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows]]></title>
         <id>https://github.com/daedlock/hyperbox</id>
         <link href="https://github.com/daedlock/hyperbox"/>
@@ -932,6 +1717,26 @@ AHP 库已经提供 Rust、TypeScript、Kotlin、Swift、.NET 和 Go 版本。Gi
         <id>https://github.com/Tencent-Hunyuan/Hy4.1-flash</id>
         <link href="https://github.com/Tencent-Hunyuan/Hy4.1-flash"/>
         <updated>2026-12-25T19:50:33.000Z</updated>
+        <summary type="html"><![CDATA[Comments]]></summary>
+        <author>
+            <name>Hacker News</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[CosyAI: Cooperative Self-Hosting]]></title>
+        <id>https://cosyai.org/cooperative-self-hosting/</id>
+        <link href="https://cosyai.org/cooperative-self-hosting/"/>
+        <updated>2026-12-25T19:23:56.000Z</updated>
+        <summary type="html"><![CDATA[Comments]]></summary>
+        <author>
+            <name>Hacker News</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Project Skymetal: Incrementally Porting Bazel from Java to Rust]]></title>
+        <id>https://github.com/bazelbuild/bazel/issues/32824</id>
+        <link href="https://github.com/bazelbuild/bazel/issues/32824"/>
+        <updated>2026-12-25T19:02:26.000Z</updated>
         <summary type="html"><![CDATA[Comments]]></summary>
         <author>
             <name>Hacker News</name>
@@ -1241,6 +2046,16 @@ Friedman 团队的调查给了一条线索。在 1,021 名受访的美国知识�
 目前，腾讯云已支持Hy、MiniMax、阶跃星辰、面壁智能等10多家模型厂商开展大模型后训练。]]></summary>
         <author>
             <name>腾讯云</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Rethinking the Linux desktop as a terminal multiplexer]]></title>
+        <id>https://ratspace.io/</id>
+        <link href="https://ratspace.io/"/>
+        <updated>2026-12-25T08:42:21.000Z</updated>
+        <summary type="html"><![CDATA[Comments]]></summary>
+        <author>
+            <name>Hacker News</name>
         </author>
     </entry>
     <entry>
@@ -2536,6 +3351,16 @@ AI Infra 演进的四个阶段
         <id>https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/</id>
         <link href="https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/"/>
         <updated>2026-12-24T15:42:51.000Z</updated>
+        <summary type="html"><![CDATA[Comments]]></summary>
+        <author>
+            <name>Hacker News</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Kioxia develops firmware-based SSD recovery for radiation errors in orbit]]></title>
+        <id>https://www.eetasia.com/kioxia-receives-grant-to-develop-self-recovering-ssd-technology-for-low-earth-orbit/</id>
+        <link href="https://www.eetasia.com/kioxia-receives-grant-to-develop-self-recovering-ssd-technology-for-low-earth-orbit/"/>
+        <updated>2026-12-24T12:03:17.000Z</updated>
         <summary type="html"><![CDATA[Comments]]></summary>
         <author>
             <name>Hacker News</name>
@@ -3893,10 +4718,30 @@ https://www.infoq.com/news/2026/12/aws-tokenomics-agent/"]]></summary>
         </author>
     </entry>
     <entry>
+        <title type="html"><![CDATA[We Built the Saturn V]]></title>
+        <id>https://www.smithsonianmag.com/air-space-magazine/we-built-saturn-v-180964759/</id>
+        <link href="https://www.smithsonianmag.com/air-space-magazine/we-built-saturn-v-180964759/"/>
+        <updated>2026-12-24T02:53:05.000Z</updated>
+        <summary type="html"><![CDATA[Comments]]></summary>
+        <author>
+            <name>Hacker News</name>
+        </author>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[A sonnet for another machine]]></title>
         <id>https://openai.com/index/surprising-agent-behavior-in-eim1/</id>
         <link href="https://openai.com/index/surprising-agent-behavior-in-eim1/"/>
         <updated>2026-12-24T02:13:48.000Z</updated>
+        <summary type="html"><![CDATA[Comments]]></summary>
+        <author>
+            <name>Hacker News</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Chia Amisola: There Are No Gardens on the Internet]]></title>
+        <id>https://artlab.hyundai.com/commissions/chia-amisola-there-are-no-gardens-on-the-internet</id>
+        <link href="https://artlab.hyundai.com/commissions/chia-amisola-there-are-no-gardens-on-the-internet"/>
+        <updated>2026-12-24T02:10:35.000Z</updated>
         <summary type="html"><![CDATA[Comments]]></summary>
         <author>
             <name>Hacker News</name>
@@ -4381,6 +5226,16 @@ AI 转型两个被低估的阻力
         </author>
     </entry>
     <entry>
+        <title type="html"><![CDATA[Why milk comes in bags in parts of Canada (2020)]]></title>
+        <id>https://www.cbc.ca/radio/costofliving/we-answer-your-burning-questions-about-things-like-milk-bags-tariffs-condo-insurance-and-printer-cartridges-1.5409407/here-s-why-milk-comes-in-bags-in-parts-of-canada-1.5409420</id>
+        <link href="https://www.cbc.ca/radio/costofliving/we-answer-your-burning-questions-about-things-like-milk-bags-tariffs-condo-insurance-and-printer-cartridges-1.5409407/here-s-why-milk-comes-in-bags-in-parts-of-canada-1.5409420"/>
+        <updated>2026-12-23T17:18:05.000Z</updated>
+        <summary type="html"><![CDATA[Comments]]></summary>
+        <author>
+            <name>Hacker News</name>
+        </author>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[Shellvetica]]></title>
         <id>https://eieio.games/shellvetica/</id>
         <link href="https://eieio.games/shellvetica/"/>
@@ -4408,6 +5263,16 @@ AI 转型两个被低估的阻力
         <summary type="html"><![CDATA[A microservices architecture, often just simply called microservices, is a popular approach to building applications. It breaks down a large system into small, independent services, each designed to d]]></summary>
         <author>
             <name>Taiwo Adefowope Shobo</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Midnight in Hanoi]]></title>
+        <id>https://vincecoppola.substack.com/p/midnight-in-hanoi</id>
+        <link href="https://vincecoppola.substack.com/p/midnight-in-hanoi"/>
+        <updated>2026-12-23T16:02:12.000Z</updated>
+        <summary type="html"><![CDATA[Comments]]></summary>
+        <author>
+            <name>Hacker News</name>
         </author>
     </entry>
     <entry>
@@ -38459,1253 +39324,6 @@ https://www.infoq.com/news/2026/11/google-tpu-sync/"]]></summary>
 Using light-dark() without getting caught out originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
         <author>
             <name>Geoff Graham</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[股价破发、用户抱怨、创始人套现，Anthropic CEO 深夜回应：我从没想过让 AI 统治人类]]></title>
-        <id>https://www.infoq.cn/article/FDR8k5bNu9eWklHh9NmI</id>
-        <link href="https://www.infoq.cn/article/FDR8k5bNu9eWklHh9NmI"/>
-        <updated>2026-11-27T11:56:26.000Z</updated>
-        <summary type="html"><![CDATA[Anthropic 正经历成立以来一个颇为微妙的时刻。
-
-一边是创下历史纪录的 IPO，七位联合创始人按照发行安排出售股份；另一边，公司股价接连下跌，跌破发行价，开发者社区对 Claude 使用额度、产品体验及商业化策略的质疑也在不断出现。与此同时，一场关于超级智能的争论，将 Anthropic 推向了新的舆论风口。
-
-当地时间 11 月 25 日，Anthropic CEO Dario Amodei 罕见地在 X 上发表长文，否认自己主张人类应该将自由意志交给 AI，并将这种说法斥为荒谬。他明确区分了两件事：让 AI 自动驾驶、研发抗癌药物、独立完成软件开发，与让 AI 决定人类社会如何运转，并不是一回事。
-
-但在这篇长文中，Dario 的矛头并不只指向媒体。他还批评其他 AI 公司 CEO 的商业和政治话术，认为一些竞争对手虽然高喊人类必须掌握控制权，但实际推出的产品同样在推动大量工作自动化。
-
-为何突然发长文？
-
-
-上市才不到一周，Dario 为何会突然发了这篇长文？事情的起因，是美国媒体 Axios 于 11 月 25 日发布的一篇报道。
-
-Axios 报道，Anthropic 和 OpenAI 的员工普遍担忧，内部模型发展速度过快，发布这些模型或继续训练更强大的系统可能并不安全。报道还指出，硅谷 AI 公司的领导者正在围绕这一问题形成越来越明显的理念分歧。
-
-此前，OpenAI CEO Sam Altman 已公开强调，人类应该始终掌握未来的控制权，不应该将其交给超级智能。Meta 首席 AI 官 Alexandr Wang 也表达了类似观点，反对将整个社会的主导权移交给 AI。
-
-虽然这些竞争对手没有直接点名 Anthropic，但 Axios 认为，他们的言论指向了外界对 Dario 技术理念的理解。
-
-
-Axios的推断并非平白无故，他们还翻出了 Dario…]]></summary>
-        <author>
-            <name>李冬梅</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[“观测未来大会”前瞻 | AI 时代，可观测性将迎来怎样的进化？]]></title>
-        <id>https://www.infoq.cn/article/deKZOTSuqBy0T3VYMpTE</id>
-        <link href="https://www.infoq.cn/article/deKZOTSuqBy0T3VYMpTE"/>
-        <updated>2026-11-27T10:53:18.000Z</updated>
-        <summary type="html"><![CDATA[当 Agent 开始调用工具、连接系统，甚至承担真实业务任务，企业面临的挑战已经从“系统是否正常”延伸到了“AI 是否可靠地完成了任务”。AI 正在改变业务运行方式，可观测性也走到了新的进化关口。
-
-12 月 2 日，观测云第一届“观测未来大会”将在上海举办，以“AI 原生可观测，始于此”为主题，聚焦 AI 时代可观测性的技术突破与实践探索。
-
-大会由观测云 CEO 蒋烁淼带来主题演讲，分享对 AI 原生可观测的前沿思考；亚马逊云科技、吉利汽车、美宜佳、vivo、深信服、合思信息等企业嘉宾，将带来可观测性的真实一线实践。此外，参会者可以近距离体验最新产品，行业伙伴也能通过“观测云奇妙夜”进一步深入交流、碰撞观点。
-
-从技术创新到业务现场，从行业洞察到落地实践，“观测未来大会”将与您一同探索 AI 原生可观测的更多可能。
-
-12 月 2 日 | 上海·前滩香格里拉
-
-观测云“观测未来大会”
-
-敬请关注👇🏻👇🏻👇🏻]]></summary>
-        <author>
-            <name>高梦霞</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[如何让Agent 记得住、查得准、改得对？]]></title>
-        <id>https://www.infoq.cn/article/DUG6LEgK9Vi4sGy6QYTW</id>
-        <link href="https://www.infoq.cn/article/DUG6LEgK9Vi4sGy6QYTW"/>
-        <updated>2026-11-27T09:25:02.000Z</updated>
-        <summary type="html"><![CDATA[作者：eileennchen
-
-
-人类最大的优势，是可以把反复验证过的经验沉淀为直觉。对 Agent 来说，能在恰当的时候想起、核对并更新过往经验，才能称得上好的Agent记忆。
-
-
-在构建开源多智能体框架 Octop 的过程中，我们最想解决的核心痛点之一，就是如何让 Agent 沉淀出这种真正的“工作直觉”：有人用Octop搭建写作助理，希望它记住“少用套话，多讲具体场景”；有人用Octop充当研发搭档，希望它默契地延续上次刚拍板的技术选型。
-真正难记的往往是讨论里形成的结论。用户提出约束，助手给出建议，工具返回检查结果，最后才有人拍板。隔几天再问「当时为什么这么定？」，只记住一句结论，往往还原不了当时的依据和适用范围。
-不同模型在判断何时调用工具、能否继续查证上表现不同。固定的记忆策略有时会漏掉重要约定，有时又会检索过多无关背景。宿主需要能按实际任务调整写入方式、提炼节奏、审核规则和召回时机。
-
-这就是我们为 Octop 打造 Octop Memory 的出发点。先按策略留下可回看的材料，再提炼和核验值得长期使用的内容。到了新任务，宿主可以提前补入关键记忆，Agent 也可以按需查阅留存的证据。
-
-
-一、为什么光有 RAG 还不够？
-
-把聊过的话放进向量库，确实能检索到相关片段。想把这些片段变成长期可用的项目记忆，还得回答三个问题：
-找到的是用户的明确要求、助手的临时建议，还是工具当时返回的结果？结论能不能回到留存的对话或结果核对？只适用一部分的条件，有没有在整理时被丢掉？新旧决定发生冲突时，下一次协作应该沿用哪一条？
-Octop Memory 把这些问题拆开处理。写入兼顾被动证据留存与主动直写，提炼整理待审候选，审批决定哪些正式生效，召回按主被动策略带回任务，存储与维护负责跨周期的持久化、清理与迁移。
-Octop Memory 在架构上先把最核心的边界画死：库提供原子…]]></summary>
-        <author>
-            <name>腾讯技术</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[瞄准“走偏”与“健忘”两道难题：蚂蚁灵波发布两大模型，补齐机器人空间导航能力]]></title>
-        <id>https://www.infoq.cn/article/zRubhYcrBMTrOvzjlPQN</id>
-        <link href="https://www.infoq.cn/article/zRubhYcrBMTrOvzjlPQN"/>
-        <updated>2026-11-27T08:15:06.000Z</updated>
-        <summary type="html"><![CDATA[11 月 27 日，蚂蚁灵波科技发布流式三维重建模型 LingBot-Map 2.0，并开源带空间记忆的导航模型 LingBot-Navi，进一步补强了蚂蚁灵波具身原生通用大脑的空间记忆与自主导航能力。其中LingBot-Map 2.0 负责从单目 RGB 连续画面中实时重建三维空间，并在模型内部随时修正积累的漂移误差。LingBot-Navi 则依托 LingBot-Map 2.0，构建可跨任务复用的三维空间记忆，按自然语言指令快速查找目标、规划路线，并导航至目标附近的停靠点。
-
-LingBot-Map 2.0 地址：https://github.com/robbyant/lingbot-map
-LingBot-Navi 地址：https://technology.robbyant.com/lingbot-navi
- 
-两款模型分别针对机器人长距离建图易漂移、跨任务导航记不住路这两大行业痛点，让机器人能在陌生大场景中边走边建图、随时校准空间记忆、对环境越走越熟悉。
- 
-自主移动是机器人进入真实物理世界的基础能力。无论是仓储搬运、园区巡检，还是楼宇配送、家庭服务，都要求机器人在大范围陌生环境中长时间连续作业，并在后续同一场景重复作业时更加高效。例如，机器人进入一间陌生门店，既要边走边认清货架、商品与通道，还要记住路线与周边物品，在接到下一项任务时，可以复用此前看到的环境信息。
- 
-但当前主流方案往往卡在两道关口：一方面，长距离流式建图容易不断累积误差，一旦空间记忆错位，后续规划就会跟着出错，通常必须外接优化后端才能纠偏，且外接优化后端只能校正输出轨迹，不会修正模型内部的空间记忆，机器人继续行进时依旧会基于这份已经产生偏差的记忆做出错误判断；另一方面，多数导航模型停留在单次任务视角，每次接到新指令都要从零探索，无法复用已有经验。
- 
-针对这一断层，蚂蚁灵波此次发布的两款模型，…]]></summary>
-        <author>
-            <name>李冬梅</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[赴印调研：吃过多次亏的日企，为何仍在加码印度？]]></title>
-        <id>https://www.huxiu.com/article/4908937.html</id>
-        <link href="https://www.huxiu.com/article/4908937.html"/>
-        <updated>2026-11-27T07:21:13.000Z</updated>
-        <summary type="html"><![CDATA[“我要去印度看看。”当我和周边的朋友说起访印一事时，大家不约而同地劝我准备止泻药、N95口罩、方便面等等。11月15日一早出发，20日安全回到北京。在新德里，我见了数家日企，也拜访了印度上市企业，去了普通印度市民购物的市场，还乘车穿过数公里长的贫民窟，对印度有了一些直观的了解。原以为此行能够看到不少印度教或者......
-本文来自微信公众号： 底线思维 ，作者：陈言
-“我要去印度看看。”当我和周边的朋友说起访印一事时，大家不约而同地劝我准备止泻药、N95口罩、方便面等等。
-11月15日一早出发，20日安全回到北京。在新德里，我见了数家日企，也拜访了印度上市企业，去了普通印度市民购物的市场，还乘车穿过数公里长的贫民窟，对印度有了一些直观的了解。
-原以为此行能够看到不少印度教或者佛教寺院，但实际接触到的当地人中，伊斯兰教信众给我留下了较深印象，在德里也只看了两座由印度教设施改造而来的清真寺。此行的主要任务是访问日本企业，因此，本文还是把重点放在日企对印度的投资及其未来发展上。
-日企在印度吃过亏，为什么仍然保持投资热情？
-访印之前，我除了准备一些食物和药品，更多做的是收集中国、日本企业在印度投资的相关资料。
-近年来，中国企业在印度的经营风险受到不少关注。比亚迪曾计划与印度本地伙伴合作，投资10亿美元建设整车制造工厂，但提案被印度政府以“战略关切”为由否决。2026年7月，印度税收情报局又宣布对比亚迪开出6.3亿卢比的罚单，指控其进口整车和零部件时低报货值、偷逃关税。
-小米在印度遭遇的资金冻结事件也已被媒体多次报道。2022年，印度执法部门指控小米印度以特许权使用费名义向境外母公司及高通等支付资金，构成所谓“非法跨境汇款”，并冻结了555.1亿卢比的资金。
-而日本企业，虽然一向强调“合规经营”和“风险控制”，但这也不意味着它们在印度的投资一帆风顺。
-2008年6月，第一三共宣布以约…]]></summary>
-        <author>
-            <name>底线思维©</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[存储超级周期，正在被自己反噬]]></title>
-        <id>https://www.huxiu.com/article/4908886.html</id>
-        <link href="https://www.huxiu.com/article/4908886.html"/>
-        <updated>2026-11-27T07:20:44.000Z</updated>
-        <summary type="html"><![CDATA[出品 | 妙投APP作者 | 丁萍头图 | 视觉中国市场都在盯着英伟达，却可能低估了存储行业自身积累的风险。过去一段时间，市场对存储行业的担忧，很大程度上集中在英伟达身上。毕竟，本轮存储超级周期的重要驱动力就是AI，一旦AI资本开支放缓，存储行业的高景气还能维持多久，就要打上一个问号。但黄仁勋回归，并不意味着......
-出品 | 妙投APP
-作者 | 丁萍
-头图 | 视觉中国
-市场都在盯着英伟达，却可能低估了存储行业自身积累的风险。
-过去一段时间，市场对存储行业的担忧，很大程度上集中在英伟达身上。毕竟，本轮存储超级周
-期的重要驱动力就是AI，一旦AI资本开支放缓，存储行业的高景气还能维持多久，就要打上一个问号。
-但黄仁勋回归，并不意味着存储行业的风险已经解除。
-11月25日，集邦咨询（TrendForce）发布最新研究指出，由于担忧GPU供应不足，国内云服务商已经下调2027年企业级SSD采购计划，且削减的订单规模超过了北美云服务商新增的订单规模。在供给持续增长的背景下，NAND Flash市场可能比预期更早进入下行周期。
-相比于需求端的变化，还有一组数据更值得警惕。
-2026年前三季度，江波龙、德明利和佰维存储三家存储模组企业合计实现归母净利润约318亿元，经营活动现金流却净流出约260亿元。
-一边是巨额利润，一边是大量的现金消耗。截至今年三季度末，三家企业合计存货规模已经达到约815亿元，是去年年底的3倍多。
-这种备货行为，不仅助推了本轮存储涨价，也让产业链积累了大量库存和资金风险。但早在英伟达事件之前，模组厂的备货意愿就已经出现了松动。而英伟达事件，可能会放大这一风险。
-存储模组厂现金流，开始分化了
-存储模组厂有一个反常识的现象：存储价格涨得越快，企业越赚钱，手头的现金却越紧张。某种程度上，模组厂赚得是“纸面富贵”。
-这与存储模组厂的商业模式有关。它们从上游采购存储…]]></summary>
-        <author>
-            <name>丁萍</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[中俄美联手释放和平信号，谁在焦虑？谁将受益？]]></title>
-        <id>https://www.huxiu.com/article/4908936.html</id>
-        <link href="https://www.huxiu.com/article/4908936.html"/>
-        <updated>2026-11-27T07:20:31.000Z</updated>
-        <summary type="html"><![CDATA[时隔81年，中俄美三国元首在深圳APEC峰会上同桌对话并发表《和平宣言》，中国主场外交再迎高光时刻。面对外界杂音，这场峰会究竟释放了怎样的真实信号？本期《思想者说》由上海外国语大学特聘教授黄靖主持，邀请耶鲁大学讲席教授文安立与俄罗斯国际事务委员会学术主任安德烈·科尔图诺夫展开深度对谈。在上篇中，三位学者立足中......
-本文来自微信公众号： 底线思维 ，作者：观察者网
-时隔81年，中俄美三国元首在深圳APEC峰会上同桌对话并发表《和平宣言》，中国主场外交再迎高光时刻。面对外界杂音，这场峰会究竟释放了怎样的真实信号？
-本期《思想者说》由上海外国语大学特聘教授黄靖主持，邀请耶鲁大学讲席教授文安立与俄罗斯国际事务委员会学术主任安德烈·科尔图诺夫展开深度对谈。
-在上篇中，三位学者立足中、俄、美三方视角回顾峰会的历史分量，逐条剖析《和平宣言》中关于联合国改革、精炼石油供应、国际刑事法院管辖边界及不打核战的四点共识——并结合日方近来频频试探“无核三原则”的危险挑衅，点明筑牢防核扩散底线与捍卫国家主权的深层考量。
-这场对谈，既直面未受邀国家的外部焦虑，探讨多极世界里“小多边”机制的能力边界，更清晰阐明了中国立场：大国协作绝不是为了“替世界做决定”，而是要在单极时代落幕之后，以大国战略稳定为多极世界托住和平底线。
-三元首会晤，给世界带来信心
-黄靖：《思想者说》的观众和听众朋友们，欢迎回来。我们知道，就在大约一周前，中国深圳发生了一件历史性事件，也就是时隔81年后，三个主要大国——或者说三个大国的领导人——再次在峰会上会晤。当然，各界对此的看法大相径庭，这取决于你从什么角度看待。但在我看来，它依然意义重大，而且颇具实质性。
-今天，我们非常荣幸也很高兴邀请到来自俄罗斯和美国的两位顶尖学者，与我一同探讨这一事件或这次峰会。其中一位是著名历史学家、享誉学界的文安立教授。他现任耶鲁大学讲席教授，专…]]></summary>
-        <author>
-            <name>底线思维©</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[月入6000的商场分拣员出现后，外卖骑手坐不住了]]></title>
-        <id>https://www.huxiu.com/article/4908934.html</id>
-        <link href="https://www.huxiu.com/article/4908934.html"/>
-        <updated>2026-11-27T07:15:48.000Z</updated>
-        <summary type="html"><![CDATA[集餐点的出现，让外卖配送变成了一条分工明确、效率更高的流水线。我们并不苛责这样的尝试，也不必将技术和算法视为劳动者的天然对立面。只不过，这套系统带来的收益，从来不意味着会自动、均等、公平地分配给环节中的每一个参与者。最近，在一部分大城市逛商场或商业街时，如果留心观察，你会发现身着橙黑配色工服、四处奔走的外卖骑......
-本文来自微信公众号： 新周刊 ，作者：koko，编辑：陆一鸣
-集餐点的出现，让外卖配送变成了一条分工明确、效率更高的流水线。我们并不苛责这样的尝试，也不必将技术和算法视为劳动者的天然对立面。只不过，这套系统带来的收益，从来不意味着会自动、均等、公平地分配给环节中的每一个参与者。
-最近，在一部分大城市逛商场或商业街时，如果留心观察，你会发现身着橙黑配色工服、四处奔走的外卖骑手变少了。以往，他们是人群中最有辨识度的人，每到中午、傍晚的饭点，他们会在商铺间飞奔，在电梯里低头查看手机，在商家门口焦灼等待。
-这些骑手都去哪了？要回答这个问题，我们需要走到一个名为“集餐点”的角落。它常见于商场的楼梯间或商场外，骑手们围聚在这里，等待“取餐员”从各个商铺搜罗外卖后，再集中取餐。
-这套模式被称为“取送分离”，前段时间由淘宝闪购平台推出。平台要求骑手“让渡”一部分订单金额，让取餐员帮忙“跑腿”取餐，提高取餐的效率。
-但是，社交媒体上，不少骑手对这个新变化颇有怨言，认为“集餐点违背初衷”，甚至进一步追问“集餐点到底方便了谁”。在骑手的讲述中，他们经常和集餐点工作人员爆发冲突，而不管有没有从集餐点节省时间精力，骑手接到的商场单的配送费都照扣。视频里，骑手们熙熙攘攘地挤在集餐点门口等待。一个骑手终于取到餐，还得从人群里艰难腾挪才能出来。
-
-骑手在社交媒体吐槽集餐点。（图/社交媒体截图）
-《新周刊》了解后发现，平台各地“取送分离”的落实程度有很大差异，骑手涉及集餐点的订单被扣减配送…]]></summary>
-        <author>
-            <name>新周刊</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[先种草，再进货，文创白酒改走“按需下单”]]></title>
-        <id>https://www.huxiu.com/article/4908931.html</id>
-        <link href="https://www.huxiu.com/article/4908931.html"/>
-        <updated>2026-11-27T07:06:54.000Z</updated>
-        <summary type="html"><![CDATA[过去一段时间，白酒品牌不断挖掘文化IP，生肖酒、节气酒、文博联名酒等文创产品接连涌现。部分产品凭借限量发行和稀缺概念，在上市初期获得市场追捧，甚至出现明显的二级市场溢价。然而，随着白酒消费进入调整期，曾经被寄予收藏和增值预期的文创酒也开始降温。还有酒商表示，相关产品销量较此前下降约六成。01文创酒热度下降，部......
-本文来自微信公众号： 烈酒商业 ，作者：WBO
-过去一段时间，白酒品牌不断挖掘文化IP，生肖酒、节气酒、文博联名酒等文创产品接连涌现。部分产品凭借限量发行和稀缺概念，在上市初期获得市场追捧，甚至出现明显的二级市场溢价。然而，随着白酒消费进入调整期，曾经被寄予收藏和增值预期的文创酒也开始降温。还有酒商表示，相关产品销量较此前下降约六成。
-01
-文创酒热度下降，部分产品价格回落、渠道销售遇冷
-所谓文创白酒，通常是指将白酒产品与文化元素、创意设计相结合的产品，部分产品通过限量发行、主题包装和文化故事塑造差异化，一度成为酒企拓展产品形象、吸引收藏消费者的重要尝试。
-但从近两年的市场表现来看，文创酒的热度已经大不如前。
-山东滨州白酒经销商赵辉告诉烈酒商业，像茅台、五粮液等头部品牌推出的高端文化产品虽然还有一定市场关注度，但价格和销售表现也受到整体行情影响，出现一定程度的下滑，那些缺乏品牌支撑的中小品牌文创酒，面临的销售压力更为明显。
-在他看来，过去部分产品能够依靠文化故事和限量概念吸引消费者，如今这类卖点的吸引力已经减弱。“一旦失去收藏和二级市场溢价的支撑，原本依靠文化附加值建立起来的价格体系也容易受到冲击，现在文创酒几乎没什么销量。”
-郑州百荣酒水批发市场酒商孙贵也观察到了类似变化。他表示，过去部分生肖酒、文化酒上市后，容易吸引囤货和炒作资金进入，如今市场参与者对这类产品的升值空间更加谨慎。
-以文创酒的标杆产品——茅台生肖酒为例，今年经典版“马茅”刚上市时，定价1…]]></summary>
-        <author>
-            <name>烈酒商业©</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[打妻示爱，男女性别模糊···非洲部族奇葩传统的废与守。]]></title>
-        <id>https://www.huxiu.com/article/4908930.html</id>
-        <link href="https://www.huxiu.com/article/4908930.html"/>
-        <updated>2026-11-27T07:03:33.000Z</updated>
-        <summary type="html"><![CDATA[近日，在乌干达北部的阿乔利次区域，有两件关乎传统的事情在发生。一件事关于拳头。一项被曲解为“打妻示爱”的古老陋习，仍在制造伤亡。今年该区域已记录至少230起家暴案件，其中20起以谋杀收场。乌干达性别部报告显示，阿乔利次区域的性别暴力流行率高达64%，古卢区域转诊医院每周要接收至少20起相关病例。在基特古姆和帕......
-本文来自微信公众号： 物美非洲 ，作者：阿印
-近日，在乌干达北部的阿乔利次区域，有两件关乎传统的事情在发生。
-一件事关于拳头。一项被曲解为“打妻示爱”的古老陋习，仍在制造伤亡。
-今年该区域已记录至少230起家暴案件，其中20起以谋杀收场。乌干达性别部报告显示，阿乔利次区域的性别暴力流行率高达64%，古卢区域转诊医院每周要接收至少20起相关病例。在基特古姆和帕德尔，家庭暴力凶杀早已是第二大类凶杀案件。
-另一件事关于舞步。阿乔利文化机构正在紧张地守护传统舞蹈的原有范式，警惕现代改编扭曲族群的文化认同。
-阿乔利副首相马丁·奥库穆提出警示：越来越多的男舞者开始模仿女性舞步，女舞者也开始演绎原本属于男性的动作。在文化机构看来，这种改编正在慢慢模糊阿乔利舞蹈中清晰的性别边界。
-两件事，一恶一艺。背后却是同一个问题：传统走到当代，什么该留，什么该扔。
-“打妻示爱”这个说法，在阿乔利流传了很久。当地人米莉·阿洛博·卡巴卡直言，这被当作一种“古老的做法”传了下来。
-但“古老”不等于“合理”。
-阿乔利传统中并没有哪部圣典写着丈夫必须用拳头表达感情，更多时候，这是一种被口耳相传、代代默认的民间逻辑，它把控制包装成关心，把暴力解释成在乎。
-真正让这种逻辑站住脚的，不是传统本身，而是沉默。
-阿乔利地区的女性权益活动人士格拉迪斯·拉穆努自己就是家暴幸存者。她被打过，报了警，丈夫才停下来。如今她和另外59名北部女性一起，呼吁受害女性打破沉默。她说了一句很朴素的话：“爱不会打人。”
-一位…]]></summary>
-        <author>
-            <name>物美非洲©</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[个人奋斗与家庭出身，哪个更重要？]]></title>
-        <id>https://www.huxiu.com/article/4908928.html</id>
-        <link href="https://www.huxiu.com/article/4908928.html"/>
-        <updated>2026-11-27T07:02:52.000Z</updated>
-        <summary type="html"><![CDATA[网上流行一句鸡汤：“世界上最可怕的事就是比你优秀的人，比你还努力。”什么样的人算是优秀的人呢？优秀可以表现在很多方面，比如名校的文凭、丰厚的收入、成功的事业等。那他们为什么能够拥有这些东西呢？从鸡汤的逻辑出发，答案是努力。这句鸡汤还有个言简意赅的版本，那就是“越努力，越幸运......
-本文来自微信公众号：腾讯新闻大声思考，作者：王行坤（天津师范大学文学院副教授、博士生导师），题图来自：AI生成
-网上流行一句鸡汤：“世界上最可怕的事就是比你优秀的人，比你还努力。”什么样的人算是优秀的人呢？优秀可以表现在很多方面，比如名校的文凭、丰厚的收入、成功的事业等。那他们为什么能够拥有这些东西呢？从鸡汤的逻辑出发，答案是努力。这句鸡汤还有个言简意赅的版本，那就是“越努力，越幸运”。我们也可以把这种鸡汤叫作“奋斗神话”，这类神话的核心就在于，把努力奋斗与成功或优秀牢牢绑定。
-在十多年前，这类神话大行其道，很多人都深信不疑。但是，近十来年的经济状况和工作境况，让有些人对努力和奋斗的魔力有所怀疑。尤其是在快递、外卖和网约车相关工作越来越普遍的当下，当有些打工人听到老板鼓吹努力奋斗的时候，他们想到的可能不是成功者，而是老舍笔下拉车的祥子。在他们看来，祥子最开始干劲十足、信心百倍，认为凭借自己的力量，总有一天会成功，但是祥子并没有成功，而是彻底走向了堕落。他的不幸命运引发了当下某些打工人的共鸣，也引发了他们对“奋斗神话”的质疑。
-尽管如此，在现代市场社会，大多数人没有别的选择，他们只能接受这样的信条：努力奋斗不一定成功，但想要成功就必须努力奋斗。那么，我们应该怎样看待这种观点呢？
-在反思“奋斗神话”之前，我们先来看看，在现代社会，个人奋斗的话语是怎样被塑造的。
-个人奋斗与优绩主义
-古代社会与现代社会的区别表现在很多方面，比如说在法学领域，有人把古代社会向现代社会的转变称为“从身份到契约”：在古代…]]></summary>
-        <author>
-            <name>腾讯新闻大声思考©</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[不给机器人“喂数据”，他拿到了近4亿融资]]></title>
-        <id>https://www.huxiu.com/article/4908894.html</id>
-        <link href="https://www.huxiu.com/article/4908894.html"/>
-        <updated>2026-11-27T07:01:02.000Z</updated>
-        <summary type="html"><![CDATA[吴易明终于有了更多向外界证明自己的机会——不喂数据，造具身大脑。“骗子”、“民科”，这位中科院出身的光学专家，因为这套理论遭遇过不少质疑。如今，随着公司获得融资、产品走进工厂，愿意听他讲的人多了起来。仝人智能进入我的视野，起因是今年3月披......
-出品｜虎嗅科技组
-作者｜陈伊凡
-编辑｜苗正卿
-头图｜视觉中国
-“AI原生100”是虎嗅科技组推出针对AI原生创新栏目，这是本系列的第「72」篇文章。
-吴易明终于有了更多向外界证明自己的机会——不喂数据，造具身大脑。
-“骗子”、“民科”，这位中科院出身的光学专家，因为这套理论遭遇过不少质疑。如今，随着公司获得融资、产品走进工厂，愿意听他讲的人多了起来。
-仝人智能进入我的视野，起因是今年3月披露的一笔近4亿元A轮融资。这笔融资的投资方包括投控东海、百川能源、中关村协同创新基金、陕西金资以及北京市先进制造和智能装备产业投资基金。
-这笔融资发生在一个值得关注的时间点。今年以来，火热的具身智能行业正经历变化：据IT桔子统计，10月融资事件从9月的60起降至33起。资金仍在流入，但投资人越来越挑项目，更关注企业能否进入真实场景、拿到订单并完成交付。没有清晰落地场景的公司，融资也变得更难。
-技术层面也有新的冲击。GPT-6 Astra在机器人任务中的表现，让行业重新讨论通用大模型能在多大程度上承担机器人的感知、决策和控制，也给专门做机器人大脑的公司带来了新的竞争压力。不过，从仿真走向真实环境，实时响应、精细控制和成本等问题仍待解决。
-行业开始重新审视技术路线和商业化能力，仝人智能也吸引了更多目光。吴易明说，一些早在2023年就与他接触的投资机构，在投过其他具身智能公司后，又回过头来找他。
-但真正让我好奇的，我相信也是外界最为好奇的，是这家公司选择的技术路线，这在数据盛行的具身智能当下，显得格外“非共识”。仝人智能走的架构，无需堆砌数据集，问…]]></summary>
-        <author>
-            <name>陈伊凡_YF</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[72岁超龄劳动者工亡，家属索100余万补助金]]></title>
-        <id>https://www.huxiu.com/article/4908929.html</id>
-        <link href="https://www.huxiu.com/article/4908929.html"/>
-        <updated>2026-11-27T07:00:40.000Z</updated>
-        <summary type="html"><![CDATA[2025年4月，年过七旬的敬老院院长李某同突发疾病死亡，被人社部门认定为“视同工伤”。家属申请劳动仲裁时，却因“超过法定退休年龄”被不予受理。当家属转而提起诉讼、索赔一次性工亡补助金和丧葬补助金时，用人单位提出：工伤待遇应参照人身损害赔偿解释，按年龄递减计算。超龄劳动者的工亡待遇，究竟应依《工伤保险条例》全额......
-本文来自微信公众号： 界面新闻 ，作者：蔡星卓
-2025年4月，年过七旬的敬老院院长李某同突发疾病死亡，被人社部门认定为“视同工伤”。家属申请劳动仲裁时，却因“超过法定退休年龄”被不予受理。当家属转而提起诉讼、索赔一次性工亡补助金和丧葬补助金时，用人单位提出：工伤待遇应参照人身损害赔偿解释，按年龄递减计算。
-超龄劳动者的工亡待遇，究竟应依《工伤保险条例》全额支付，还是随年龄增长而“打折”？李某同家属代理律师、广东金卓越（惠阳）律师事务所律师蔡正伟告诉界面新闻，就本案来说，两种一次性工亡补助金的算法差额约为65万元。
-界面新闻获悉，该案于2026年11月26日在河南省息县人民法院开庭审理，未当庭宣判。
-工伤已认定，劳动仲裁申请却因“超龄”受阻
-李某同生于1952年4月21日，事发时72周岁。
-李某同家属告诉界面新闻，2009年左右，李某同被息县项店镇民政所（后改为息县项店镇社会事务服务中心）聘任为项店镇中心敬老院院长。她称，李某同最初在项店镇第二敬老院工作，后项店镇第一敬老院合并至第二敬老院，更名为项店镇中心敬老院。
-认定工伤决定书显示，双方于2015年补签《聘用合同》，李某同担任敬老院管理、服务人员，合同约定执行24小时值班制。
-家属称，李某同平日吃住都在敬老院，过了退休年龄之后，李某同还继续在敬老院工作，退休前后都未缴纳社保。
-据认定工伤决定书，2025年4月14日6时50分左右，敬老院一工作人员叫李某同起床就餐时发现其应答声音异常，叫来其他同事从侧窗进…]]></summary>
-        <author>
-            <name>界面新闻©</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[武汉Robotaxi模式能否走向全国？萝卜快跑的规模化考题]]></title>
-        <id>https://www.huxiu.com/article/4908922.html</id>
-        <link href="https://www.huxiu.com/article/4908922.html"/>
-        <updated>2026-11-27T07:00:38.000Z</updated>
-        <summary type="html"><![CDATA[11月16日，百度发布2026年第三季度财报。截至2026年10月，萝卜快跑全球足迹覆盖30座城市；截至10月31日，累计自动驾驶里程超过3.9亿公里。财报中最亮眼的城市是深圳：全无人运营订单环比增长约170%。武汉没有出现在这份财报的Robotaxi进展里。财报发布前后，武汉当地有关部门答复市民咨询时称，萝......
-本文来自微信公众号： 潮涌AI ，作者：潮涌AI编辑部
-11月16日，百度发布2026年第三季度财报。
-截至2026年10月，萝卜快跑全球足迹覆盖30座城市；截至10月31日，累计自动驾驶里程超过3.9亿公里。财报中最亮眼的城市是深圳：全无人运营订单环比增长约170%。
-武汉没有出现在这份财报的Robotaxi进展里。
-财报发布前后，武汉当地有关部门答复市民咨询时称，萝卜快跑正在武汉经开区开展道路测试，为分批次恢复商业化试点运营做准备。3月末多车异常停运后，武汉全域曾暂停商业接单；历经数月整改，部分区域此后逐步恢复运营。
-武汉曾证明Robotaxi可以在复杂城市里形成真实需求，并触及单车盈亏平衡；深圳则要检验，这套能力离开武汉后能否再次成立。
-武汉模式能否走向全国？技术经验可以迁移，商业模型尚未完成复制证明。
-武汉证明了一座城市可以跑通，尚未证明第二座、第三座城市能用更短时间、更少投入重复跑通。
-武汉的答案，由一组城市条件共同写成
-2022年8月，萝卜快跑在武汉启动全无人商业化出行服务。
-复杂路况、真实通勤和长期运营，使武汉成为百度检验自动驾驶技术与商业模型的主要场所。
-成本下降提供了基础。
-百度2024年发布第六代无人车RT6时披露，整车成本较上一代下降60%，为20.46万元。2025年8月，李彦宏在当年二季度财报电话会上披露，萝卜快跑已在武汉实现单车盈亏平衡。
-简单说，就是一辆车的运营收入能够覆盖相应的直接运营成本，不代表萝卜快跑整体已经盈利。不同企…]]></summary>
-        <author>
-            <name>潮涌AI</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[给 AI 编码智能体装上知识库，反而更费 Token？JioHotstar 测完六种方案，文件搜索依然能打]]></title>
-        <id>https://www.infoq.cn/article/Ql4GGMIEqA3bI2W2lh7h</id>
-        <link href="https://www.infoq.cn/article/Ql4GGMIEqA3bI2W2lh7h"/>
-        <updated>2026-11-27T07:00:00.000Z</updated>
-        <summary type="html"><![CDATA[JioHotstar 评估了六种帮助 AI 编码智能体理解大型代码库的方案"。结果显示，在目标明确的工程任务中，结构化代码搜索表现良好；面对需求模糊的任务时，语义检索则更有帮助。评估还发现，增加检索层并不能稳定提升任务完成率，也不一定能够减少 Token 消耗。
-
-JioHotstar 高级资深工程师 Abhishek Bansal" 对比了文件系统工具、Sourcebot"、Graphify"、CocoIndex" Code、Repowise"，以及一套内部开发的检索增强生成（RAG）管线。团队使用 SWE-bench" 和 CodeScaleBench" 的部分数据集评估这些方案，同时针对 JioHotstar 的代码库构建了一套自定义问答测试框架。实验采用 Claude Sonnet 作为解题模型，并衡量任务准确率、Token 消耗、智能体交互轮数和工具易用性。
-
-
-
-
-JioHotstar 用于评估 AI 编码智能体代码检索方案的基准测试设置。（来源：JioHotstar 博客文章"）
-
-文件系统基线方案依赖本地检出的代码仓库以及标准的搜索和文件操作，在目标明确的任务中依然具备竞争力。Sourcebot 提供索引文本搜索、符号定义与引用查询以及文件读取等能力，在难度更高的 SWE-bench Verified 任务中表现优于基线方案，成本也更低。但在较简单的 SWE-bench Lite 任务中，检索通常只会增加额外开销，并不能稳定改善结果。
-
-CodeScaleBench 呈现出了不同的规律。当智能体需要理解模糊的问题描述，并将其对应到无法通过精确文本或符号搜索直接发现的实现细节时，语义检索更有帮助。这些发现表明，检索方案应该根据任务特点进行选择，而不应被视为可以相互替换的通用解决方案。
-
-报告还强调了工具设计的重要性。相比需要进一步验证的高层抽象，智能体往往更倾向于使用开发者熟悉的操作，例如搜索文本、读取文件和定位符号。
-
-
-
-
-不同编码智能体知识库方案中各类工具的调用情况。（来源：JioHotstar 博客文章"）
-
-Siddharth Vaithinathan" 在一篇讨论该研究的 LinkedIn 帖子"中提出了一个更宏观的架构问题：
-
-编码智能体是否不仅应该理解代码，还应该理解创造这些代码的公司？他认为，仅对代码仓库建立索引，无法捕捉架构决策背后的原因、塑造这些决策的约束条件，以及工程团队从过往事故中吸取的经验。
-
-
-Vaithinathan 建议将智能体的知识范围从代码和文档进一步扩展到架构、约束、决策、决策依据、事故及其结果。这些上下文可以帮助智能体在提出修改建议之前评估现有设计选择，尤其是在那些架构决策深受历史运维经验影响的系统中。
-
-Tarun Bhargava" 提出了一个与基准测试结果解读密切相关的问题，特别是在评估只采用有限数据子集和概率模型的情况下：
-
-同一套配置多次运行后的成本与准确率数据呢？
-
-
-JioHotstar 的评估并未找出一种能够在所有任务中表现最佳的检索方案。JioHotstar 建议保留文件系统工具作为基线，在目标明确、以代码为中心的问题中使用结构化搜索，在需求模糊或涉及多个模块的任务中使用语义索引。JioHotstar 工程团队还强调，除了任务准确率，还应衡量工具调用轨迹，以判断检索是否减少了不必要的探索。研究结果进一步说明，检索能力需要同时匹配具体的编程任务以及智能体浏览代码库的方式。
-
-原文链接：
-https://www.infoq.com/news/2026/11/jiohotstar-codingagent-retrieval/"]]></summary>
-        <author>
-            <name>作者：Leela Kumili</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[第一批吃鱼生的外地人，已经染上肝吸虫了]]></title>
-        <id>https://www.huxiu.com/article/4908927.html</id>
-        <link href="https://www.huxiu.com/article/4908927.html"/>
-        <updated>2026-11-27T06:57:42.000Z</updated>
-        <summary type="html"><![CDATA[薄如蝉翼的鱼片，拌着十几种配料，筷子一捞，风生水起。甚至有人专门打飞的过去，就为尝一口传说中的鲜甜。但肝吸虫，会悄悄盯上你。点击上方视频立即观看以下是本期视频脚本：5个人吃4个人感染，最被低估危险程度的美食，应该就是这盘鱼生了。这两年，随着《寻味顺德》《风味人间》等一部部美食纪录片的播出，广东的顺德鱼生、广西......
-本文来自微信公众号： 深氪新消费 ，作者：视频组
-薄如蝉翼的鱼片，拌着十几种配料，筷子一捞，风生水起。
-甚至有人专门打飞的过去，就为尝一口传说中的鲜甜。
-但肝吸虫，会悄悄盯上你。
-点击上方视频立即观看
-以下是本期视频脚本：
-5个人吃4个人感染，最被低估危险程度的美食，应该就是这盘鱼生了。
-这两年，随着《寻味顺德》《风味人间》等一部部美食纪录片的播出，广东的顺德鱼生、广西的横县鱼生，一下成了全国网红。
-薄如蝉翼的鱼片，拌着十几种配料，筷子一捞，风生水起。
-甚至有人专门打飞的过去，就为尝一口传说中的鲜甜。
-但肝吸虫，会悄悄盯上你。
-很少有人在大快朵颐时意识到，这口鱼生背后，可能藏着一个能在肝胆里寄居二三十年的“沉默杀手”。
-
-中国寄生虫学与寄生虫病杂志2008年的调查报告显示，广东人感染肝吸虫的几率全国最高，顺德的感染率更是高达50.74%。
-这种被世卫组织列为一类致癌物的寄生虫，我们已经有了一千多年的感染史。
-鱼生吃得起，肝吸虫不一定医得起。
-
-大家好，我是深氪主播，见微。深挖消费密码，氪定财富乾坤，欢迎收听深氪新消费。
-两广地区向来都是肝吸虫大省，唐宋年间其食脍之风就风靡朝野，后来中原地区渐渐失传，却在水网密布的岭南完整保留了下来。
-对顺德人来说，“捞起捞起，风生水起”；对横县人而言，逢年过节、婚丧嫁娶，没有鱼生的酒席是不完整的。
-珠三角食用鱼生的区域人群，肝吸虫感染率全国第一。
-2012年，疾控部门在横县的8个乡镇进行了一次抽样调查，结果发现，男性的肝吸虫感染率达71.33%，女性为35.06％
-并且肝吸虫的感染，还十分隐蔽。
-刚吃进去的时候，几乎没什么感觉。
-有的人可能轻微腹痛、腹泻，大多当成肠胃不适就过去了。
-但肝吸虫会顺着胆管住进肝脏里，一住就是十年、二十年起步。
-
-它慢慢啃噬胆管壁，引起胆囊炎、胆结石、胆管增生，慢慢发展成肝硬化，甚至诱发胆管癌。
-粪便虫卵检出率很低，很容易漏诊。
-不少人都是直到体检出肝胆疾病，才回想起源头在哪。
-鱼生的消费半径已经火遍全国，但寄生虫的诊疗资源，依然高度集中在两广和东北等传统流行区。
-在非流行区的医疗体系里，很难得到及时治疗。
-真等到出现明显症状的时候，往往已经是慢性损伤，不可逆了。
-有吃播博主血清抗体和粪便检查全部阴性，最终通过CT才在胆管处发现肝吸虫。
-很多人会说，蘸酱油、蘸芥末、喝高度酒，不就能杀虫了？
-正是因为有这样的认知误区存在，大众对于肝吸虫才会不加防范。
-肝吸虫的囊蚴藏在鱼肉里，除非彻底煮熟，只靠一点佐料根本杀不死。
-但鱼生的精髓，就是要“鲜”，所以既不能冷冻，也不能加热。
-也有人说，正规店就没事。
-肝吸虫的生活链条很简单，虫卵下水，感染淡水螺，再寄生到草鱼、鲩鱼、鲤鱼这些常见淡水鱼体内，直到人吃了生鱼，再被感染。
-只要是淡水鱼，就有风险。
-刀工再讲究，也看不见鱼肉里的囊蚴。
-只能说两广人吃了上千年，不是不知道风险，是自有一套平衡的智慧。
-当地人有定期驱虫的习惯。很多老食客每年都会去医院或者疾控中心查一查，吃上几次驱虫药，把风险控制在可接受的范围里。
-真正危险的，是慕名而来的外地游客，只知道好吃，不知道深浅。
-抱着“来都来了”的心态，觉得不尝遍等于白来，觉得反正偶尔吃一次，问题也不大。
-但肝吸虫囊蚴在淡水鱼体内的分布是局灶性、不均匀的，集中在鱼背和鱼尾的肌肉里。
-只要有，夹一片就足够。
-况且真吃出了问题，维权是很难的。
-你怎么证明就是这一家的鱼？怎么证明就是吃鱼生得的病？
-到最后，大多都是自己默默承担了。
-虽然说文化有文化的价值，口味有口味的魅力。
-鱼生作为存在了这么久的饮食习惯，自然有它的道理。
-但信息却是极度不对称的。
-一片鱼生，薄如蝉翼，晶莹剔透。
-短视频里，它是刀工，是本味，是“人生必吃”的选项。
-短视频外，它可能就是一条在肝胆管里一住二三十年的寄生虫。
-总说民以食为天，很多时候，我们都只记得食之鲜，忘了食之安。
-好吃的东西很多，健康的身体只有一个。
-大家对于“鱼生美食”有什么看法，评论区聊起来！]]></summary>
-        <author>
-            <name>深氪新消费</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[走出“27天14板”行情，这家公司却难选出“老板”]]></title>
-        <id>https://www.huxiu.com/article/4908926.html</id>
-        <link href="https://www.huxiu.com/article/4908926.html"/>
-        <updated>2026-11-27T06:49:22.000Z</updated>
-        <summary type="html"><![CDATA[一家经历破产重整的海产企业，如今正上演一场罕见的董事会席位争夺战。长期处于无实控人状态的东方海洋（002086.SZ）即将于12月15日迎来董事会改选，前三大股东及第六大自然人股东共提名了13位候选，角逐7个董事席位。前三大股东中，包括央企五矿系旗下、由五矿金通管理的金通东洋私募股权投资基金（持股18.26%......
-本文来自微信公众号： 界面新闻 ，作者：牛其昌
-一家经历破产重整的海产企业，如今正上演一场罕见的董事会席位争夺战。
-长期处于无实控人状态的东方海洋（002086.SZ）即将于12月15日迎来董事会改选，前三大股东及第六大自然人股东共提名了13位候选，角逐7个董事席位。
-前三大股东中，包括央企五矿系旗下、由五矿金通管理的金通东洋私募股权投资基金（持股18.26%），来自烟台地方国资的第二大股东正大城发（持股3.43%，莱山区财政局全资控股），还有国企山东高速旗下的第三大股东山高辰星（持股2.70%）。
-各方通过提名候选人暗中角力，却均对东方海洋的控制权问题保持沉默。在持股比例分散、一致关系不明、四方提名逻辑各异的情况下，究竟谁在真正谋求控制权？
-过去的一个多月时间里，前三季度仍深陷亏损的东方海洋走出一波“27天14板”行情，股价翻倍。
-13人争7席：一份临时提案改写剧本
-11月24日盘后，东方海洋披露临时提案：持股3.43%的第二大股东烟台市正大城市建设发展有限公司（下称“烟台正大城发”）一次性提名6名董事，让原定7人的董事会候选名单，瞬间扩充至13人。
-根据安排，12月15日的临时股东会将选举4名非独立董事、3名独立董事。加上11月10日职工代表大会选出的车志远、吴俊，新一届董事会9个席位中有7席待定：8人角逐4个非独立董事席位、5人角逐3个独立董事席位。
-东方海洋第八届董事会原本于今年8月18日届满，公司以半年报编制为由延期，距今延期已超三个月。
-10月…]]></summary>
-        <author>
-            <name>界面新闻©</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[天好咖啡能否走星巴克中国的路？]]></title>
-        <id>https://www.huxiu.com/article/4908925.html</id>
-        <link href="https://www.huxiu.com/article/4908925.html"/>
-        <updated>2026-11-27T06:49:05.000Z</updated>
-        <summary type="html"><![CDATA[国际咖啡品牌在中国市场的经营模式，持续出现新的变化。继星巴克中国引入博裕资本、将中国零售业务转为合资经营后，加拿大连锁咖啡品牌Tim Hortons天好咖啡（以下简称“天好咖啡”）也传出股权调整的消息。近期的市场消息称，天好咖啡中国业务运营主体正在考虑包括出售股权在内的多种方案，并已与财务顾问合作评估相关可能......
-本文来自微信公众号： 界面新闻 ，作者：李烨
-国际咖啡品牌在中国市场的经营模式，持续出现新的变化。
-继星巴克中国引入博裕资本、将中国零售业务转为合资经营后，加拿大连锁咖啡品牌Tim Hortons天好咖啡（以下简称“天好咖啡”）也传出股权调整的消息。
-近期的市场消息称，天好咖啡中国业务运营主体正在考虑包括出售股权在内的多种方案，并已与财务顾问合作评估相关可能性。不过，相关讨论仍处于初步阶段，最终也不一定达成交易。
-11月26日，界面新闻就此向天好咖啡中国方面求证，对方表示不予回应。
-目前，天好咖啡在中国正在进行门店模式的调整。但与星巴克不同的是，它现在不仅需要寻找新的资金来源，也需要解决业务增长和盈利的问题。
-从最新的财务数据看，天好咖啡中国的经营压力仍然不小。
-公司第三季度财报显示，报告期内，天好咖啡实现营收2.94亿元，同比下降18%；系统销售额为3.70亿元，同比下降11.9%。其中，公司直营门店收入2.35亿元，同比下降16.9%。
-门店数据同样有压力。第三季度，天好咖啡中国系统内门店同店销售额同比下降13.4%，虽然较第二季度的下降17.8%有所收窄，但仍处于负增长。
-截至9月30日，天好咖啡中国共有1006家门店，其中直营门店548家，加盟门店458家。与去年同期相比，门店总数减少24家。公司第三季度新开66家门店，同时关闭44家表现不佳的门店，最终净减少22家。
-界面新闻曾报道，天好咖啡如今在中国的门店调整主要体现在将传统店改造为现制店，即消…]]></summary>
-        <author>
-            <name>界面新闻©</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[美股AI风向变了：软件>硬件？]]></title>
-        <id>https://www.huxiu.com/article/4908923.html</id>
-        <link href="https://www.huxiu.com/article/4908923.html"/>
-        <updated>2026-11-27T06:42:42.000Z</updated>
-        <summary type="html"><![CDATA[随着市场对人工智能热潮中赢家和输家的看法发生急剧转变，今年迄今为止，半导体股和软件股的市场表现已从原本的“一边倒”变为了“不相上下”，而这一风向转变或许值得投资者高度留意。本月美国科技板块惨遭血洗，但软件股受到的波及相对有限；此轮抛售潮主要集中在不久前仍被资本“众星捧月”的芯片股上。德意志银行跨资产策略主管M......
-本文来自微信公众号： 财联社 ，作者：潇湘
-随着市场对人工智能热潮中赢家和输家的看法发生急剧转变，今年迄今为止，半导体股和软件股的市场表现已从原本的“一边倒”变为了“不相上下”，而这一风向转变或许值得投资者高度留意。
-本月美国科技板块惨遭血洗，但软件股受到的波及相对有限；此轮抛售潮主要集中在不久前仍被资本“众星捧月”的芯片股上。
-德意志银行跨资产策略主管Max Uleer指出，“目前市场对半导体股的审慎情绪，恰恰与六到九个月前我们对软件股的情绪如出一辙。”
-时移世易
-今年早些时候，投资者因担心人工智能技术的进步会破坏其商业模式，纷纷抛售软件公司股票。但该行业在下半年扭转了颓势，并在近期市场波动中守住了涨幅，这凸显了投资者对人工智能革命市场影响的看法发生了转变。
-“不可否认，市场对软件行业的叙事已发生转变——人们此前普遍认为该行业全都将面临颠覆，如今则明确划分为‘结构性赢家’和‘非赢家’两类，”巴克莱欧洲、中东和非洲(EMEA)股票资本市场联席主管Lawrence Jamieson表示。
-英仕曼集团首席市场策略师Kristina Hooper也指出，“从高空俯瞰，市场尚不清楚人工智能浪潮中最终的赢家和输家究竟是谁。”
-她指出，2026年曾是一场猜谜游戏——投资者当时做出了有些草率的判断，例如认为软件公司及其产品将变得过时。而随着时间推移，市场思维已发生演变，开始质疑这一论点，并最终将担忧转向半导体领域。
-行情数据显示，标普500指数中的软件和半导体子指数今年迄今均微幅下跌，但其中软件股表现已要略优于半导体股。
-
-回到2026年初，在人工智能实验室Anthropic发布新AI工具后，软件股的抛售势头曾一度迅速加速，该工具使用户能够更轻松地处理复杂的法律、销售和营销职能。受此影响，对冲基金在今年早些时候最热衷的策略，便是相较基准指数超配半导体股、低配软件股。
-但此后，笼罩在软件行业头顶最浓重的乌云已逐渐散去——部分软件公司庞大的存量客户群，以及由专有数据构筑的护城河所展现出的防御价值，为投资者注入了定心丸。
-软件中的“择股”机会
-Orbis Investments全球股票策略师Ben Preston表示，“并非所有软件企业都处于同等地位，虽然有些企业确实可能面临AI真正的颠覆，但另一些企业则拥有专有数据、深厚的客户关系以及人工智能难以轻易复制的专业知识。”
-Preston表示，今年早些时候软件股的疲软，反而可能创造了“以有吸引力的估值买入基本面强劲的企业”的机会。
-当然，软件板块的复苏呈现出鲜明的分化特征，各家表现参差不齐。
-随着由人工智能驱动的黑客攻击和数据泄露风险成为政策制定者和投资者关注的焦点，网络安全和数据基础设施公司近来已处于领跑地位——CrowdStrike和Palo Alto Networks今年分别上涨了72%和89%。
-在软件股初期抛售潮中受挫的大型企业——例如微软——也已出现反弹，因为投资者逐渐认识到，对于那些拥有庞大客户群和多元化收入来源的企业而言，人工智能既可能是威胁，也可能是机遇。
-但其他公司则依然难以赢得投资者的青睐——Salesforce和Adobe今年跌幅均超过30%，Intuit则下跌了58%。
-道富银行股票策略主管Marija Veitmane表示，“我们不再需要软件公司”这一观点是一种“对世界的过度简化看法”，且“显然过于极端”。
-“今年的行情是对前期软件板块过度悲观情绪的修复，”她补充道，许多软件龙头“依然在交出亮眼的盈利答卷和稳健的营收业绩”。
-与此形成鲜明对比的是，投资者对炙手可热的芯片股渐显疲态。尽管年初掀起过一轮惊人涨势，标普500半导体子指数仍在重压之下跌入了2026年的负回报区间。芯片股的猛烈抛跌在近几个交易日内也将纳斯达克100指数拖入技术性熊市——这意味着该指数已自阶段高点下挫逾20%。
-道富银行的托管数据证实，机构投资者近几周大幅削减了芯片股头寸，同时反手加仓了软件股。
-不过，亦有市场人士提醒，投资者对软件板块的顾虑仍并未完全消除。
-巴克莱银行的Jamieson指出，软件板块的IPO、二级市场定增及其他股权交易活动依旧低迷，表明市场情绪的全面回暖仍缺乏实证支撑。]]></summary>
-        <author>
-            <name>财联社©</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[在中国科技第一展，看见具身企业的数据焦虑]]></title>
-        <id>https://www.huxiu.com/article/4908885.html</id>
-        <link href="https://www.huxiu.com/article/4908885.html"/>
-        <updated>2026-11-27T06:31:58.000Z</updated>
-        <summary type="html"><![CDATA[11月26日，APEC峰会的余温尚在，被誉为“中国科技第一展”的高交会在深圳国际会展中心（宝安）拉开帷幕。今年最拥挤的人潮，无疑涌向了12号馆与14号馆。超过300家产业链上下游企业同台竞技，几十万专业观众把展馆过道挤得水泄不通。但在两个展馆完整走上一圈后，很容易产生一种似曾相识的感觉......
-出品｜虎嗅科技组
-作者｜易玉琴
-编辑｜苗正卿
-头图｜高交会
-11月26日，APEC峰会的余温尚在，被誉为“中国科技第一展”的高交会在深圳国际会展中心（宝安）拉开帷幕。
-今年最拥挤的人潮，无疑涌向了12号馆（机器人产业链展）与14号馆（人工智能产业链展）。超过300家产业链上下游企业同台竞技，几十万专业观众把展馆过道挤得水泄不通。
-但在两个展馆完整走上一圈后，很容易产生一种似曾相识的感觉。
-相似的双臂、夹爪和轮式底盘，相似的抓取、分拣、叠衣服、整理桌面，甚至连展台上的演示道具都大同小异。看完一家公司的演示，再走几步，另一家公司的机器人可能正在重复类似的动作。
-
-不过，在各大公司展台上，有一类产品的存在感明显增强了：数据采集设备，尤其是以UMI为代表的手持式数采夹爪。
-无论是做触觉传感器的厂商、造机器人本体的企业，还是专攻具身大模型与底层空间感知的公司，不少都摆出了手持式数采夹爪、穿戴式设备和成套的数据采集工作站。
-有意思的是，机器人公司既是数据的饥渴买家，又是数据的生产者，同时还做起了向同行和高校出售数采设备的生意。
-机器人公司，为什么都在“卖铲子”？
-“现在真机大规模进厂还没到全面爆发的节点，很多厂商的机器人本体卖得并不算多，但数采设备和数据集反而成了最先跑通现金流的生意。”一位在12号馆穿梭的机器人投资人向虎嗅坦言。
-这种现象背后，是整个具身智能行业近乎白热化的“数据焦虑”。
-与大语言模型可以利用海量互联网文本不同，具身AI所需的物理交互数据很难直接从互联网上获取。而传统的真机…]]></summary>
-        <author>
-            <name>易玉琴</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[AI制药赚钱了，但钱是一笔一笔谈来的]]></title>
-        <id>https://www.huxiu.com/article/4908919.html</id>
-        <link href="https://www.huxiu.com/article/4908919.html"/>
-        <updated>2026-11-27T06:21:35.000Z</updated>
-        <summary type="html"><![CDATA[——90%毛利与97%授权收入并存，一种值得拆解的财务结构AI把分子生成的成本压得很低，省下来的钱，正被一张不断变厚的验证账单吸收。2026年上半年，英矽智能营收1.063亿美元，净利润3554万美元，毛利率90.3%。拆开收入结构，药物发现及管线开发收入占比97%，软件解决方案收入269.7万美元。晶泰控股......
-本文来自微信公众号： 独雕寒江雪 ，作者：独雕寒江雪
-——90%毛利与97%授权收入并存，一种值得拆解的财务结构
-AI把分子生成的成本压得很低，省下来的钱，正被一张不断变厚的验证账单吸收。
-2026年上半年，英矽智能营收1.063亿美元，净利润3554万美元，毛利率90.3%。拆开收入结构，药物发现及管线开发收入占比97%，软件解决方案收入269.7万美元。
-晶泰控股2025年实现半年度及首次年度盈利，2026年上半年由盈转亏，公司披露的原因是2025年同期一笔5100万美元首付款形成的高基数；其2025年利润中还包含超过5亿元的公允价值变动收益与约1.1亿元的存款利息收入，同样属于一次性、非经营性项目。剂泰科技上半年营收大幅增长，最大单一客户收入占比89.35%，对应MTS-128授权给Boulevard Bio的2000万美元首付款。
-这三组数据放在一起，呈现出同一种结构：高毛利率与一次性收入并存。一家公司可以同时拥有软件行业的毛利率，和资产出售型公司的现金流。“首付款属于事件驱动收入、难以形成持续现金流”已是市场共识，更少被拆解的是这种结构本身会如何影响外界对AI制药企业的判断。
-一、90%的毛利从哪里来
-先看毛利这一项。英矽智能毛利率从83.8%升至90.3%，公司给出的解释是收入结构变动，管线开发业务毛利率高于药物发现服务。也就是说，支撑高毛利的是授权与里程碑款的会计确认，而非可重复交付带来的稳定收入。
-毛利率的数字特征接近软件行业，收入的性质却…]]></summary>
-        <author>
-            <name>独雕寒江雪</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[慌啥子嘛，急啥子嘛]]></title>
-        <id>https://www.huxiu.com/article/4908890.html</id>
-        <link href="https://www.huxiu.com/article/4908890.html"/>
-        <updated>2026-11-27T06:13:12.000Z</updated>
-        <summary type="html"><![CDATA[这文章其实好早就写了，一直没发，我其实不太愿意聊这类话题，没啥意思，还有一堆杠精。正好最近赵本山那个“慌啥子嘛，慢慢来”火了，那咱们顺便就随便说说。确实是，慌啥呢？急啥呢？其实你仔细观察，不管是企业还是个人，很多都是死于自己的慌和急。整个市场的环境，都是这种气氛，感觉慢一步就饿死了。不......
-本文来自：匹夫老六说财税，作者：匹夫老六，题图来自：AI生成
-这文章其实好早就写了，一直没发，我其实不太愿意聊这类话题，没啥意思，还有一堆杠精。
-正好最近赵本山那个“慌啥子嘛，慢慢来”火了，那咱们顺便就随便说说。
-确实是，慌啥呢？急啥呢？
-其实你仔细观察，不管是企业还是个人，很多都是死于自己的慌和急。
-整个市场的环境，都是这种气氛，感觉慢一步就饿死了。
-不管是现实，还是网络，都是这种急躁的氛围。
-但很多时候，慌和急会让你做出很多错误的选择和判断，反而慢慢来长期看是一种性价比很高的策略。
-之前我写过《“拖”其实也是一种风控》。
-其实你如果想做一些事，就一定要有静待花开的心性。
-春种夏长秋收冬藏，你急不来的。
-要学会耐下心性，静静地等。
-等天时地利人和，等那个最佳时机。
-很多事，拖一拖，等一等，熬一熬，就迎刃而解了。
-静静地等，什么都不做，就是最好的策略了。
-等他先出招，等他漏破绽，等他犯错误，等他周期性消亡。
-就是我以前常说的，用最低的能耗，保证你在牌桌上就行，去把对手熬死。
-就静静地等他出错就好了，他一定会出错。
-不必跟他正面对抗，他大概率会因为自己的错误自动走向衰落，失去人心。
-也就是俗称，咱们惯着他，默默看着他折腾，避其锋芒。
-不仅可以默默地等，甚至可以暗中推波助澜，助他瞎搞，给他错觉，让他加速灭亡，让他从内部瓦解。
-那个著名的名言：“当你的对手正在犯错时，千万不要去打断他。”
-到时候等一个好时机，咱们事半功倍。
-这就是比谁活得长。
-很多事或者说很多人的理解，其实是对的，但如…]]></summary>
-        <author>
-            <name>匹夫老六说财税©</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Snowflake 实时分析：流式摄取、实时更新与低延迟查询 ｜ 技术趋势]]></title>
-        <id>https://www.infoq.cn/article/oCd3rsle0TZvPLRwRdXY</id>
-        <link href="https://www.infoq.cn/article/oCd3rsle0TZvPLRwRdXY"/>
-        <updated>2026-11-27T06:00:00.000Z</updated>
-        <summary type="html"><![CDATA[每一次客户互动，都是赢得信任或失去客户关注的关键机会。为了保持竞争力，企业需要在互动结束之前采取行动。金融服务团队需要获取最新市场数据，以便与客户讨论投资组合调整；网络运营团队需要在网络性能开始下降的第一时间掌握情况，以便在实时客服对话中帮助受影响的客户；零售商需要在顾客购物过程中提供个性化体验，并根据实时需求优化库存水平；AI 智能体则需要可信、最新且准确的上下文，以推荐下一步最佳行动、解决问题或辅助决策。
-
-在上述每一种场景中，数据的价值都取决于团队能以多快的速度洞察正在发生的事情并采取行动。当团队能够及早发现问题、了解其影响并即时采取行动时，就能增加营收、改善客户体验，并做出更好的决策。这种快速响应和获取洞察的能力，正是企业形成差异化竞争优势的关键。然而，构建实时技术栈往往意味着需要手动整合数据摄取、转换和服务等独立系统：将数据生产者连接至消息代理，部署独立的数据转换作业，再将处理结果写入另一个数据库。每增加一层，就意味着需要运营更多基础设施、招聘更多专业人才、面对更多可能发生故障的数据管道、管理更多成本，以及维护另一套安全规则。
-
-为此，Snowflake 推出一体化的实时分析体验，让实时分析更易构建、更具规模化成本效益，并在每个环节实现治理。它将 Snowflake 原生表和 Apache Iceberg™ 表的数据连接、转换与服务能力整合起来，使团队无需管理碎片化的技术栈，也无需牺牲选择引擎和工具的自由，就能将最新数据转化为决策依据。
-
-Snowflake 实时分析能力介绍
-
-
-实时分析"是指在数秒内将实时数据转化为可信洞察和实际行动的能力。实时分析在事件发生的同时处理和分析数据，使人员和系统能够及时了解当前情况，而适宜的延迟水平则取决于具体工作负载。
-
-
-
-
-如今，Snowflake 将数据连接、转换与服务整合起来，实现端到端的实时分析。本文将重点介绍这些能力…]]></summary>
-        <author>
-            <name>Maria Ho</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Netflix Titus为容器增加单租户VM隔离]]></title>
-        <id>https://www.infoq.cn/article/QqEgs5GtC5gbwqcV5OSR</id>
-        <link href="https://www.infoq.cn/article/QqEgs5GtC5gbwqcV5OSR"/>
-        <updated>2026-11-27T06:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Netflix新增"了单租户Titus"模式，该模式会在一个硬件规模合适的专属EC2"实例上单独运行一个任务。计算/平台团队依然负责宿主机的管理和补丁更新，因此应用团队可以继续使用相同的API和部署路径。首批采用者主要是有状态的、高吞吐量的流媒体工作负载。在这种场景下，邻居的干扰可能会导致数分钟的检查点恢复时间。
-
-Titus每周在数万个EC2实例上启动数百万个容器，默认会采用多租户模式。Netflix表示，cgroups、seccomp、iocost控制器和流量整形（traffic shaper）无法分割共享的硬件，包括末级缓存（last-level cache）和内存带宽等资源。他们的HTB流量整形器还需要获取全局锁。如果一个容器向宿主机发送大量的小包，可能会耗尽内核CPU，导致邻居节点出现资源不足的情况。虽然预测性CPU绑定（pinning）和基于eBPF"的检测有所帮助，但Netflix得出的结论是，共享内核调优只能缩小差距，无法彻底消除问题。
-
-
-
-Netflix出于特定原因拒绝了其他的替代方案。Firecracker"和Kata"等MicroVM方案需要裸机或嵌套虚拟化，而嵌套虚拟化在Netflix当时的实例类型上尚未就绪。此外，这种方案意味着需要运行Hypervisor层，这增加了虚拟化的开销，并且缺乏对GPU的支持。gVisor在I/O密集型路径上增加了开销，并且其大部分维护工作由单一供应商完成。直接在EC2上运行容器则会将宿主机补丁更新和集群规模调整的责任交还给应用团队。Netflix认为，这些工作负载需要的是性能隔离，而不是防范恶意租户。
-
-Titus的联邦层（federation layer）承担了大部分工作。由计算/平台团队维护的白名单控制着准入资格和联邦记录，决定了任务可以使用哪些实例系列。自动扩缩器会启动满足任务所需的CPU、内存和GPU的最小实…]]></summary>
-        <author>
-            <name>作者：Claudio Masolo</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[车企打响二手车残值保卫战]]></title>
-        <id>https://www.huxiu.com/article/4908916.html</id>
-        <link href="https://www.huxiu.com/article/4908916.html"/>
-        <updated>2026-11-27T05:55:15.000Z</updated>
-        <summary type="html"><![CDATA[11月12日，上汽大众ID.ERA 5X正式上市，限时权益价9.99万元起。随车公布的还有一组回购条款：符合条件的消费者，购车满两年可按权益价八折回购，满三年按七折回购。11月24日，小米集团发布第三季度业绩。在向投资者展示的演示材料中，小米专门列出了旗下两款车型的保值率：小米YU7一年期保值率为82.3%，......
-本文来自微信公众号： 汽车财报 ，作者：汽车财报工作室
-11月12日，上汽大众ID.ERA 5X正式上市，限时权益价9.99万元起。随车公布的还有一组回购条款：符合条件的消费者，购车满两年可按权益价八折回购，满三年按七折回购。
-11月24日，小米集团发布第三季度业绩。在向投资者展示的演示材料中，小米专门列出了旗下两款车型的保值率：小米YU7一年期保值率为82.3%，连续四个月位居纯电动车型第一；小米SU7为74.9%，连续四个月位居20万元以上纯电动轿车第一。
-一天后，理想汽车董事长李想在财报电话会上宣布，将车型更新周期从一年延长至两年左右，2027年减少大规模改款。改善车辆保值率，是此次调整的重要考量。
-类似的信号贯穿了今年的汽车行业。
-4月，中国科学院院士欧阳明高在智能电动汽车发展高层论坛上呼吁车企重视汽车的资产价值，通过建立官方二手车回购、翻新和销售体系来稳定二手车价格。10月，市场监管总局公布动力电池在役检测国家标准，为新能源二手车的电池健康评估提供统一的技术依据。
-从新车发布会、上市公司业绩沟通会，到产业论坛与国家标准，残值管理正在进入中国车企的核心议程。
-为什么偏偏是今年？
-01第一批大规模新能源置换需求来了
-11月2日，大搜车发布《中国二手车行业白皮书（2026年上半年）》。其中一组对比数据很能说明问题。
-以2022年上半年的价格为基准，截至2026年上半年，新车价格指数从100降至88.8，二手车价格指数降至76.9。四年间，二手车价格指数…]]></summary>
-        <author>
-            <name>汽车财报</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[经销商后，工厂正沦为零售商的“现金奶牛”]]></title>
-        <id>https://www.huxiu.com/article/4908913.html</id>
-        <link href="https://www.huxiu.com/article/4908913.html"/>
-        <updated>2026-11-27T05:47:40.000Z</updated>
-        <summary type="html"><![CDATA[前几天，笔者的一位做食品工厂的朋友告诉笔者，他正陷入“甜蜜的烦恼”。事情是这样的，几家区域超市希望请他代工自有品牌，包装规格、生产标准都能满足，核算下来，净利润5%左右，勉强可以接受，但需要有45天的账期，他很为难，一是本来工厂的现金流不充裕，再去寻找外来资金，利润很难覆盖整体成本，二是如果依然有售后问题，这......
-本文来自微信公众号： 零售圈 ，作者：零售荆言
-前几天，笔者的一位做食品工厂的朋友告诉笔者，他正陷入“甜蜜的烦恼”。
-事情是这样的，几家区域超市希望请他代工自有品牌，包装规格、生产标准都能满足，核算下来，净利润5%左右，勉强可以接受，但需要有45天的账期，他很为难，一是本来工厂的现金流不充裕，再去寻找外来资金，利润很难覆盖整体成本，二是如果依然有售后问题，这笔生意可能亏本。但在全国快消品行业工厂开工率不足70%的当下，如果拒绝，再找到类似的生意也难，这让他非常纠结。
-笔者询问了多个为商超和平台代工自有品牌的工厂，大多碰到了类似的问题。
-经销商逐步在流通环节弱化之后，链条上的资金缓冲功能正在转向，由生产工厂承担。
-01
-经销商是快消链路中被低估的资金蓄水池
-过去快消流通体系里，经销商是商业链条重要的“资金蓄水池”。
-经销商以先款后货的模式向工厂、品牌商采购货品，再以账期模式向商超供货，等商超货品销售完成之后才逐步收回货款。除进销价差之外，经销商还有一块利润来自资金占用，也就是这笔垫资的时间价值。对倚重传统商超渠道的经销商而言，这块收益是利润重要的组成部分。
-工厂筛选合作经销商时，资金实力是核心考核指标。区域铺货能力、承受商超账期的能力、旺季库存承压能力，本质都依托经销商手里的现金流。经销商在链路之中，替工厂承接零售商端的回款坏账风险，同时用自有库存满足了零售商的订单波动。形成了工厂专心生产，商超专注终端卖场运营，现金流波动、垫资、库存、退换货等繁杂的流通工作…]]></summary>
-        <author>
-            <name>零售圈</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[美妆“定义问题”的分界线：机会是门票，反省才是主场]]></title>
-        <id>https://www.huxiu.com/article/4908908.html</id>
-        <link href="https://www.huxiu.com/article/4908908.html"/>
-        <updated>2026-11-27T05:31:06.000Z</updated>
-        <summary type="html"><![CDATA[2026年上半年，国内美妆零售规模5189.1亿元，国货份额站上57%已经有些年头了。单看数字，这是一条足够漂亮的曲线。但另一组数字是：2021年到2026年6月，国内美妆市场约187个品牌宣布倒闭或停止运营，其中国货品牌约102个，占比过半；2026年仅上半年就有21个品牌退场。规模在涨，牌桌上的面孔却在加......
-本文来自微信公众号： 发宏商业 ，作者：发宏商业
-2026年上半年，国内美妆零售规模5189.1亿元，国货份额站上57%已经有些年头了。单看数字，这是一条足够漂亮的曲线。但另一组数字是：2021年到2026年6月，国内美妆市场约187个品牌宣布倒闭或停止运营，其中国货品牌约102个，占比过半；2026年仅上半年就有21个品牌退场。规模在涨，牌桌上的面孔却在加速换血。
-问题当然可以解释成流量贵了、竞争卷了、消费者理性了。但这些解释都停在表面。真正值得追问的是：当这些企业坐下来“定义问题”的时候，它们的认知起点到底投向了哪里？
-我的判断是，国内美妆企业最突出的认知断层，不在拆解问题的技术，而在定义问题的方向。拆解问题是术——5Why、MECE、逻辑树、七步法，这些工具国内企业学得并不慢，招聘市场上随手一抓就是会做用户画像、会搭决策链路模型的人。但方向定义是道：你决定把什么东西当作“问题”来对待，决定了后面所有拆解是在为一个真命题服务，还是在为一个已经被老板拍过板的方向做精致的注脚。
-招聘JD是一面不会说谎的镜子
-我翻了一批美妆企业的用户研究、消费者洞察岗位JD，有一个反复出现的措辞值得停下来看。
-溪木源“用户研究专家”的核心职责里，写的是“主导竞品消费者调研，对比本品与竞品用户的决策路径差异，挖掘品牌增长机会点”，以及“将调研洞察转化为内容营销的可执行输入：卖点提炼依据、人群画像、内容方向建议、达人筛选参考”。丸美的相关岗位同样包含“市场调查、消费者研究、需求…]]></summary>
-        <author>
-            <name>发宏商业</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[湖南黄金43亿收购，99%承诺压在2032年]]></title>
-        <id>https://www.huxiu.com/article/4908905.html</id>
-        <link href="https://www.huxiu.com/article/4908905.html"/>
-        <updated>2026-11-27T05:25:55.000Z</updated>
-        <summary type="html"><![CDATA[11月25日，湖南黄金向深交所申请延期提交重组问询函的修订回复。此前公司在11月6日刚交出首轮问询回复与交易草案修订稿，计划向控股股东湖南黄金集团和天岳投资集团全额发行股份，买下黄金天岳和中南冶炼两家公司全部股权，交易作价合计43.34亿元。首轮回复落地后，深交所提出进一步审核意见，要求公司修改并补充材料。延......
-本文来自微信公众号： 青眼商评 ，作者：啸清
-11月25日，湖南黄金向深交所申请延期提交重组问询函的修订回复。
-此前公司在11月6日刚交出首轮问询回复与交易草案修订稿，计划向控股股东湖南黄金集团和天岳投资集团全额发行股份，买下黄金天岳和中南冶炼两家公司全部股权，交易作价合计43.34亿元。
-首轮回复落地后，深交所提出进一步审核意见，要求公司修改并补充材料。
-延期消息披露同日，国际现货黄金盘中创下2025年9月以来的新低。
-据媒体行情数据，若与2026年1月的现货历史高点相比，国际金价累计回撤约37%（两时点分属盘中与高点不同统计口径）。
-金价下跌与重组延期撞在同一天，不少投资者直觉认为，高点筹划的买矿方案撞上金价回落，这笔收购的估值已经缩水。
-把金价跌幅直接套在收购作价上，找错了这笔交易的风险坐标。
-金价回撤未击穿湖南黄金43.34亿元买矿的评估价，真正风险在四矿停产、绝大多数业绩承诺压在2032年投产后且补偿仅覆盖约一半。
-决定这笔关联交易成色的，是标的矿山停产现状、长达数年的建设周期，以及未能全额兜底的补偿条款；11月下旬的日内金价波动不改变这三项约束。
-评估底价与当前金价的安全垫
-湖南黄金由湖南省国资委实际控制。天眼查显示，湖南黄金成立于2000年。
-作为老牌金企，公司2025年的黄金总产量虽然保持增长，但利润最丰厚的自产金产量却出现同比下滑，绝大部分产量依赖外购原料冶炼加工。
-向控股股东及地方国资买下万古金矿区的核心采选资产，是上市公司扩充自有矿山…]]></summary>
-        <author>
-            <name>嗅友OBrko</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[阿里健康，余涌的难题不只是利润]]></title>
-        <id>https://www.huxiu.com/article/4908902.html</id>
-        <link href="https://www.huxiu.com/article/4908902.html"/>
-        <updated>2026-11-27T05:16:42.000Z</updated>
-        <summary type="html"><![CDATA[11月24日晚，阿里健康发布了两份公告。一份是财报。过去六个月，阿里健康收入182.28亿元，同比增长9.2%；净利润11.12亿元，同比下降12.2%；经调整净利润同比下降17.5%。另一份是关联交易公告。阿里巴巴旗下两家公司拟合计出资7亿元，取得医学AI产品“氢离子”运营主体70%的股权。交易完成后，阿里......
-本文来自微信公众号： 氪研社 ，编辑：小八，作者：佳佳
-11月24日晚，阿里健康发布了两份公告。
-一份是财报。过去六个月，阿里健康收入182.28亿元，同比增长9.2%；净利润11.12亿元，同比下降12.2%；经调整净利润同比下降17.5%。
-另一份是关联交易公告。阿里巴巴旗下两家公司拟合计出资7亿元，取得医学AI产品“氢离子”运营主体70%的股权。交易完成后，阿里健康持有的权益将从100%降至30%，氢离子运营主体也将退出上市公司的合并财务报表。
-7亿元增资款，没有一分钱直接进入阿里健康的账户。
-第二天，阿里健康董事会主席兼CEO余涌在业绩分析师会上宣布，公司下一阶段将聚焦家庭健康，做中国家庭长期可托付的AI健康管家。
-此时，距离余涌接手阿里健康，刚刚过去75天。
-半年前，阿里健康将人工智能列为最重要的战略投入。半年后，阿里巴巴拟将这项重要医学AI资产的控制权收归集团旗下其他公司。
-而负责阿里健康未来经营的人，是一个在阿里巴巴做了二十多年电商的老将。
-余涌需要为一家上市公司的增长和利润负责，但在阿里巴巴新的医疗AI版图中，他究竟拥有多少主动权？
-不到一年，三任董事长
-9月9日，阿里巴巴传出一项组织调整：1688与阿里国际站将打通运营，由阿里国际站负责人张阔统一负责，1688原负责人余涌另有任用。
-两天后，余涌的新去向揭晓：阿里健康。
-阿里健康原董事会主席兼CEO沈涤凡辞去相关职务，但留任执行董事，继续负责氢离子、追溯码等业务，同时推动阿里巴巴集团人工智…]]></summary>
-        <author>
-            <name>氪研社</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[9月以来，宽基ETF净申购超6700亿]]></title>
-        <id>https://www.huxiu.com/article/4908900.html</id>
-        <link href="https://www.huxiu.com/article/4908900.html"/>
-        <updated>2026-11-27T05:00:54.000Z</updated>
-        <summary type="html"><![CDATA[9月1日到11月26日，只用了57个交易日，9只核心宽基ETF合计净申购了6759.6亿元。这个数字，已经超过2024年1月1日到9月20日、也就是924行情启动前八个多月里的6716.5亿元。更不同的是净申购速度，上一轮用了176个交易日，日均净申购38.4亿元，单日峰值372.0亿元；这一轮日均来到118......
-本文来自微信公众号： 财联社 ，作者：王晨
-9月1日到11月26日，只用了57个交易日，9只核心宽基ETF合计净申购了6759.6亿元。这个数字，已经超过2024年1月1日到9月20日、也就是924行情启动前八个多月里的6716.5亿元。
-更不同的是净申购速度，上一轮用了176个交易日，日均净申购38.4亿元，单日峰值372.0亿元；这一轮日均来到118.6亿元，约为当时的三倍，单日最大净申购达到895.7亿元，9只ETF合计份额则扩张了162.5%。
-宽基ETF份额的大幅扩张，常被用来捕捉以中央汇金为代表的“国家队”托市信号。国家队护盘时，通常通过增持沪深300、上证50、中证500、中证1000、科创50等宽基ETF入市。成交量看不出买方身份，份额净申赎却能留下资金进出的痕迹。
-这一次，资金进来得更快，结构也不再只集中在沪深300，而是更多资金流向创业板与科创50。可与2024年形成反差的是，宽基ETF申购规模已经超过924前的水平，上证指数却仍在下跌。从9月初至11月26日，上证指数从3800点上方一路下行至3476.88点，区间累计跌幅约9.5%。
-盯住这9只ETF，看到的是什么？
-监测国家队资金，核心抓手是宽基ETF的份额变化。中央汇金等机构持有的ETF里，宽基ETF是绝对主体，汇金也长期出现在多只头部宽基ETF的前十大持有人名单中。
-可用于观测的标的，通常要同时满足几个条件，规模大、流动性足以承接大额申赎；历史上曾被汇金等国家队明确持有并公示；…]]></summary>
-        <author>
-            <name>财联社©</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[DoorDash利用AI智能体将生鲜杂货复购延迟从16秒降至2秒]]></title>
-        <id>https://www.infoq.cn/article/2uDBVKjk3kJXRb6CqQfu</id>
-        <link href="https://www.infoq.cn/article/2uDBVKjk3kJXRb6CqQfu"/>
-        <updated>2026-11-27T05:00:00.000Z</updated>
-        <summary type="html"><![CDATA[DoorDash将其AI驱动的生鲜杂货复购流程"的延迟从约16秒缩短至2秒，其方法是预计算周期性的购买需求，而不是在每次请求时重新构建。这一改变使购物列表的查看量翻了一番，并将该流程的下单率提升了约34%。这个实现建立在DoorDash的共享智能体平台"和具象化购物界面（grounded shopping interface）"之上，这两个组件提供了可复用的智能体基础设施，并允许消费者直接修改购物列表。
-
-该实现结合了批量大语言模型（LLM）推理、确定性验证和实时商品目录解析，这些功能均集成在Ask DoorDash"（该公司的对话式购物助手）中。此前的InfoQ报道曾经介绍过Ask DoorDash如何利用专用智能体和工具来支持对话式发现与购物。在生鲜杂货复购场景中，DoorDash会处理90天的购买历史以及消费者画像信号。批量LLM推理用于识别可能出现的周期性购买项，而确定性验证则在存储可复用的购物列表数据之前检查生成的结果。
-
-
-DoorDash的生鲜杂货复购架构（图片来源：DoorDash博客文章"）
-
-服务路径（serving path）会检索这些准备好的数据，并根据当前目录解析每个商品。系统首先尝试匹配原始商店的商品，然后匹配目录商品标识符，最后匹配搜索词。这使得系统能够适应不断变化的商品列表和缺货商品，而避免了为每个请求重复进行历史推理。
-
-该共享平台提供了编排、记忆管理、模型访问、追踪、评估基础设施和发布控制。领域团队保留对智能体指令、技能、工具和评估标准的所有权。DoorDash报告称，添加其预订（Reservations）智能体仅花费了一周时间，这比构建其初始的领域智能体快了大约10倍。
-
-
-Ask DoorDash共享智能体的平台架构（图片来源： DoorDash博客文章"）
- 
-DoorDash工程师 Twisha Jain"在LinkedIn发文"描述了该设计背后的逻辑：
-
-更好的智能体系统并不一定意味着更多的推理，关键在于决定哪些环节应留在智能体循环中，哪些可以提前处理。
-
-
-将周期性购买分析转移至离线处理，减少了实时请求期间所需的工作量，同时保留了当前的目录信息以供用户进行商品选择。对于需要额外推理的请求（例如，根据当前价格、促销、包装规格、库存和消费者偏好寻找更便宜的替代品），系统仍会调用生鲜杂货智能体。而更简单的操作（包括更改数量或删除商品）则会直接更新购物列表，无需再次经过LLM的往返处理。
-
-DoorDash一篇关于其购物界面的工程文章"指出：
-
-消费者的直接编辑具有最高权威性：智能体的下一步操作将从编辑后的列表开始，而不是基于之前说过的内容。
-
-
-该设计将购物列表视为一种结构化的制品（structured artifact），消费者和智能体都可以对其进行更新，而不是仅仅依赖对话历史。其他生鲜杂货平台也在使用AI来个性化购物体验。Instacart的AI购物助手"利用消费者偏好和本地生鲜供应，支持膳食计划、列表创建和商品发现。而DoorDash的实现则专门通过将历史购买分析与实时商品解析分离，来降低复购延迟。
-
-查看英文原文：DoorDash Cuts Grocery Reorder Latency from 16 to 2 Seconds with AI Agents"]]></summary>
-        <author>
-            <name>作者：Leela Kumili</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[员工住宿难，三只松鼠转型更难]]></title>
-        <id>https://www.huxiu.com/article/4908897.html</id>
-        <link href="https://www.huxiu.com/article/4908897.html"/>
-        <updated>2026-11-27T04:27:53.000Z</updated>
-        <summary type="html"><![CDATA[双11的业绩没有曝光，三只松鼠的员工宿舍却被曝光。11月26日，三只松鼠公司被曝出部分宿舍环境脏乱，一间房内设置了12张上下铺床位，洗漱间却是水泥地面，热水设施旁边更是堆满了垃圾。界面新闻从三只松鼠方面了解到，被曝光当日三只松鼠已发布致歉声明，称涉事宿舍为年货节期间临时启用的旺季周转宿舍，承认存在设施配置简陋......
-本文来自微信公众号： 界面新闻 ，作者：赵晓娟
-双11的业绩没有曝光，三只松鼠的员工宿舍却被曝光。
-11月26日，三只松鼠公司被曝出部分宿舍环境脏乱，一间房内设置了12张上下铺床位，洗漱间却是水泥地面，热水设施旁边更是堆满了垃圾。
-界面新闻从三只松鼠方面了解到，被曝光当日三只松鼠已发布致歉声明，称涉事宿舍为年货节期间临时启用的旺季周转宿舍，承认存在设施配置简陋等问题，并表示已对相关人员进行转移安置。
-员工宿舍事件让外界将三只松鼠此前强调成本效率和组织调整关联起来，过去两年，这家曾经依靠电商红利快速成长的零食企业，试图通过高端性价比策略重建增长，但三只松鼠的营收和利润均在2024年大幅反弹后，到2025年和2026年前三季度，开始明显下滑，波动剧烈。
-作为享受了电商流量红利的零食公司，三只松鼠最近5年几乎经历了被零食店、新鲜零食店的接连暴击，其利润变化曲线也从2021年的高点滑落。
-
-三只松鼠最近5年的净利润和营收变化。
-这背后是2023年提出的“高端性价比”战略效果明显。三只松鼠试图通过产品升级、供应链整合和渠道协同，在价格竞争激烈的零食市场中重新建立优势。2024年，公司营收重回百亿元规模，利润也实现明显增长。
-但这轮修复并没有持续太久。
-2025年，三只松鼠实现营业收入101.89亿元，同比下降4.08%；归母净利润1.55亿元，同比下降61.90%，利润降幅远高于营收，盈利能力受到挤压。年报给出的解释是，坚果原料价格上涨、部分线上平台流量结构变化及费…]]></summary>
-        <author>
-            <name>界面新闻©</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[BBA广州车展大反攻：奥迪Q9首秀、宝马新世代落地、奔驰超20款车亮相]]></title>
-        <id>https://www.huxiu.com/article/4908895.html</id>
-        <link href="https://www.huxiu.com/article/4908895.html"/>
-        <updated>2026-11-27T04:25:35.000Z</updated>
-        <summary type="html"><![CDATA[作为国内车市年度收官大展，11月27日，第二十四届广州国际汽车展览会正式拉开大幕。官方数据显示，本届广州车展展览总面积22万平方米，汇集了全球主流车企、本土集团品牌及自主新能源品牌，合计展出车辆1106台，包含115台首发新车、707台新能源车。随着汽车产业全面转向新能源赛道，车展早已成为自主品牌角逐的核心阵......
-本文来自微信公众号： 时代周报 ，编辑：刘学，作者：曹杨 宋然
-作为国内车市年度收官大展，11月27日，第二十四届广州国际汽车展览会正式拉开大幕。
-官方数据显示，本届广州车展展览总面积22万平方米，汇集了全球主流车企、本土集团品牌及自主新能源品牌，合计展出车辆1106台，包含115台首发新车、707台新能源车。
-随着汽车产业全面转向新能源赛道，车展早已成为自主品牌角逐的核心阵地。
-概念车亮相、机器人“站场”、新车首发轮番登场，叠加针对女性用户、年轻用户等群体的，以及宠物友好、户外露营、IP联名等多元营销玩法，自主品牌不仅持续扩张展台面积，收割的车展流量也越来越高。
-时代周报记者在广州车展现场发现，比亚迪、广汽集团包下整馆，带来旗下全品牌；奇瑞集团、长城汽车、鸿蒙智行、华为乾崑以及北汽集团等也都“拿下”半个场馆。
-
-△广汽集团展馆图源：时代周报记者摄
-对比展台规模持续扩张、声量走高的自主品牌，曾经占据国内豪华车市场近七成份额的BBA（奔驰、宝马、奥迪），在近几届的车展上更像是“陪跑”玩家，光环逐步褪色。
-不过本届广州车展，局势悄然发生改变。BBA一改过往偏保守的参展姿态，密集投放重磅车型，且纷纷强调“为中国”理念，颇有发起市场反击的态势。
-BBA发起新车攻势的背后，是严峻的经营压力。2026年上半年，BBA三家品牌在中国市场合计销量同比减少超20万辆，按净利润口径统计，合计少赚15.35亿欧元（约合120亿元人民币）。
-BBA广州车展集体强调“为中国”
-如火…]]></summary>
-        <author>
-            <name>时代周报</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[退租“提灯定损”要凉了？北京拟规定：正常损耗不得扣减，房东扣押金得先拿证据]]></title>
-        <id>https://www.huxiu.com/article/4908893.html</id>
-        <link href="https://www.huxiu.com/article/4908893.html"/>
-        <updated>2026-11-27T04:25:09.000Z</updated>
-        <summary type="html"><![CDATA[退租时，房内物品为正常使用造成的自然损耗，出租人不得以此为由扣除押金。近日，《北京市住房租赁合同（示范文本）（修订征求意见稿）》（下称“征求意见稿”）发布，其中对于租房产生的正常损耗及赔付责任作了明确规定。征求意见稿还拟明确，出租人扣减押金的，应当向承租人提供扣减事由、金额明细及相关损失的证明材料。为何会有此......
-本文来自微信公众号： 时代周报 ，编辑：梁励，作者：宋珂欣
-退租时，房内物品为正常使用造成的自然损耗，出租人不得以此为由扣除押金。
-近日，《北京市住房租赁合同（示范文本）（修订征求意见稿）》（下称“征求意见稿”）发布，其中对于租房产生的正常损耗及赔付责任作了明确规定。
-征求意见稿还拟明确，出租人扣减押金的，应当向承租人提供扣减事由、金额明细及相关损失的证明材料。
-为何会有此次修订？动因在起草说明中已有交代：近年来因押金返还、住房维修、住房腾退等产生的纠纷时有发生，社会公众对完善租赁合同条款、强化租赁当事人权益保护的呼声较高。
-纠纷的规模从司法数据中可见一斑。
-据2025年司法审判数据，全国民商事一审案件构成中，“合同、准合同纠纷”占比72.07%；租赁合同纠纷作为其子类，收案82.24万件，同比增长14.03%。押金返还与租金争议是房屋租赁纠纷中的主要类型。
-事实上，《民法典》第710条已确立正常损耗免责原则。此次征求意见稿的细化之处，在于把“正常损耗”的认定规则和押金扣减规则写入合同示范文本。
-但新规能否真正落地，关键仍在于细化“正常损耗”的界定标准以及损失赔付规则。
-“在租赁纠纷中，承租方是属于比较弱势的一方，此次征求意见稿出台不仅将民法典和行政法规中的内容与租赁实际相结合，也维护了弱势方权益。”云南东风律师事务所律师杜炳桦在接受时代周报记者采访时说道。
-正常损耗和人为损坏如何界定
-“避雷这类房东！”近日，租客小南（化名）发帖称，房东“提灯定损”拒退押…]]></summary>
-        <author>
-            <name>时代周报</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[英伟达叫停东南亚四国发货：中国大模型厂商的三条退路]]></title>
-        <id>https://www.huxiu.com/article/4908892.html</id>
-        <link href="https://www.huxiu.com/article/4908892.html"/>
-        <updated>2026-11-27T04:24:36.000Z</updated>
-        <summary type="html"><![CDATA[英伟达叫停东南亚四国发货：中国大模型厂商的三条退路2026年11月26日，英国《金融时报》报道了一件事。英伟达要求戴尔、超微电脑这些组装厂，停止向马来西亚、新加坡、泰国和印度尼西亚运送服务器。通知是直接发给这四国买家的，理由只有一句：英伟达不允许相关订单发货。英伟达、戴尔、超微都没有回应。这是临时措施还是长期......
-本文来自微信公众号： 大G看科技 ，作者：大G看科技
-英伟达叫停东南亚四国发货：中国大模型厂商的三条退路
-2026年11月26日，英国《金融时报》报道了一件事。英伟达要求戴尔、超微电脑这些组装厂，停止向马来西亚、新加坡、泰国和印度尼西亚运送服务器。通知是直接发给这四国买家的，理由只有一句：英伟达不允许相关订单发货。
-
-英伟达、戴尔、超微都没有回应。这是临时措施还是长期安排，目前没有人说得清。
-但时间线很清楚。11月16日新规发布，19日生效。11月20日，一家服务器厂商全面停发。21日《日经亚洲》报道至少两家暂停交付。26日，停发指令追到了英伟达自己。半个月，从写规则到不发一箱货。
-同一张时间线上，还有更早的一笔。有报道称，11月初，腾讯丢了一份合同。它和甲骨文签的五年期算力租约，约10万颗先进AI芯片，作价70亿美元。这本来是腾讯史上最大一笔海外算力交易。签约大约五周后，美国官员接触甲骨文表达关切，交易取消。据报道，腾讯已预付约21亿美元。
-把这两件事摆在一起，链条就完整了。规则立起来，供应商停手，合同作废。中间没有一个环节是"禁止"，全是"暂缓""评估""关切"。效果和一个明确的禁令，没有区别。
-新规的写法也确实比以往都细。11月19日在《联邦公报》刊登即生效，没有延迟合规期，在途货物只给30天保护。全球任何数据中心，只要向总部在中国内地的企业出租超过1200万TPP的算力，就要先拿许可证；已经在提供这类服务的机房，有90天时间补办。
-1200万TPP…]]></summary>
-        <author>
-            <name>大G看科技</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[PingCAP数据泄露事件暴露客户记录与源代码]]></title>
-        <id>https://www.infoq.cn/article/6UjMUVRIFFCoUUZzZuqW</id>
-        <link href="https://www.infoq.cn/article/6UjMUVRIFFCoUUZzZuqW"/>
-        <updated>2026-11-27T04:00:00.000Z</updated>
-        <summary type="html"><![CDATA[PingCAP近日确认其内部系统遭到未授权访问"，源代码及客户相关数据被盗。攻击者（网络勒索组织FulcrumSec）声称窃取了10.6TB的数据"，其中包括TiDB Cloud控制平面记录、客户SQL语句、API密钥、连接日志、账单信息、内部文档以及413个私有源代码仓库。这些说法尚未得到独立核实。
-
-FulcrumSec声称，他们的访问行为在长达数周的时间内并未被察觉，并且部分泄露的凭据可用于访问客户系统。该组织写道：
-
-我们掌握了完整的TiDB Cloud控制平面、账单与财务系统、GCP存储系统及其AWS成本与账单系统、Jira、CRM、分析系统和源代码，以及一份长达四年的日志，该日志记录了每一位客户访问其产品的每一次连接，包括他们应用服务器的IP地址。
-
-
-PingCAP是开源分布式SQL数据库TiDB（兼容MySQL）背后的公司。其事故报告称：
-
-一家外部的事故响应公司审查了PingCAP的生产系统，并没有发现攻击者在其所审查的系统中执行过命令或维持持久化访问的证据。这一发现并不改变下文所述的数据暴露情况。在外部法律顾问和第三方取证专家的支持下，没有证据表明存储在TiDB中的数据受到影响。
-
-
-PingCAP还确认，被导出的记录包括用户名和电子邮件地址、组织与项目的关联关系，以及SQL编辑器中的文本和错误信息，部分记录还包含组织、项目和集群标识符。
-
-攻击者声称获取了metadb的完整副本，其中包含约18万个租户组织、近30万条用户记录（含16.6万个真实姓名）以及超过40万个电子邮件地址。据称这些数据包含11.5万组控制台API的密钥对，其中超过4万组处于活动状态，最新的一组是在攻击者声称结束访问前的几小时创建的。该组织还表示，它从客户迁移任务中获取了约1800个外部数据库端点，包括客户MySQL和Aurora主机的root账号和管理员账号。
-
-FulcrumSec声称，PingCAP的工程师会将客户的生产环境凭据粘贴到Jira工单中，其中有三份日志被完整复现，相关工单也包含在首批发布的资料中。42Sec的董事兼创始人Kim Barthel警告称"：
-
-PingCAP这次泄露事件本质上并不是一个数据库的问题。它是一个服务账号密钥（……）的事件。PingCAP表示没有证据表明存储在TiDB本身的客户数据被动过，这很好。但看看实际泄露了什么。掌握这些信息的人会知道你的工程师是谁、你付了多少钱、你的合同何时续约，以及你的数据架构长什么样。这些恰恰是一封会让你真正相信的钓鱼邮件所需的全部信息。
-
-
-此次泄露事件凸显了云服务商可能在查询历史、支持工单和诊断日志中无意间存储敏感的客户数据，即便客户自己的数据库并未被攻破，客户仍然会处于暴露风险之中。在一篇介绍建议客户采取措施"的文章中，PingCAP建议客户更换仍处于活动状态的TiDB Cloud管理API密钥，并对针对性的钓鱼攻击保持警惕。
-
-在一个热门的Hacker News讨论帖中"，从业者们质疑了PingCAP的应对措施，其中一些人特别强调了攻击者的指控，对方在长达一个多月的时间里反复导出控制平面数据库，却没有触发任何检测。用户dherls写道：
-
-如果事情属实的话，这就是PingCAP让人难以想象的无能。显然攻击者竟然搭建了一条复制管道并运行了一个月?!
-
-
-该用户还提到了最近那份新闻稿“TiDB将源代码开放给独立安全审查，强化企业信任计划"”，用户xKingfisher指出：
-
-NCC安全审计之后马上就发生这样的事，对所有相关方来说都相当尴尬。
-
-
-据报道，疑似泄露的记录中包含与Booking.com、Shopee、Airbnb、Pinterest、Databricks、Atlassian、富士通（Fujitsu）、软银（SoftBank）和百度等公司相关的数据，但这并不能确认这些组织已被攻破。例如，报告中提到的加密货币交易所之一的Bitget表示，调查未发现用户数据被泄露的证据"。
-
-FulcrumSec首批发布了五个tar.gz压缩包，压缩后总计128.3GB，这些文件解压缩后超过了200GB，他们声称的窃取数据总量为10.6TB。
-
-查看英文原文：PingCAP Breach Exposes Customer Records and Source Code"]]></summary>
-        <author>
-            <name>Renato Losio</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[在看不见“真人”的红果，人怎么赚钱]]></title>
-        <id>https://www.huxiu.com/article/4908863.html</id>
-        <link href="https://www.huxiu.com/article/4908863.html"/>
-        <updated>2026-11-27T03:23:14.000Z</updated>
-        <summary type="html"><![CDATA[字节的红果，正在大量消费用户时间，也在加速把AI短剧推入变现的快车道。一个传导链条已经形成：人、钱、流量，都在往红果流、往AI短剧赛道流。传统影视剧公司，无论主动还是被动，都被推到了转型的十字路口。但转型谈何容易。一位头部影视公司的AI项目负责人，日前与《木禾商业财经》做了一场一个半小时的坦诚对话。他分享了传......
-本文来自微信公众号：木禾商业财经，作者：龚正，题图来自：视觉中国
-字节的红果，正在大量消费用户时间，也在加速把AI短剧推入变现的快车道。
-一个传导链条已经形成：人、钱、流量，都在往红果流、往AI短剧赛道流。传统影视剧公司，无论主动还是被动，都被推到了转型的十字路口。
-但转型谈何容易。一位头部影视公司的AI项目负责人，日前与《木禾商业财经》做了一场一个半小时的坦诚对话。他分享了传统影视公司转型AI短剧踩过的坑、交过的学费，也讲了他们看到的红果究竟要什么剧，以及如何面对这个平台带来的行业变革与挑战。
-他的一个行业预测是，红果未来或会成长为一个生成式推荐引擎，自己将生产一切。在这一刻来临之前，在越来越无人的红果，人该如何赚钱。
-“我们犯的最大错误，是让短剧人去转漫剧。”
-我们公司是一家传统影视剧公司。
-在公司核心生态的理解里，艺人被定义为流量。流量从哪里来？从用户的时间里挤，是有效时长、乘以内容与用户之间的情感链接，组成有效曝光。这些数据都可以指标化。
-这也是字节的分发逻辑。从电视台，到Web时代的四大门户，再到抖音的信息流列表、以及更高并发的短视频化内容，最核心的就是有效曝光。
-伴随平台的阵地不断变化，谁对艺人有定价权也在变。
-最早是电视台，捧谁谁红，全国一年就几百部剧。第二波是网大，爱奇艺开创赛道。长视频平台有定价权的时候，爱奇艺股价最高300多亿美金，现在5亿美金不到，股价已经低于1美元。
-对比一下，如今一个叫Lib TV的漫剧小工具，目前估值超20亿美金…]]></summary>
-        <author>
-            <name>木禾商业财经</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[JEP 543在JDK 28中结束七轮预览，正式定稿结构化并发功能]]></title>
-        <id>https://www.infoq.cn/article/dsu2PlHW6JXNquGpJZNe</id>
-        <link href="https://www.infoq.cn/article/dsu2PlHW6JXNquGpJZNe"/>
-        <updated>2026-11-27T03:00:00.000Z</updated>
-        <summary type="html"><![CDATA[JEP 543，结构化并发（Structured Concurrency），已经被集成到JDK 28中，将java.util.concurrent包中的StructuredTaskScope API提升至正式发布状态，这个版本相较于JDK 27的第七次预览没有任何API层面的变更。对于已经处于JDK 27的代码库，迁移工作只需移除--enable-preview参数后重新编译即可。
-
-此次正式定稿标志着Loom项目所有特性中最长预览周期的结束。结构化并发最初作为孵化API在JEP 428（JDK 19）和JEP 437（JDK 20）中出现，随后经历了七次预览：JEP 453（JDK 21）、JEP 462（JDK 22）、JEP 480（JDK 23）、JEP 499（JDK 24）、JEP 505（JDK 25）、JEP 525（JDK 26）以及JEP 533（JDK 27）。在每一次迭代中，其核心目标始终是将运行在不同线程中的一组相关子任务视为一个单一的工作单元，以确保某个子任务的失败能够取消其他子任务，并且父作用域在所有子线程终止之前无法退出。传统的ExecutorService和Future管道无法强制约束这些边界情况：父方法可以在子任务继续在后台运行时返回，而子任务的失败只有在调用方最终调用Future.get()时才会暴露。
-
-该API的核心是StructuredTaskScope，这是一个密闭接口（sealed interface），通过静态工厂方法而非公共构造器来开启。无参的open()工厂方法返回一个作用域，其join()方法会等待所有子任务成功，在遇到首个失败时它会取消其余的任务，并抛出ExecutionException：
-
-Response handle() throws ExecutionException, InterruptedExcept…]]></summary>
-        <author>
-            <name>A N M Bazlur Rahman</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[很多投资机构不投模型了，改投数据]]></title>
-        <id>https://www.huxiu.com/article/4908868.html</id>
-        <link href="https://www.huxiu.com/article/4908868.html"/>
-        <updated>2026-11-27T02:42:35.000Z</updated>
-        <summary type="html"><![CDATA[市场对具身智能的投资没有降温，只是在收敛和分化。IT桔子数据显示，截至目前，2026年具身智能赛道的整体融资规模已破千亿元，是去年的3倍多；同时，半数以上的资金流向了头部公司，不少明星公司的估值先后突破200亿元，单轮融资金额达到数亿美金或者等额人民币。这说明资本市场仍然在用真金白银去支持具身智能，但策略在改......
-本文来自微信公众号：科技暴论，作者：南书1997，头图来自：AI生成
-市场对具身智能的投资没有降温，只是在收敛和分化。
-IT桔子数据显示，截至目前，2026年具身智能赛道的整体融资规模已破千亿元，是去年的3倍多；同时，半数以上的资金流向了头部公司，不少明星公司的估值先后突破200亿元，单轮融资金额达到数亿美金或者等额人民币。
-这说明资本市场仍然在用真金白银去支持具身智能，但策略在改变：
-从最早投本体、零部件、传感器，到后来的模型，给机器人补上“大脑”，整个产业链已经非常齐备，细分赛道也呈现出明显的纵向梯队分布，机构们已经投了足够多的项目，因此很难再投类似的新case——同质化太严重，转而抱团持续加注一线明星项目。
-即使是最有想象力的模型，在经历一整年的估值暴涨后，投资也趋于平缓，集中在头部公司。尤其当Astra 和Fable这类通用模型已经展示出超预期的能力，单纯讲“模型更强”叙事的公司越来越少，一些模型厂开始更加重视全栈智能、场景落地。
-与之形成鲜明对比的是，市场对数据的关注度，正在持续升温。
-这并不难理解。
-数据这门生意，商业模式已经被验证过，具备极高的经济价值。高质量数据的价值，每小时数百到上千元，普通数据也能达到数百元，下游客户众多，国内和海外的模型厂、本体厂都需要，市场供不应求。
-有明确定价、可计算、有增长...数据生意的商业模式，是白盒模型，对于追求确定性的机构而言，非常具有吸引力。
-从智能的角度看，模型能力核心依赖于两个要素：数据和算力。不论…]]></summary>
-        <author>
-            <name>科技暴论©</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[入境游的重头戏还在后面]]></title>
-        <id>https://www.huxiu.com/article/4908864.html</id>
-        <link href="https://www.huxiu.com/article/4908864.html"/>
-        <updated>2026-11-27T02:22:26.000Z</updated>
-        <summary type="html"><![CDATA[免签“朋友圈”把“说走就走的中国游”变成常态。我国入境游已从“会不会来”的问题，转为“来了接不接得住”的问题。“想要一个深圳”成了海外社交媒体的流行话题。11月19日，APEC第三十三次领导人非正式会议在深圳落幕。这场盛会最出圈的，是一众政要的“深圳体验”。俄罗斯总统普京说深圳是“最现代化、最具活力的大都市之......
-本文来自微信公众号： 经济观察网 ，作者：苏斯楠
-免签“朋友圈”把“说走就走的中国游”变成常态。我国入境游已从“会不会来”的问题，转为“来了接不接得住”的问题。
-“想要一个深圳”成了海外社交媒体的流行话题。
-11月19日，APEC第三十三次领导人非正式会议在深圳落幕。这场盛会最出圈的，是一众政要的“深圳体验”。
-俄罗斯总统普京说深圳是“最现代化、最具活力的大都市之一”；智利总统卡斯特感慨“进步不是奇迹，而是一种决心”；新加坡总理黄循财在《人民日报》撰文称深圳“令人瞩目”；韩国总统李在明则直言“未来技术如何改变生活，深圳给出了答案”。
-与此同时，免签“朋友圈”把“说走就走的中国游”变成常态。国家移民管理局10月发布的数据显示，2026年三季度外国人入境1160.1万人次，同比上升15.6%；其中免签入境899.2万人次，占比高达77.5%，同比上升24.1%。
-我国入境游已从“会不会来”的问题，转为“来了接不接得住”的问题。
-今年商务部研究院国际服务贸易研究所发布的《入境游促进消费的内在机理及增长潜力研究》报告指出，我国入境游的客流规模优势尚未充分转化为消费优势。
-China Travel
-近年来，中国“免签朋友圈”持续扩容，成为推动入境游市场爆发的核心动力。2026年8月，240小时过境免签政策适用国家增至57国，海南30天入境免签政策适用国家增至61国。
-国家移民管理局发布的数据显示，今年前三个季度全国累计入境外国人约3451.5万人次，同比保持约20%…]]></summary>
-        <author>
-            <name>经济观察网</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[涨价、减配、挤牙膏：手机堆料战，被内存逼停]]></title>
-        <id>https://www.huxiu.com/article/4908855.html</id>
-        <link href="https://www.huxiu.com/article/4908855.html"/>
-        <updated>2026-11-27T02:07:26.000Z</updated>
-        <summary type="html"><![CDATA[一直以来，手机行业都奉行“加量不加价”的升级策略。随着内存价格飙升，这一迭代逻辑正在崩塌。近日，据数码博主“数码闲聊站”爆料，2027年手机芯片规划不再激进，有些不迭代或小迭代。头部大厂的迭代芯片计划砍掉部分外围配置，性能挤牙膏，进一步控制成本。“3nm芯片继续战未来，机圈全面进入过日子时代”。事实上，为避免......
-本文来自微信公众号： 识礁Farsight ，作者：识礁团队，制图：识礁Farsight
-一直以来，手机行业都奉行“加量不加价”的升级策略。随着内存价格飙升，这一迭代逻辑正在崩塌。
-
-近日，据数码博主“数码闲聊站”爆料，2027年手机芯片规划不再激进，有些不迭代或小迭代。头部大厂的迭代芯片计划砍掉部分外围配置，性能挤牙膏，进一步控制成本。“3nm芯片继续战未来，机圈全面进入过日子时代”。
-事实上，为避免大幅涨价，2026年部分旗舰手机已开始放缓核心配置的升级节奏。以今年9月问世的OPPO Find X10 E为例，其起售价为4999元，搭载天玑9500s处理器。该处理器虽然发布于2026年1月，但从制程、架构、主频来看，很像是2025年4月问世的天玑9400+的换皮重制版。
-这一问题并非个例。11月23日，荣耀CEO李健在接受媒体采访时表示，今年内存价格飞涨，行业成本压力持续加大，为了守住价格，行业里很多产品不得不重新做出取舍，“有的芯片往回退，有的影像往回退，有的内存往回退，靠规格拼凑来找平衡。”
-先是涨价，再是减配，如今连芯片规划也开始"挤牙膏"。内存涨价的影响，正从价格蔓延到产品本身，并进一步传导至上游。当成本压力无法靠涨价消化，手机行业沿袭多年的堆料逻辑，正面临难以为继的挑战。
-01
-手机升级预算，被涨价的内存蚕食
-随着AI技术爆发，高毛利的AI存储挤占通用内存产能，今年以来，手机行业的内存价格一路走高。
-TrendForce集邦咨询数据显示，20…]]></summary>
-        <author>
-            <name>识礁Farsight</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[G2算力基建进入减速周期]]></title>
-        <id>https://www.huxiu.com/article/4908853.html</id>
-        <link href="https://www.huxiu.com/article/4908853.html"/>
-        <updated>2026-11-27T02:04:06.000Z</updated>
-        <summary type="html"><![CDATA[过去半个多月，作者预测了黄仁勋的离任与复职（《复盘：如何成功预测黄仁勋回归》）。关注黄仁勋事件是因为这个事件直接影响全球算力产业方向。过去不到两年时间，是G2算力基建爆发的加速周期，因AI大模型突飞猛进，G2的AI企业在算力基建方面投入巨大，使得英伟达成为G2博弈的焦点，最终出现黄仁勋离任事件。黄仁勋事件处置......
-本文来自微信公众号：太阳照常升起，作者：慕峰，题图来自：视觉中国
-过去半个多月，作者预测了黄仁勋的离任与复职（《复盘：如何成功预测黄仁勋回归》）。关注黄仁勋事件是因为这个事件直接影响全球算力产业方向。
-过去不到两年时间，是G2算力基建爆发的加速周期，因AI大模型突飞猛进，G2的AI企业在算力基建方面投入巨大，使得英伟达成为G2博弈的焦点，最终出现黄仁勋离任事件。
-黄仁勋事件处置暴露出来美国内部有三派立场：
-一是加速主义阵营主导，同时支持美国闭源模型和中国开源模型，主张宽松的出口管制政策。
-二是减速主义阵营主导，认为美国算力中心建设导致美国地方能源价格提升，产生噪音等污染，不利于算力基建附近社区的美国民众，主张在利益平衡之前，先限制美国国内的算力基建。
-三是安全主义阵营主导，认为中国开源模型的追赶不利于美国维持领先优势，甚至会对美国产生安全风险，主张大幅加强出口管制。在安全主义阵营内部，又暗含着美国主流闭源模型企业（以Anthropic、OpenAI为代表）以安全为借口来打压中国开源模型竞争者的诉求。
-很显然，仅从商业视角而言，加速主义对英伟达是最有利的。但随着美国民众社区利益叙事的减速主义阵营与安全主义阵营的合流，美国的政策天平发生了逆转。
-曾经是加速主义阵营主导政策，尽管有诸多出口管制强化的讨论，但真正落地时，都留了空间，包括GPU型号、通过云服务提供算力等。一定程度上，英伟达巨额担保的美国国内AI算力建设大循环，也是以海外高利润的灰色收入来提供重要支撑…]]></summary>
-        <author>
-            <name>太阳照常升起©</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[让数据跟上 AI 的步伐：智能体时代的数据工程革新 ｜ 技术趋势]]></title>
-        <id>https://www.infoq.cn/article/UHAMyAekF5XtgIXbiLBL</id>
-        <link href="https://www.infoq.cn/article/UHAMyAekF5XtgIXbiLBL"/>
-        <updated>2026-11-27T02:00:00.000Z</updated>
-        <summary type="html"><![CDATA[如何让 AI 投入转化为实实在在的营收增长？点击下载"《GTM 领导者 AI 转型蓝图》白皮书，洞悉 Snowflake 一线转型实践与经过验证的方法论，重塑企业营销与销售引擎！
-
-如今，大多数企业都在努力思考应该构建哪些 AI 智能体和应用。但企业的数据战略能否跟上 AI 的发展步伐，则是另一个问题。如果智能体基于过时的数据给出答案，或者应用无法获取客户五分钟前提交的订单，用户的信任很快就会流失。事实上，AI 的规模化应用在很大程度上取决于为其提供数据的数据管道、数据表和事务系统。
-
-要做好数据工作，需要从两个方面入手：一是建立团队可以信赖的数据基础，包括采用声明式定义、版本控制和测试机制的数据管道，以及在同一平台上统一事务数据与分析数据；二是让 AI 承担更多日常工作。
-
-今天，在 Expedition 大会上，Snowflake 宣布推出一系列新能力，帮助企业同时实现这两个目标。这些能力涵盖实时分析、开放湖仓数据、企业级数据访问和事务系统等多个领域，而一切都始于数据管道的构建与持续运行。
-
-自主式数据工程的基础
-
-
-AI 可以帮助生成数据转换逻辑或提出修复建议，但工程团队仍然需要了解工作流的预期行为、哪些对象依赖于它，以及相关变更能否安全发布。对这些要素的掌握，决定了 AI 辅助究竟能够减少工作量，还是仅仅增加更多需要审查的变更。为此，企业需要建立以下基础能力。
-
-采用现代化基础设施
-
-
-首先，将底层硬件资源的选择与配置抽象化。Adaptive Compute（自适应计算，已正式可用）能够自动调整计算资源规模，根据不同工作负载匹配相应资源，无需手动调优虚拟仓库或集群。用户只需描述需要完成的工作，Snowflake 就会优化其运行方式。
-
-Spark 工作负载同样可以在 Adaptive Compute 上运行，从而减少处理此类工作负载所需的工作量。上手也十分简单，团队…]]></summary>
-        <author>
-            <name>Lauren Delgado</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[如何在Postgres上实现无需外部编排器的持久化工作流]]></title>
-        <id>https://www.infoq.cn/article/ASHxIY37Q9IFf52OWmo3</id>
-        <link href="https://www.infoq.cn/article/ASHxIY37Q9IFf52OWmo3"/>
-        <updated>2026-11-27T02:00:00.000Z</updated>
-        <summary type="html"><![CDATA[核心要点
-
-持久化执行（Durable execution）并不一定需要像Temporal或AWS Step Functions那样专用的编排器，我们现有的关系型数据库就能胜任这一角色，从而能够移除关键路径上的一个有状态的外部系统。SELECT ... FOR UPDATE SKIP LOCKED可以将普通的Postgres表转变为并发工作队列，每一行记录仅能被一个Worker认领，且无需消息代理、Leader选举或外部锁服务。将步骤的检查点（checkpoints）设为主键约束，数据库就可以强制保证幂等性。因此，崩溃后重新运行的步骤会读取其先前的结果，而不是重复执行副作用。崩溃恢复可以通过简单的“租约与清理器（lease-and-sweeper）”模式来实现：Worker对其持有的行发送心跳，而定期执行的查询会将租约过期的执行任务重新入队。将工作流状态存储在核心数据库中，使得可观测性变成一个普通的SQL查询，并将可靠性和安全性收敛为单一依赖。
-
-当我们开始构建Kestrel Workflows（用于自动化事件响应、云资源预配、CI/CD和开发者请求的确定性工作流）时，我们遇到了每个自动化系统最终都会面临的问题，那就是工作流必须是持久化的，能够在各类故障中存活。
-
-一个工作流可以被定义为：在Kubernetes工作负载发生故障时触发，运行AI根因分析，生成修复方案，等待人类通过Slack批准修复，然后发起GitOps Pull Request。如果我们的系统在此类工作流的执行过程中被重新调度（在Kubernetes中这是大概率事件），我们绝不能丢失该工作流的执行状态。我们需要持久化执行。
-
-持久化执行背后的理念非常简单且强大。程序在运行时，会将其进度作为检查点保存到数据库等外部系统中。如果进程死亡，另一个进程会从外部系统重新加载最后的检查点，并从上一个已完成的步骤继续执行。…]]></summary>
-        <author>
-            <name>作者：Raman Varma</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[淘天集团 AI 研发负责人吕承飞（吕行）已确认出席 AICon北京，分享淘宝 AI 原生研发系统实战]]></title>
-        <id>https://www.infoq.cn/article/Y6xTPR1bRWqmNNakCtXm</id>
-        <link href="https://www.infoq.cn/article/Y6xTPR1bRWqmNNakCtXm"/>
-        <updated>2026-11-27T02:00:00.000Z</updated>
-        <summary type="html"><![CDATA[AI 正在从回答问题的辅助工具，走向能够理解目标、调用系统并完成任务的工作承担者。当 Agent 真正进入企业流程，挑战不再只是「如何把 AI 做出来」，而是哪些工作可以交给 AI、如何验收结果，以及怎样管理它的权限、成本与风险。
-
-12 月 18 日-19 日，2026 年 AICon 人工智能开发与应用大会 · 北京站"将在北京新云南皇冠假日酒店举办。本届大会以「探索 AI 应用边界」为主题，设置 13 大技术专题，全日程共计近 60 场演讲，覆盖大模型后训练、推理优化、Agent 工程、知识工程、智能体评测与安全、自进化系统、AI 软件交付、原生架构及组织变革等核心方向。来自阿里巴巴、腾讯、蚂蚁集团、快手、京东、淘天、微软、华为、火山引擎、荣耀、携程、货拉拉、商汤、网易、科大讯飞、飞猪，以及清华大学、北京大学等高校与科研机构等一线技术专家，将系统分享 AI 在真实生产环境中的系统规模、任务效果、人工介入、运行成本、失败经验与架构取舍。
-
-淘宝（中国）软件有限公司淘天集团 AI 研发负责人吕承飞（吕行）已确认出席Keynote 主题演讲"，并发表题为《从辅助编码到 Agent 主导交付：淘宝 AI 原生研发系统实战"》的主题分享。当前，AI 研发在工具软件等场景中已广泛落地并取得显著收益。然而，面对历经长期演化、拥有海量服务与严苛业务要求的超大规模复杂存量工程系统，企业究竟该如何破局并取得倍数级的研发收益？
-吕承飞（吕行）的本次演讲，将围绕上述命题，系统复盘我们在淘宝的实战经验与核心解法：
-破局“局部生码提速、全局交付不提效”：明确将研发执行主体从“人类专家”移位为“自主 Agent”的 AI 原生研发模式，构建支撑“人 -Agent / Agent-Agent”深度协同的平台底座；针对业务生产现场的落地阻力，探索并验证了兼顾不同组织成熟度与业务复杂度的 「需求端到端 …]]></summary>
-        <author>
-            <name>AICon 全球人工智能开发与应用大会</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[iOS 应用诡异崩溃始终无法复现！连测近 10 个版本，Apple 一个隐藏的线程约束坑了开发者]]></title>
-        <id>https://www.infoq.cn/article/dgyrhBUSBtDo85O5cXiU</id>
-        <link href="https://www.infoq.cn/article/dgyrhBUSBtDo85O5cXiU"/>
-        <updated>2026-11-27T02:00:00.000Z</updated>
-        <summary type="html"><![CDATA[有些生产环境中的崩溃，会留下清晰的堆栈跟踪。但这次没有。它发生在一款拥有大量用户的 iOS 应用中，只在部分执行过程中出现，而且我们在本地始终无法复现。最终的代码修改其实很小，但要找到它，我们必须先把一份模糊的 SIGBUS 崩溃报告，变成一系列可控的实验。本文将介绍整个排查过程，以及 NSAttributedString 在导入 HTML 时隐藏的线程约束。
-
-一场怎么也复现不了的崩溃
-
-我调查的大多数生产环境崩溃，通常都有一套熟悉的处理流程：先阅读崩溃报告，找到最接近故障位置的堆栈帧，再尝试复现问题，最后沿着调用路径反向追查根本原因。但这次的情况完全不同。
-
-崩溃发生在一款拥有大量用户的 iOS 应用中，只影响部分执行过程，而且出现的时间无法预测。具体的生产环境指标属于保密信息，但这次事故已经严重到需要开展专项调查，并紧急发布热修复版本。
-
-无论是开发人员还是 QA 工程师，都无法稳定复现这个问题。我们反复执行用户的操作流程，却始终看不到任何异常。崩溃报告中包含一个 SIGBUS 信号，以及与富文本处理有关的 Foundation 堆栈帧，但并没有指向 Swift 代码中的某个明确位置。
-
-SIGBUS 是一种底层的非法内存访问信号，并不代表具体的故障原因。它可能由多种情况触发，因此仅凭这个信号，就断定某个变量被释放或重复使用，是不严谨的。现有证据虽然缩小了排查范围，却还不足以确定原因。
-
-这意味着我们仍然需要排查大量可能性。我考虑过对象生命周期、SwiftUI ViewModel 的所有权、共享可变状态、缺乏同步的操作，以及 Foundation 框架自身的行为。管理层希望尽快得到答案，而我最初只有大约一周的时间来调查并准备修复方案。
-
-从最常见的嫌疑点入手
-
-我先从这类问题通常会用到的检查手段入手。我启用了 Zombie Objects，添加了异常断点和符号断点，检…]]></summary>
-        <author>
-            <name>作者：Abhishek Gang Deb</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[比亚迪开始买欧洲工厂：中国汽车出海，进入下半场]]></title>
-        <id>https://www.huxiu.com/article/4908844.html</id>
-        <link href="https://www.huxiu.com/article/4908844.html"/>
-        <updated>2026-11-27T01:39:36.000Z</updated>
-        <summary type="html"><![CDATA[11月24日，比亚迪宣布，与英国英力士汽车（INEOS Automotive）就收购法国汉巴赫（Hambach）汽车工厂进入独家谈判。这座工厂并不普通。它最早由奔驰建设，用于生产Smart品牌汽车，2020年被英力士从奔驰手中收购，目前主要生产Grenadier越野车。工厂位于法国东北部，靠近德国边境，拥有近......
-本文来自微信公众号： 象限Trine ，作者：张恒
-11月24日，比亚迪宣布，与英国英力士汽车（INEOS Automotive）就收购法国汉巴赫（Hambach）汽车工厂进入独家谈判。
-
-这座工厂并不普通。它最早由奔驰建设，用于生产Smart品牌汽车，2020年被英力士从奔驰手中收购，目前主要生产Grenadier越野车。工厂位于法国东北部，靠近德国边境，拥有近900名员工。
-如果交易最终完成，这将成为比亚迪在西欧的重要制造基地。
-值得注意的是，比亚迪并没有选择从零开始建厂，而是直接瞄准一家已经具备汽车生产能力的欧洲工厂。它想要的，不只是厂房和设备，还有当地的产业基础、员工队伍，以及进入欧洲市场所需要的制造身份。
-这背后有一个明显的变化：中国汽车出海，正在从把车运到海外卖，转向在海外生产、供应和经营。
-过去几年，中国汽车企业出海，最重要的竞争力是产品、价格和供应链效率。但当贸易壁垒、关税政策和本地化要求不断提高，单纯依靠中国工厂生产、再出口到欧洲的模式，已经面临新的限制。
-比亚迪买工厂，实际上是在回答一个更大的问题：中国汽车企业如何真正成为全球汽车产业的一部分？
-01
-为什么比亚迪不自己建厂
-而是直接买工厂？
-先看比亚迪为什么选择汉巴赫。
-从地理位置看，这座工厂位于法国东北部摩泽尔省，靠近德国、卢森堡等市场，处于欧洲汽车产业的重要区域。周边拥有成熟的汽车零部件供应体系、物流网络和产业工人。
-对于一家准备扩大欧洲业务的中国车企来说，这些条件很有吸引力。
-如…]]></summary>
-        <author>
-            <name>象限Trine</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[理想少赚的30亿去哪了？]]></title>
-        <id>https://www.huxiu.com/article/4908843.html</id>
-        <link href="https://www.huxiu.com/article/4908843.html"/>
-        <updated>2026-11-27T01:35:36.000Z</updated>
-        <summary type="html"><![CDATA[理想三季度亏得比上季度少多了，算是个好消息。可把时间拉长看，同样是一个季度卖10万辆左右的车，2023年三季度理想在经营上赚了23个亿，今年三季度经营亏损7个亿。车少卖了五千辆，里外里，差了30个亿。这30个亿，大头出在毛利上。……在我看来，这比三季度亏了多少钱更值得琢磨。理想三季度净亏3.1亿，不过，咱们今......
-本文来自微信公众号： 王智远 ，作者：王智远
-理想三季度亏得比上季度少多了，算是个好消息。
-可把时间拉长看，同样是一个季度卖10万辆左右的车，2023年三季度理想在经营上赚了23个亿，今年三季度经营亏损7个亿。
-车少卖了五千辆，里外里，差了30个亿。这30个亿，大头出在毛利上。
-……
-在我看来，这比三季度亏了多少钱更值得琢磨。
-理想三季度净亏3.1亿，不过，咱们今天主要看经营利润，看看理想日常做生意，到底能挣多少钱。
-做汽车生意，无非就算两笔账，每卖一辆车能留下多少钱，养这么大一个公司又要花多少钱。
-我们把理想前几年的账翻出来看看。
-2023年三季度，理想的生意还很好做。L系列三款车撑着，增程市场也在往上走，一个季度卖了10.5万辆。
-把那个季度跟今年三季度放在一起看：
-
-卖车数量，从10.5万辆降到10万辆
-
-营业收入，从347亿降到288亿
-
-毛利润，从76.4亿降到48.2亿
-
-经营费用，从53亿增加到55.2亿
-
-嗯，挺有意思，车只少卖了五千辆，收入少了近60亿，毛利少了28亿。
-这里头有两件事，理想平均每卖一辆车收到的钱少了，能留下来的比例也低了，综合毛利率从22%掉到16.7%。
-以前收进来100块钱，扣掉成本还能留下22块，现在只能留下不到17块。这笔钱还得拿去搞研发、开门店、发工资。
-再看看养公司的钱。
-一个季度多花了2亿，涨幅不到半成，单看不算大。麻烦在于，生意的收入少了，养公司的钱还在增加。
-这么一算，30亿的利润落差就有了去处，九成以…]]></summary>
-        <author>
-            <name>智远同学</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[谁在替中国大厂买卡]]></title>
-        <id>https://www.huxiu.com/article/4908840.html</id>
-        <link href="https://www.huxiu.com/article/4908840.html"/>
-        <updated>2026-11-27T01:23:43.000Z</updated>
-        <summary type="html"><![CDATA[东南亚有几笔数据中心融资出了问题。Bridge Data Centres正在把马来西亚的贷款扩到66亿美元，部分贷款方要求先补做尽职调查。Bridge是贝恩资本的公司，它在柔佛的MY06园区，主力租户是字节。Digital Halo有一笔3.72亿美元的贷款，已经全额包销，还是有一家银行退了出去。它的控股股东......
-本文来自微信公众号： 动察Beating ，作者：动察Beating
-东南亚有几笔数据中心融资出了问题。
-Bridge Data Centres正在把马来西亚的贷款扩到66亿美元，部分贷款方要求先补做尽职调查。Bridge是贝恩资本的公司，它在柔佛的MY06园区，主力租户是字节。
-Digital Halo有一笔3.72亿美元的贷款，已经全额包销，还是有一家银行退了出去。它的控股股东是瑞士私募Partners Group，马来西亚机房的客户里有阿里。
-GMI Cloud要借3亿美元给泰国机房买芯片，芯片给腾讯用。英伟达10月刚投了GMI，这一轮仍有至少一只基金选择不参与。
-更早一周，星展银行牵头的一笔4.8亿美元贷款已经被冻结。借款人是新加坡的Aolani，钱要用来在吉隆坡买97个机柜的GB300服务器，远程用户是字节。
-四家借款方都不是中国公司。机房归美国和瑞士的私募，芯片记在新加坡和台湾公司的账上，钱来自华尔街和新加坡的银行。只不过最后用这些芯片的，是字节、阿里和腾讯。
-这是过去三年中国大厂在海外用英伟达芯片的标准做法。大厂自己不买卡，由一家非中国公司出面，借钱、买芯片、建机房，芯片记在这家公司名下。大厂跟它签几年的长约，按小时付租金，通过网络远程使用这些芯片训练模型、跑服务。
-这么做首先是为了绕开美国的出口管制。总部在中国的公司自己买先进芯片要美国批准，从一家非中国公司那里租算力，规则此前没有明确的限制。出面的公司不是中国公司，西方银行也才敢借钱给它们…]]></summary>
-        <author>
-            <name>动察Beating©</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[美国年轻人恋爱新观：宁可单身，也不和搞AI 的处对象]]></title>
-        <id>https://www.huxiu.com/article/4908835.html</id>
-        <link href="https://www.huxiu.com/article/4908835.html"/>
-        <updated>2026-11-27T01:08:34.000Z</updated>
-        <summary type="html"><![CDATA[假如你去相亲，对方自我介绍说，“我在大厂做AI工程师。”你会是什么反应？你大概率会觉得，这人不仅收入稳了，还很上进，至少抓住了机会，踩中了时代浪潮。结果在美国的一场相亲活动上，一位AI从业者满怀骄傲介绍起自己的职业时，换来了一阵倒彩声。他根本不了解市场，很多人在约会软件上的签名就是，不想和AI行业的人搞对象。......
-本文来自微信公众号： 果壳 ，作者：糕级冻雾，编辑：马文，原文标题：《美国年轻人恋爱新观：宁可单身，也不和搞 AI 的处对象》
-假如你去相亲，对方自我介绍说，“我在大厂做AI工程师。”
-你会是什么反应？
-你大概率会觉得，这人不仅收入稳了，还很上进，至少抓住了机会，踩中了时代浪潮。
-结果在美国的一场相亲活动上，一位AI从业者满怀骄傲介绍起自己的职业时，换来了一阵倒彩声。他根本不了解市场，很多人在约会软件上的签名就是，不想和AI行业的人搞对象。
-除了AI，我们俩能聊点别的吗？
-上个月，旧金山举办了一场主题为Love Isn't Blind（爱不盲目）的相亲活动。过程相当刺激，四位单身男性坐在台上，主持人当着观众面检查他们手机里的AI聊天记录、Reddit浏览历史等，然后给台下看。
-四位中两人从事AI行业。当主持人介绍起职业来，观众群中嘘声一片。主持人都惊了，她在全美七座城市举办过同一活动，唯独旧金山的来宾，反应如此强烈。
-旧金山是什么地方？OpenAI，Anthropic等AI公司总部所在地，聚集了一批全世界最有钱、最聪明的脑瓜。按照人之常情，这些人的职业背景，放在相亲市场上就是明牌。结果你说，他们第一批就被“灭灯”了？
-24岁的小学教师Jessica Traver说，如果一个相亲对象说自己在OpenAI工作，立马先扣印象分。原因是她反感这些公司试图用AI替代人类工作。企业所展示的价值观非常重要，比如Anthropic因为经常公开呼吁“重视AI安全问题”，因此…]]></summary>
-        <author>
-            <name>果壳</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[一天卖了253亿的GTA6，被骂惨了]]></title>
-        <id>https://www.huxiu.com/article/4908820.html</id>
-        <link href="https://www.huxiu.com/article/4908820.html"/>
-        <updated>2026-11-27T00:05:44.000Z</updated>
-        <summary type="html"><![CDATA[玩家还愿不愿意花10年时间，等待一群人把游戏世界一砖一瓦砌出来？小迪（化名）把PS5从北京背回了老家。她要休年假，但还是把游戏主机塞进了行李箱，就为了接着玩GTA6（《侠盗猎车手6》）。到11月25日发售的第6天，她已经玩了60多个小时，才推到游戏第三章的开头。“一般的游戏，60个小时够你白金通关（把游戏中所......
-本文来自微信公众号： 中国企业家杂志 ，作者：陈浩
-玩家还愿不愿意花10年时间，等待一群人把游戏世界一砖一瓦砌出来？
-小迪（化名）把PS5从北京背回了老家。
-她要休年假，但还是把游戏主机塞进了行李箱，就为了接着玩GTA6（《侠盗猎车手6》）。到11月25日发售的第6天，她已经玩了60多个小时，才推到游戏第三章的开头。“一般的游戏，60个小时够你白金通关（把游戏中所有的奖杯、成就全凑齐）了。”她喜欢在游戏里到处闲逛、打听NPC的闲事，自嘲“吃瓜的心特别重”，时间根本不够用。
-小迪玩过的3A（高成本、高体量、高质量）大作并不少，《黑神话：悟空》《影之刃零》都在第一时间通关了。她偏爱这类讲究操作的游戏，剧情驱动的游戏反而不怎么玩，“把游戏当影视替代品，那我看美剧就好了”。
-但这次她玩进去了。“GTA6搭了一个美剧的世界，但看美剧是用导演的视角，在游戏里你可以360度转着看，两个主人公随时切换，跟喜欢的NPC自由交互。”这是她第一次觉得，游戏可以把一个故事诠释到这种程度。
-而就在她回老家的这几天，网上围绕这款游戏的争论沸沸扬扬。
-导火索是一段剧情。男主角杰森要给女友露西娅买花、买衣服、收拾公寓。海外主播Asmongold直播时吐槽男主角无底线讨好女友，没有自主性，随后试图退掉游戏。这条切片成了社交平台X当日流量最高的帖子，甚至比游戏本身还高。
-一石激起千层浪。有人去核实了那个引爆骂战的游戏细节：其实修屋顶、修楼梯、修栏杆、刷墙，4个任务加起来的完成时间不超过8分钟…]]></summary>
-        <author>
-            <name>中国企业家杂志</name>
         </author>
     </entry>
     <entry>
