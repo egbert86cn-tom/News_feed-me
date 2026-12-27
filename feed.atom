@@ -2,10 +2,245 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://egbert86cn-tom.github.io/News_feed-me/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-27T03:46:33.156Z</updated>
+    <updated>2026-12-27T05:04:54.181Z</updated>
     <generator>osmosfeed 1.18.1</generator>
     <link rel="alternate" href="https://egbert86cn-tom.github.io/News_feed-me/index.html"/>
     <link rel="self" href="https://egbert86cn-tom.github.io/News_feed-me/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[当智能体进入工作流：人类如何做好“数字工头”]]></title>
+        <id>https://www.huxiu.com/article/4917350.html</id>
+        <link href="https://www.huxiu.com/article/4917350.html"/>
+        <updated>2026-12-27T04:56:30.000Z</updated>
+        <summary type="html"><![CDATA[智能体的出现，标志着人机关系进入了新阶段。我们既要利用它带来的效率提升，也要通过制度设计守住安全底线。只有让人类始终掌握最终的决策权与责任权，让智能体在保持规范的前提下发挥其自主性，人机共生才不会空谈。人工智能技术正从“生成式”向“代理式”演进。人们不再仅仅把AI当作问答工具，而是开始在工作流中嵌入智能体（A......
+本文来自微信公众号： 经济观察报 ，作者：刘诚
+智能体的出现，标志着人机关系进入了新阶段。我们既要利用它带来的效率提升，也要通过制度设计守住安全底线。只有让人类始终掌握最终的决策权与责任权，让智能体在保持规范的前提下发挥其自主性，人机共生才不会空谈。
+人工智能技术正从“生成式”向“代理式”演进。人们不再仅仅把AI当作问答工具，而是开始在工作流中嵌入智能体（AIAgent），由它承担具体的任务环节。随之而来的问题是：我们需要采用怎样的工作模式，又该如何进行责任划分并对其进行必要的约束？
+智能体成为数字同事
+人机协作的哲学思辨，在人类文明早期阶段便已萌芽。我国道家典籍《庄子·天地》有云：“金石有声，不考不鸣”。“考”即敲击。金石虽能发声，无人敲击则不鸣，揭示了工具与主体之间的依存关系：万物虽有潜能，但需主体的驱动方能转化为现实。
+宋代苏轼在《琴诗》中探讨了琴、指与声的关系：“若言琴上有琴声，放在匣中何不鸣？若言声在指头上，何不于君指上听？”在苏轼看来，美妙的音乐不是琴独有，也不是指独有，而是主客体交互的产物。
+在西方神话中，火神赫淮斯托斯为科尔基斯王埃厄忒斯铸造的一对青铜神牛堪称自动机械的雏形：它们铜蹄铜口、喷吐火焰，被用于耕犁阿瑞斯田野，却仍须伊阿宋亲自驱策方能劳作。
+无论是东方的琴瑟和鸣，还是西方的机械神话，这些历史上的“工具”始终处于被动响应状态，其功能的发挥完全依赖于人的驱使。
+进入智能体时代，这一延续千年的主客体关系发生了变化。AI智能体的自主性居于…]]></summary>
+        <author>
+            <name>经济观察报</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[WorldFlow – Large-scale Text-to-Video Generation in Representation Space]]></title>
+        <id>https://tianxingwu.github.io/pages/WorldFlow/</id>
+        <link href="https://tianxingwu.github.io/pages/WorldFlow/"/>
+        <updated>2026-12-27T04:36:46.000Z</updated>
+        <summary type="html"><![CDATA[Comments]]></summary>
+        <author>
+            <name>Hacker News</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[AI眼镜线上卖三副退一副，200个功能没留住人]]></title>
+        <id>https://www.huxiu.com/article/4917341.html</id>
+        <link href="https://www.huxiu.com/article/4917341.html"/>
+        <updated>2026-12-27T04:30:38.000Z</updated>
+        <summary type="html"><![CDATA[2026年12月，深圳华强北一位做AI眼镜生意的商家刘强说，退回来的眼镜大部分开过箱、上过脸：没怎么用的，简单包装一下继续卖；使用痕迹明显的，低价处理掉。同一篇报道里，二手平台闲鱼上挂着一副小米AI眼镜：标价1999元，挂牌570元，商品描述写着“非全新，无三包”。标题里的“线上卖三副退一副”，是华强北一位经......
+本文来自微信公众号： 知形局 ，作者：武占国
+2026年12月，深圳华强北一位做AI眼镜生意的商家刘强说，退回来的眼镜大部分开过箱、上过脸：没怎么用的，简单包装一下继续卖；使用痕迹明显的，低价处理掉。
+同一篇报道里，二手平台闲鱼上挂着一副小米AI眼镜：标价1999元，挂牌570元，商品描述写着“非全新，无三包”。
+标题里的“线上卖三副退一副”，是华强北一位经销商对线上渠道的估计，不是行业统一退货率；洛图科技给的全行业区间，是30%—70%。
+AI眼镜已经卖出了声量，却还没卖出日常；退货单和降温的季报，把问题从“造不造得出”推到了“为什么每天戴”。
+先把口径说清楚：标题里的“AI眼镜”沿用日常叫法；本文说的智能眼镜，沿用洛图科技的分法，包括带显示的AR眼镜、无显示的拍摄眼镜和音频眼镜。IDC、Omdia、Counterpoint的“智能眼镜/AI眼镜”定义不完全相同，文中每处数字都单独标来源、时段和单位，不做跨口径相加。
+一、先看退货单：线上卖三副，退一副
+2026年上半年，中国智能眼镜全渠道零售量90.9万台，同比增长85.5%。同一时期，零售额18.8亿元，同比增长98.7%。这是洛图科技的口径。
+洛图科技还提到，智能眼镜整体退货率在30%—70%。其中，抖音等直播渠道为40%—50%。
+华强北一位经销商的估计更直接：线上渠道约每卖出三副AI眼镜，就退回一副。
+2026年前三季度，商务部商务大数据监测的重点平台智能眼镜销售额，同比增长1.1倍。
+智能眼镜…]]></summary>
+        <author>
+            <name>知形局</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[小孩情商越来越低，问题出在哪？]]></title>
+        <id>https://www.huxiu.com/article/4917348.html</id>
+        <link href="https://www.huxiu.com/article/4917348.html"/>
+        <updated>2026-12-27T04:28:25.000Z</updated>
+        <summary type="html"><![CDATA[现在的孩子，智商一个比一个高，情商却好像一代比一代“钝”。不会说话、不懂共情、一言不合就破防。到底是孩子变了，还是我们教错了什么？满屏低情商小孩?刷社交媒体，你会发现“小孩情商低”已经是个日常话题了。家长们在评论区集体倒苦水，老师们偷偷点头，连很多小孩自己都在自嘲：“我们好像确实不太有情商。”有几类现象，大家......
+本文来自微信公众号： 印客美学 ，作者：小印
+现在的孩子，智商一个比一个高，情商却好像一代比一代“钝”。
+不会说话、不懂共情、一言不合就破防。
+到底是孩子变了，还是我们教错了什么？
+满屏低情商小孩?
+刷社交媒体，你会发现“小孩情商低”已经是个日常话题了。
+家长们在评论区集体倒苦水，老师们偷偷点头，连很多小孩自己都在自嘲：“我们好像确实不太有情商。”
+有几类现象，大家一致觉得不太对劲。
+症状一：用烂梗替代表达，共情力正在钝化。
+现在的孩子对网络热梗的熟悉程度，远超对人情世故的理解。
+“那咋了”“受着呗”“包的”“啊这”“破防”“666”......这些词现在像病毒一样人传人。
+想缓解尴尬，甩出一个表情包；遇到需要认真说话的场合，脑子里调用的全是弹幕和段子。
+梗是万能的，语言是贫瘠的。
+
+症状二：很多人情世故，他们是真的不懂、不理解。
+老一辈的人情练达，在这届孩子身上几乎是失传状态。
+不是装，是真的get不到。
+为什么收到礼物要表现得开心？为什么长辈说话要接？为什么求人办事不能直接甩链接？
+他们的世界规则简单得像代码：对就是对，错就是错，没有中间那层弯弯绕绕。
+症状三：交往技能点几乎没加。
+不会沟通、不懂拒绝、缺乏同理心，这三件套在很多孩子身上齐全了。
+网上有很多案例：想加入游戏，不会开口交涉，直接抢球就跑；撞掉了同学的本子，第一反应是“我又不是故意的”，而不是一句“对不起”。
+在他们的小脑瓜里，解释动机就等于表达歉意了。
+症状四：青春期的社会情感能力不升反降…]]></summary>
+        <author>
+            <name>印客美学©</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[New Model Decay]]></title>
+        <id>https://jeremycai.com/writing/new-model-decay</id>
+        <link href="https://jeremycai.com/writing/new-model-decay"/>
+        <updated>2026-12-27T04:25:33.000Z</updated>
+        <summary type="html"><![CDATA[Comments]]></summary>
+        <author>
+            <name>Hacker News</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[OSAI Defense: AI You Control, Not AI That Controls You]]></title>
+        <id>https://osaidefense.org/</id>
+        <link href="https://osaidefense.org/"/>
+        <updated>2026-12-27T04:16:32.000Z</updated>
+        <summary type="html"><![CDATA[Comments]]></summary>
+        <author>
+            <name>Hacker News</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Parrot – Find tests that pass without testing anything]]></title>
+        <id>https://github.com/ghassan-gaidi/parrot</id>
+        <link href="https://github.com/ghassan-gaidi/parrot"/>
+        <updated>2026-12-27T04:11:48.000Z</updated>
+        <summary type="html"><![CDATA[Comments]]></summary>
+        <author>
+            <name>Hacker News</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[AI硬件第一批卖起来的，大多是旧东西加了个AI]]></title>
+        <id>https://www.huxiu.com/article/4917344.html</id>
+        <link href="https://www.huxiu.com/article/4917344.html"/>
+        <updated>2026-12-27T04:04:05.000Z</updated>
+        <summary type="html"><![CDATA[2025年2月28日，Humane的AI Pin停止连接公司服务器。这款2023年发布时定价699美元的无屏设备，曾被当作手机之后的新入口；2025年2月18日，惠普宣布以1.16亿美元收购Humane的关键资产，并称交易预计当月底完成。差不多一年后的2026年2月，EssilorLuxottica在2025......
+本文来自微信公众号： 知形局 ，作者：武占国
+2025年2月28日，Humane的AI Pin停止连接公司服务器。这款2023年发布时定价699美元的无屏设备，曾被当作手机之后的新入口；2025年2月18日，惠普宣布以1.16亿美元收购Humane的关键资产，并称交易预计当月底完成。
+差不多一年后的2026年2月，EssilorLuxottica在2025年业绩里披露：Meta AI眼镜——Ray-Ban Meta和Oakley Meta合计——全年卖出超过700万副。
+一个想替代手机，一个只是把摄像头和AI放进一副本来就在卖的眼镜。把两个数字摆在一起，很容易得出“旧品类加AI赢了新物种”的结论。
+但先别急着把功劳记在AI头上。雷朋本来就是全球眼镜品牌，Meta有渠道，Plaud卖的是录音需求，Oura是健康戒指。销量是真的，AI到底贡献了多少，这些数字没有拆开。
+旧品类给了AI一张入场券；但AI是不是卖点，账还没算清。
+先把样本说清楚：这篇文章只看五个产品，做正反对照——AI Pin（失败的新入口）、Rabbit R1（尝鲜的新入口）、Ray-Ban Meta与Plaud Note（旧品类加AI且跑出规模）、Oura（AI相邻边界对照）。其余样本里，ESP32、小智AI、StackChan属于开发板/开源供给；BubblePal、芙崽是AI玩具/陪伴新形态，Rokid、雷鸟是AI眼镜/AI+AR眼镜，均未进入本文的百万台级对照，留作其他观察题；Meta …]]></summary>
+        <author>
+            <name>知形局</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[学习平板卖不动了，AI学习机均价却在涨]]></title>
+        <id>https://www.huxiu.com/article/4917339.html</id>
+        <link href="https://www.huxiu.com/article/4917339.html"/>
+        <updated>2026-12-27T04:01:17.000Z</updated>
+        <summary type="html"><![CDATA[今年新学期开学，广东六年级学生家长陈女士花4800元买了一台AI学习机。一个月后，她告诉《齐鲁晚报》，最核心的作业批改功能“完全就是个摆设”：孩子写的“7”被认成“9”，作文评语只会给出“结构完整、语言流畅”这类模板话，奥数题直接标“题目超纲”。现在，这台机器“基本上就是放在家里落灰”。她想不通的是，为什么花......
+本文来自微信公众号： 知形局 ，作者：武占国
+今年新学期开学，广东六年级学生家长陈女士花4800元买了一台AI学习机。一个月后，她告诉《齐鲁晚报》，最核心的作业批改功能“完全就是个摆设”：孩子写的“7”被认成“9”，作文评语只会给出“结构完整、语言流畅”这类模板话，奥数题直接标“题目超纲”。现在，这台机器“基本上就是放在家里落灰”。
+她想不通的是，为什么花近五千元买回来的“AI私教”，还不如几十块钱的教辅书。
+另一边，二手平台上的价格也在往下掉。据Tech星球报道，官方售价7499元的科大讯飞T30 Lite，在闲鱼不到4000元便有成交。
+同一篇报道里，一台原价近五千元的学而思X5，二手成交在两千多到三千多元之间，卖家说“没用过几次”。
+陈女士不是孤例。截至2026年11月，黑猫投诉平台上“学习机”相关投诉累计超过1.2万条，几乎覆盖市面上主要头部品牌。
+把这两组画面放在一起，才好看懂今年的学习平板市场：一台新机器卖得少了，均价却更高（不是每台都涨）；一台旧机器买回家没多久，就折价流向二手。
+洛图科技的数据显示，2026年第三季度，中国学习平板全渠道销量125.0万台，同比下滑30.8%；销售额45.0亿元，同比下降17.1%。
+但同一季度，全渠道均价涨到3601元，同比上涨19.8%。
+双十一也没有把价格打下来。洛图科技统计，2026年双十一促销期，学习平板线上销量37.6万台，同比下滑30.5%；销售额14.1亿元，同比下滑23.0%。
+同期，线上均…]]></summary>
+        <author>
+            <name>知形局</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Dither is a programming language for creative coding]]></title>
+        <id>https://dither-lang.netlify.app/</id>
+        <link href="https://dither-lang.netlify.app/"/>
+        <updated>2026-12-27T03:57:34.000Z</updated>
+        <summary type="html"><![CDATA[Comments]]></summary>
+        <author>
+            <name>Hacker News</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[割草机器人卖到240万台，货不一定都在草坪上]]></title>
+        <id>https://www.huxiu.com/article/4917338.html</id>
+        <link href="https://www.huxiu.com/article/4917338.html"/>
+        <updated>2026-12-27T03:56:39.000Z</updated>
+        <summary type="html"><![CDATA[割草机器人不是卖不动，是卖得太快；货有没有到草坪上，比出货量更重要。库存不是一定爆，需求也不是一定弱。真正的答案，在2027年春天。2026年前三季度，全球割草机器人出货约240万台。这个数字，已经超过2025年全年的199.2万台，多出约40万台。把三个季度拆开看：2026年一季度，全球割草机器人出货量同比......
+本文来自微信公众号： 知形局 ，作者：武占国
+割草机器人不是卖不动，是卖得太快；货有没有到草坪上，比出货量更重要。
+库存不是一定爆，需求也不是一定弱。真正的答案，在2027年春天。
+2026年前三季度，全球割草机器人出货约240万台。这个数字，已经超过2025年全年的199.2万台，多出约40万台。
+把三个季度拆开看：2026年一季度，全球割草机器人出货量同比增长97%，达到92.7万台；二季度，全球割草机器人出货量同比增长59.7%，达到93.9万台。
+2026年三季度，全球割草机器人出货量同比增长24.3%，达到53.4万台。增速从接近翻倍，回落到两成多，但仍在增长。
+增长主要来自产品换代。传统割草机器人要在草坪边埋一圈边界线，安装麻烦；无边界机型靠RTK、激光雷达、视觉导航，开箱就能用。2025年，全球无边界割草机器人出货量同比增长182.4%，达到131.8万台，占全部割草机器人的66.2%（IDC数据）。2026年一季度，无边界激光导航机型占出货的82.5%；三季度，无边界机型占出货约77.4%（IDC口径，两个季度统计的是不同细分指标）。2025年无边界出货量排名前六的品牌，全部来自中国。
+但出海圈最近聊得最多的，不是“卖爆”，而是“库存”。
+据雷峰网11月报道，一位清洁机器人从业者说，今年卖出去的产品里，有一部分是上一年留下的库存；有的品类，去年还有三分之一到一半没卖掉。另一名受访者说得更直接：某割草机品牌的渠道库存已经压了很多，但按业绩规划…]]></summary>
+        <author>
+            <name>知形局</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[算力基建大变局，AI竞赛迎来新拐点？]]></title>
+        <id>https://www.huxiu.com/article/4917337.html</id>
+        <link href="https://www.huxiu.com/article/4917337.html"/>
+        <updated>2026-12-27T03:52:50.000Z</updated>
+        <summary type="html"><![CDATA[前几日，美国科技倡导组织“美国优势项目”（American Edge Project）发布报告，称美国在人工智能领域对中国的领先只剩算力一项。然而，这仅剩的优势可能也要消失了。过去几个月，美国各地的大型数据中心项目接连被按下暂停键。如黑石旗下的数据中心运营商QTS叫停了威廉王子县的“Digital Gatew......
+本文来自微信公众号： 硅碳变量 ，作者：温宁
+前几日，美国科技倡导组织“美国优势项目”（American Edge Project）发布报告，称美国在人工智能领域对中国的领先只剩算力一项。然而，这仅剩的优势可能也要消失了。
+过去几个月，美国各地的大型数据中心项目接连被按下暂停键。如黑石旗下的数据中心运营商QTS叫停了威廉王子县的“Digital Gateway”项目，该项目曾号称要建成全球最大的数据中心园区；亚马逊10月20日撤销了在弗吉尼亚州劳登县建设四座数据中心的方案，它此前已花4.27亿美元买下相应土地。
+据标普全球统计，美国已有182个数据中心项目被延期或取消。
+当AI基建的跃进不断挤占民众生活所需的土地、电、水等资源，一场抵制数据中心的风暴席卷各州，它所掀起的“蓝潮”更是直接影响了美国的政治。更让科技巨头焦虑的是，这种反对之声几乎是全球性的。
+AI基建大退潮已经开始，而这可能也将直接影响未来数年各国在AI技术浪潮中的博弈与较量，以及那些科技巨头们的命运。
+01.无法阻挡的退潮
+数据中心项目被延期、取消的理由，藏在当地居民一张张的账单中。
+“举家搬到加州半年，家里没怎么开空调，电费就涨到了500＄左右。以前在佛州住的时候，水电加起来都没上过300＄”“今年夏天全天开着空调，没想到电费一个月最高飙到接近700多刀，从来没这么高过”…
+在美国电力高度市场化，数据中心消耗巨量电力，挤占了可供居民分配的电力，由此批发电价被抬高。高盛数据显示，2025年，美…]]></summary>
+        <author>
+            <name>硅碳变量</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Meta-Review Identifies What Works and What Doesn't, to Reduce Crime and Violence]]></title>
+        <id>https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and</id>
+        <link href="https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and"/>
+        <updated>2026-12-27T03:47:52.000Z</updated>
+        <summary type="html"><![CDATA[Comments]]></summary>
+        <author>
+            <name>Hacker News</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[明年最硬的赛道或许是网络安全]]></title>
+        <id>https://www.huxiu.com/article/4917278.html</id>
+        <link href="https://www.huxiu.com/article/4917278.html"/>
+        <updated>2026-12-27T03:46:23.000Z</updated>
+        <summary type="html"><![CDATA[一个漏洞从被公开披露到攻击者做出能攻破的“武器”，需要多久？微软 2026 年数字防御报告给出的实测答案是：中位时间不到 24 小时。一个容器（云端运行应用的标准化单元）在云端启动后，平均 5.3 小时就会迎来第一次探测和攻击。2026 年全年新增的通用漏洞披露编号预计达到 7.2 万......
+出品｜虎嗅ESG组
+作者｜陈玉立、Wind ESG
+头图｜视觉中国
+本文是#ESG进步观察#系列第181篇文章
+本次观察关键词：网络安全
+一个漏洞从被公开披露到攻击者做出能攻破的“武器”，需要多久？
+微软 2026 年数字防御报告给出的实测答案是：中位时间不到 24 小时。一个容器（云端运行应用的标准化单元）在云端启动后，平均 5.3 小时就会迎来第一次探测和攻击。2026 年全年新增的通用漏洞披露编号预计达到 7.2 万条，创下历史纪录。
+漏洞越来越多，留给企业修补的时间却越来越短。过去，企业可以等厂商发布补丁、安排维护窗口，再分批修复；如今补丁刚上线，自动化扫描工具已经在全网寻找没来得及更新的主机。贝恩的估算把这种变化放到了整轮攻击中：人工智能把一次典型攻击序列的时间从大约四周压缩到了十八小时。
+当攻击以小时计，防御就很难再靠出事后临时调人、调预算。微软 CEO 萨蒂亚·纳德拉把企业为此承担的长期成本称为“永久性税负”。攻击每天都在发生，应对攻击也成了企业必须持续投入的日常工作。
+企业眼里的长期负担，在投资人眼里却是一条需求曲线。FirstMark Capital 创始合伙人里克·海茨曼把网络安全列为 2027 年头号投资主题，追踪网络安全板块的 Global X 网安 ETF 年内回报超过 100%。
+显然，市场行情已经先走了一步。但回到产业本身，AI 究竟改变了什么才让企业、投资人和监管者在同一时间把目光投向网络安全？
+一、威胁变了，企业的应对也在变
+要判断这一轮扩张有没…]]></summary>
+        <author>
+            <name>陈玉立</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[AI时代最残酷的淘汰，可能从你提出的问题开始]]></title>
         <id>https://www.huxiu.com/article/4917328.html</id>
@@ -3351,6 +3586,16 @@ AI Infra 演进的四个阶段
         <id>https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/</id>
         <link href="https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/"/>
         <updated>2026-12-24T15:42:51.000Z</updated>
+        <summary type="html"><![CDATA[Comments]]></summary>
+        <author>
+            <name>Hacker News</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[I Used to Place Every Brick]]></title>
+        <id>https://zacksiri.dev/posts/i-used-to-place-every-brick/</id>
+        <link href="https://zacksiri.dev/posts/i-used-to-place-every-brick/"/>
+        <updated>2026-12-24T13:34:21.000Z</updated>
         <summary type="html"><![CDATA[Comments]]></summary>
         <author>
             <name>Hacker News</name>
@@ -39295,24 +39540,6 @@ TPU Sync 采用 Apache 2.0 许可证，其代码仓库"包含架构文档、C++ 
 https://www.infoq.com/news/2026/11/google-tpu-sync/"]]></summary>
         <author>
             <name>作者：Daniel Dominguez</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[从“慌啥子嘛”到“能不慌吗”：赵本山的窗，普通人的门]]></title>
-        <id>https://www.huxiu.com/article/4909100.html</id>
-        <link href="https://www.huxiu.com/article/4909100.html"/>
-        <updated>2026-11-27T16:09:07.000Z</updated>
-        <summary type="html"><![CDATA[赵本山进棚那天，大概没想到一周之后风向会调头。2026年11月13日，69岁的他真人真嗓录了《慌啥子嘛》。视频上线三小时，点赞破百万，几天里刷遍全网。评论区顶在最前头的一句话是：“小时候他逗我笑，长大了他哄我不哭。”这首歌来历有点特别。它原本是一首川渝方言小调，困困羊作词作曲，村口吴老二首唱，九月末发出来的时......
-本文来自微信公众号： 秦朔朋友圈 ，作者：知止斋主，原文标题：《从《慌啥子嘛》到《能不慌吗》：赵本山的窗，普通人的门》
-赵本山进棚那天，大概没想到一周之后风向会调头。
-2026年11月13日，69岁的他真人真嗓录了《慌啥子嘛》。视频上线三小时，点赞破百万，几天里刷遍全网。评论区顶在最前头的一句话是：“小时候他逗我笑，长大了他哄我不哭。”
-这首歌来历有点特别。它原本是一首川渝方言小调，困困羊作词作曲，村口吴老二首唱，九月末发出来的时候安安静静，没溅起什么水花。后来有网友用AI合成赵本山的声线翻唱了一遍，一下就火了。
-不少人听着以为就是本人，跑去评论区喊话，求他真唱一回。换作眼下别的明星，见着AI仿声多半先发一纸律师函，赵本山没走这步。他托人找着原作者买下版权，给了草根创作者一份体面，自己进了录音棚。花絮里，他戴着监听耳机，手里攥着歌词纸一句句磨，唱到半截忘词了，自己先乐出声，扭头问身边人：“跟AI像不？”
-真人还得证明自己像那个假的，这画面本身就够排个小品。
-故事走到这儿，算得上技术年代里少见的暖心事。机器探了路，人接过棒，把机器没做完的人情味补齐了。谁知刚过一个礼拜，风向就变了。网上接连冒出《能不慌吗》《你当然不慌》，唱的都是“你是不慌，我车贷房贷能不慌”“躺着啥也不干就有八辈子花不完的钱，当然一点不慌了”。前脚还在评论区掉眼泪，后脚就翻脸呛了起来。
-有朋友发微信来问这事算好事还是坏事，我觉得问浅了。这一冷一热真正耐琢磨的地方，是把两样东西分得明明白白。一…]]></summary>
-        <author>
-            <name>秦朔朋友圈</name>
         </author>
     </entry>
     <entry>
