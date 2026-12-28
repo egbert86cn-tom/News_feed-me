@@ -1,10 +1,194 @@
 {
   "sources": [
     {
+      "title": "Release notes from osmosfeed",
+      "feedUrl": "https://github.com/osmoscraft/osmosfeed/releases.atom",
+      "siteUrl": "https://github.com/osmoscraft/osmosfeed/releases",
+      "articles": [
+        {
+          "id": "https://github.com/osmoscraft/osmosfeed/releases/tag/v1.15.1",
+          "author": null,
+          "description": "Fixed: Favicon used as article image",
+          "link": "https://github.com/osmoscraft/osmosfeed/releases/tag/v1.15.1",
+          "publishedOn": "2022-06-22T06:05:35.000Z",
+          "wordCount": 291,
+          "title": "v1.15.1",
+          "imageUrl": "https://opengraph.githubassets.com/773fe75a9ebd447ce664e0a73ba1ff89839c8a12b901abc4891691fbafe17c19/osmoscraft/osmosfeed/releases/tag/v1.15.1"
+        }
+      ],
+      "group": null,
+      "maxArticles": null
+    },
+    {
       "title": "虎嗅资讯-全部",
       "feedUrl": "https://rsshub.rssforever.com/huxiu/article",
       "siteUrl": "https://www.huxiu.com/article",
       "articles": [
+        {
+          "id": "huxiu-article-4917596",
+          "author": "经济观察报",
+          "description": "数字人始终是外贸生意的补充工具。姚宝娟认为，线上名片、短视频种草、品宣这类轻量化、标准化的推广场景，可以交给数字分身去承接。但它们替代不了线下沟通里的情绪和信任，而这恰恰是义乌外贸生意的根基。编者按：2026年，AI正在真正深入各个行当，影响着千万家企业的运转，也改变着普通人的工作与生活。《经济观察报》本年度......\n本文来自微信公众号： 经济观察报 ，作者：刘亚宁，原文标题：《义乌老板娘的数字分身｜我和我的AI搭子》\n数字人始终是外贸生意的补充工具。姚宝娟认为，线上名片、短视频种草、品宣这类轻量化、标准化的推广场景，可以交给数字分身去承接。但它们替代不了线下沟通里的情绪和信任，而这恰恰是义乌外贸生意的根基。\n编者按：2026年，AI正在真正深入各个行当，影响着千万家企业的运转，也改变着普通人的工作与生活。《经济观察报》本年度的年终特刊，以40多位人物与其“AI搭子”的故事，呈现AI进入中国经济与社会现实的真实切面。\n“不带把手的陶瓷咖啡杯用英文怎么说？”55岁的姚宝娟低头敲开AI对话框，屏幕那头，是一位和她往来近十年的阿拉伯采购商。\n姚宝娟是义乌商贸城的一位老板娘，主营日用百货类产品。目前，她能切换5国语言应付日常洽谈，可一碰到品类专业术语、细分款式描述，依旧容易卡壳。面对客户抛出的问题，她不再像早年那样翻遍词典、反复斟酌措辞。敲下问题交给AI，转瞬就能得到准确的表达。\n姚宝娟做外贸二十余年了，从比划手势接单，冲印照片跑客户，到拍短视频做线上品宣，做买卖的方式一直在变化……最近一年，AI又成了她可靠的帮手，既能补上语言短板，也能设计图片、短视频等各类产品素材。\n2025年，义乌第六代市场的核心项目——义乌全球数贸中心投用，配套落地的世界义乌商贸大模型同步上线。这个大模型聚焦小商品贸易这一垂直领域，为商户提供AI设计、AI多语种翻译、AI视频生成等一系列服务。姚宝娟是其…",
+          "link": "https://www.huxiu.com/article/4917596.html",
+          "publishedOn": "2026-12-28T05:28:25.000Z",
+          "wordCount": null,
+          "title": "义乌老板娘的数字分身",
+          "itunes": {},
+          "imageUrl": null
+        },
+        {
+          "id": "huxiu-article-4917594",
+          "author": "象限Trine",
+          "description": "从汽车到飞机，宁德时代盯上的不只是一块电池，而是下一代交通工具的动力入口。有一种交通工具，正在挑战电池行业最基本的商业常识。汽车没电了，可以停在路边，叫拖车，甚至等一会儿再充电。但如果一架载着乘客的电动飞行器，在几百米的空中遭遇电池故障，留给它的选择就少得多了。所以，当宁德时代开始认真研究航空电池时，这件事就......\n本文来自微信公众号： 象限Trine ，作者：关注新科技的\n从汽车到飞机，宁德时代盯上的不只是一块电池，而是下一代交通工具的动力入口。\n有一种交通工具，正在挑战电池行业最基本的商业常识。\n汽车没电了，可以停在路边，叫拖车，甚至等一会儿再充电。\n但如果一架载着乘客的电动飞行器，在几百米的空中遭遇电池故障，留给它的选择就少得多了。\n所以，当宁德时代开始认真研究航空电池时，这件事就不只是把汽车电池做得更轻一点。\n它面对的是一个完全不同的产业：过去一百多年由航空发动机、飞机制造商和航空安全体系主导的产业。\n而这一次，电池企业想成为其中的一部分。\n⌜SECTION 01\n宁德时代不满足于给汽车供电了\n12月21日，江苏昆山淀山湖镇。\n一家航空公司的新工厂开工了。\n这家公司的名字叫峰飞航空。它不造传统意义上的客机，也不生产我们熟悉的汽车，而是专门研发一种看起来有些像直升机、又有些像无人机的飞行器——eVTOL。\n更有意思的是，出现在开工现场的，还有宁德时代董事长曾毓群。\n一个做电池的企业家，为什么会对飞机制造工厂如此上心？\n曾毓群在现场说了一段值得注意的话：宁德时代与峰飞航空的合作，不仅在电池领域，还将把宁德时代的安全可靠性管理机制引入峰飞航空。从关键部件到总装、检验，每一个环节都要做到标准明确、过程受控、记录可追溯。\n这不是一句普通的合作表态。\n它意味着宁德时代希望把自己在新能源汽车产业积累的制造管理经验，带进航空器制造体系。\n要理解这件事，得先看看宁德时代过去十年…",
+          "link": "https://www.huxiu.com/article/4917594.html",
+          "publishedOn": "2026-12-28T05:27:37.000Z",
+          "wordCount": null,
+          "title": "曾毓群的电池生意，开始往天上做了",
+          "itunes": {},
+          "imageUrl": null
+        },
+        {
+          "id": "huxiu-article-4917585",
+          "author": "虎嗅",
+          "description": "2026年12月27日，微软CEO萨提亚·纳德拉在X上发表长文《A Golden Age for the Living》，借欧洲文艺复兴反思当下的AI革命。以下为全文翻译：最近，我一直在读阿达·帕尔默的《发明文艺复兴：黄金时代的神话》。这本书让我开始思考，后人将如何记忆我们所处的A......\n2026年12月27日，微软CEO萨提亚·纳德拉在X上发表长文《A Golden Age for the Living》（《属于当代人的黄金时代》），借欧洲文艺复兴反思当下的AI革命。以下为全文翻译：\n最近，我一直在读阿达·帕尔默（Ada Palmer）的《发明文艺复兴：黄金时代的神话》（Inventing the Renaissance: The Myth of a Golden Age）。这本书让我开始思考，后人将如何记忆我们所处的AI时代，更重要的是，身处这个时代的我们，正在经历怎样的生活。\n帕尔默在书中讲述了这样一件事：1506年，马基雅维利的一位朋友写信给他，敦促他继续撰写他们刚刚经历的那十年的历史，好让后人知道，那段日子究竟有多糟糕。\n别忘了，米开朗基罗的《大卫》和达·芬奇的《蒙娜丽莎》恰恰诞生于这十年！然而，瘟疫反复肆虐，战争也愈发血腥。\n用帕尔默的话来说：\n\n“一个为我们留下黄金般珍宝的时代，对生活在其中的人而言，未必是一个黄金时代。”\n\n推动文艺复兴运动兴起的14世纪诗人彼特拉克，曾这样描述自己所处的时代：\n\n我的命运，是生活在纷繁而混乱的风暴之中。但对你而言，如果你能如我所希望和祝愿的那样，在我离世后继续生活许多年，也许会迎来一个更美好的时代。这场遗忘的沉睡不会永远持续。当黑暗消散，我们的后代将重新沐浴在昔日纯净的光辉之中。\n\n这位常被视为文艺复兴开创者的人，却认为自己生活在黑暗之中。\n帕尔默写道，文艺复兴是否称得上一个黄金时代，很大程度上取决于你读的是谁的记述。…",
+          "link": "https://www.huxiu.com/article/4917585.html",
+          "publishedOn": "2026-12-28T05:25:31.000Z",
+          "wordCount": null,
+          "title": "微软CEO反思：AI黄金时代未必属于今天的人",
+          "itunes": {},
+          "imageUrl": null
+        },
+        {
+          "id": "huxiu-article-4917586",
+          "author": "猎聘",
+          "description": "12月26日，京冀首条跨省地铁22号线开通，从河北燕郊到北京朝阳CBD的红庙站，乘车时间约37分钟。对于长期跨城通勤的人来说，少花一点时间在路上，意味着什么？可能是早上能多睡半个小时，不用一边挤地铁一边吃早餐；可能是晚上到家时，还能赶上一顿热乎的晚饭；也可能是终于有时间去健身、见朋友，或者什么都不做，只是安安......\n本文来自微信公众号： 猎聘 ，作者：福塔\n12月26日，京冀首条跨省地铁22号线开通，从河北燕郊到北京朝阳CBD的红庙站，乘车时间约37分钟。\n对于长期跨城通勤的人来说，少花一点时间在路上，意味着什么？\n可能是早上能多睡半个小时，不用一边挤地铁一边吃早餐；可能是晚上到家时，还能赶上一顿热乎的晚饭；也可能是终于有时间去健身、见朋友，或者什么都不做，只是安安静静地待一会儿。\n工作越久，我越觉得，一份工作能给我的，不只是银行卡里的数字，还有下班之后属于自己的时间。\n刚工作的时候，我只算工资\n年轻的时候找工作，我总觉得通勤时间是最不重要的选项。\n公司远一点怎么了？地铁上还能看书、听播客。每天早起一点怎么了？趁年轻，多拼几年也没什么。\n只要工资够高、平台够好、工作有发展，其他都可以克服。\n可真正过上这样的生活才发现，想象中的地铁时间是用来学习的，现实中的地铁时间，是用来努力不踩到别人的脚、抢一个座位，以及在拥挤的人群里盼着快点到站的。\n早上七点出门，晚上九点到家，洗完澡、收拾完屋子，一天就快结束了。\n朋友约饭，总觉得太远；办了健身卡，却没去过几次；冰箱里的菜放到坏掉，因为实在没有力气做饭。\n有时候明明已经困得睁不开眼睛，还是舍不得放下手机。\n因为只有在这个时候，我才觉得，今天终于有那么一点时间是属于自己的。\n通勤太久，生活就成了工作的附属品\n《中国主要城市通勤监测报告（2025年）》显示，在45个重点城市中，单程45分钟以内通勤的人口比重总体平均为77%；与此同时，单程超过60分钟的极端通勤现象仍在增加。\n长时间通勤带来的影响，也不只是身体上的疲惫。\n一项基于中国家庭金融调查数据的研究发现，通勤时间和居民的主观幸福感存在显著负向关系。当然，收入、居住条件、通勤方式和个人情况，也会影响这种感受。\n想想看，如果每天上下班要花两个小时，意味着一周有10个小时在路上。按一年250个工作日计算，一年就有500个小时消耗在通勤中。\n而这些时间，原本可以用来睡觉、运动、陪伴家人，做一些自己真正喜欢的事情。\n更重要的是，通勤消耗的还不只是时间，而是我们做其他事情的意愿。\n坐了一个多小时地铁回家，即使还有两个小时可以支配，我可能也不想再出门了。原本计划周末去看看展览、学点东西，最后却只想躺在床上补觉。\n最让人疲惫的，未必是工作本身，而是工作之外的生活，也被工作占满了。\n离家近，是一笔看不见的收入\n假如现在面前摆着两份Offer，其他条件相近：\nA公司，月薪18000元，单程通勤60分钟。\nB公司，月薪16000元，单程通勤30分钟。\n如果只看工资，A公司显然更有吸引力。但如果把时间也算进去，事情就没那么简单了。\n选择B公司，每天可以多出1个小时。一年按照250个工作日计算，相当于拿回250个小时，超过31个八小时工作日的个人时间。\n这250个小时可以做什么？\n可以好好吃上250顿早餐，可以每天陪孩子读一本故事书，也可以坚持运动，系统地学一门技能。\n甚至什么都不做，也很好。\n当然，2000元工资差对于很多人来说不是一笔小钱。有人需要还房贷、养孩子，有人正处于职业上升期，愿意为了更好的发展机会承担长通勤的成本。\n这并不是一道有标准答案的选择题。\n只是我们在计算一份工作的价值时，不能只算自己得到了多少钱，也要算清楚，为了得到这些钱，付出了什么。\n工资决定了我们能买到什么，时间决定了我们有多少机会去享受这一切。\n找工作，也是在选择自己的生活\n二十多岁的时候，我以为所谓的职业成长，就是不断去更大的平台、拿更高的工资、获得更好的头衔。\n后来慢慢发现，人生并不是只有这一种进步方式。\n有时候，能在天黑之前回家，能在工作日约上朋友吃饭，能有精力做自己喜欢的事，也是一种实实在在的生活改善。\n现在再考虑一份工作，除了薪资待遇和发展前景，我还想问问自己：\n\n我每天需要几点起床？\n下班之后，我还有多少时间和精力留给自己？\n这样的生活，我愿意再过三年吗？\n\n选择一份离家近的工作，不代表我不再追求事业上的成功，也不意味着我没有野心。\n只是我开始明白，努力工作的初衷，应该是为了过上自己想要的生活，而不是为了有一天终于有机会去生活。\n2026年即将结束。\n希望新的一年，我们不仅能找到一份更好的工作，也能在忙碌的日子里，拥有更多属于自己的时间。\n毕竟，生活不是等下班之后才开始的，而工作也不应该是生活的全部。",
+          "link": "https://www.huxiu.com/article/4917586.html",
+          "publishedOn": "2026-12-28T05:07:41.000Z",
+          "wordCount": null,
+          "title": "工作后才发现，离家近也是一种高薪。",
+          "itunes": {},
+          "imageUrl": null
+        },
+        {
+          "id": "huxiu-article-4917583",
+          "author": "AI前线",
+          "description": "持续近三个月的全球AI金融网络攻击潮，终于出现了中国大陆的首个公开典型案例。12月24日夜间，国内银企直联业务遭遇新一轮网络攻击。黑客侵入企业内部的办公和财务系统，修改代码，随后通过企业平时用来支付货款、发放工资的通道，向银行发送划款指令。据财新披露，多位支付行业人士透露，黑客借助AI工具发起入侵，波及50多......\n本文来自微信公众号： AI前线 ，作者：冬梅，原文标题：《全球金融系统遭遇 AI 攻击潮：有企业被盗划数百万元，财务人员连夜拔网线》\n持续近三个月的全球AI金融网络攻击潮，终于出现了中国大陆的首个公开典型案例。\n12月24日夜间，国内银企直联业务遭遇新一轮网络攻击。黑客侵入企业内部的办公和财务系统，修改代码，随后通过企业平时用来支付货款、发放工资的通道，向银行发送划款指令。\n据财新披露，多位支付行业人士透露，黑客借助AI工具发起入侵，波及50多家第三方支付机构银企直联业务涉及的结算账户。至少一家企业已经出现资金损失，其中一位知情人士透露，被盗划的金额达到“大几百万元”。\n这是自今年9月底全球金融系统密集遭遇AI辅助攻击以来中国大陆首个相关案例。\n此外，据《据21财经》报道，另有一家支付机构透露，攻击者已经窃取了业务数据、机构私钥和商户密钥等关键凭据，直到试图操作支付交易时，才被核验机制拦截。目前，多家支付机构已经证实遭受攻击，但实际出现资金损失的企业数量、被盗划资金总额及追回情况尚未公布。\n事态的严重程度，从一些企业的应急措施中可见一斑。\n12月下旬，部分企业的财务和IT运维人员紧急赶往机房，直接拔掉了银企直联前置机的网线，切断企业财务系统与银行之间的连接。\n12月25日，金蝶、用友等企业软件厂商紧急向客户发送风险提示，建议企业关闭银企直联自动付款服务，重新启用银行端人工审核。\n而在过去三个月里，类似的金融安全危机已经在全球多个国家和地区接连上演。\n9月底…",
+          "link": "https://www.huxiu.com/article/4917583.html",
+          "publishedOn": "2026-12-28T05:00:40.000Z",
+          "wordCount": null,
+          "title": "全球金融系统遭遇AI 攻击潮：有企业被盗划数百万元，财务人员连夜拔网线",
+          "itunes": {},
+          "imageUrl": null
+        },
+        {
+          "id": "huxiu-article-4917579",
+          "author": "嗅友OBrko",
+          "description": "天晟新材被罚450万元，吴海宙个人被罚490万元。个人罚单反超公司40万元。江苏证监局〔2026〕28号《行政处罚决定书》，2026年12月24日送达公司。风波源于2023年的一连串铜业贸易。天晟新材全资子公司常州天晟和岳科技有限公司，与吴海宙妻弟章某之关联的天长市铜淦铜业有限公司做生意。第一笔1389.49......\n本文来自微信公众号： 青眼商评 ，作者：啸清\n天晟新材被罚450万元，吴海宙个人被罚490万元。个人罚单反超公司40万元。江苏证监局〔2026〕28号《行政处罚决定书》，2026年12月24日送达公司。\n风波源于2023年的一连串铜业贸易。天晟新材全资子公司常州天晟和岳科技有限公司，与吴海宙妻弟章某之关联的天长市铜淦铜业有限公司做生意。第一笔1389.49万元就越过了临时披露线。\n结果公司既没发临时公告，2023年年报里“天长铜淦”四个字也一次没出现。\n2026年2月6日证监会立案，11月6日江苏证监局下发事先告知书。公司与吴海宙提交申辩，未获采纳，四项罚款分文未减。\n看着只是个人比公司多掏40万元，拆开法定尺子却差着三倍。重板子落在年报重大遗漏与个人未向公司报送关联关系上。\n个人罚单为何反超公司\n处罚决定书当事人栏写明，吴海宙为“时任天晟新材董事长”。公司2026年三季报及工商登记中，法定代表人依然是吴海宙。\n把940万元总罚款拆成两笔看。针对未及时披露关联关系及关联交易，公司被罚150万元，吴海宙个人被罚140万元。这一项上，个人反而比公司少10万元。\n真正拉开差距的是第二项。针对2023年年度报告存在重大遗漏，公司被罚300万元，吴海宙个人被罚350万元。一减一加，个人总额才高出公司40万元。\n按《证券法》第一百九十七条第一款，公司法定罚款区间为50万元至500万元，直接负责的主管人员为20万元至200万元。按第二款，公司法定罚款区间为100万元至1…",
+          "link": "https://www.huxiu.com/article/4917579.html",
+          "publishedOn": "2026-12-28T05:00:38.000Z",
+          "wordCount": null,
+          "title": "天晟新材罚450万，吴海宙个人罚490万",
+          "itunes": {},
+          "imageUrl": null
+        },
+        {
+          "id": "huxiu-article-4917445",
+          "author": "游研社",
+          "description": "魔型志办了快10年，联合创始人、英伟达首席数字艺术家许喆隆（下称光叔）发现，来学3D的人越来越年轻了。以前在职的人会多一些，这几届大学生慢慢多了起来，甚至还有高中生。他们学得很认真，有几个做得特别好，但光叔也从中感觉到了一种焦虑：大家都想再快一点，再快一点，这样才好超过别人。毕竟AI做3D的本事越来越大，除了......\n本文来自微信公众号： 游戏研究社 ，作者：林致\n魔型志办了快10年，联合创始人、英伟达首席数字艺术家许喆隆（下称光叔）发现，来学3D的人越来越年轻了。以前在职的人会多一些，这几届大学生慢慢多了起来，甚至还有高中生。\n他们学得很认真，有几个做得特别好，但光叔也从中感觉到了一种焦虑：大家都想再快一点，再快一点，这样才好超过别人。\n毕竟AI做3D的本事越来越大，除了层出不穷的生成平台，前阵子OpenAI发布的GPT-6.3 Astra也能操作Blender建模，又引起了不少悲观的讨论。事实上，有些公司用AI提效之后，岗位也确实变少了。很多人还没入行，就已经开始担心自己学得没有AI快。\n类似的气氛，光叔在快三十年前也经历过。那时他在景德镇读工业设计，画造型还要用喷枪，电脑刚开始普及，大家都在说它会替代手绘。有同学嫌电脑麻烦，觉得还不如自己画，不过后来也都慢慢学会了。光叔也是在那几年接触到3D软件的，毕业后先做了一阵室内效果图，业余时间做自己的作品。2018年，他凭《龙尊》拿到了ZBrush的年度雕塑奖，后来又参与了《爱，死亡和机器人》第三季，《黑神话：悟空》里妙音、劫波的高模也出自他手。\n我们在2026CG艺术创作者大会暨第七届GGAC数字艺术大赛颁奖典礼上见到了光叔，和他聊了聊现在行业对3D美术人才的要求，以及新人该从哪里学起。聊到最后，我们问他，已经很焦虑的年轻人还能做点什么。他没有再说AI，而是劝大家好好吃饭，好好睡觉，把自己练得壮壮的，不要过度担心将来。“…",
+          "link": "https://www.huxiu.com/article/4917445.html",
+          "publishedOn": "2026-12-28T05:00:00.000Z",
+          "wordCount": null,
+          "title": "专访英伟达首席数字艺术家光叔：别老觉得AI是冲着你来的",
+          "itunes": {},
+          "imageUrl": null
+        },
+        {
+          "id": "huxiu-article-4917582",
+          "author": "李爱中",
+          "description": "512Gb TLC NAND晶圆现货，9月底19.4美元，12月14日9.38美元，两个多月跌超一半。可你去买固态硬盘，渠道成品价和零售价都动了，只是都没跟着腰斩。颗粒只是SSD物料成本的一部分，渠道还压着高价库存。现货和合约本来是两本账：现货盘子小、先动，合约被长约和产能优先级锁着。下修2027年采购的中系......\n本文来自微信公众号： 爱中 谭 ，作者：李爱中｜ivan泇鸣\n512Gb TLC NAND晶圆现货，9月底19.4美元，12月14日9.38美元，两个多月跌超一半。可你去买固态硬盘，渠道成品价和零售价都动了，只是都没跟着腰斩。颗粒只是SSD物料成本的一部分，渠道还压着高价库存。现货和合约本来是两本账：现货盘子小、先动，合约被长约和产能优先级锁着。下修2027年采购的中系云厂，改的是服务器存储的账；压着814.95亿元存货的三家模组厂，才离你的价签更近。\n512Gb闪存晶圆，两个多月从19.4美元跌到9.38美元。\n闪存晶圆是做固态硬盘的原料，现货价是贸易商和渠道商零散成交的价，按周甚至按天动。集邦咨询旗下DRAMeXchange的报价显示，512Gb TLC NAND晶圆从2026年9月底的19.4美元，跌到12月14日的9.38美元；光12月第一周就跌了20.46%，第二周再跌6.89%。内存那边也在退，DDR4 8Gb颗粒从9月底46.32美元跌到12月17日39.36美元，连跌九周。\n你拿这个报价去等固态硬盘腰斩，等不到。成品渠道确实在降，只是远没上游这么狠。CFM闪存市场每周二发布的渠道报价显示，1TB PCIe 4.0通道SSD从6月底到10月20日一直挂在130美元，10月27日降到120美元，12月8日起压到110美元，连着三周没动，比130美元少了15.4%。\n再看零售挂牌。太平洋电脑网商家促销页上，广州邦伟电子（广州市天河区太平洋数码广场…",
+          "link": "https://www.huxiu.com/article/4917582.html",
+          "publishedOn": "2026-12-28T04:46:12.000Z",
+          "wordCount": null,
+          "title": "存储周期进入下半场：现货是温度计，合约和库存才是定盘星",
+          "itunes": {},
+          "imageUrl": null
+        },
+        {
+          "id": "huxiu-article-4917577",
+          "author": "华尔街见闻",
+          "description": "2027年全球市场将迎来一系列关键风险事件，货币政策转向、美国财政僵局、欧洲政治变局与贸易政策调整相互交织。尤其是年初数月，多项重要政策节点和政治事件密集到来，可能成为左右全球金融市场走势的关键变量。英国宏观研究机构TS Lombard策略师Christopher Granville与Grace Fan在最新......\n本文来自微信公众号： 华尔街见闻 ，作者：李佳\n2027年全球市场将迎来一系列关键风险事件，货币政策转向、美国财政僵局、欧洲政治变局与贸易政策调整相互交织。尤其是年初数月，多项重要政策节点和政治事件密集到来，可能成为左右全球金融市场走势的关键变量。\n英国宏观研究机构TS Lombard策略师Christopher Granville与Grace Fan在最新报告中梳理了2027年可能冲击市场的关键日期，并特别警告，3月中旬至4月底的六周将是全年最需要警惕的风险窗口。\n据报告，这段时间内，市场将接连迎来两次美联储议息会议、美国政府资金耗尽、法国总统选举首轮与决选，以及针对法国总统选举领跑者的司法裁决。多项重大事件密集叠加，可能显著放大市场波动。\n报告指出，多数风险事件最终可能以“虚惊一场”收场：停火协议获得延长、政府停摆得到化解、债务上限最终提高。但这并不意味着市场可以掉以轻心。尤其是上述六周窗口内的部分事件，很难通过临时谈判推迟，其影响也可能相互传导。\n市场已经开始为部分风险定价。德意志银行预计，美国债务上限可能在2月中下旬触及约束，并持续僵持至10月，导致国库券供应先紧后松，年末十周内可能集中发行超过1万亿美元国库券。\n一月：关税听证会启动，贸易政策再添变数\n原定1月10日到期的贸易休战协议，在最后关头被延长至7月10日，为双方争取了六个月的缓冲期。不过，芯片管制并未随之松动，相关政策仍是贸易关系中的重要风险变量。\n特朗普表示将签署一项已获众议院331票…",
+          "link": "https://www.huxiu.com/article/4917577.html",
+          "publishedOn": "2026-12-28T04:33:15.000Z",
+          "wordCount": null,
+          "title": "2027年全球市场最密集的考验，就在3月中旬至4月底",
+          "itunes": {},
+          "imageUrl": null
+        },
+        {
+          "id": "huxiu-article-4917575",
+          "author": "印客美学©",
+          "description": "《后会友期》播出前，嘉宾们可能都没想到自己会被网暴的这么厉害。许飞刚被骂完，又轮到了厉娜、马天宇。《后会友期》嘉宾被轮着网暴？节目刚开播的那段时间，厉娜是全网心疼的受害者。许飞被指责冷漠，一些微表情也被解读为心虚。结果在后续的节目播出后，厉娜因为多次指控拿不出证据，口碑180度大反转。网友们指责她虚伪、沉浸在......\n本文来自微信公众号： 印客美学 ，作者：小印\n《后会友期》播出前，嘉宾们可能都没想到自己会被网暴的这么厉害。\n许飞刚被骂完，又轮到了厉娜、马天宇。\n《后会友期》嘉宾被轮着网暴？\n节目刚开播的那段时间，厉娜是全网心疼的受害者。\n许飞被指责冷漠，一些微表情也被解读为心虚。\n结果在后续的节目播出后，厉娜因为多次指控拿不出证据，口碑180度大反转。\n网友们指责她虚伪、沉浸在自己的世界里。\n全网喊话让她道歉。\n随后厉娜方报案，称遭遇大量不实言论与侮辱攻击，部分恶劣行为公安已立案。\n\n许飞早在《浪姐》播出期间，她就挨过一轮网暴。\n节目结束后，她在家待了两年没怎么出门，每天在网上刷骂自己的内容，刷到觉得自己像被诅咒的人，熟悉的地方待不下去，又不知道自己还能去哪儿。\n\n后来去参加《后会友期》，她是做好了被网暴的准备去的。\n播出后，她确确实实又遭到了网暴，黑料、旧账、断章取义的解读一波接一波地涌上来。\n有人说她就是告密者，害得厉娜没有了经济收入；也有人骂她在节目上只想澄清当年的事，不顾厉娜真实想法。\n最后收官的时候直言现在的自己不想和过去的厉娜做朋友，又遭到了一轮大规模的网暴。\n还有文吉儿。\n从3万元写序费用开始，观众对她的批判声就没停止。\n雪山对谈等关键画面在正片中消失后，网友们更是通过各种细节来推理。从她的外表、做人做事、日常习惯等等方面抨击她。\n就连王子璇在个人平台教大家如何卷发，都被骂“发暗广”“和节目里的不一样”。\n体面的马天宇和张萌也没躲过。\n两人因删微信断联近…",
+          "link": "https://www.huxiu.com/article/4917575.html",
+          "publishedOn": "2026-12-28T04:20:12.000Z",
+          "wordCount": null,
+          "title": "《后会友期》嘉宾轮番被骂，越回应越坐实？",
+          "itunes": {},
+          "imageUrl": null
+        },
+        {
+          "id": "huxiu-article-4917572",
+          "author": "车市睿见",
+          "description": "一群家里已有车、驾龄较长的用户，为什么还会为一台新车下单？小米SU7/YU7的调研数据给出的答案，并不是单一的性价比或性能。外观和品牌先降低了尝试门槛，座舱、加速和操控再把使用期待兑现成满意度；驾驶辅助、后排座椅、售后与品控，则让一部分满意没有继续变成推荐。▍多车增购群体，先被造型和品牌打动小米车主平均年龄为......\n本文来自微信公众号： 车市睿见 ，编辑：杨朔，作者：王琳\n一群家里已有车、驾龄较长的用户，为什么还会为一台新车下单？小米SU7/YU7的调研数据给出的答案，并不是单一的性价比或性能。外观和品牌先降低了尝试门槛，座舱、加速和操控再把使用期待兑现成满意度；驾驶辅助、后排座椅、售后与品控，则让一部分满意没有继续变成推荐。\n\n▍多车增购群体，先被造型和品牌打动\n小米车主平均年龄为30.6岁，81.6%的人驾龄在5年以上。50.0%的车主属于增购，31.6%属于置换，首购占18.4%；47.4%的家庭月收入在2万元及以上，47.4%来自一线和新一线城市。家庭另有2辆车的比例为50.0%，比非小米纯电车主高30.0个百分点。\n这些用户大多已有用车经验，也具备横向比较的基础。多车和增购条件可能降低首次购车的预算约束，却不能单独证明价格不再重要。它更直接的含义是，小米需要给已有车的用户一个新增或换购理由，而造型、品牌和智能化体验更容易承担这个理由。\n\n战败组的画像也没有拉开明显差距，战败组平均年龄为30.7岁，增购比例为46.0%，本科及以上学历比例为54.0%。这意味着小米面对的竞争不只是争取另一类人群，也包括相似预算和用车经验用户的最终选择。\n关注端的数据也呈现相同方向，产品质量、安全和纯电续航仍是共同基础，提及率分别为83.3%、81.2%和77.6%。小米车主对车机、语音、动力、操控和外观的关注度，分别比非小米纯电车主高22.7、22.3、20.4、19.2和16…",
+          "link": "https://www.huxiu.com/article/4917572.html",
+          "publishedOn": "2026-12-28T04:17:41.000Z",
+          "wordCount": null,
+          "title": "颜值促成下单，体验决定推荐：小米用户契合链的长板与断点",
+          "itunes": {},
+          "imageUrl": null
+        },
+        {
+          "id": "huxiu-article-4917570",
+          "author": "赛博商人",
+          "description": "12月25日晚，长安汽车发布公告，天枢科技增资扩股尘埃落定。在公开挂牌阶段，一共征集到10家外部投资方，合计出资38亿；同时，长安的间接控股股东中国长安出资26亿，控股股东辰致科技出资3亿，这两家关联方合计29亿。总规模67亿，天枢科技的注册资本从9000万增加到1.87亿。这67亿里，差不多有一半是长安自己......\n本文来自微信公众号： 赛博商人 ，作者：赛博商人，原文标题：《67 亿到手，长安把智驾 “卖” 了出去》\n12月25日晚，长安汽车发布公告，天枢科技增资扩股尘埃落定。\n在公开挂牌阶段，一共征集到10家外部投资方，合计出资38亿；同时，长安的间接控股股东中国长安出资26亿，控股股东辰致科技出资3亿，这两家关联方合计29亿。总规模67亿，天枢科技的注册资本从9000万增加到1.87亿。\n这67亿里，差不多有一半是长安自己出的。\n增资完成后，长安的持股比例从100%降到48.07%，不再控制天枢科技，也不再把它纳入合并报表，改按权益法核算。\n公告里还有一句很关键的话：这次交易产生的利润，预计占公司最近一个会计年度经审计净利润的50%以上。\n把这句话对照长安今年的成绩单，意思就很清楚了。\n长安三季度单季营收362.5亿，归母净亏损7.58亿；前三季度营收1018.84亿，归母净利润只剩0.59亿，同比跌了98%，经营现金流是-113.78亿。\n这笔融资交易，一方面是给智驾业务找钱、换机制，另一方面是把一块还在亏钱的资产从合并报表里挪出去。\n用大白话说就是：车本身不赚钱，先把智驾这块业务“重估”一次。\n一这67亿，投的是什么\n天枢科技成立于2022年12月，原名重庆长安科技，是长安“北斗天枢”智能化计划的核心载体，依托SDA数字化平台，负责智驾、座舱、底盘三块共性技术。\n从财报数字能看出它前后身份的变化。\n2025年全年，公司营收20.59亿，净利润-0.22亿，经…",
+          "link": "https://www.huxiu.com/article/4917570.html",
+          "publishedOn": "2026-12-28T04:15:10.000Z",
+          "wordCount": null,
+          "title": "67 亿到手，长安把智驾 “卖” 了出去",
+          "itunes": {},
+          "imageUrl": null
+        },
+        {
+          "id": "huxiu-article-4917569",
+          "author": "汽车财报",
+          "description": "2026年11月，马自达在中国卖了4529辆汽车，同比下降52.5%。同一个月，长安马自达南京工厂生产了超过1万辆汽车。12月18日，长安马自达第7万辆出口新能源车在上海港装船，销往欧洲、澳大利亚等地。距离去年4月首批发运，过了约20个月。12月25日，大众汽车宣布，上汽大众生产的六座增程式SUV ID.ER......\n本文来自微信公众号： 汽车财报 ，作者：汽车财报工作室\n2026年11月，马自达在中国卖了4529辆汽车，同比下降52.5%。同一个月，长安马自达南京工厂生产了超过1万辆汽车。\n12月18日，长安马自达第7万辆出口新能源车在上海港装船，销往欧洲、澳大利亚等地。距离去年4月首批发运，过了约20个月。\n12月25日，大众汽车宣布，上汽大众生产的六座增程式SUV ID.ERA 9X在越南上市，这是大众品牌首次出口在华开发的新能源车型。第二天，《中国经营报》刊发了对日产汽车中国管理委员会主席马智欣的采访。他说，继锋坦皮卡和纯电轿车N7后，日产还将从中国出口NX8，中国团队规划产品时已开始考虑全球需求。\n合资车企从中国出口汽车，其实已经做了二十年。2005年，本田与广汽、东风等合资的广州工厂向欧洲发运了首批150辆Jazz，该厂设立之初即专做出口。2010年，上海通用与泛亚技术中心在华研发的雪佛兰新赛欧也批量销往海外。\n同样的生意做了二十年，这一轮合资车企出海有什么不同？\n出口为什么反倒成了合资厂的主力业务？\n今年11月，中国乘用车出口88.2万辆，同比增长46.8%。按乘联分会含整车和成套散件的口径，合资与豪华品牌合计出口9.7万辆，同比增长27%，占全国乘用车出口的份额从去年同期约12.7%降到11%左右。自主品牌增长更快，拿走了多数增量。\n但切回合资企业自身上，出口的分量已经完全不同。\n2023年，悦达起亚卖出16.64万辆车，其中出口8.06万辆，占约48%…",
+          "link": "https://www.huxiu.com/article/4917569.html",
+          "publishedOn": "2026-12-28T04:12:08.000Z",
+          "wordCount": null,
+          "title": "合资车企的出海时代，又开始了",
+          "itunes": {},
+          "imageUrl": null
+        },
+        {
+          "id": "huxiu-article-4917571",
+          "author": "星海情报局",
+          "description": "2026年，印度在AI领域上演了一系列“狠活”。年初，新德里首届人工智能峰会高调启幕，莫迪将这场会议定义为“文明转向的转折点”。但峰会的高光很快被一桩争议盖过。会上，位于印度北方邦的加尔戈蒂亚斯大学，展出了“自研”的四足机器狗，名叫“猎户座”。但很快，社交媒体用户就发现，这是宇树的Go2。对此，校方的回应是：......\n本文来自微信公众号： 星海情报局 ，作者：星海老局\n2026年，印度在AI领域上演了一系列“狠活”。\n年初，新德里首届人工智能峰会高调启幕，莫迪将这场会议定义为“文明转向的转折点”。但峰会的高光很快被一桩争议盖过。\n会上，位于印度北方邦的加尔戈蒂亚斯大学，展出了“自研”的四足机器狗，名叫“猎户座”。但很快，社交媒体用户就发现，这是宇树的Go2。\n对此，校方的回应是：购入机器狗，是自主研发路上的里程碑，目的不是引进现成技术，而是供学生拆解、质疑、迭代。\n任何一个完整接受过九年义务教育的中国人，可能都很难理解这份回应的逻辑。\n不得不说，美国人还是很懂如何处理这种事的。马斯克旗下的社交平台X，直接在这份声明下方标注称，校方的说法“并不符合事实且具有误导性”。\n宇树Go2，在这届峰会上很忙，参展的印度IT巨头Wipro也展示了这款机器狗。\nWipro并未称这款机器狗是其自研，但一位Wipro员工在接受媒体采访时表示，这是一款名叫TJ的AI机器狗。同时，Wipro还移除了Go2机体上宇树的标识。\n除了机器狗风波外，这次峰会还出现了网络信号孱弱，导致参会者买东西只能用现金的情况，还有不少人的笔记本、相机、AI穿戴设备在会场不翼而飞。\n对于峰会上的乱象，印度国大党公开表示，莫迪政府“在AI领域让印度成为全球笑柄。”\n峰会结束后，印度AI领域依旧风波不断，相继被曝出明星AI编程公司被爆收入造假、自研新模型底座是阿里的Qwen3.5-9B等新闻。\n印度正在竭力向世界展示自己…",
+          "link": "https://www.huxiu.com/article/4917571.html",
+          "publishedOn": "2026-12-28T04:10:39.000Z",
+          "wordCount": null,
+          "title": "被AI精准狙击的印度",
+          "itunes": {},
+          "imageUrl": null
+        },
+        {
+          "id": "huxiu-article-4917568",
+          "author": "竞合人工智能",
+          "description": "一家拥有强大软件生态、开发者体系以及高性能计算能力的芯片公司，与一家为手机和汽车提供特定功能芯片的企业，面对的商业环境存在巨大差异。前者可以通过计算平台、软件工具和生态系统，持续影响客户的技术选择。后者则需要在每一代具体产品中，重新证明自己的性能、成本和交付能力。1993年，广西高考理科状元陈晓进入清华大学。......\n本文来自微信公众号： 竞合人工智能 ，作者：竞合\n一家拥有强大软件生态、开发者体系以及高性能计算能力的芯片公司，与一家为手机和汽车提供特定功能芯片的企业，面对的商业环境存在巨大差异。前者可以通过计算平台、软件工具和生态系统，持续影响客户的技术选择。后者则需要在每一代具体产品中，重新证明自己的性能、成本和交付能力。\n1993年，广西高考理科状元陈晓进入清华大学。\n六年之后，他从清华大学毕业，一口气拿到了车辆工程、计算机科学和法学三个学士学位。\n此后，他先后经历了中国第一轮互联网创业浪潮，前往美国加州大学洛杉矶分校攻读金融工商管理硕士学位，又在中国著名的私募股权投资机构弘毅投资工作了七年，主要负责制造业和科技行业的投资。\n2018年，陈晓42岁的时候，决定再次亲自下场创业。这一次，他选择了芯片。\n八年之后，2026年12月21日，由陈晓创办的深圳曦华科技股份有限公司正式启动香港公开招股，计划全球发售1160.25万股H股，每股发行价38.88港元，预计12月30日登陆港交所。\n按照发行价格计算，这家公司此次计划募集约4.51亿港元。\n如果一切顺利，这位曾经帮助投资机构寻找优秀制造业企业的投资人，将亲手把自己创办的一家芯片公司送入资本市场。\n从履历上看，陈晓几乎拥有资本市场喜欢的一切要素。名校毕业、技术背景、海外留学、连续创业、知名投资机构工作经历，再加上当下最受追捧的人工智能和半导体概念。\n曦华科技在招股书中给自己的定位，是一家端侧AI芯片产品提供商。\n根据招…",
+          "link": "https://www.huxiu.com/article/4917568.html",
+          "publishedOn": "2026-12-28T04:06:26.000Z",
+          "wordCount": null,
+          "title": "一家毛利率只有18.6%的AI芯片公司，要上市了",
+          "itunes": {},
+          "imageUrl": null
+        },
         {
           "id": "huxiu-article-4917547",
           "author": "无限研究所©",
@@ -9123,61 +9307,6 @@
           "title": "一代人有一代人的文化垃圾",
           "itunes": {},
           "imageUrl": null
-        },
-        {
-          "id": "huxiu-article-4909242",
-          "author": "高恒说",
-          "description": "平时，我很少就这类事件公开表态，但看到阿富汗女性的处境，还是深感震惊。为此，我查阅了大量资料，试图还原事情的来龙去脉，也希望更多人能够了解她们正在经历什么。以下为正文：在阿富汗北部的巴尔赫省，一个女人去医院看病，医生开具的处方上，可能不再出现她的名字。11月12日，阿富汗独立媒体Zan Times与英国《卫报......\n本文来自微信公众号： 高恒说 ，作者：高恒说\n平时，我很少就这类事件公开表态，但看到阿富汗女性的处境，还是深感震惊。为此，我查阅了大量资料，试图还原事情的来龙去脉，也希望更多人能够了解她们正在经历什么。\n以下为正文：\n在阿富汗北部的巴尔赫省，一个女人去医院看病，医生开具的处方上，可能不再出现她的名字。\n11月12日，阿富汗独立媒体Zan Times与英国《卫报》发布联合调查称，当地塔利班道德监管部门要求医疗机构以“Bibi”代替女性患者的真实姓名。这原本是当地对女性的一种传统尊称，如今却被要求用于替代女性的个人姓名，甚至医疗处方也不例外。\n六年前，阿富汗女性曾为自己的名字赢得过一次胜利。2020年9月，在女性权益倡导者持续多年的努力下，阿富汗前政府批准修改法律，允许母亲的名字出现在子女的身份证明文件上。\n然而，随着2021年塔利班重新掌权，女性的教育、就业、出行、公共表达等权利相继受到限制。曾经走进大学、医院、政府机构的女性，被逐步排除在公共生活之外。如今，在阿富汗部分地区，连姓名的公共使用也成为限制对象。\n从争取让自己的名字出现在孩子的身份证件上，到不能以自己的名字出现在一张医疗处方上，阿富汗女性究竟经历了什么？\n更值得追问的是，一个社会已经取得的文明成果，为什么能够在短短几年内被如此迅速地逆转？\nPART.01\n一个女人的名字，为什么不能公开？\n早在塔利班重新掌权之前，阿富汗女性就曾为自己的名字发起过一场社会运动。\n2017年，阿富汗女性权益活动人士拉…",
-          "link": "https://www.huxiu.com/article/4909242.html",
-          "publishedOn": "2026-11-28T17:16:55.000Z",
-          "wordCount": null,
-          "title": "阿富汗女性，连拥有一个名字都要抗争",
-          "itunes": {},
-          "imageUrl": null
-        },
-        {
-          "id": "huxiu-article-4909241",
-          "author": "汽车财报",
-          "description": "10月下旬，德国EuroCarBody 2026汽车车身技术大会上，宝马展示了第五代X5的车身结构。最引人注意的部分在后底板。宝马用两根大型铝合金压铸纵梁，搭配四种后底板模块，组成一套能适配五种动力系统的车身结构。两根纵梁由墨西哥汽车零部件巨头Nemak生产，使用布勒6100吨级压铸设备和双型腔模具，技术资料......\n本文来自微信公众号： 汽车财报 ，作者：汽车财报工作室\n10月下旬，德国EuroCarBody 2026汽车车身技术大会上，宝马展示了第五代X5的车身结构。最引人注意的部分在后底板。\n宝马用两根大型铝合金压铸纵梁，搭配四种后底板模块，组成一套能适配五种动力系统的车身结构。\n\n两根纵梁由墨西哥汽车零部件巨头Nemak生产，使用布勒6100吨级压铸设备和双型腔模具，技术资料披露的减重效果约为11公斤。\n同一年，行业里的主流做法是把后底板整块铸出来。\n2026年4月量产的沃尔沃EX60，用一件大型铝铸件替代了约100个传统零部件，瑞典托斯兰达工厂为此装了两套8400吨级压铸单元。\n\n图注：沃尔沃的EX60巨型铸造机在托斯兰达全天候运转，图片来源：Bühler Group（布勒集团）。\n福特也在为下一代电动皮卡开发新方案，计划把146个车身结构件整合成两件。国内新势力的压铸机吨位则普遍推到了9000吨以上，小米用的就是9100吨设备。\n压铸机越做越大，零件越并越多，几乎成了衡量一家车企制造能力的标准。\n宝马手里有大型压铸技术，但只用在了两根纵梁上，中间最大的一块底板还是留给了模块化设计。\n这个选择，直接指向了一个很现实的问题：一辆车到底需要多大的铸件。\n一、11公斤背后\n第五代X5整备质量超过2吨，减重11公斤，占比不到0.5%。如果只是为了轻量化，专门上一套6100吨压铸产线，投入产出比并不划算。\n真正决定这个设计的，是第五代X5的产品定位：它要成为宝马首款同时…",
-          "link": "https://www.huxiu.com/article/4909241.html",
-          "publishedOn": "2026-11-28T16:37:44.000Z",
-          "wordCount": null,
-          "title": "宝马新X5为什么没有把车身铸成一整块？",
-          "itunes": {},
-          "imageUrl": null
-        },
-        {
-          "id": "huxiu-article-4909240",
-          "author": "好望角view",
-          "description": "11月6日，Netflix宣布，将在2026年至2028年间向土耳其影视制作领域投入100亿土耳其里拉。过去十年，这家平台已经把90多部土耳其影视作品送向全球，其中不少进入过90多个国家的收视榜前十。这笔预算公布前不到两个月，9月17日，土耳其悬疑剧《Not a Stranger》上线Netflix。开播第二......\n本文来自微信公众号： 好望角view ，作者：好望角出海编辑部\n11月6日，Netflix宣布，将在2026年至2028年间向土耳其影视制作领域投入100亿土耳其里拉。过去十年，这家平台已经把90多部土耳其影视作品送向全球，其中不少进入过90多个国家的收视榜前十。\n这笔预算公布前不到两个月，9月17日，土耳其悬疑剧《Not a Stranger》上线Netflix。开播第二周，它拿下970万次观看、6570万小时观看时长，登顶全球非英语剧集榜，并连续两周排在第一。\n前五周累计观看量达到2470万次，成为Netflix迄今表现最好的土耳其原创剧集之一。\n除了在巴西、阿根廷、沙特和埃及这些老市场照例登顶，它还冲进了核心英语市场，在美国和加拿大的单日电视节目榜最高排到第三，在英国和澳大利亚最高排到第四。\n再往前十来天，9月6日，另一部土耳其剧《Sins and Roses》在西班牙Antena 3电视台黄金档开播，首播收视份额达到12.5%，刷新了西班牙商业电视台一年多以来的电视剧首播纪录。\n21世纪初，土耳其电视剧的年出口额还只有1000万美元左右。如今，这个数字已经超过10亿美元，覆盖190个国家和地区、超过10亿观众，排在全球三大电视剧出口国之列。\n01土剧为什么能能打进拉美肥皂剧腹地？\n土耳其电视剧的全球化，有一个标志性的事件。\n2014年，智利电视台Mega引进了一部名叫《一千零一夜》的土耳其电视剧。当时这家电视台正处在下行期，连年亏损，在收视榜上长年…",
-          "link": "https://www.huxiu.com/article/4909240.html",
-          "publishedOn": "2026-11-28T16:33:09.000Z",
-          "wordCount": null,
-          "title": "最会拍肥皂剧的拉美，被土耳其剧抄了后院",
-          "itunes": {},
-          "imageUrl": null
-        },
-        {
-          "id": "huxiu-article-4909239",
-          "author": "AIGC从0到1",
-          "description": "从近期全球AI治理实践，看人工智能、安全科学与制度建设的三种速度--2026年11月22日，OpenAI首席科学家Jakub Pachocki发表了一篇题为《Perplexity and Intelligence》（困惑度与智能）的文章。有两个不太寻常的细节：第一，OpenAI主动公开了一部分长期用于衡量内部......\n本文来自微信公众号： AIGC从0到1 ，作者：王零壹\n从近期全球AI治理实践，看人工智能、安全科学与制度建设的三种速度\n--\n2026年11月22日，OpenAI首席科学家Jakub Pachocki发表了一篇题为《Perplexity and Intelligence》（困惑度与智能）的文章。\n有两个不太寻常的细节：\n第一，OpenAI主动公开了一部分长期用于衡量内部预训练进展的数据。这些数据具有相当的商业敏感性，因为它们能够帮助竞争对手更加准确地判断OpenAI的技术发展水平。\n第二，Pachocki提议，全球前沿模型开发者应该共同建立一套可比较的测量标准，并在此基础上约定某种开发上限。在人类理解和监控人工智能行为的能力达到明确的技术里程碑之前，各家实验室承诺不跨越这一上限。\n一家以推动人工智能能力增长为核心使命的企业，为什么开始认真讨论如何约束能力增长本身？\nPachocki所担忧的，是两种能力的发展速度可能不再匹配：一种是人工智能获得新能力的速度，另一种是人类理解、测量和控制这些能力的速度。\n而在他发表文章前后的十几天里，世界各地恰好发生了一系列值得放在一起观察的人工智能治理事件。\n这些事件让我逐渐意识到，我们可能需要重新理解治理这件事情。\n过去，我们更多地把治理理解为制定规则、划定边界、配置权力以及明确责任的过程。我们往往默认，治理者已经拥有实施治理所需要的能力，剩下的问题只是如何使用这种能力。\n但在人工智能时代，这个默认前提正在受到挑战。\n治…",
-          "link": "https://www.huxiu.com/article/4909239.html",
-          "publishedOn": "2026-11-28T16:15:01.000Z",
-          "wordCount": null,
-          "title": "当治理也成为一种需要增长的能力",
-          "itunes": {},
-          "imageUrl": null
-        },
-        {
-          "id": "huxiu-article-4909238",
-          "author": "秦朔朋友圈",
-          "description": "十一月下旬的互联网上，两桩看似八竿子打不着的热搜，几乎前后脚撞在了一起。一头是51岁的胡海泉。这位早年唱红过《奔跑》与《最美》、后来跨界创投圈摸爬滚打了十几年、名下关联着58家企业的老兵，接连在社交平台上发了好几条近乎家常的“碎碎念”视频。其中一条近两分钟的口播里，他没有提任何一张具体的资产负债表，只是对着镜......\n本文来自微信公众号： 秦朔朋友圈 ，作者：水姐\n十一月下旬的互联网上，两桩看似八竿子打不着的热搜，几乎前后脚撞在了一起。\n一头是51岁的胡海泉。这位早年唱红过《奔跑》与《最美》、后来跨界创投圈摸爬滚打了十几年、名下关联着58家企业的老兵，接连在社交平台上发了好几条近乎家常的“碎碎念”视频。\n其中一条近两分钟的口播里，他没有提任何一张具体的资产负债表，只是对着镜头叹气说，“这一波啊，几乎没有一个漏网之鱼，绝大多数人都在经受考验”，但财运不好不代表命不好，只是注定要有“深蹲的这一下”。\n说到兴起处，他苦笑着自嘲：“年纪大了，深蹲后腿就麻了，扶墙起来都费劲。”他想起自己早年北漂最穷困时住地下室、锅炉房的日子，像个坐在马路牙子上揉着酸腿的老熟人一样劝屏幕外的人：“不要闲着没事拿钱去投资，人活着最重要，一定要稳住心态，世界上很多事都是熬着熬着熬过去的。”\n更耐人寻味的是这几句碎碎念激起的海啸——评论区瞬间挤满了深夜破防的共情者，有人感叹“这行情愣是把歌手逼成了知心姐姐”，甚至一度演绎出“炒股亏近一亿、亏掉八成家产”的惊悚传言，逼得胡海泉不得不亲自辟谣自己平时压根不炒股，只是“可能说到他们心坎儿上了”。\n你看，我的传统话题是50岁还能干什么？大部分有智慧的人，是能成为生活哲学家的。\n几乎就在同一周，另一条热搜来自南开大学的课堂。\n一门在教务系统里名叫《校园劳育与生活素养提升实践》的通识选修课意外出圈，选课通道一开便秒空，学生们亲切地给它起了个直白的名字——“过日子课”…",
-          "link": "https://www.huxiu.com/article/4909238.html",
-          "publishedOn": "2026-11-28T16:12:21.000Z",
-          "wordCount": null,
-          "title": "胡海泉的碎碎念和南开的过日子课",
-          "itunes": {},
-          "imageUrl": null
         }
       ],
       "group": "国内科技",
@@ -9333,19 +9462,129 @@
       "maxArticles": null
     },
     {
-      "title": "Release notes from osmosfeed",
-      "feedUrl": "https://github.com/osmoscraft/osmosfeed/releases.atom",
-      "siteUrl": "https://github.com/osmoscraft/osmosfeed/releases",
+      "title": "Articles on Smashing Magazine — For Web Designers And Developers",
+      "feedUrl": "https://www.smashingmagazine.com/feed/",
+      "siteUrl": "https://www.smashingmagazine.com/",
       "articles": [
         {
-          "id": "https://github.com/osmoscraft/osmosfeed/releases/tag/v1.15.1",
-          "author": null,
-          "description": "Fixed: Favicon used as article image",
-          "link": "https://github.com/osmoscraft/osmosfeed/releases/tag/v1.15.1",
-          "publishedOn": "2022-06-22T06:05:35.000Z",
-          "wordCount": 291,
-          "title": "v1.15.1",
-          "imageUrl": "https://opengraph.githubassets.com/773fe75a9ebd447ce664e0a73ba1ff89839c8a12b901abc4891691fbafe17c19/osmoscraft/osmosfeed/releases/tag/v1.15.1"
+          "id": "https://smashingmagazine.com/2026/12/designing-ai-recommendations-users-can-own/",
+          "author": "hello@smashingmagazine.com (Victor Yocco)",
+          "description": "AI recommendations work best when the interface gives people what they need to make informed decisions and take ownership of their next steps. This article introduces a five-question diagnostic that helps UX practitioners design decision support around evidence, assumptions, impacts, controls, and rationales.",
+          "link": "https://smashingmagazine.com/2026/12/designing-ai-recommendations-users-can-own/",
+          "publishedOn": "2026-12-22T13:00:00.000Z",
+          "wordCount": 8344,
+          "title": "Designing AI Recommendations Users Can Own",
+          "enclosure": {
+            "url": "http://files.smashing.media/articles/designing-ai-recommendations-users-can-own/designing-ai-recommendations-users-can-own.jpg",
+            "length": "0",
+            "type": "image/jpg"
+          },
+          "imageUrl": "http://files.smashing.media/articles/designing-ai-recommendations-users-can-own/designing-ai-recommendations-users-can-own.jpg"
+        },
+        {
+          "id": "https://smashingmagazine.com/2026/12/accessibility-debt-vibe-coding/",
+          "author": "hello@smashingmagazine.com (Eleanor Hecks)",
+          "description": "As vibe coding speeds up development, accessibility debt can quickly pile up. Learn why AI tools reproduce inaccessible design patterns, what automated testing can and can’t detect, and how to build accessibility into every stage of your workflow.",
+          "link": "https://smashingmagazine.com/2026/12/accessibility-debt-vibe-coding/",
+          "publishedOn": "2026-12-17T08:00:00.000Z",
+          "wordCount": 4584,
+          "title": "The Accessibility Debt Of Vibe Coding",
+          "enclosure": {
+            "url": "http://files.smashing.media/articles/accessibility-debt-vibe-coding/accessibility-debt-vibe-coding.jpg",
+            "length": "0",
+            "type": "image/jpg"
+          },
+          "imageUrl": "http://files.smashing.media/articles/accessibility-debt-vibe-coding/accessibility-debt-vibe-coding.jpg"
+        },
+        {
+          "id": "https://smashingmagazine.com/2026/12/debugging-mobile-applications-real-devices/",
+          "author": "hello@smashingmagazine.com (Vaishali Vatsayan)",
+          "description": "A mobile app can behave differently depending on the device, OS version, or network conditions. Here are the most common mobile app debugging challenges, along with best practices and tools for finding and fixing bugs on real Android and iOS devices before they affect users.",
+          "link": "https://smashingmagazine.com/2026/12/debugging-mobile-applications-real-devices/",
+          "publishedOn": "2026-12-15T10:00:00.000Z",
+          "wordCount": 4698,
+          "title": "Debugging Mobile Applications On Real Devices",
+          "enclosure": {
+            "url": "http://files.smashing.media/articles/debugging-mobile-applications-real-devices/debugging-mobile-applications-real-devices.jpg",
+            "length": "0",
+            "type": "image/jpg"
+          },
+          "imageUrl": "http://files.smashing.media/articles/debugging-mobile-applications-real-devices/debugging-mobile-applications-real-devices.jpg"
+        },
+        {
+          "id": "https://smashingmagazine.com/2026/12/moving-beyond-flat-design-interactive-experiences/",
+          "author": "hello@smashingmagazine.com (Soumyo Chaki)",
+          "description": "UI design keeps evolving, and each new trend changes how interfaces look, feel, and behave. From skeuomorphism and flat design to neumorphism, glassmorphism, and Apple’s Liquid Glass, explore where different styles work best and how to combine their strengths to make interfaces more engaging and accessible.",
+          "link": "https://smashingmagazine.com/2026/12/moving-beyond-flat-design-interactive-experiences/",
+          "publishedOn": "2026-12-11T08:00:00.000Z",
+          "wordCount": 8512,
+          "title": "The Secret Of Tomorrow: Moving Beyond Flat Design To Interactive Experiences",
+          "enclosure": {
+            "url": "http://files.smashing.media/articles/moving-beyond-flat-design-interactive-experiences/moving-beyond-flat-design-interactive-experiences.jpg",
+            "length": "0",
+            "type": "image/jpg"
+          },
+          "imageUrl": "http://files.smashing.media/articles/moving-beyond-flat-design-interactive-experiences/moving-beyond-flat-design-interactive-experiences.jpg"
+        },
+        {
+          "id": "https://smashingmagazine.com/2026/12/maturing-design-systems-pre-release/",
+          "author": "hello@smashingmagazine.com (Cosima Mielke)",
+          "description": "Meet our brand-new book, “Maturing Design Systems.” Ben Callahan pulls from years of experience building and consulting on design systems to create a framework for growth and stability. Pre-order the print edition or get the eBook right away.",
+          "link": "https://smashingmagazine.com/2026/12/maturing-design-systems-pre-release/",
+          "publishedOn": "2026-12-09T11:00:00.000Z",
+          "wordCount": 4113,
+          "title": "Meet Maturing Design Systems, A Brand-New Smashing Book",
+          "enclosure": {
+            "url": "http://files.smashing.media/articles/maturing-design-systems-release/maturing-design-systems-topple-high-res-opt.png",
+            "length": "0",
+            "type": "image/png"
+          },
+          "imageUrl": "http://files.smashing.media/articles/maturing-design-systems-release/maturing-design-systems-topple-high-res-opt.png"
+        },
+        {
+          "id": "https://smashingmagazine.com/2026/12/how-make-design-system-documentation-ai-ready/",
+          "author": "hello@smashingmagazine.com (Luke Murphy)",
+          "description": "What happens when AI agents read your design system documentation? Drawing on around 1,000 agent runs, Luke Murphy shows what agents do with your docs, where they fall over, and what you can change on the page.",
+          "link": "https://smashingmagazine.com/2026/12/how-make-design-system-documentation-ai-ready/",
+          "publishedOn": "2026-12-08T10:00:00.000Z",
+          "wordCount": 4925,
+          "title": "How To Make Your Design System Documentation AI-Ready",
+          "enclosure": {
+            "url": "http://files.smashing.media/articles/how-make-design-system-documentation-ai-ready/how-make-design-system-documentation-ai-ready.jpg",
+            "length": "0",
+            "type": "image/jpg"
+          },
+          "imageUrl": "http://files.smashing.media/articles/how-make-design-system-documentation-ai-ready/how-make-design-system-documentation-ai-ready.jpg"
+        },
+        {
+          "id": "https://smashingmagazine.com/2026/12/building-personal-cross-browser-testing-checklist/",
+          "author": "hello@smashingmagazine.com (Naima Nasrullah)",
+          "description": "A practical cross-browser testing checklist covers what to test, how to automate those checks, and what teams have learned from running them on every release.",
+          "link": "https://smashingmagazine.com/2026/12/building-personal-cross-browser-testing-checklist/",
+          "publishedOn": "2026-12-01T10:00:00.000Z",
+          "wordCount": 6223,
+          "title": "Building A Personal Cross-Browser Testing Checklist From Hard-Won Mistakes",
+          "enclosure": {
+            "url": "http://files.smashing.media/articles/building-personal-cross-browser-testing-checklist/building-personal-cross-browser-testing-checklist.jpg",
+            "length": "0",
+            "type": "image/jpg"
+          },
+          "imageUrl": "http://files.smashing.media/articles/building-personal-cross-browser-testing-checklist/building-personal-cross-browser-testing-checklist.jpg"
+        },
+        {
+          "id": "https://smashingmagazine.com/2026/11/desktop-wallpaper-calendars-december-2026/",
+          "author": "hello@smashingmagazine.com (Cosima Mielke)",
+          "description": "With December just around the corner, how about some new desktop wallpapers to welcome the last month of the year — and the holiday season, if you’re celebrating? Our latest collection has got you covered. Enjoy!",
+          "link": "https://smashingmagazine.com/2026/11/desktop-wallpaper-calendars-december-2026/",
+          "publishedOn": "2026-11-30T10:00:00.000Z",
+          "wordCount": 4694,
+          "title": "A Little Magic In December’s Hustle (2026 Wallpapers Edition)",
+          "enclosure": {
+            "url": "http://archive.smashing.media/assets/344dbf88-fdf9-42bb-adb4-46f01eedd629/a6b9bd64-491c-4be4-bb3e-0295fea6f0c6/dec-19-dear-moon-merry-christmas-preview-opt.png",
+            "length": "0",
+            "type": "image/png"
+          },
+          "imageUrl": "http://archive.smashing.media/assets/344dbf88-fdf9-42bb-adb4-46f01eedd629/a6b9bd64-491c-4be4-bb3e-0295fea6f0c6/dec-19-dear-moon-merry-christmas-preview-opt.png"
         }
       ],
       "group": null,
@@ -9741,139 +9980,30 @@
       "maxArticles": null
     },
     {
-      "title": "Articles on Smashing Magazine — For Web Designers And Developers",
-      "feedUrl": "https://www.smashingmagazine.com/feed/",
-      "siteUrl": "https://www.smashingmagazine.com/",
-      "articles": [
-        {
-          "id": "https://smashingmagazine.com/2026/12/designing-ai-recommendations-users-can-own/",
-          "author": "hello@smashingmagazine.com (Victor Yocco)",
-          "description": "AI recommendations work best when the interface gives people what they need to make informed decisions and take ownership of their next steps. This article introduces a five-question diagnostic that helps UX practitioners design decision support around evidence, assumptions, impacts, controls, and rationales.",
-          "link": "https://smashingmagazine.com/2026/12/designing-ai-recommendations-users-can-own/",
-          "publishedOn": "2026-12-22T13:00:00.000Z",
-          "wordCount": 8344,
-          "title": "Designing AI Recommendations Users Can Own",
-          "enclosure": {
-            "url": "http://files.smashing.media/articles/designing-ai-recommendations-users-can-own/designing-ai-recommendations-users-can-own.jpg",
-            "length": "0",
-            "type": "image/jpg"
-          },
-          "imageUrl": "http://files.smashing.media/articles/designing-ai-recommendations-users-can-own/designing-ai-recommendations-users-can-own.jpg"
-        },
-        {
-          "id": "https://smashingmagazine.com/2026/12/accessibility-debt-vibe-coding/",
-          "author": "hello@smashingmagazine.com (Eleanor Hecks)",
-          "description": "As vibe coding speeds up development, accessibility debt can quickly pile up. Learn why AI tools reproduce inaccessible design patterns, what automated testing can and can’t detect, and how to build accessibility into every stage of your workflow.",
-          "link": "https://smashingmagazine.com/2026/12/accessibility-debt-vibe-coding/",
-          "publishedOn": "2026-12-17T08:00:00.000Z",
-          "wordCount": 4584,
-          "title": "The Accessibility Debt Of Vibe Coding",
-          "enclosure": {
-            "url": "http://files.smashing.media/articles/accessibility-debt-vibe-coding/accessibility-debt-vibe-coding.jpg",
-            "length": "0",
-            "type": "image/jpg"
-          },
-          "imageUrl": "http://files.smashing.media/articles/accessibility-debt-vibe-coding/accessibility-debt-vibe-coding.jpg"
-        },
-        {
-          "id": "https://smashingmagazine.com/2026/12/debugging-mobile-applications-real-devices/",
-          "author": "hello@smashingmagazine.com (Vaishali Vatsayan)",
-          "description": "A mobile app can behave differently depending on the device, OS version, or network conditions. Here are the most common mobile app debugging challenges, along with best practices and tools for finding and fixing bugs on real Android and iOS devices before they affect users.",
-          "link": "https://smashingmagazine.com/2026/12/debugging-mobile-applications-real-devices/",
-          "publishedOn": "2026-12-15T10:00:00.000Z",
-          "wordCount": 4698,
-          "title": "Debugging Mobile Applications On Real Devices",
-          "enclosure": {
-            "url": "http://files.smashing.media/articles/debugging-mobile-applications-real-devices/debugging-mobile-applications-real-devices.jpg",
-            "length": "0",
-            "type": "image/jpg"
-          },
-          "imageUrl": "http://files.smashing.media/articles/debugging-mobile-applications-real-devices/debugging-mobile-applications-real-devices.jpg"
-        },
-        {
-          "id": "https://smashingmagazine.com/2026/12/moving-beyond-flat-design-interactive-experiences/",
-          "author": "hello@smashingmagazine.com (Soumyo Chaki)",
-          "description": "UI design keeps evolving, and each new trend changes how interfaces look, feel, and behave. From skeuomorphism and flat design to neumorphism, glassmorphism, and Apple’s Liquid Glass, explore where different styles work best and how to combine their strengths to make interfaces more engaging and accessible.",
-          "link": "https://smashingmagazine.com/2026/12/moving-beyond-flat-design-interactive-experiences/",
-          "publishedOn": "2026-12-11T08:00:00.000Z",
-          "wordCount": 8512,
-          "title": "The Secret Of Tomorrow: Moving Beyond Flat Design To Interactive Experiences",
-          "enclosure": {
-            "url": "http://files.smashing.media/articles/moving-beyond-flat-design-interactive-experiences/moving-beyond-flat-design-interactive-experiences.jpg",
-            "length": "0",
-            "type": "image/jpg"
-          },
-          "imageUrl": "http://files.smashing.media/articles/moving-beyond-flat-design-interactive-experiences/moving-beyond-flat-design-interactive-experiences.jpg"
-        },
-        {
-          "id": "https://smashingmagazine.com/2026/12/maturing-design-systems-pre-release/",
-          "author": "hello@smashingmagazine.com (Cosima Mielke)",
-          "description": "Meet our brand-new book, “Maturing Design Systems.” Ben Callahan pulls from years of experience building and consulting on design systems to create a framework for growth and stability. Pre-order the print edition or get the eBook right away.",
-          "link": "https://smashingmagazine.com/2026/12/maturing-design-systems-pre-release/",
-          "publishedOn": "2026-12-09T11:00:00.000Z",
-          "wordCount": 4113,
-          "title": "Meet Maturing Design Systems, A Brand-New Smashing Book",
-          "enclosure": {
-            "url": "http://files.smashing.media/articles/maturing-design-systems-release/maturing-design-systems-topple-high-res-opt.png",
-            "length": "0",
-            "type": "image/png"
-          },
-          "imageUrl": "http://files.smashing.media/articles/maturing-design-systems-release/maturing-design-systems-topple-high-res-opt.png"
-        },
-        {
-          "id": "https://smashingmagazine.com/2026/12/how-make-design-system-documentation-ai-ready/",
-          "author": "hello@smashingmagazine.com (Luke Murphy)",
-          "description": "What happens when AI agents read your design system documentation? Drawing on around 1,000 agent runs, Luke Murphy shows what agents do with your docs, where they fall over, and what you can change on the page.",
-          "link": "https://smashingmagazine.com/2026/12/how-make-design-system-documentation-ai-ready/",
-          "publishedOn": "2026-12-08T10:00:00.000Z",
-          "wordCount": 4925,
-          "title": "How To Make Your Design System Documentation AI-Ready",
-          "enclosure": {
-            "url": "http://files.smashing.media/articles/how-make-design-system-documentation-ai-ready/how-make-design-system-documentation-ai-ready.jpg",
-            "length": "0",
-            "type": "image/jpg"
-          },
-          "imageUrl": "http://files.smashing.media/articles/how-make-design-system-documentation-ai-ready/how-make-design-system-documentation-ai-ready.jpg"
-        },
-        {
-          "id": "https://smashingmagazine.com/2026/12/building-personal-cross-browser-testing-checklist/",
-          "author": "hello@smashingmagazine.com (Naima Nasrullah)",
-          "description": "A practical cross-browser testing checklist covers what to test, how to automate those checks, and what teams have learned from running them on every release.",
-          "link": "https://smashingmagazine.com/2026/12/building-personal-cross-browser-testing-checklist/",
-          "publishedOn": "2026-12-01T10:00:00.000Z",
-          "wordCount": 6223,
-          "title": "Building A Personal Cross-Browser Testing Checklist From Hard-Won Mistakes",
-          "enclosure": {
-            "url": "http://files.smashing.media/articles/building-personal-cross-browser-testing-checklist/building-personal-cross-browser-testing-checklist.jpg",
-            "length": "0",
-            "type": "image/jpg"
-          },
-          "imageUrl": "http://files.smashing.media/articles/building-personal-cross-browser-testing-checklist/building-personal-cross-browser-testing-checklist.jpg"
-        },
-        {
-          "id": "https://smashingmagazine.com/2026/11/desktop-wallpaper-calendars-december-2026/",
-          "author": "hello@smashingmagazine.com (Cosima Mielke)",
-          "description": "With December just around the corner, how about some new desktop wallpapers to welcome the last month of the year — and the holiday season, if you’re celebrating? Our latest collection has got you covered. Enjoy!",
-          "link": "https://smashingmagazine.com/2026/11/desktop-wallpaper-calendars-december-2026/",
-          "publishedOn": "2026-11-30T10:00:00.000Z",
-          "wordCount": 4694,
-          "title": "A Little Magic In December’s Hustle (2026 Wallpapers Edition)",
-          "enclosure": {
-            "url": "http://archive.smashing.media/assets/344dbf88-fdf9-42bb-adb4-46f01eedd629/a6b9bd64-491c-4be4-bb3e-0295fea6f0c6/dec-19-dear-moon-merry-christmas-preview-opt.png",
-            "length": "0",
-            "type": "image/png"
-          },
-          "imageUrl": "http://archive.smashing.media/assets/344dbf88-fdf9-42bb-adb4-46f01eedd629/a6b9bd64-491c-4be4-bb3e-0295fea6f0c6/dec-19-dear-moon-merry-christmas-preview-opt.png"
-        }
-      ],
-      "group": null,
-      "maxArticles": null
-    },
-    {
       "title": "Hacker News",
       "feedUrl": "https://news.ycombinator.com/rss",
       "siteUrl": "https://news.ycombinator.com/",
       "articles": [
+        {
+          "id": "https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html",
+          "author": null,
+          "description": "Comments",
+          "link": "https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html",
+          "publishedOn": "2026-12-28T04:39:26.000Z",
+          "wordCount": 352,
+          "title": "FM Radio Cartridge for Game Boy",
+          "imageUrl": null
+        },
+        {
+          "id": "https://it.arizona.edu/incident",
+          "author": null,
+          "description": "Comments",
+          "link": "https://it.arizona.edu/incident",
+          "publishedOn": "2026-12-28T03:45:35.000Z",
+          "wordCount": 1976,
+          "title": "University of Arizona Systems Down After Cybersecurity Incident",
+          "imageUrl": null
+        },
         {
           "id": "https://chord.xerus.ai/",
           "author": null,
@@ -9935,6 +10065,16 @@
           "imageUrl": null
         },
         {
+          "id": "https://playground.thrice.me/mbe/",
+          "author": null,
+          "description": "Comments",
+          "link": "https://playground.thrice.me/mbe/",
+          "publishedOn": "2026-12-28T01:53:02.000Z",
+          "wordCount": 109,
+          "title": "How to make atomically precise materials",
+          "imageUrl": "https://playground.thrice.me/mbe/preview-2.jpg"
+        },
+        {
           "id": "https://arxiv.org/abs/2612.32252",
           "author": null,
           "description": "Comments",
@@ -9943,6 +10083,16 @@
           "wordCount": 659,
           "title": "Researchers use RH lean formalization to leap frog Qwens's math abilities",
           "imageUrl": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51080177",
+          "author": null,
+          "description": "Comments",
+          "link": "https://news.ycombinator.com/item?id=51080177",
+          "publishedOn": "2026-12-28T01:14:56.000Z",
+          "wordCount": 6711,
+          "title": "Ask HN: What are you building in your Christmas holidays?",
+          "imageUrl": null
         },
         {
           "id": "https://dynomight.net/feed-readers/",
@@ -9993,6 +10143,16 @@
           "wordCount": 2562,
           "title": "AI in 2050: Three obsessions and a utopia",
           "imageUrl": "https://royalsociety.org/-/media/opinions/2026/12/ai-perspectives-ai-in-2050.jpg"
+        },
+        {
+          "id": "https://twitter.com/nicodalporto/status/2137242152950452287",
+          "author": null,
+          "description": "Comments",
+          "link": "https://twitter.com/nicodalporto/status/2137242152950452287",
+          "publishedOn": "2026-12-27T23:05:55.000Z",
+          "wordCount": 342,
+          "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
+          "imageUrl": null
         },
         {
           "id": "https://runtimenotes.com/blog/optimizing-deepseek-v4-1-flash-1214-inference-on-a-single-gb10/",
@@ -10363,6 +10523,16 @@
           "wordCount": 2169,
           "title": "Moonotype: A font that runs Lua",
           "imageUrl": "https://moonotype.jross.dev/og.png"
+        },
+        {
+          "id": "https://acoup.blog/2026/12/04/collections-the-fate-of-classics/",
+          "author": null,
+          "description": "Comments",
+          "link": "https://acoup.blog/2026/12/04/collections-the-fate-of-classics/",
+          "publishedOn": "2026-12-26T07:25:32.000Z",
+          "wordCount": null,
+          "title": "The Fate of Classics",
+          "imageUrl": null
         },
         {
           "id": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/",
@@ -18953,6 +19123,16 @@
       "feedUrl": "https://rsshub.rssforever.com/infoq/recommend",
       "siteUrl": "https://www.infoq.cn",
       "articles": [
+        {
+          "id": "https://www.infoq.cn/article/IMRiOSXaUlWYczvxJGGc",
+          "author": "作者： Matt Saunders",
+          "description": "根据项目维护者在 2026 年北美 KubeCon + CloudNativeCon 大会上发布的公告\"，CNCF 毕业项目、分布式追踪系统 Jaeger 发布首个一体化的 AI 辅助排障与 GenAI 可观测性功能预览版。这些实验性功能已在 Jaeger v2.22 中提供，结合了产品内置的自然语言助手、原生 Model Context Protocol（MCP）工具、可复用的诊断技能，以及面向生成式 AI 工作负载的专用 Trace 视图。\n\n\n\n这项新功能瞄准的痛点是那些不得不排查生产事故的管理员。大型系统的 Trace 包含成百上千个 Span，定位故障原因往往需要人工梳理。而 AI 应用又在现有复杂度之上叠加了另一层：模型调用、智能体决策、检索操作和工具调用。\n\n四项核心功能中的第一项是 “Ask Jaeger”——产品内置的实验性自然语言助手。回答以流式输出展示在界面上，后台的工具调用过程也可见，因此工程师可以核查助手是如何得出结论的。第二项是原生 MCP 集成，公告将其描述为一个可选启用的端点，提供九个专用工具，用于发现服务和 Trace、检查错误、映射服务拓扑、识别关键路径以及检查单个 Span。这使得外部 AI 智能体可以通过标准协议而非私有 API 使用 Jaeger 的数据。\n\n第三项是一组可复用的诊断技能。Jaeger 内置了错误根因分析和 N+1 查询检测技能，也就是可供 AI 智能体反复执行的标准化排查流程。第四项是 GenAI 感知的 Trace 可视化能力。这些视图基于 OpenTelemetry 的 GenAI 语义约定规范\"，让团队能够在与传统服务相同的 Trace 中检查模型交互、智能体活动、检索操作、token 用量、系统指令和工具调用等信息。\n\n\nTrace 中包含工程师所需的证据，但大型 Trace 会把这些证据埋在成百上千个 S…",
+          "link": "https://www.infoq.cn/article/IMRiOSXaUlWYczvxJGGc",
+          "publishedOn": "2026-12-28T05:00:00.000Z",
+          "wordCount": 4201,
+          "title": "Jaeger 推出链路追踪 AI 辅助排障预览版",
+          "imageUrl": "https://static001.infoq.cn/resource/image/80/ea/80d2b23d74a019ea262786d17b868aea.jpg"
+        },
         {
           "id": "https://www.infoq.cn/article/AcjeeGFf7UrwpTMXjd8p",
           "author": "Steef-Jan Wiggers",
