@@ -2,10 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://egbert86cn-tom.github.io/News_feed-me/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-30T04:28:00.870Z</updated>
+    <updated>2026-12-30T05:44:28.878Z</updated>
     <generator>osmosfeed 1.18.1</generator>
     <link rel="alternate" href="https://egbert86cn-tom.github.io/News_feed-me/index.html"/>
     <link rel="self" href="https://egbert86cn-tom.github.io/News_feed-me/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[Claude Opus 5.6 silently sabotaged project over its own ethical judgments]]></title>
+        <id>https://twitter.com/GeorgeLubaretsi/status/2138044288638337072</id>
+        <link href="https://twitter.com/GeorgeLubaretsi/status/2138044288638337072"/>
+        <updated>2026-12-30T04:39:27.000Z</updated>
+        <summary type="html"><![CDATA[Comments]]></summary>
+        <author>
+            <name>Hacker News</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[十几家巨头，抢着掏钱]]></title>
         <id>https://www.huxiu.com/article/4918340.html</id>
@@ -131,6 +141,41 @@ Figure此前被质疑虚假宣传
         </author>
     </entry>
     <entry>
+        <title type="html"><![CDATA[France's National Assembly website defaced]]></title>
+        <id>https://www.assemblee-nationale.fr/</id>
+        <link href="https://www.assemblee-nationale.fr/"/>
+        <updated>2026-12-30T04:01:11.000Z</updated>
+        <summary type="html"><![CDATA[Comments]]></summary>
+        <author>
+            <name>Hacker News</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[秘密立储、政治结盟和最值钱的7美元：起底硅谷最邪乎的万亿巨头Anthropic]]></title>
+        <id>https://www.huxiu.com/article/4918311.html</id>
+        <link href="https://www.huxiu.com/article/4918311.html"/>
+        <updated>2026-12-30T04:00:00.000Z</updated>
+        <summary type="html"><![CDATA[本文来自微信公众号： 无限研究所 ，作者：无限研究所，原文标题：《秘密立储、政治结盟和最值钱的 7 美元：起底硅谷最邪乎的万亿巨头 Anthropic（六）》
+Anthropic是达里奥·阿莫迪创办的第一家公司。
+对于极度缺乏安全感的达里奥来说，与「AI毁灭人类」同样可怕的，是失去对这家公司的控制权。
+早年在百度和OpenAI，他都经历过激烈的路线分歧与人事纷争。自立门户之后，他又目睹过老东家的狗血宫斗，看到奥特曼如何被董事会突袭免职，OpenAI创始团队分崩离析，核心高管接连出走。
+为了将「决定全人类命运」的AI帝国牢牢掌控在自己人手中，防范一切可能挑战或威胁创始人的力量，Anthropic在上市前花费500万美元，打造了一套令人叹为观止的权力架构。
+01钱留下，其他事情你们就不用管了
+「同股不同权」原本就是硅谷创始人掌控公司的惯用手法，当年谷歌和Facebook采用的都是经典的「1股10票」的双层架构。但到了AI时代，这套玩法不灵了。
+仅2026年上半年，Anthropic就融资超过1100亿美元，将7位联合创始人的持股稀释到每人仅占1.8%左右。
+而且，这帮人一向自我标榜「AI安全圣徒」，承诺未来要捐出个人80%的股份用于慈善事业。
+如此一来，即便按照「1股10票」来算，联合创始人的投票权合起来也会低于50%。伟大的Anthropic将随时可能被各路金融和科技巨头瓜分。
+
+△Anthropic官网公布的七位联合创始人标准像。
+身负拯救全人类使命的圣徒们显然不可能坐以待毙。
+为了既能吸干巨头送来的钞票，又可以无拘无束地套现和做慈善圣人，同时还要长期握住股东会多数表决权，达里奥和他的律所顾问团打造了一套精妙的权力结构，将Anthropic的股票分为A/N/F/T/E五类，分别卖给不同的人。
+首先是各路巨头拿到的完全没有投票权的N类普通股。
+在IPO完成后，Anthropi…]]></summary>
+        <author>
+            <name>无限研究所©</name>
+        </author>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[TanStack Start 1.0 稳定版发布，主打显式 API 及 5.5 倍的 SSR 吞吐量提升]]></title>
         <id>https://www.infoq.cn/article/YrjlVQZS8Esh5rDwIa7b</id>
         <link href="https://www.infoq.cn/article/YrjlVQZS8Esh5rDwIa7b"/>
@@ -166,31 +211,6 @@ TanStack Start 是一个基于 TanStack Router 构建的、采用 MIT 许可的�
 原文链接：https://www.infoq.com/news/2026/12/tanstack-start-v1-stable/]]></summary>
         <author>
             <name>作者：Daniel Curtis</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[秘密立储、政治结盟和最值钱的7美元：起底硅谷最邪乎的万亿巨头Anthropic]]></title>
-        <id>https://www.huxiu.com/article/4918311.html</id>
-        <link href="https://www.huxiu.com/article/4918311.html"/>
-        <updated>2026-12-30T04:00:00.000Z</updated>
-        <summary type="html"><![CDATA[本文来自微信公众号： 无限研究所 ，作者：无限研究所，原文标题：《秘密立储、政治结盟和最值钱的 7 美元：起底硅谷最邪乎的万亿巨头 Anthropic（六）》
-Anthropic是达里奥·阿莫迪创办的第一家公司。
-对于极度缺乏安全感的达里奥来说，与「AI毁灭人类」同样可怕的，是失去对这家公司的控制权。
-早年在百度和OpenAI，他都经历过激烈的路线分歧与人事纷争。自立门户之后，他又目睹过老东家的狗血宫斗，看到奥特曼如何被董事会突袭免职，OpenAI创始团队分崩离析，核心高管接连出走。
-为了将「决定全人类命运」的AI帝国牢牢掌控在自己人手中，防范一切可能挑战或威胁创始人的力量，Anthropic在上市前花费500万美元，打造了一套令人叹为观止的权力架构。
-01钱留下，其他事情你们就不用管了
-「同股不同权」原本就是硅谷创始人掌控公司的惯用手法，当年谷歌和Facebook采用的都是经典的「1股10票」的双层架构。但到了AI时代，这套玩法不灵了。
-仅2026年上半年，Anthropic就融资超过1100亿美元，将7位联合创始人的持股稀释到每人仅占1.8%左右。
-而且，这帮人一向自我标榜「AI安全圣徒」，承诺未来要捐出个人80%的股份用于慈善事业。
-如此一来，即便按照「1股10票」来算，联合创始人的投票权合起来也会低于50%。伟大的Anthropic将随时可能被各路金融和科技巨头瓜分。
-
-△Anthropic官网公布的七位联合创始人标准像。
-身负拯救全人类使命的圣徒们显然不可能坐以待毙。
-为了既能吸干巨头送来的钞票，又可以无拘无束地套现和做慈善圣人，同时还要长期握住股东会多数表决权，达里奥和他的律所顾问团打造了一套精妙的权力结构，将Anthropic的股票分为A/N/F/T/E五类，分别卖给不同的人。
-首先是各路巨头拿到的完全没有投票权的N类普通股。
-在IPO完成后，Anthropi…]]></summary>
-        <author>
-            <name>无限研究所©</name>
         </author>
     </entry>
     <entry>
@@ -1202,6 +1222,16 @@ You Can See Everything, a two-and-a-half-hour meta documentary, broke $100 milli
         </author>
     </entry>
     <entry>
+        <title type="html"><![CDATA[An image diffusion model inside a font]]></title>
+        <id>https://glyphs.maxbridgland.com/</id>
+        <link href="https://glyphs.maxbridgland.com/"/>
+        <updated>2026-12-29T06:07:01.000Z</updated>
+        <summary type="html"><![CDATA[Comments]]></summary>
+        <author>
+            <name>Hacker News</name>
+        </author>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[火腿肠巨头下场抢炸货摊生意：明档现炸，一根超长里脊成头牌]]></title>
         <id>https://www.huxiu.com/article/4918008.html</id>
         <link href="https://www.huxiu.com/article/4918008.html"/>
@@ -1528,6 +1558,27 @@ Token用量增长，不等于收入增长
         </author>
     </entry>
     <entry>
+        <title type="html"><![CDATA[国产存储，打赢关键一仗]]></title>
+        <id>https://www.huxiu.com/article/4917987.html</id>
+        <link href="https://www.huxiu.com/article/4917987.html"/>
+        <updated>2026-12-29T05:00:00.000Z</updated>
+        <summary type="html"><![CDATA[历时近两年，长鑫存储突围美国“黑名单”。中国存储芯片产业，迎来了一场来之不易的胜利。芯东西12月29日报道，周一，美国国防部通过《联邦公报》提前公开一份公告，宣布将长鑫存储（CXMT）移出“中国军事企业清单”（1260H清单）。从2025年1月首次被列入清单，到今年2月一度有望被移除却突生变数，再到今年8月正......
+本文来自微信公众号： 芯东西 ，作者：ZeR0，编辑：漠影
+历时近两年，长鑫存储突围美国“黑名单”。
+中国存储芯片产业，迎来了一场来之不易的胜利。
+芯东西12月29日报道，周一，美国国防部通过《联邦公报》提前公开一份公告，宣布将长鑫存储（CXMT）移出“中国军事企业清单”（1260H清单）。
+
+从2025年1月首次被列入清单，到今年2月一度有望被移除却突生变数，再到今年8月正式起诉美国国防部，这家全球第四大DRAM厂商，历经近两年的反复交涉与法律维权，终于迎来阶段性突破。
+当日，美光科技、SK海力士美股盘中一度均跌超4%，最终分别收跌1.83%、2.37%。
+放在产业格局来看，此事更像是一场“阵地战中的突围”，既具有象征意义与现实缓冲价值，属于一次阶段性进展，又远非博弈的终局。
+对于以长鑫为代表的商业与消费级DRAM为主营业务的企业而言，摘掉“涉军标签”有助于降低海外客户的合规顾虑与声誉折价，在程序层面为守住商业空间争取了一定的解释与回旋余地。
+对于中国企业而言，继药明康德、诺禾致源等案例之后，又一行业企业通过合规路径实现除名，表明“入列”并非绝对不可逆转的终点，一定程度上缓解“寒蝉效应”。这有助于部分跨国伙伴在尽调评估中保持更多客观性与弹性，但并不意味着外部合规门槛已经实质性降低。
+对于产业治理而言，面对外部监管争议，保持克制、立足既有判例与正当程序进行理性沟通，反映出中国科技企业不仅能扛压，也开始学会在对方的规则框架里打赢局部回合，逐步积累国际化合规治…]]></summary>
+        <author>
+            <name>智东西</name>
+        </author>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[亚马逊云科技通过托管 S3 表功能简化了从 Hive 到 Iceberg 的迁移]]></title>
         <id>https://www.infoq.cn/article/ZHHT8sViXcZ2W3DAJKJ7</id>
         <link href="https://www.infoq.cn/article/ZHHT8sViXcZ2W3DAJKJ7"/>
@@ -1566,27 +1617,6 @@ Apache Iceberg 本身已经通过其 Spark 集成提供了迁移流程，包括�
 原文链接：https://www.infoq.com/news/2026/12/aws-hive-iceberg-s3/"]]></summary>
         <author>
             <name>作者：Craig Risi</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[国产存储，打赢关键一仗]]></title>
-        <id>https://www.huxiu.com/article/4917987.html</id>
-        <link href="https://www.huxiu.com/article/4917987.html"/>
-        <updated>2026-12-29T05:00:00.000Z</updated>
-        <summary type="html"><![CDATA[历时近两年，长鑫存储突围美国“黑名单”。中国存储芯片产业，迎来了一场来之不易的胜利。芯东西12月29日报道，周一，美国国防部通过《联邦公报》提前公开一份公告，宣布将长鑫存储（CXMT）移出“中国军事企业清单”（1260H清单）。从2025年1月首次被列入清单，到今年2月一度有望被移除却突生变数，再到今年8月正......
-本文来自微信公众号： 芯东西 ，作者：ZeR0，编辑：漠影
-历时近两年，长鑫存储突围美国“黑名单”。
-中国存储芯片产业，迎来了一场来之不易的胜利。
-芯东西12月29日报道，周一，美国国防部通过《联邦公报》提前公开一份公告，宣布将长鑫存储（CXMT）移出“中国军事企业清单”（1260H清单）。
-
-从2025年1月首次被列入清单，到今年2月一度有望被移除却突生变数，再到今年8月正式起诉美国国防部，这家全球第四大DRAM厂商，历经近两年的反复交涉与法律维权，终于迎来阶段性突破。
-当日，美光科技、SK海力士美股盘中一度均跌超4%，最终分别收跌1.83%、2.37%。
-放在产业格局来看，此事更像是一场“阵地战中的突围”，既具有象征意义与现实缓冲价值，属于一次阶段性进展，又远非博弈的终局。
-对于以长鑫为代表的商业与消费级DRAM为主营业务的企业而言，摘掉“涉军标签”有助于降低海外客户的合规顾虑与声誉折价，在程序层面为守住商业空间争取了一定的解释与回旋余地。
-对于中国企业而言，继药明康德、诺禾致源等案例之后，又一行业企业通过合规路径实现除名，表明“入列”并非绝对不可逆转的终点，一定程度上缓解“寒蝉效应”。这有助于部分跨国伙伴在尽调评估中保持更多客观性与弹性，但并不意味着外部合规门槛已经实质性降低。
-对于产业治理而言，面对外部监管争议，保持克制、立足既有判例与正当程序进行理性沟通，反映出中国科技企业不仅能扛压，也开始学会在对方的规则框架里打赢局部回合，逐步积累国际化合规治…]]></summary>
-        <author>
-            <name>智东西</name>
         </author>
     </entry>
     <entry>
@@ -2732,6 +2762,22 @@ B公司，月薪16000元，单程通勤30分钟。
         </author>
     </entry>
     <entry>
+        <title type="html"><![CDATA[专访英伟达首席数字艺术家光叔：别老觉得AI是冲着你来的]]></title>
+        <id>https://www.huxiu.com/article/4917445.html</id>
+        <link href="https://www.huxiu.com/article/4917445.html"/>
+        <updated>2026-12-28T05:00:00.000Z</updated>
+        <summary type="html"><![CDATA[魔型志办了快10年，联合创始人、英伟达首席数字艺术家许喆隆（下称光叔）发现，来学3D的人越来越年轻了。以前在职的人会多一些，这几届大学生慢慢多了起来，甚至还有高中生。他们学得很认真，有几个做得特别好，但光叔也从中感觉到了一种焦虑：大家都想再快一点，再快一点，这样才好超过别人。毕竟AI做3D的本事越来越大，除了......
+本文来自微信公众号： 游戏研究社 ，作者：林致
+魔型志办了快10年，联合创始人、英伟达首席数字艺术家许喆隆（下称光叔）发现，来学3D的人越来越年轻了。以前在职的人会多一些，这几届大学生慢慢多了起来，甚至还有高中生。
+他们学得很认真，有几个做得特别好，但光叔也从中感觉到了一种焦虑：大家都想再快一点，再快一点，这样才好超过别人。
+毕竟AI做3D的本事越来越大，除了层出不穷的生成平台，前阵子OpenAI发布的GPT-6.3 Astra也能操作Blender建模，又引起了不少悲观的讨论。事实上，有些公司用AI提效之后，岗位也确实变少了。很多人还没入行，就已经开始担心自己学得没有AI快。
+类似的气氛，光叔在快三十年前也经历过。那时他在景德镇读工业设计，画造型还要用喷枪，电脑刚开始普及，大家都在说它会替代手绘。有同学嫌电脑麻烦，觉得还不如自己画，不过后来也都慢慢学会了。光叔也是在那几年接触到3D软件的，毕业后先做了一阵室内效果图，业余时间做自己的作品。2018年，他凭《龙尊》拿到了ZBrush的年度雕塑奖，后来又参与了《爱，死亡和机器人》第三季，《黑神话：悟空》里妙音、劫波的高模也出自他手。
+我们在2026CG艺术创作者大会暨第七届GGAC数字艺术大赛颁奖典礼上见到了光叔，和他聊了聊现在行业对3D美术人才的要求，以及新人该从哪里学起。聊到最后，我们问他，已经很焦虑的年轻人还能做点什么。他没有再说AI，而是劝大家好好吃饭，好好睡觉，把自己练得壮壮的，不要过度担心将来。“…]]></summary>
+        <author>
+            <name>游研社</name>
+        </author>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[Jaeger 推出链路追踪 AI 辅助排障预览版]]></title>
         <id>https://www.infoq.cn/article/IMRiOSXaUlWYczvxJGGc</id>
         <link href="https://www.infoq.cn/article/IMRiOSXaUlWYczvxJGGc"/>
@@ -2750,22 +2796,6 @@ B公司，月薪16000元，单程通勤30分钟。
 Trace 中包含工程师所需的证据，但大型 Trace 会把这些证据埋在成百上千个 S…]]></summary>
         <author>
             <name>作者： Matt Saunders</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[专访英伟达首席数字艺术家光叔：别老觉得AI是冲着你来的]]></title>
-        <id>https://www.huxiu.com/article/4917445.html</id>
-        <link href="https://www.huxiu.com/article/4917445.html"/>
-        <updated>2026-12-28T05:00:00.000Z</updated>
-        <summary type="html"><![CDATA[魔型志办了快10年，联合创始人、英伟达首席数字艺术家许喆隆（下称光叔）发现，来学3D的人越来越年轻了。以前在职的人会多一些，这几届大学生慢慢多了起来，甚至还有高中生。他们学得很认真，有几个做得特别好，但光叔也从中感觉到了一种焦虑：大家都想再快一点，再快一点，这样才好超过别人。毕竟AI做3D的本事越来越大，除了......
-本文来自微信公众号： 游戏研究社 ，作者：林致
-魔型志办了快10年，联合创始人、英伟达首席数字艺术家许喆隆（下称光叔）发现，来学3D的人越来越年轻了。以前在职的人会多一些，这几届大学生慢慢多了起来，甚至还有高中生。
-他们学得很认真，有几个做得特别好，但光叔也从中感觉到了一种焦虑：大家都想再快一点，再快一点，这样才好超过别人。
-毕竟AI做3D的本事越来越大，除了层出不穷的生成平台，前阵子OpenAI发布的GPT-6.3 Astra也能操作Blender建模，又引起了不少悲观的讨论。事实上，有些公司用AI提效之后，岗位也确实变少了。很多人还没入行，就已经开始担心自己学得没有AI快。
-类似的气氛，光叔在快三十年前也经历过。那时他在景德镇读工业设计，画造型还要用喷枪，电脑刚开始普及，大家都在说它会替代手绘。有同学嫌电脑麻烦，觉得还不如自己画，不过后来也都慢慢学会了。光叔也是在那几年接触到3D软件的，毕业后先做了一阵室内效果图，业余时间做自己的作品。2018年，他凭《龙尊》拿到了ZBrush的年度雕塑奖，后来又参与了《爱，死亡和机器人》第三季，《黑神话：悟空》里妙音、劫波的高模也出自他手。
-我们在2026CG艺术创作者大会暨第七届GGAC数字艺术大赛颁奖典礼上见到了光叔，和他聊了聊现在行业对3D美术人才的要求，以及新人该从哪里学起。聊到最后，我们问他，已经很焦虑的年轻人还能做点什么。他没有再说AI，而是劝大家好好吃饭，好好睡觉，把自己练得壮壮的，不要过度担心将来。“…]]></summary>
-        <author>
-            <name>游研社</name>
         </author>
     </entry>
     <entry>
@@ -2956,6 +2986,28 @@ Wipro并未称这款机器狗是其自研，但一位Wipro员工在接受媒体�
         </author>
     </entry>
     <entry>
+        <title type="html"><![CDATA[AI 巨头的知识“圈地运动”：切书毁书背后的理性与荒诞]]></title>
+        <id>https://www.huxiu.com/article/4917547.html</id>
+        <link href="https://www.huxiu.com/article/4917547.html"/>
+        <updated>2026-12-28T04:00:00.000Z</updated>
+        <summary type="html"><![CDATA[从2025年下半年开始，世界各地的二手书商突然迎来了一波莫名其妙的「旺季」。大批订单涌入二手书平台，而且买家还从来不砍价。Alibris原本是二手书行业最冷清的交易平台之一，但如今，许多独立书店一晚上就能在平台上卖出30本书，顶得上以往一整年的销量。短短几周之内，Alibris一家平台就成交了超过2.3万笔订......
+本文来自微信公众号： 无限研究所 ，作者：无限研究所，原文标题：《AI 巨头的知识「圈地运动」：切书毁书背后的理性与荒诞》
+从2025年下半年开始，世界各地的二手书商突然迎来了一波莫名其妙的「旺季」。大批订单涌入二手书平台，而且买家还从来不砍价。
+Alibris原本是二手书行业最冷清的交易平台之一，但如今，许多独立书店一晚上就能在平台上卖出30本书，顶得上以往一整年的销量。短短几周之内，Alibris一家平台就成交了超过2.3万笔订单。
+装满了二手书的包裹从全世界源源不断发往美国，而收件人的名字都是「蓝雀计划」「绿鹦鹉」「红麻雀」这种一眼假的代号。
+这些，都是AI公司的买手账号。
+书寄到仓库之后，首先会被液压裁纸刀切掉书脊，切开的书页随即被送进工业高速扫描仪，扫描完成后，就被扔进废纸回收箱。而扫描识别出来的文字内容，会经过清理、拆分，最终训练成大语言模型的权重。
+
+△法庭卷宗披露的Anthropic「巴拿马计划」图书集散仓库，成排纸箱内装满待切脊扫描的实体旧书
+而硅谷之所以突然开始对旧书感兴趣，是因为互联网已经「不干净」了。
+Meta内部曾对抓取到的网页语料做过分析，结果发现其中充斥着自动生成的内容农场垃圾、铺天盖地的产品广告、网站的报错页面、千篇一律的招聘模板还有各种黑灰产的信息。
+Anthropic早在2023年的内部文档里就说过，只有纸质书才能教会模型如何写出好文章，而不是只会模仿网络上的劣质口水文。
+2025年夏天，Meta曾为了规避法律风险，在内…]]></summary>
+        <author>
+            <name>无限研究所©</name>
+        </author>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[亚马逊云科技推出 Assurance 服务，可跨账户与 AI 智能体自动生成审计证据]]></title>
         <id>https://www.infoq.cn/article/AcjeeGFf7UrwpTMXjd8p</id>
         <link href="https://www.infoq.cn/article/AcjeeGFf7UrwpTMXjd8p"/>
@@ -2979,28 +3031,6 @@ AI 智能体也被视为审计范围内的资源。Assurance 会针对相同的�
   …]]></summary>
         <author>
             <name>Steef-Jan Wiggers</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[AI 巨头的知识“圈地运动”：切书毁书背后的理性与荒诞]]></title>
-        <id>https://www.huxiu.com/article/4917547.html</id>
-        <link href="https://www.huxiu.com/article/4917547.html"/>
-        <updated>2026-12-28T04:00:00.000Z</updated>
-        <summary type="html"><![CDATA[从2025年下半年开始，世界各地的二手书商突然迎来了一波莫名其妙的「旺季」。大批订单涌入二手书平台，而且买家还从来不砍价。Alibris原本是二手书行业最冷清的交易平台之一，但如今，许多独立书店一晚上就能在平台上卖出30本书，顶得上以往一整年的销量。短短几周之内，Alibris一家平台就成交了超过2.3万笔订......
-本文来自微信公众号： 无限研究所 ，作者：无限研究所，原文标题：《AI 巨头的知识「圈地运动」：切书毁书背后的理性与荒诞》
-从2025年下半年开始，世界各地的二手书商突然迎来了一波莫名其妙的「旺季」。大批订单涌入二手书平台，而且买家还从来不砍价。
-Alibris原本是二手书行业最冷清的交易平台之一，但如今，许多独立书店一晚上就能在平台上卖出30本书，顶得上以往一整年的销量。短短几周之内，Alibris一家平台就成交了超过2.3万笔订单。
-装满了二手书的包裹从全世界源源不断发往美国，而收件人的名字都是「蓝雀计划」「绿鹦鹉」「红麻雀」这种一眼假的代号。
-这些，都是AI公司的买手账号。
-书寄到仓库之后，首先会被液压裁纸刀切掉书脊，切开的书页随即被送进工业高速扫描仪，扫描完成后，就被扔进废纸回收箱。而扫描识别出来的文字内容，会经过清理、拆分，最终训练成大语言模型的权重。
-
-△法庭卷宗披露的Anthropic「巴拿马计划」图书集散仓库，成排纸箱内装满待切脊扫描的实体旧书
-而硅谷之所以突然开始对旧书感兴趣，是因为互联网已经「不干净」了。
-Meta内部曾对抓取到的网页语料做过分析，结果发现其中充斥着自动生成的内容农场垃圾、铺天盖地的产品广告、网站的报错页面、千篇一律的招聘模板还有各种黑灰产的信息。
-Anthropic早在2023年的内部文档里就说过，只有纸质书才能教会模型如何写出好文章，而不是只会模仿网络上的劣质口水文。
-2025年夏天，Meta曾为了规避法律风险，在内…]]></summary>
-        <author>
-            <name>无限研究所©</name>
         </author>
     </entry>
     <entry>
@@ -3772,6 +3802,16 @@ Holm曾经设想，让这辆车帮自己接送潜在客户。但根据媒体披�
         <id>http://chunkofcoal.com/posts/gpu-json/</id>
         <link href="http://chunkofcoal.com/posts/gpu-json/"/>
         <updated>2026-12-27T16:51:00.000Z</updated>
+        <summary type="html"><![CDATA[Comments]]></summary>
+        <author>
+            <name>Hacker News</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Hash Algorithm Collision Vulnerabilities on Real-World Files]]></title>
+        <id>https://altchan.org/hh/71</id>
+        <link href="https://altchan.org/hh/71"/>
+        <updated>2026-12-27T15:34:57.000Z</updated>
         <summary type="html"><![CDATA[Comments]]></summary>
         <author>
             <name>Hacker News</name>
@@ -17060,6 +17100,22 @@ AI制药的下一轮竞争，或许不再只是比谁拥有更大的模型、更
         </author>
     </entry>
     <entry>
+        <title type="html"><![CDATA[硅谷知名天使投资人埃拉德·吉尔：2027年AI 还要再快十倍，99% 的人还没意识到]]></title>
+        <id>https://www.huxiu.com/article/4914536.html</id>
+        <link href="https://www.huxiu.com/article/4914536.html"/>
+        <updated>2026-12-18T04:00:00.000Z</updated>
+        <summary type="html"><![CDATA[本文基于硅谷知名投资人埃拉德·吉尔（Elad Gil）发表的长文《AI 10X acceleration in 2027》编译。吉尔是硅谷最具影响力的超级天使与连续创业者之一，曾参与创立谷歌移动业务、担任Twitter（现X）企业战略副总裁，后联合创办生物科技公司Color Health，著有创业经典《高增长......
+本文来自微信公众号： AGI 2050 ，作者：AGI 2050，原文标题：《硅谷知名天使投资人埃拉德·吉尔：2027 年 AI 还要再快十倍，99% 的人还没意识到》
+本文基于硅谷知名投资人埃拉德·吉尔（Elad Gil）发表的长文《AI 10X acceleration in 2027》编译。吉尔是硅谷最具影响力的超级天使与连续创业者之一，曾参与创立谷歌移动业务、担任Twitter（现X）企业战略副总裁，后联合创办生物科技公司Color Health，著有创业经典《高增长手册》（High Growth Handbook）。过去十余年，他精准押中了Airbnb、Stripe、Coinbase、Figma等一众科技巨头，也是Anthropic、Perplexity、Mistral、Cognition等新一代AI独角兽的早期投资人。
+距离2025年11月Claude Opus 4.5发布已过去一年，AI正从单兵工具加速迈向“智能体集群”与弱递归自我改进（RSI）的新阶段。在这篇文章中，吉尔结合硅谷一线观察，系统推演了2027年AI“十倍速”跃迁背后的认知鸿沟、估值陷阱、企业重构、网安博弈以及生物医药变局。
+以下为正文内容，全文约5300字，阅读时长约5分钟。
+科技行业正处在一场前所未有的剧烈震荡中，几乎没有任何旧规律依然稳固。如今在AI领域，每一周都在发生足以改写格局的变化，一年走完的技术演进，堪比过去两三年的周期。
+回望2025年11月，Anthropic…]]></summary>
+        <author>
+            <name>AGI 2050©</name>
+        </author>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[Cloudflare 允许网站为 AI 代理提供搜索端点]]></title>
         <id>https://www.infoq.cn/article/VPXYELcGucNQp7TeU5EG</id>
         <link href="https://www.infoq.cn/article/VPXYELcGucNQp7TeU5EG"/>
@@ -17078,22 +17134,6 @@ AI制药的下一轮竞争，或许不再只是比谁拥有更大的模型、更
 代理可以以 GET 参数的形式发送关键词或自然语言问题。该端点还支持 HTTP QUERY——根据该博文，这是一项于 2026 年 6 月作为 RFC 10008 发布的 IETF 建议标准。QUERY 允许客户端将搜索内容作为请求正文（以纯文本或 JSON 格…]]></summary>
         <author>
             <name>Steef-Jan Wiggers</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[硅谷知名天使投资人埃拉德·吉尔：2027年AI 还要再快十倍，99% 的人还没意识到]]></title>
-        <id>https://www.huxiu.com/article/4914536.html</id>
-        <link href="https://www.huxiu.com/article/4914536.html"/>
-        <updated>2026-12-18T04:00:00.000Z</updated>
-        <summary type="html"><![CDATA[本文基于硅谷知名投资人埃拉德·吉尔（Elad Gil）发表的长文《AI 10X acceleration in 2027》编译。吉尔是硅谷最具影响力的超级天使与连续创业者之一，曾参与创立谷歌移动业务、担任Twitter（现X）企业战略副总裁，后联合创办生物科技公司Color Health，著有创业经典《高增长......
-本文来自微信公众号： AGI 2050 ，作者：AGI 2050，原文标题：《硅谷知名天使投资人埃拉德·吉尔：2027 年 AI 还要再快十倍，99% 的人还没意识到》
-本文基于硅谷知名投资人埃拉德·吉尔（Elad Gil）发表的长文《AI 10X acceleration in 2027》编译。吉尔是硅谷最具影响力的超级天使与连续创业者之一，曾参与创立谷歌移动业务、担任Twitter（现X）企业战略副总裁，后联合创办生物科技公司Color Health，著有创业经典《高增长手册》（High Growth Handbook）。过去十余年，他精准押中了Airbnb、Stripe、Coinbase、Figma等一众科技巨头，也是Anthropic、Perplexity、Mistral、Cognition等新一代AI独角兽的早期投资人。
-距离2025年11月Claude Opus 4.5发布已过去一年，AI正从单兵工具加速迈向“智能体集群”与弱递归自我改进（RSI）的新阶段。在这篇文章中，吉尔结合硅谷一线观察，系统推演了2027年AI“十倍速”跃迁背后的认知鸿沟、估值陷阱、企业重构、网安博弈以及生物医药变局。
-以下为正文内容，全文约5300字，阅读时长约5分钟。
-科技行业正处在一场前所未有的剧烈震荡中，几乎没有任何旧规律依然稳固。如今在AI领域，每一周都在发生足以改写格局的变化，一年走完的技术演进，堪比过去两三年的周期。
-回望2025年11月，Anthropic…]]></summary>
-        <author>
-            <name>AGI 2050©</name>
         </author>
     </entry>
     <entry>
@@ -34386,6 +34426,30 @@ YouTube和小宇宙上有大量研究者、创业者的长篇访谈。我特别�
         </author>
     </entry>
     <entry>
+        <title type="html"><![CDATA[被困在大模型工厂里的电子女工们]]></title>
+        <id>https://www.huxiu.com/article/4910579.html</id>
+        <link href="https://www.huxiu.com/article/4910579.html"/>
+        <updated>2026-12-06T03:00:00.000Z</updated>
+        <summary type="html"><![CDATA[今年的十一月，北京已经很冷了。这样的天气，很适合找个朋友吃顿火锅。一个周五的下午，我约了一位在大模型公司工作的女性朋友林雨桐吃饭。原本想着等她下班，正好可以一起度过一个还算惬意的周五晚上。但直到晚上八点多，雨桐才从公司赶过来。对于她而言，周五似乎并不意味着一周工作的结束。落座之后，锅里的底料在翻滚的汤水中慢慢......
+本文来自微信公众号： 01Founder ，作者：Max，头图来自：AI生成
+今年的十一月，北京已经很冷了。这样的天气，很适合找个朋友吃顿火锅。
+一个周五的下午，我约了一位在大模型公司工作的女性朋友林雨桐吃饭。原本想着等她下班，正好可以一起度过一个还算惬意的周五晚上。
+但直到晚上八点多，雨桐才从公司赶过来。对于她而言，周五似乎并不意味着一周工作的结束。
+落座之后，锅里的底料在翻滚的汤水中慢慢化开，热气一阵阵升起来，逐渐模糊了我们身旁的玻璃。雨桐的话匣子也随着这一锅渐渐煮开的汤底打开了。
+我们聊起最近发布的模型，聊起行业里一些共同认识的朋友，后来又聊到了她的学业。
+林雨桐今年还在读研究生，但她已经在认真考虑退学的事情。
+劝她退学的，是她所在的大模型公司的HR。
+雨桐最初所学的专业与人工智能几乎没有任何关系，甚至与计算机科学也相去甚远。
+在中国，一个年轻人未来可能从事什么样的职业，往往在十八岁那年的夏天就已经有了某种答案。此后的许多年里，他们需要沿着那个尚且不太懂得人生的自己所作出的决定，一路走下去。
+雨桐后来发现，自己真正感兴趣的是人工智能。她开始在原有的学业之外学习新的知识，一点点跨越专业之间的壁垒，最终来到北京海淀五道口的一家大模型公司工作。
+从一个与人工智能几乎毫无关系的专业，到真正参与前沿大模型的研发，这中间有一段相当漫长的路要走。
+而雨桐已经走过来了。
+她现在的工作涉及模型评估、评测题目的构造，以及为模型搭建用于训练和测试的环境。随着大模型的能力不…]]></summary>
+        <author>
+            <name>01Founder©</name>
+        </author>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[DeepMind 推出 Gemini Robotics 2.5：打造更安全、更灵巧、学习速度更快的机器人]]></title>
         <id>https://www.infoq.cn/article/BDDoiabRmViHsqQMrfYD</id>
         <link href="https://www.infoq.cn/article/BDDoiabRmViHsqQMrfYD"/>
@@ -34430,30 +34494,6 @@ Level 首席工程师 Ariel Franco Ferreira 表示"：
 查看英文原文：https://www.infoq.com/news/2026/11/deepmind-gemini-robotics-2-5/"]]></summary>
         <author>
             <name>Sergio De Simone</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[被困在大模型工厂里的电子女工们]]></title>
-        <id>https://www.huxiu.com/article/4910579.html</id>
-        <link href="https://www.huxiu.com/article/4910579.html"/>
-        <updated>2026-12-06T03:00:00.000Z</updated>
-        <summary type="html"><![CDATA[今年的十一月，北京已经很冷了。这样的天气，很适合找个朋友吃顿火锅。一个周五的下午，我约了一位在大模型公司工作的女性朋友林雨桐吃饭。原本想着等她下班，正好可以一起度过一个还算惬意的周五晚上。但直到晚上八点多，雨桐才从公司赶过来。对于她而言，周五似乎并不意味着一周工作的结束。落座之后，锅里的底料在翻滚的汤水中慢慢......
-本文来自微信公众号： 01Founder ，作者：Max，头图来自：AI生成
-今年的十一月，北京已经很冷了。这样的天气，很适合找个朋友吃顿火锅。
-一个周五的下午，我约了一位在大模型公司工作的女性朋友林雨桐吃饭。原本想着等她下班，正好可以一起度过一个还算惬意的周五晚上。
-但直到晚上八点多，雨桐才从公司赶过来。对于她而言，周五似乎并不意味着一周工作的结束。
-落座之后，锅里的底料在翻滚的汤水中慢慢化开，热气一阵阵升起来，逐渐模糊了我们身旁的玻璃。雨桐的话匣子也随着这一锅渐渐煮开的汤底打开了。
-我们聊起最近发布的模型，聊起行业里一些共同认识的朋友，后来又聊到了她的学业。
-林雨桐今年还在读研究生，但她已经在认真考虑退学的事情。
-劝她退学的，是她所在的大模型公司的HR。
-雨桐最初所学的专业与人工智能几乎没有任何关系，甚至与计算机科学也相去甚远。
-在中国，一个年轻人未来可能从事什么样的职业，往往在十八岁那年的夏天就已经有了某种答案。此后的许多年里，他们需要沿着那个尚且不太懂得人生的自己所作出的决定，一路走下去。
-雨桐后来发现，自己真正感兴趣的是人工智能。她开始在原有的学业之外学习新的知识，一点点跨越专业之间的壁垒，最终来到北京海淀五道口的一家大模型公司工作。
-从一个与人工智能几乎毫无关系的专业，到真正参与前沿大模型的研发，这中间有一段相当漫长的路要走。
-而雨桐已经走过来了。
-她现在的工作涉及模型评估、评测题目的构造，以及为模型搭建用于训练和测试的环境。随着大模型的能力不…]]></summary>
-        <author>
-            <name>01Founder©</name>
         </author>
     </entry>
     <entry>
@@ -40858,17 +40898,6 @@ https://www.infoq.com/news/2026/11/airbnb-castle/"]]></summary>
         <summary type="html"><![CDATA[A while ago I decided to build a password generator just to practice some Python. I fired up the editor, put together a script with the random module, and it worked great: if you give it a length, it]]></summary>
         <author>
             <name>Sameer Qaiser</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[CSS timeline-scope: One Scroll, Multiple Carousels]]></title>
-        <id>https://css-tricks.com/?p=395601</id>
-        <link href="https://css-tricks.com/css-timeline-scope-multiple-carousels/"/>
-        <updated>2026-11-30T14:51:09.000Z</updated>
-        <summary type="html"><![CDATA[When an element tracks a timeline, like a scroll timeline or view timeline, that timeline can drive an animation in any of the parent element’s children or descendants because they’re all in scope. One scroll, many elements.
-CSS timeline-scope: One Scroll, Multiple Carousels originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
-        <author>
-            <name>Preethi</name>
         </author>
     </entry>
     <entry>
