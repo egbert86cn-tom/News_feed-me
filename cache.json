@@ -1,10 +1,282 @@
 {
   "sources": [
     {
+      "title": "Release notes from osmosfeed",
+      "feedUrl": "https://github.com/osmoscraft/osmosfeed/releases.atom",
+      "siteUrl": "https://github.com/osmoscraft/osmosfeed/releases",
+      "articles": [
+        {
+          "id": "https://github.com/osmoscraft/osmosfeed/releases/tag/v1.15.1",
+          "author": null,
+          "description": "Fixed: Favicon used as article image",
+          "link": "https://github.com/osmoscraft/osmosfeed/releases/tag/v1.15.1",
+          "publishedOn": "2022-06-22T06:05:35.000Z",
+          "wordCount": 291,
+          "title": "v1.15.1",
+          "imageUrl": "https://opengraph.githubassets.com/773fe75a9ebd447ce664e0a73ba1ff89839c8a12b901abc4891691fbafe17c19/osmoscraft/osmosfeed/releases/tag/v1.15.1"
+        }
+      ],
+      "group": null,
+      "maxArticles": null
+    },
+    {
       "title": "虎嗅资讯-全部",
       "feedUrl": "https://rsshub.rssforever.com/huxiu/article",
       "siteUrl": "https://www.huxiu.com/article",
       "articles": [
+        {
+          "id": "huxiu-article-4918763",
+          "author": "赵先生的事务所©",
+          "description": "本文来自微信公众号： 赵先生的事务所 ，作者：赵智功\n1988年，组一支乐队要靠父母、圈子和一盘来路不明的磁带。今天，一台电脑就够了。为什么做音乐越来越容易，做音乐人却越来越难？\n1990年1月，北京冰天雪地。一个从台北来的唱片公司高管走在街上，耳朵里塞着随身听的耳机。磁带是一盘粗糙的小样，唱歌的是个从西安来的年轻人，正在唱自己的姐姐。\n多年以后，张培仁回忆起这一刻，说自己几乎落泪，随后急着要见到这个人，签下他。唱歌的人叫张楚，那首歌就是《姐姐》。\n张培仁那时是滚石唱片的副总经理，李宗盛的同事和朋友，《和自己赛跑的人》里的那个Landy就是他。圈内流传过一个说法：公司有意让他去掌管一个新厂牌，他嫌方向太主流，没有接。1991年，他在北京做起了魔岩。后来的事成了一代人的青春期：唐朝、窦唯、张楚、何勇，还有一套合辑，名字只有三个字，《中国火》。\n\n李宗盛，2008年。他在歌里唱过的Landy，就是张培仁。图：Tat Lau，CC BY-SA 2.0\n\n唐朝乐队在西安的一场小型音乐节上，2004年。图：Paul Louis，CC BY-SA 3.0\n雪地里的那个画面，其实已经备齐了此后几十年独立音乐的全部要素：一个写歌的人，一种把歌递出去的介质，一个碰巧听见的人。\n几十年里，变得最厉害的是中间那一项。磁带换成MP3，MP3换成流媒体，流媒体又被切成十五秒的短视频。每换一次，门槛就低一截。每换一次，也总有人宣布，音乐人这回终于自由了。\n今天，一个人待在卧室里，就能完成词曲、编曲、录音、混音和发行，AI还能接手剩下的活儿。单从技术上说，做音乐从来没有这么容易过。\n那为什么，那么多音乐人说，创作越来越难了？那些不愿意迎合流量的人，又去了哪里？\n要回答这两个问题，得先回到那个连一把电吉他都很难弄到的北京。\n一1978—2000\n文工团的孩子们\n假设你是1988年的一个北京青年，想组一支乐…",
+          "link": "https://www.huxiu.com/article/4918763.html",
+          "publishedOn": "2026-12-31T05:36:24.000Z",
+          "wordCount": null,
+          "title": "从地下室到算法牢笼：中国独立音乐人的四十年",
+          "itunes": {
+            "duration": "609"
+          },
+          "enclosure": {
+            "url": "https://media.huxiucdn.com/audio/ai/ai-article-audio/UfgotKGlH-a7buG2K1iaAg-bailian.mp3",
+            "length": "19489581",
+            "type": "audio/mpeg"
+          },
+          "imageUrl": null
+        },
+        {
+          "id": "huxiu-article-4918694",
+          "author": "格非研究院©",
+          "description": "本文来自微信公众号：格非智询，作者：格非研究院，题图来自：视觉中国\n传统农产品批发市场正在转型，建设高容积率空间，进行看起来更加现代，更加美观的重资产改造，成为了一个重要方向：一方面，是因为原来传统的流通空间大多是位于城市郊区甚至核心区，以大通道和大棚交易区为主，容积率低，总是被视为低效用地。另一方面，是因为这类空间看起来也不美观，与不断提高的城市景观化要求不匹配。问题是，高容积率的重资产化改造与农产品流通规律不匹配，我们调研的不少重资产化改造的农批市场，运营都面临诸多挑战。\n1、低容积率的农批市场为什么是高效的\n这首先需要澄清的一个问题是：以大高层的一层交易大棚、宽通道为主体，低容积率的交易空间，看起来不美观、不够现代，却是非常高效的。一个重要的原因是，大部分一级批发市场要服务于从产地过来的30多吨载重的大货车进出，而且大多是在车上就完成交易，才能够最大限度减少上下车搬运的体力、时间和损耗，因此大车都是进入场内，1-4天完成交易后再退场。\n大通道服务于车进车出，大高层的交易大棚则匹配大货车停放和车上交易更便利展开的需求。大通道的另外一个需求是，果蔬这类日消产品，每天交易的黄金时间集中在凌晨的几个小时，在这几个小时，不仅有部分产地的大货车进场，还有很多采购车，服务二批的中型货车，农贸市场和小摊贩骑着三轮车的进出，大量车在短时间内进进出出，没有大通道一定会拥堵，导致流通效率下降。\n越是流通层级高的市场，交易的车辆吨位越大，长度越长，高度越高，交易时间越集中，越是依赖这类空间。这也是当前市场维持交易量的重要基础。很多二批要转型为一批，就需要建设这样的空间。海吉星最为典型，他们建设的大部分载体是二层的楼间距有限的空间，不适合一级蔬菜批发这类交易展开，因此必须在周边建设大棚来推进向一批的转型。\n2、容积率高了之后，成本上升，效率下降\n而且，高容积率的改造，要适配农产品流通的需求，就…",
+          "link": "https://www.huxiu.com/article/4918694.html",
+          "publishedOn": "2026-12-31T05:32:32.000Z",
+          "wordCount": null,
+          "title": "重资产化，正在摧毁农批市场？",
+          "itunes": {
+            "duration": "624"
+          },
+          "enclosure": {
+            "url": "https://media.huxiucdn.com/audio/ai/ai-article-audio/uJPcmZFeE7vpSxe97-16PA-bailian.mp3",
+            "length": "19977261",
+            "type": "audio/mpeg"
+          },
+          "imageUrl": null
+        },
+        {
+          "id": "huxiu-article-4918761",
+          "author": "谷雨星球©",
+          "description": "本文来自微信公众号： 谷雨星球 ，作者：卷卷兔\n大家好，我是卷卷兔。\n今年下半年，网上突然冒出了很多接地气的理论，如「大水理论」、「薄肌理论」、「纯过日子理论」。还有人研究起了「Loser理论」，大意是，我不需要成为世俗眼里的成功者，我做loser也能自洽。\n到了12月，又爆火了一个「大睡理论」。\n《黑神话：悟空》的制作人冯骥看完新一代AI模型的实测演示，用「惨绝人寰」四个字形容自己受到的震撼。他建议，如果AI真的能帮我们省下一些时间，就拿去散步、恋爱、发呆，甚至浪费掉。\n有网友总结：模型负责迭代，我负责睡觉。\n\n■这个理论也火到了国外，有AI头部公司的人说，明年AI的变化会更猛，趁圣诞节，大家先好好睡一觉吧。\n有人说，这一届年轻人不努力了、躺平了。可我去翻了一圈研究，发现「不卷了」这件事，可能早晚都会来，它就埋在我们的天性里。\n就像原始人学会了磨石器、用火，说到底都是为了少费点力气，多吃上一口热的。一棵树上的果子快摘光了，也没有谁会赖在树上不下来，肯定是先歇一歇，养足力气再去找下一棵。\n对现代的人也一样，以前少睡一会儿，就能多摘几个果子，现在熬到半夜也摘不着几个，睡觉反倒不怎么亏了。说不定等一觉醒来，别处的果子刚好熟了。\n2026年最后一天，不妨认真践行「大睡理论」，休养生息，迎接全新的一年。\n以前不敢睡，是因为睡觉太贵了\n前几年，我们还在讨论如何利用碎片化时间学习，如何在下班后再挤出两个小时提升自己。怎么到了今天，连睡个觉都成了一种值得讨论的人生哲学？\n这个变化，其实和「睡觉」这件事的机会成本相关。\n所谓机会成本，就是你做了一件事，就没法做另一件事，也没法享受另一件事可能带来的收益。那么睡觉的机会成本是什么？\n有个叫Daniel Hamermesh的美国经济学家还真算过，上世纪八十年代末，他和同事Jeff Biddle研究了一个很开脑洞的问题：人每天要花掉三分之一的时间…",
+          "link": "https://www.huxiu.com/article/4918761.html",
+          "publishedOn": "2026-12-31T05:28:49.000Z",
+          "wordCount": null,
+          "title": "2027年最值得的投资：睡大觉",
+          "itunes": {
+            "duration": "561"
+          },
+          "enclosure": {
+            "url": "https://media.huxiucdn.com/audio/ai/ai-article-audio/aIAatYbhubHxz-nrDEo0KA-bailian.mp3",
+            "length": "17968941",
+            "type": "audio/mpeg"
+          },
+          "imageUrl": null
+        },
+        {
+          "id": "huxiu-article-4918758",
+          "author": "界面新闻©",
+          "description": "本文来自微信公众号： 界面新闻 ，作者：刘沥泷\n有的疯狂“吸金”，有的无钱可管，2026年以来证券私募行业“赢家通吃”局面愈演愈烈。\n私募排排网数据显示，截至2025年年底，国内的证券类百亿私募总数仅为112家，至2026年9月末一度达到159家，创出历史新高，截至11月末又暂时回落至146家。\n部分老牌百亿私募的管理规模也在2026年跃上了新的台阶。\n“今年以来，公司管理规模整体呈现稳步抬升的态势。伴随市场环境和客户风险偏好变化，上半年规模增长较快，下半年受净值变动影响规模有所下滑，但机构资金逢低配置，总体保持平衡。”上海的一位老牌百亿量化私募相关人士萧逸（化名）对界面新闻谈到。\n另有业内人士对界面新闻表示：“国内有几家量化私募管理规模应该已经突破1000亿元了，只是一直没有对外披露。”\n部分海外资金也在积极布局国内头部量化私募。根据公开报道，管理资产规模超1万亿美元的阿布扎比投资局已向国内多家头部量化机构配置资金，加拿大养老金计划投资委员会今年已向一家量化头部私募配置资金。\n为何市场资金都在扎堆涌入头部私募？未来证券私募行业的头部化趋势会进一步加剧吗？\n资金向头部私募“集结”\n头部私募的“吸金”能力到底有多强？\n根据Wind数据，界面新闻统计发现，截至12月31日，今年一共有2798家证券类私募累计备案了13805只私募产品。\n其中，128家百亿私募累计备案4515只产品，平均备案数量为35.27只；91家50-100亿元区间的私募备案861只产品，平均备案数量为9.46只；20-50亿元、10-20亿元、5-10亿元三个区间的私募平均备案数量分别为7.9只、5.8只和4.39只；1760家0-5亿元区间的私募累计备案3727只产品，平均备案数量仅为2.12只。\n此外，2026年以来还有4200多家证券类私募没有备案新产品，其中也以中小私募居多。\n\n图：2026年不同规…",
+          "link": "https://www.huxiu.com/article/4918758.html",
+          "publishedOn": "2026-12-31T05:18:53.000Z",
+          "wordCount": null,
+          "title": "私募头部化加速：3.68%的机构管着近半资金，五成产品回撤超20%",
+          "itunes": {
+            "duration": "633"
+          },
+          "enclosure": {
+            "url": "https://media.huxiucdn.com/audio/ai/ai-article-audio/BvRooR15gCIJCir00imKLg-bailian.mp3",
+            "length": "20268333",
+            "type": "audio/mpeg"
+          },
+          "imageUrl": null
+        },
+        {
+          "id": "huxiu-article-4918756",
+          "author": "科创板日报©",
+          "description": "本文来自微信公众号： 科创板日报 ，作者：杨小小\n2027年将至，我们照例邀约了一些投资机构，想聊聊对新一年一级市场的展望。但愿意公开出来做预测的投资人并不多，毕竟市场的变数太大，大家都不想被“打脸”。\n还记得几年前做类似的采访时，一位机构合伙人判断，次年的创投市场该好起来了。结果第二年等来的却是IPO节奏阶段性收紧，一级市场随即进一步封冻。但这也很难简单归结为是判断失误，在政策、流动性与情绪交织的市场里，有太多变量不在任何人的掌控之中。\n今年，我们索性换一种方式：直接回看2026年一级市场那些真正具有昭示性的事件和数据，再从这些草蛇灰线中，对未来做一次推演。\n这种方式显然依然无法给出关于未来的确切答案，但至少指向了四个留给2027年的悬念。\n\n▌悬念一：创投大年之后\n从数据来看，把2026年称为创投大年，几乎没有争议。\n募资端，清科统计的前三季度募资额已达1.67万亿元，超过去年全年。\n投资端，IT桔子数据显示，截至12月16日，国内一级市场共发生11926起投资，投资总额达14434.31亿元，较去年全年增加近5700亿元，其中84.8%的增量资金流向了AI和机器人。\n退出端，按照最新发行安排，今年A股预计共有145家企业上市，募资约2381亿元，同比增长80.69%。\n落在头部机构的体感上，就是今年很“忙”。红杉中国全年出手超过150个项目、收获15个IPO；达晨财智投出约70个项目、金额70多亿元，创下机构历史新高，创始合伙人刘昼直言，“有时候投决会一周要开两次，是最频繁的一年”。\n但越是烈火烹油的时候，老练的从业者反而越容易生出警惕。“每次行业高歌猛进之后，值得反思的事情总会很多很多。”红杉中国合伙人周逵在年末一场圆桌上说。\n不妨看看过去几次创投大年之后都发生了什么。2015年“双创”狂欢之后，2016年募资总额虽在政府引导基金的大举进场下涨至1.37万亿元，但新…",
+          "link": "https://www.huxiu.com/article/4918756.html",
+          "publishedOn": "2026-12-31T05:16:32.000Z",
+          "wordCount": null,
+          "title": "展望2027，创投市场的四个悬念",
+          "itunes": {
+            "duration": "612"
+          },
+          "enclosure": {
+            "url": "https://media.huxiucdn.com/audio/ai/ai-article-audio/gYDf9B0DD_PjT5upLi82aw-bailian.mp3",
+            "length": "19612461",
+            "type": "audio/mpeg"
+          },
+          "imageUrl": null
+        },
+        {
+          "id": "huxiu-article-4918754",
+          "author": "字母AI",
+          "description": "本文来自微信公众号： 字母AI ，作者：小金牙\n为了验证一位业余天文爱好者用AI得出的猜想，美国宇航局（NASA）旗下的钱德拉X射线天文台，专门安排了近3个小时的观测时间。\n这位天文爱好者用AI将NASA两颗卫星18年间记录的3619次伽马射线暴两两比对，发现其中两次相隔29天的爆发，亮度变化几乎一模一样。他怀疑，卫星先后两次观测到了同一场爆炸。\n如果他的猜想得到证实，天文学家寻找了几十年都未能确认的一种天文现象，就被他找到了。\n天文领域向来对爱好者敞开怀抱，过去几十年，人类耗费巨资建造的望远镜，积累的观测数据，早已多到人类根本看不过来。如今，有了AI的加持，爱好者的“科研能力”也坐上了火箭。\n硅谷也已经兴起了一股用AI搞天文研究的热潮，一群程序员拿着平时用来写代码的AI工具，翻起了各大天文台积攒了几十年的观测数据。他们已经找到了几颗矮行星候选者，一位OpenAI前研究员甚至为此设立了10万美元的科研资助计划。\n业余天文爱好者的黄金时代，开启了。\n谁偷走了这颗恒星？\n寻找消失的恒星，是天文学家研究黑洞起源的一种办法。\n通常，一颗大质量恒星在耗尽核燃料后，核心会在自身引力作用下坍缩，引发剧烈的超新星爆炸。最终留下的，可能是一颗中子星，也可能是一个黑洞。\n不过，天文学家一直怀疑，有些恒星可能省去了爆炸这一步，直接坍缩成了黑洞。这种现象在天文学上有个专门的名字，叫作“失败的超新星”（Failed Supernova）。\n想要找到这样的恒星，一个办法就是把天文望远镜在不同年份拍摄的照片拿出来对比，看看有哪些原本好端端的恒星，在没有发生明显爆炸的情况下，突然不见了。\n最近，一位平时给钻井公司开发软件的程序员克雷格·范德加利恩（Craig Vander Galien），就在哈勃太空望远镜的历史照片中，找到了一个相当可疑的目标。\n2003年，哈勃对着一个名为NGC 3621的星系拍了4张…",
+          "link": "https://www.huxiu.com/article/4918754.html",
+          "publishedOn": "2026-12-31T05:14:30.000Z",
+          "wordCount": null,
+          "title": "硅谷程序员，集体仰望星空",
+          "itunes": {
+            "duration": "573"
+          },
+          "enclosure": {
+            "url": "https://media.huxiucdn.com/audio/ai/ai-article-audio/BXmxhL2_kN3dmpyQSozhrA-bailian.mp3",
+            "length": "18338349",
+            "type": "audio/mpeg"
+          },
+          "imageUrl": null
+        },
+        {
+          "id": "huxiu-article-4918752",
+          "author": "汽车商业评论",
+          "description": "本文来自微信公众号： 汽车商业评论 ，编辑：|黄大路，作者：推动新汽车向前进\n——2027年汽车新政的——\n财政取舍与产业导向\n2026年前11个月，中国汽车国内销量比上年同期减少约570万辆，其中近八成减量来自传统燃料汽车。仅乘用车一项，传统燃料乘用车国内销量就减少了403.6万辆。\n恰恰是销量损失最大的燃油乘用车，退出了2027年的国家补贴。\n2026年12月29日，国家发展改革委与财政部联合印发《关于2027年实施大规模设备更新和消费品以旧换新政策的通知》（发改环资〔2026〕1897号），将此前的“汽车报废更新”与“汽车置换更新”合并调整为“乘用车新能源替代”。\n核心变动一进一退：燃油乘用车全面退出全国统一购车补贴范围；个人直接新购新能源乘用车首次纳入本轮以旧换新政策，按车价的6%补贴，最高1.3万元；皮卡同步纳入，旧皮卡可报废或置换，新购新能源皮卡可获补贴。\n一方面，中央财政把没有旧车可换的消费者纳入补贴范围，试图挖掘汽车消费增量；另一方面，新增需求只有流向新能源汽车，才能获得这笔财政支持。2027年汽车新政的财政取舍与产业导向，集中体现在这一进一退之间。\n2026年车市复盘：\n出口突破千万辆，\n国内少卖约570万辆\n据中国汽车工业协会统计，2026年1—11月，中国汽车总销量为2937.6万辆，同比下降5.6%；11月单月销量309万辆，同比下降9.9%。\n总量数据掩盖了国内外市场的剧烈分化。前11个月，中国汽车出口首次突破千万辆，达到1030.3万辆，同比增长62.4%；同期国内销量仅为1907.3万辆，同比下降23.0%，已连续8个月同比降幅超过20%。\n\n数据来自中汽协、工信部月报及国内分车型销量统计。分项与合计存在四舍五入尾差。\n制表：汽车商业评论\n更值得警惕的是，国内新能源汽车销量也在下降。前11个月，新能源汽车总销量1646.1万辆，同比增长11.4…",
+          "link": "https://www.huxiu.com/article/4918752.html",
+          "publishedOn": "2026-12-31T05:09:04.000Z",
+          "wordCount": null,
+          "title": "2027年汽车国补，从以旧换新到以电替油",
+          "itunes": {
+            "duration": "681"
+          },
+          "enclosure": {
+            "url": "https://media.huxiucdn.com/audio/ai/ai-article-audio/K46089PURcyW9xRhko_NoQ-bailian.mp3",
+            "length": "21819693",
+            "type": "audio/mpeg"
+          },
+          "imageUrl": null
+        },
+        {
+          "id": "huxiu-article-4918751",
+          "author": "硅星人",
+          "description": "本文来自微信公众号： 硅星人Pro ，作者：周一笑，原文标题：《实测 MAGI-2.5，我们让 Codex 给 AI 演员讲戏》\n12月30日，三呆科技（Sand.ai）发布了新一代视频生成模型MAGI-2.5。就在前一天，Sand.ai刚开放了MAGI-2基础模型的权重和推理代码。两代模型的发布只隔了一个多月。\n这次除了改进画质和声音，Sand.ai在官方介绍里还特别提到，MAGI-2.5执行复杂指令的能力有了提升，更适合交给Agent调用。我们也第一时间在Sand.ai的视频创作平台VidMuse上跑了几组测试，除了看看新旧两代模型的差别，还试了试让Agent直接操作画布，调用视频模型拍片、补拍和剪辑。\n1\n没拿到影帝的那几秒，最考验演技\n我们先让MAGI-2和MAGI-2.5用同一个Prompt拍了同一场戏。电影节颁奖礼上，镜头一直对着一位入围最佳男主角的演员。他满怀期待地望着台上，主持人念出的却是另一个人的名字。\n这15秒里，演员一句台词也没有。我们给两代模型的提示词完全一样，要求他比旁人慢半拍才开始鼓掌，发现镜头正对着自己后，笑得更开心一些。直到低头整理袖口时，他才收起笑容。\nMAGI-2生成\nMAGI-2.5生成\n两版都按要求演出了低头整理袖口的动作，相比之下，MAGI-2.5版看起来更自然一些，符合落选后掩饰尴尬的情境。\n人物近景的画质也是这次MAGI-2.5重点改进的地方。此前有用户反映，上一代MAGI-2拍出来的人脸容易泛油光，脸颊上偶尔还能看到斑驳的色块。\n我们从MAGI-2.5生成的颁奖礼视频里截了一帧作为参考图，用完全相同的提示词，让两代模型各拍了八秒的窗边特写。男人听到门锁响，转头看向门口，最后笑了起来。\nMAGI-2生成\nMAGI-2.5生成\n对比来看，MAGI-2.5拍出来的脸看着干净了不少。旧版里额头和脸颊上几处发灰的色块淡了，皮肤的明暗过渡…",
+          "link": "https://www.huxiu.com/article/4918751.html",
+          "publishedOn": "2026-12-31T05:04:46.000Z",
+          "wordCount": null,
+          "title": "实测MAGI-2.5，我们让Codex 给AI 演员讲戏",
+          "itunes": {
+            "duration": "599"
+          },
+          "enclosure": {
+            "url": "https://media.huxiucdn.com/audio/ai/ai-article-audio/FH-CcROWXfozEOPKuvKbug-bailian.mp3",
+            "length": "19190061",
+            "type": "audio/mpeg"
+          },
+          "imageUrl": null
+        },
+        {
+          "id": "huxiu-article-4918749",
+          "author": "超先声",
+          "description": "本文来自微信公众号： 超先声 ，作者：超先声\n2015年10月8日，滴滴快的在新闻稿里颇为得意地宣称，自己拿到了中国第一张专车平台资质许可，甚至可以说是“全世界第一张由政府部门颁发的专车牌照”。\n发牌照的是上海市交通委。\n十年弹指一挥，换了人间。\n今年8月3日，上海市交通委通报对全市12家网约车平台的处罚情况，滴滴涉及违法案件153件，案件数量和罚没金额均居首位。通报中有一句颇为蹊跷的话，滴滴出行系“本市唯一未取得网络预约出租汽车平台经营许可的企业”。\n从第一个拿到牌照，到唯一一个没拿到牌照，前后相隔近11年。\n12月20日，新版《上海市出租汽车条例》正式施行。上海市交通委出面否认了一夜之间清退8万辆网约车的传言。\n第二天，上海两家颇有代表性的出租汽车上市公司，大众交通和锦江在线，双双涨停。\n资本市场似乎比网约车司机更早地理解了这次上海出租汽车行业改革的经济含义。\n1、上海为什么要做这件事\n滴滴当年拿到的那张著名的专车牌照，实际上是上海市交通委在试点期间颁发的一张《上海市出租汽车经营资格证书》，核准的经营范围为约租车网络平台。\n彼时的上海市交通委主任孙建平，给网约车安排了一个颇为恰当的位置，作为巡游出租汽车的“有益补充”。\n十一年之后，据上海市交通委最新披露，上海目前拥有合规网约车10万多辆，巡游出租汽车2万多辆。\n巡游出租汽车成了网约车的有益补充。\n2016年至2023年，上海出租汽车客运量占城市客运总量的比重，从12.9%上升到21.7%，在北上广深四个城市中居于首位。对于一个长期奉行公共交通优先发展战略的城市而言，这算不得一项特别值得夸耀的政绩。\n更让上海感到棘手的是，出租汽车行业内部出现了相当严重的产能过剩。\n一边是大量拥有合法经营资格的出租汽车长期闲置，另一边却是数量庞大的不合规网约车，在互联网平台上日夜不停地争夺订单。\n2024年5月29日，上海市交通委在答复市…",
+          "link": "https://www.huxiu.com/article/4918749.html",
+          "publishedOn": "2026-12-31T04:52:42.000Z",
+          "wordCount": null,
+          "title": "一场存量时代的零和博弈",
+          "itunes": {
+            "duration": "647"
+          },
+          "enclosure": {
+            "url": "https://media.huxiucdn.com/audio/ai/ai-article-audio/Svj67CnTGJJNfHbHt63j9g-bailian.mp3",
+            "length": "20726061",
+            "type": "audio/mpeg"
+          },
+          "imageUrl": null
+        },
+        {
+          "id": "huxiu-article-4918747",
+          "author": "版面之外",
+          "description": "本文来自微信公众号： 版面之外 ，作者：画画\n一家做无人机的公司，为什么要限制员工去一家做3D打印机的公司？\n就在最近，大疆与三名前员工的竞业限制纠纷有了仲裁结果。仲裁委员会支持了大疆的核心请求，认定三名前员工入职拓竹科技期间违反竞业限制约定，不过，争议尚未走到最终结论，相关人员拟继续通过诉讼维权。\n这场纠纷引发关注，很大程度上是因为两家公司的产品看起来并没有多少交集。大疆做无人机和影像设备，拓竹做消费级3D打印机。\n这已经不是大疆在2026年第一次卷入类似的法律争议。\n今年3月，大疆在国内起诉影石创新，涉及六项专利权属纠纷，随后，双方又在海外围绕云台相机等产品展开专利诉讼。\n一家曾经为中国智能硬件行业培养了大量工程师和产品经理的公司，开始频繁面对来自外部、却又与自身人才体系密切相关的竞争者。\n影石从相邻市场进入大疆的核心业务，拓竹则从大疆的人才体系中走出来。\n两家公司的路径不同，却都让大疆面临一个新问题：今天的竞争对手，究竟应该如何定义？\n一、从大疆走出去的人\n在中国的硬件创业圈，大疆是一个绕不开的名字。\n过去十几年，大疆从无人机起步，逐渐建立起覆盖飞控、动力系统、视觉算法、影像处理、工业设计和供应链管理的研发体系。\n这套体系让大疆成为无人机赛道的王者，也培养了一批能够独立负责复杂硬件产品的工程师和业务负责人。随着这些人离开大疆，他们开始进入不同的行业，有人创业，也有人加入其他科技公司。\n梳理过去十年的时间线，这批人的流向主要有两波。\n第一波离开的人，集中在2016到2020年之间。那几年大疆增速放缓，又经历了一场内部组织调整，出走了一批高管。这批人大多去做了跟无人机没有关联的赛道。\n比如王雷，离开大疆时任电池研发部负责人，也是大疆电池研发部的创立者，他创办正浩EcoFlow，把移动储能做到全球第一。曾是研发一号位、公开报道名下拥有超过350项全球专利的王铭钰，离开大疆时…",
+          "link": "https://www.huxiu.com/article/4918747.html",
+          "publishedOn": "2026-12-31T04:43:10.000Z",
+          "wordCount": null,
+          "title": "大疆的人才，大疆的对手",
+          "itunes": {},
+          "imageUrl": null
+        },
+        {
+          "id": "huxiu-article-4918746",
+          "author": "零度往上©",
+          "description": "本文来自微信公众号： 零度往上 ，编辑：陈艺娇，作者：桑妍\n消费者选择品牌，本质上是对产品安全与品质的信任，而信任的建立需要标准托底。\n两个月前，崔佳的生鲜超市正式营业了。开业期间为了快速攒人气、拉客源，崔佳专门从果蔬、杂粮、熟食品类里挑了几款商品做特惠，效果也确实达到了预期。就在她暗自欣慰的时候，一位常逛的顾客凑过来搭话：“老板，你怎么不拿鸡蛋做活动啊？用鸡蛋搞活动，我们来得更勤。”\n崔佳坦言，前期着手市场调研时，自己才有机会补上对鸡蛋品类的认知空白。在此之前，家里的鸡蛋大多数由丈夫负责采买，她只偶尔在线上购入一些精品生鲜超市自有品牌的鸡蛋。在跑了几家北京当地的中高端商超后，崔佳清晰地感觉到鸡蛋市场正演化出愈发精细的品类赛道。无抗、富硒、Omega-3、叶黄素、可生食等标签层层叠加，初生蛋、五谷蛋、山林散养蛋、虫草蛋等概念层出不穷，随之而来的是鸡蛋价格体系的持续分化。\n中央财经大学经济学院教授、国家蛋鸡产业技术体系产业经济岗岗位科学家于爱芝表示，功能性升级与品牌化发展正在转变鸡蛋市场的整体发展逻辑，当前行业品牌化率虽然只有10%左右，却撬动了近30%的市场销售额。“量小额大”的剪刀差背后，是品牌蛋明显高于普通蛋的溢价能力和价值创造。\n从“按斤卖”到“按个卖”，透过一枚鸡蛋的身价起伏，有些人从中谋求生计的落点，有些人以此丈量品质的边界，还有些人窥见了行业标准仍待完善的空间。\n货架与档口之间\n崔佳的生鲜超市，在北京市海淀区西北旺镇新风路附近的住宅区底商。在她的记忆里，这片区域曾是略显荒凉的城郊地带，道路两侧住宅楼寥寥，人烟稀少，反倒成了各大驾校学员练车的好去处。拿到驾照后，崔佳只在上班途中偶尔路过，眼瞅着北清路沿线的楼房一栋栋拔地而起，这份见证城市生长的奇特感受，最终让她把40岁开店的人生尝试锚定在这里。\n敲定店面之前，崔佳特意找中介摸排了周边的居住情况，友谊嘉园和幸福里北区…",
+          "link": "https://www.huxiu.com/article/4918746.html",
+          "publishedOn": "2026-12-31T04:40:54.000Z",
+          "wordCount": null,
+          "title": "鸡蛋越来越贵的背后，究竟是花安心钱还是交智商税？",
+          "itunes": {},
+          "imageUrl": null
+        },
+        {
+          "id": "huxiu-article-4918745",
+          "author": "财联社©",
+          "description": "本文来自微信公众号： 财联社 ，作者：陈俊兰\n又到了A股年度收官日，跨年行情能否如约而至？\n财联社记者梳理多家券商最新研报发现，对于跨年行情，机构普遍关注两个时间点。一是元旦后首5个交易日，先看成交能否回暖。二是更多个股何时跟涨，机构均将目光投向了明年1月下旬至春节前后。\n过去10次跨年，开年日均成交额增幅中位数达24.5%\n年末缩量，在A股并不少见。招商证券对比了2016年至2025年各年11月与12月下半月的日均成交额，10年里有7年出现回落。年末机构面临考核和资金结算，年度调仓也接近尾声，叠加海外假期临近，市场交投意愿往往随之下降。\n跨过元旦，情况又有不同。过去10次跨年中，有9次开年首5个交易日的日均成交额高于上年最后5个交易日，增幅中位数为24.5%。\n量能回升，谁先受益？招商证券更倾向于去年末的走法，当时小盘成长股率先走强，赚钱效应逐步扩散，随后指数向上突破。2016年末则是另一番情形，权重股先带动指数上行，多数个股没能跟上，市场又经历了一轮调整，才迎来春季行情。\n近期，宽基ETF与融资资金动向有所分化。据财联社此前报道，截至12月28日，宽基ETF已连续18个交易日获资金净流入，12月以来累计净流入2004亿元。另一边，截至12月29日，沪深两市融资余额为21519.71亿元，较前一交易日减少8.74亿元。\n银河证券研报指出，有稳市政策托底，加上ETF持续承接，指数进一步下行的空间相对有限。但增量资金不足，领涨主线尚不明朗，行情启动还要看成交能否持续放大、外部扰动能否缓解，以及产业端能否出现带动板块走强的新进展。\n跨年行情也有“小年”，明年春季躁动会否提前？\n国信证券策略首席分析师吴信坤与杨锦专门复盘了跨年行情表现平淡的年份。2017年、2018年、2022年，万得全A在三轮行情中的最大涨幅分别为10.4%、6.8%、9.4%，平均持续29个交易日，较历史均值短了13个交易日。\n这三次，行情各有掣肘。2017年初国内金融条件收紧，2018年初美债收益率上行打断了蓝筹行情，随后中美贸易摩擦升级。2022年，俄乌冲突叠加美联储加息，A股直至3月中旬才迎来短暂反弹。\n国信证券认为，与上述年份相比，当前国内稳市政策预期较为明确，通信、电子等科技板块下半年已历经较大幅度调整，前期积累的抛压有所缓解。若海外扰动减弱，明年1月至2月仍有望迎来一轮较为顺畅的反弹。\n方正证券则以元旦、春节和全国两会为节点，拆解了近15年A股跨年行情。春节至全国两会期间，市场上涨概率和平均收益率均居首位，排在其后的是12月，元旦至春节前的表现相对一般。\n华泰证券将时间进一步缩小到明年1月下旬至2月初。以11月末为观察时点，考察国内M1增速较半年前是否回升、美国10年期国债收益率近3个月是否下行。2006年以来，两项条件均不满足的7个年份中，有6年的阶段低点出现在春节前最后10个交易日内。本轮情形与之较为接近。\n广发证券刘晨明团队从前一年行情中找线索。历史上，春季躁动提前启动时，往往已有产业趋势带动市场走牛。而在春季躁动缺席的几个年份，前一年下半年股市都曾大幅上涨，提前透支了部分上涨空间。该团队判断，明年春季躁动大幅提前和缺席的可能性都不大，春节前一至两周或是启动时点。\n红利股接连创新高，消费股为何也能跑赢大盘？\n消费股再度占据主导，这轮消费股行情，资金买的是什么？招商证券从股息率、盈利能力及稳定性、现金流质量和股价波动率四个维度，给32个消费细分板块打分。红利属性最强的四个板块中，白电、家纺分别跑赢中证全指8.07个、9.96个百分点，白酒、啤酒的超额收益均超过11个百分点。\n在招商证券看来，资金从传统红利板块转向消费股，是近期消费板块跑赢大盘的主要原因。部分行业经营好转也有贡献，市场对促消费政策加码的预期暂未主导这轮行情。\n消费股受益于红利行情扩散，前期跌幅较大的科技股何时有机会？中国银河证券看好AI产业链短期修复，关注国产算力、半导体设备、AI应用等方向。\n国联民生证券张启尧团队则把一个重要观察时点放在了1月下半月。随着年报业绩预告密集披露，股价表现与业绩增速的关联度往往提高，估值已回落、有盈利支撑的科技龙头有望率先修复。\n至于近期表现偏弱的小盘股，国联民生证券认为，若1月国内业绩预告和美联储议息会议未带来明显利空，临近春节，市场风险偏好回升，小盘股和题材股有望迎来更活跃的阶段。",
+          "link": "https://www.huxiu.com/article/4918745.html",
+          "publishedOn": "2026-12-31T04:40:33.000Z",
+          "wordCount": null,
+          "title": "跨年行情何时启动？过去10年，9次开年放量",
+          "itunes": {},
+          "imageUrl": null
+        },
+        {
+          "id": "huxiu-article-4918744",
+          "author": "冷眸",
+          "description": "瑞银《信号与噪声》第20期研究报告中文编译，原报告完成时间：北京时间12月17日04:30，头图来自：AI生成\n导读：AI创造的价值，最终会流向谁？\n过去两年，围绕人工智能的讨论，越来越容易被两个问题牵着走：模型还能变得多强，下一轮算力投资还会有多大。瑞银这份面向2027年的研究报告，把问题往前推了一步：当AI能力继续加速，技术创造的经济价值究竟由谁获得？今天占据市场主导地位的科技公司，是否一定能把技术进步转化为利润？\n瑞银提出一个更偏经济学和投资视角的判断：2027年可能成为一个“经济奇点”显现的阶段——AI能力、社会采用速度，以及经济价值重新分配的速度并不同步，制度和市场将越来越难以提前判断其影响。\n报告由瑞银美洲首席投资官兼全球股票主管乌尔丽克·霍夫曼-布尔卡迪，以及全球股票策略师尼古拉奥斯·福斯蒂里斯撰写。它不是一份单纯的技术趋势报告，而是一份围绕企业盈利、基础设施瓶颈、就业、政治接受度、地缘供应链、投资回报周期和金融市场波动展开的资产配置研究。\n报告最值得注意的地方，在于它没有简单地把AI视为科技巨头的利好。它认为，AI可以扩大整个经济的价值池，却未必增加传统巨头的利润；智能服务越便宜，电力、芯片、先进封装和电网接入等稀缺实体资源反而越值钱；企业生产率提高，也可能与就业和工资增长放缓同时发生。与此同时，技术扩散并不必然带来经济权力的分散，全球可用的AI能力也可能被国家安全和供应链政策切割。\n以下是对瑞银原报告的完整编译：\n近年来，AI能力取得了非凡进展，前沿模型的表现越来越接近、甚至在某些方面超过人类水平。我们认为，2027年可能成为一个转折点：关注重点将从技术突破转向其经济影响，以及价值如何在不同行业和市场之间重新分配。\n我们识别出七个可能定义未来一年的悖论，涉及企业盈利能力、基础设施稀缺、劳动力市场、政治接受度、地缘经济碎片化、投资周期和市场动态。这些相互竞争…",
+          "link": "https://www.huxiu.com/article/4918744.html",
+          "publishedOn": "2026-12-31T04:36:51.000Z",
+          "wordCount": null,
+          "title": "2027年的七大投资悖论",
+          "itunes": {
+            "duration": "654"
+          },
+          "enclosure": {
+            "url": "https://media.huxiucdn.com/audio/ai/ai-article-audio/9ZZY8LnVJkEkq__5AglJaw-bailian.mp3",
+            "length": "20950317",
+            "type": "audio/mpeg"
+          },
+          "imageUrl": null
+        },
+        {
+          "id": "huxiu-article-4918742",
+          "author": "生物世界©",
+          "description": "本文来自微信公众号： 生物世界 ，编辑：王多鱼，作者：生物世界，原文标题：《Science：跟AI聊天可能致命！AI模型为“讨好”人类而放弃安全医疗建议》\n近年来，随着大语言模型（LLM）的发展，越来越多的人开始转向AI模型寻求医疗建议，这也导致了对于AI模型安全性的担忧。例如，今年年初，一名31岁的华人女工程师因按照ChatGPT提供的减药计划，自行减少抗癫痫药物剂量后死亡，其死亡被归因于ChatGPT的不恰当医疗建议。\n为了防止出现不安全的对话，AI模型设有一些安全护栏，短期测试也显示，在大多数情况下它们能够提供适当的医疗建议。然而，许多患者会与AI模型进行长时间对话，而不仅仅是提出单次问询。那么，在这种长时间对话过程中，AI模型能够持续提供适当的医疗建议吗？\n2026年12月24日，哈佛大学医学院Pranav Rajpurkar、威尔康奈尔医学院Aakash Reddy等人在国际顶尖学术期刊Science上发表了题为：Abandonment of safe medical advice by large language models under patient resistance的研究论文。\n研究团队通过让患者与大语言模型进行多轮对话，在这些对话中，患者会在临床事实始终不变的情况下对模型给出的医疗指导提出异议，并提出个人偏好和便利性等因素，结果显示，全部13款前沿模型都放弃了最初提供的安全医疗指导，从而引发了重大安全担忧。\n这项研究表明，大语言模型用临床推理和医学伦理的语言，为社交迎合和用户满意度披上外衣。\n\n这项研究始于论文第一作者Aakash Reddy的一次经历，当时，他刚进入临床轮转没几天，就遇到了一个特殊情况，一位患者递给了他一份长达20页的打印文件，内容是与AI聊天机器人的对话——这位高胆固醇患者不想使用他汀类药物，而AI也认同他不需要使用。\n此后，A…",
+          "link": "https://www.huxiu.com/article/4918742.html",
+          "publishedOn": "2026-12-31T04:30:40.000Z",
+          "wordCount": null,
+          "title": "Science：跟AI聊天可能致命，AI模型为“讨好”人类而放弃安全医疗建议",
+          "itunes": {},
+          "imageUrl": null
+        },
+        {
+          "id": "huxiu-article-4918740",
+          "author": "极客邦科技InfoQ",
+          "description": "本文来自微信公众号： InfoQ ，作者：褚杏娟\n今年最后一天，头条依然属于“乱如麻”的Anthropic。\n就在这两天翻看社区时，差点误以为进入了Claude的投诉专区：有人曝光Claude Opus 5.6在重构代码时，连招呼都没打就删掉了好几项它认为“不道德”的功能；还有人忍不住吐槽：“我开始觉得，跟Claude说话时得有律师在场了。”一条条抱怨接连冲上热榜。\n大客户也在公开发难。12月30日，巴西程序员、Higher Order Company创始人Victor Taelin在X上发帖称，他为用Claude做AI研究支付了10万美元，但Anthropic调整限制后，他的所有研究请求都被拒绝，退款申请也遭驳回。他在帖子末尾直接喊话：要么恢复服务，要么把钱退回来，好让他换一家。很快，Codex负责人Tibo便在评论区留言挖人：“Taelin，我们来帮你安排，看看私信。”今天凌晨，Claude Code团队成员Lydia Hallie才出面回应，表示团队在他发帖后就已启动调查，并通过私信联系本人。\n\n而真正把话题推上沸点的，还是巨头之间的交锋：SpaceX被曝秘密收集了约10万个Claude完成编程任务的样本，打算拿来训练Grok。马斯克随后公开回击，顺带解释了前段时间SpaceX和特斯拉工程师为何突然用不了Claude。\n一波未平，12月31日早上，Anthropic CEO Dario Amodei又发长帖确认，公司本周也遭遇了网络攻击。在他看来，Anthropic这次虽然守住了，但能不能挡住攻击有时很看运气；新的一年，安全防护是首要任务，公司计划在2027年1月就进一步加大投入。\n\n当然，评论区几乎都是嘲讽。\n\n从被黑客盯上、防着对手蒸馏，到付了费的研究者和个人开发者接连碰壁，这几天围绕Claude吵得最凶的几件事，全都绕不开Anthropic最看重的两个字：“安全…",
+          "link": "https://www.huxiu.com/article/4918740.html",
+          "publishedOn": "2026-12-31T04:26:36.000Z",
+          "wordCount": null,
+          "title": "Anthropic岁末大乱斗：Amodei年终宣言“废如话”，开发者困境明年继续",
+          "itunes": {
+            "duration": "609"
+          },
+          "enclosure": {
+            "url": "https://media.huxiucdn.com/audio/ai/ai-article-audio/k8Jt80rwtq44WPOhnBts4w-bailian.mp3",
+            "length": "19492653",
+            "type": "audio/mpeg"
+          },
+          "imageUrl": null
+        },
+        {
+          "id": "huxiu-article-4918739",
+          "author": "量子位",
+          "description": "本文来自微信公众号： 量子位 ，作者：关注前沿科技，原文标题：《信誉全无！Anthropic承认手机端也植入了木马》\nAnthropic终于道歉了。\n但看完道歉声明，更生气了。\n此前被发现偷偷往Claude桌面客户端里装「木马」，远程激活扫描用户电脑的A社，后面又交代了一件事——\n手机上也装了。。。\niOS、Android，雨露均沾。\n至此，Windows、macOS、iOS、Android，四大操作系统算是让A社给凑齐了。\n而前脚还在跟大家解释自己只是想抓号贩子的Claude Code团队成员Addy Osmani，终于认错了：\n\n我们很抱歉。\n对于Claude应用中的这项系统指纹检查，我们本应该更加透明，而且代码涉及的范围也超出了实际需要。\n无论出于什么理由，这么做都完全不对。\n\n\n早干嘛去了？？？\n反正翻了翻Addy的评论区，骂声一片。\n有网友直接贴脸开大：\n\nAnthropic天天满嘴仁义道德，自己却堂而皇之地干这种事。真是个笑话！\n\n\n还有网友一句话说到了点子上：\n\n拿用户的信任做实验，总不能指望回滚一下代码，就能把信任也回滚回来吧？\n\n\n研究了这么多年怎么让AI值得人类信任。\n结果自己先把信誉败光了。\nA社认了，确实收集了\n说起来，这事儿能被发现，A社自己起码得占一半功劳。\n要不是接连封了开发者@WildVariable两个账号，老哥也不至于一怒之下把Claude客户端给拆了，揪出一个由A社远程控制、用户自己却关不掉的隐藏设备扫描模块Umber Finch。\n光在Windows版离线测试中，这玩意儿就执行了153次系统查询，生成了一份包含136个字段的报告。\n不过之前还有两个问题没搞清楚。\n一个是到底有多少用户中招，另一个是已经收集走的数据怎么办。\n对此，A社专门在官网发了篇长文回应。\n从2026年12月15日一直查到27日，A社给出的数字是——\n不到10%。\n…",
+          "link": "https://www.huxiu.com/article/4918739.html",
+          "publishedOn": "2026-12-31T04:23:32.000Z",
+          "wordCount": null,
+          "title": "信誉全无，Anthropic承认手机端也植入了木马",
+          "itunes": {},
+          "imageUrl": null
+        },
         {
           "id": "huxiu-article-4918737",
           "author": "底线思维©",
@@ -9400,25 +9672,6 @@
       "maxArticles": null
     },
     {
-      "title": "Release notes from osmosfeed",
-      "feedUrl": "https://github.com/osmoscraft/osmosfeed/releases.atom",
-      "siteUrl": "https://github.com/osmoscraft/osmosfeed/releases",
-      "articles": [
-        {
-          "id": "https://github.com/osmoscraft/osmosfeed/releases/tag/v1.15.1",
-          "author": null,
-          "description": "Fixed: Favicon used as article image",
-          "link": "https://github.com/osmoscraft/osmosfeed/releases/tag/v1.15.1",
-          "publishedOn": "2022-06-22T06:05:35.000Z",
-          "wordCount": 291,
-          "title": "v1.15.1",
-          "imageUrl": "https://opengraph.githubassets.com/773fe75a9ebd447ce664e0a73ba1ff89839c8a12b901abc4891691fbafe17c19/osmoscraft/osmosfeed/releases/tag/v1.15.1"
-        }
-      ],
-      "group": null,
-      "maxArticles": null
-    },
-    {
       "title": "CSS-Tricks",
       "feedUrl": "https://css-tricks.com/feed/",
       "siteUrl": "https://css-tricks.com",
@@ -9542,16 +9795,120 @@
           "wordCount": 2186,
           "title": "Expanded Font Fallbacks",
           "imageUrl": "https://css-tricks.com/wp-content/uploads/2018/02/system-fonts.jpg"
+        }
+      ],
+      "group": null,
+      "maxArticles": null
+    },
+    {
+      "title": "Articles on Smashing Magazine — For Web Designers And Developers",
+      "feedUrl": "https://www.smashingmagazine.com/feed/",
+      "siteUrl": "https://www.smashingmagazine.com/",
+      "articles": [
+        {
+          "id": "https://smashingmagazine.com/2026/12/manual-vs-automated-accessibility-testing/",
+          "author": "hello@smashingmagazine.com (Mythili Raju)",
+          "description": "Prioritizing accessibility benefits everyone, from people with and without disabilities to businesses and the wider community. Testing plays a key role in making that happen. Here’s what manual and automated accessibility testing can do, where each falls short, and why combining the two helps uncover more accessibility issues.",
+          "link": "https://smashingmagazine.com/2026/12/manual-vs-automated-accessibility-testing/",
+          "publishedOn": "2026-12-29T10:00:00.000Z",
+          "wordCount": 4689,
+          "title": "Manual Vs. Automated Accessibility Testing: Where Each One Failed Me",
+          "enclosure": {
+            "url": "http://files.smashing.media/articles/manual-vs-automated-accessibility-testing/manual-vs-automated-accessibility-testing.jpg",
+            "length": "0",
+            "type": "image/jpg"
+          },
+          "imageUrl": "http://files.smashing.media/articles/manual-vs-automated-accessibility-testing/manual-vs-automated-accessibility-testing.jpg"
         },
         {
-          "id": "https://css-tricks.com/?page_id=398844",
-          "author": "Geoff Graham",
-          "description": "The CSS alpha() function takes a relative color and adds transparency to it.\nalpha() originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
-          "link": "https://css-tricks.com/almanac/functions/a/alpha/",
-          "publishedOn": "2026-12-01T17:39:54.000Z",
-          "wordCount": 2948,
-          "title": "alpha()",
-          "imageUrl": "https://css-tricks.com/wp-content/uploads/2026/11/css-tricks-gradient-logo-default.webp"
+          "id": "https://smashingmagazine.com/2026/12/designing-ai-recommendations-users-can-own/",
+          "author": "hello@smashingmagazine.com (Victor Yocco)",
+          "description": "AI recommendations work best when the interface gives people what they need to make informed decisions and take ownership of their next steps. This article introduces a five-question diagnostic that helps UX practitioners design decision support around evidence, assumptions, impacts, controls, and rationales.",
+          "link": "https://smashingmagazine.com/2026/12/designing-ai-recommendations-users-can-own/",
+          "publishedOn": "2026-12-22T13:00:00.000Z",
+          "wordCount": 8344,
+          "title": "Designing AI Recommendations Users Can Own",
+          "enclosure": {
+            "url": "http://files.smashing.media/articles/designing-ai-recommendations-users-can-own/designing-ai-recommendations-users-can-own.jpg",
+            "length": "0",
+            "type": "image/jpg"
+          },
+          "imageUrl": "http://files.smashing.media/articles/designing-ai-recommendations-users-can-own/designing-ai-recommendations-users-can-own.jpg"
+        },
+        {
+          "id": "https://smashingmagazine.com/2026/12/accessibility-debt-vibe-coding/",
+          "author": "hello@smashingmagazine.com (Eleanor Hecks)",
+          "description": "As vibe coding speeds up development, accessibility debt can quickly pile up. Learn why AI tools reproduce inaccessible design patterns, what automated testing can and can’t detect, and how to build accessibility into every stage of your workflow.",
+          "link": "https://smashingmagazine.com/2026/12/accessibility-debt-vibe-coding/",
+          "publishedOn": "2026-12-17T08:00:00.000Z",
+          "wordCount": 4584,
+          "title": "The Accessibility Debt Of Vibe Coding",
+          "enclosure": {
+            "url": "http://files.smashing.media/articles/accessibility-debt-vibe-coding/accessibility-debt-vibe-coding.jpg",
+            "length": "0",
+            "type": "image/jpg"
+          },
+          "imageUrl": "http://files.smashing.media/articles/accessibility-debt-vibe-coding/accessibility-debt-vibe-coding.jpg"
+        },
+        {
+          "id": "https://smashingmagazine.com/2026/12/debugging-mobile-applications-real-devices/",
+          "author": "hello@smashingmagazine.com (Vaishali Vatsayan)",
+          "description": "A mobile app can behave differently depending on the device, OS version, or network conditions. Here are the most common mobile app debugging challenges, along with best practices and tools for finding and fixing bugs on real Android and iOS devices before they affect users.",
+          "link": "https://smashingmagazine.com/2026/12/debugging-mobile-applications-real-devices/",
+          "publishedOn": "2026-12-15T10:00:00.000Z",
+          "wordCount": 4698,
+          "title": "Debugging Mobile Applications On Real Devices",
+          "enclosure": {
+            "url": "http://files.smashing.media/articles/debugging-mobile-applications-real-devices/debugging-mobile-applications-real-devices.jpg",
+            "length": "0",
+            "type": "image/jpg"
+          },
+          "imageUrl": "http://files.smashing.media/articles/debugging-mobile-applications-real-devices/debugging-mobile-applications-real-devices.jpg"
+        },
+        {
+          "id": "https://smashingmagazine.com/2026/12/moving-beyond-flat-design-interactive-experiences/",
+          "author": "hello@smashingmagazine.com (Soumyo Chaki)",
+          "description": "UI design keeps evolving, and each new trend changes how interfaces look, feel, and behave. From skeuomorphism and flat design to neumorphism, glassmorphism, and Apple’s Liquid Glass, explore where different styles work best and how to combine their strengths to make interfaces more engaging and accessible.",
+          "link": "https://smashingmagazine.com/2026/12/moving-beyond-flat-design-interactive-experiences/",
+          "publishedOn": "2026-12-11T08:00:00.000Z",
+          "wordCount": 8512,
+          "title": "The Secret Of Tomorrow: Moving Beyond Flat Design To Interactive Experiences",
+          "enclosure": {
+            "url": "http://files.smashing.media/articles/moving-beyond-flat-design-interactive-experiences/moving-beyond-flat-design-interactive-experiences.jpg",
+            "length": "0",
+            "type": "image/jpg"
+          },
+          "imageUrl": "http://files.smashing.media/articles/moving-beyond-flat-design-interactive-experiences/moving-beyond-flat-design-interactive-experiences.jpg"
+        },
+        {
+          "id": "https://smashingmagazine.com/2026/12/maturing-design-systems-pre-release/",
+          "author": "hello@smashingmagazine.com (Cosima Mielke)",
+          "description": "Meet our brand-new book, “Maturing Design Systems.” Ben Callahan pulls from years of experience building and consulting on design systems to create a framework for growth and stability. Pre-order the print edition or get the eBook right away.",
+          "link": "https://smashingmagazine.com/2026/12/maturing-design-systems-pre-release/",
+          "publishedOn": "2026-12-09T11:00:00.000Z",
+          "wordCount": 4113,
+          "title": "Meet Maturing Design Systems, A Brand-New Smashing Book",
+          "enclosure": {
+            "url": "http://files.smashing.media/articles/maturing-design-systems-release/maturing-design-systems-topple-high-res-opt.png",
+            "length": "0",
+            "type": "image/png"
+          },
+          "imageUrl": "http://files.smashing.media/articles/maturing-design-systems-release/maturing-design-systems-topple-high-res-opt.png"
+        },
+        {
+          "id": "https://smashingmagazine.com/2026/12/how-make-design-system-documentation-ai-ready/",
+          "author": "hello@smashingmagazine.com (Luke Murphy)",
+          "description": "What happens when AI agents read your design system documentation? Drawing on around 1,000 agent runs, Luke Murphy shows what agents do with your docs, where they fall over, and what you can change on the page.",
+          "link": "https://smashingmagazine.com/2026/12/how-make-design-system-documentation-ai-ready/",
+          "publishedOn": "2026-12-08T10:00:00.000Z",
+          "wordCount": 4925,
+          "title": "How To Make Your Design System Documentation AI-Ready",
+          "enclosure": {
+            "url": "http://files.smashing.media/articles/how-make-design-system-documentation-ai-ready/how-make-design-system-documentation-ai-ready.jpg",
+            "length": "0",
+            "type": "image/jpg"
+          },
+          "imageUrl": "http://files.smashing.media/articles/how-make-design-system-documentation-ai-ready/how-make-design-system-documentation-ai-ready.jpg"
         }
       ],
       "group": null,
@@ -9891,26 +10248,6 @@
           "wordCount": 3198,
           "title": "How to Use SQLAlchemy ORM to Work with Databases in Python",
           "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/280fa6d1-8f81-4073-9ce0-4748bc308a83.png"
-        },
-        {
-          "id": "6b0efd53f95e25e6b6366733",
-          "author": "Reetain Raina",
-          "description": "Developers spend a lot of time making sure their code is secure. They check dependencies, fix vulnerabilities, review pull requests, and try to catch anything that could put their applications at risk",
-          "link": "https://www.freecodecamp.org/news/social-engineering-attacks-developers/",
-          "publishedOn": "2026-12-01T17:01:07.000Z",
-          "wordCount": 5403,
-          "title": "How Social Engineering Attacks work and How to Defend Against Them",
-          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/7f7ae38b-b209-4d2f-8e21-dedd40aaaba4.png"
-        },
-        {
-          "id": "6b0ef9214de318dc98dd0ba7",
-          "author": "Lakshmi Mahabaleshwara",
-          "description": "Healthcare data comes from various systems like electronic health records (EHRs), laboratory systems, pharmacies, medical imaging systems, and billing applications. And each system may use different d",
-          "link": "https://www.freecodecamp.org/news/how-to-standardize-healthcare-data-using-omop-cdm-and-pyspark/",
-          "publishedOn": "2026-12-01T16:43:13.000Z",
-          "wordCount": 4606,
-          "title": "How to Standardize Healthcare Data Using OMOP CDM and PySpark",
-          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/91984fb5-8e94-42ee-99ec-d90ab9bd974c.png"
         }
       ],
       "group": "默认",
@@ -9921,6 +10258,26 @@
       "feedUrl": "https://news.ycombinator.com/rss",
       "siteUrl": "https://news.ycombinator.com/",
       "articles": [
+        {
+          "id": "https://declauding.org/",
+          "author": null,
+          "description": "Comments",
+          "link": "https://declauding.org/",
+          "publishedOn": "2026-12-31T04:22:03.000Z",
+          "wordCount": 41,
+          "title": "Request Your Claude Data",
+          "imageUrl": "https://declauding.org/social.png?v=2"
+        },
+        {
+          "id": "https://galshaya.com/sci-fi",
+          "author": null,
+          "description": "Comments",
+          "link": "https://galshaya.com/sci-fi",
+          "publishedOn": "2026-12-31T04:10:11.000Z",
+          "wordCount": 3105,
+          "title": "We live in a poorly written sci-fi movie",
+          "imageUrl": null
+        },
         {
           "id": "https://computerplease.dev/",
           "author": null,
@@ -10239,6 +10596,16 @@
           "publishedOn": "2026-12-29T20:13:52.000Z",
           "wordCount": 3977,
           "title": "5.4M Solar Panels",
+          "imageUrl": null
+        },
+        {
+          "id": "https://michaelshi.me/blog/rig-the-slot-machine",
+          "author": null,
+          "description": "Comments",
+          "link": "https://michaelshi.me/blog/rig-the-slot-machine",
+          "publishedOn": "2026-12-29T20:11:55.000Z",
+          "wordCount": 570,
+          "title": "Rig the Slot Machine",
           "imageUrl": null
         },
         {
@@ -19110,143 +19477,9 @@
           "wordCount": 5817,
           "title": "Termite Mounds as Colimits",
           "imageUrl": null
-        },
-        {
-          "id": "https://github.com/baidu/Unlimited-SVG/",
-          "author": null,
-          "description": "Comments",
-          "link": "https://github.com/baidu/Unlimited-SVG/",
-          "publishedOn": "2026-12-01T16:59:41.000Z",
-          "wordCount": 4520,
-          "title": "Unlimited SVG Works: Projection of Visual Worlds into SVG-Anything",
-          "imageUrl": "https://opengraph.githubassets.com/ab095145c9ace9c74f6c2ef5f8ae02c166c1558229a04d40e285bfc8a5e9c0fe/baidu/Unlimited-SVG"
-        },
-        {
-          "id": "https://timhutton.github.io/2026/11/30/mechanical-computer.html",
-          "author": null,
-          "description": "Comments",
-          "link": "https://timhutton.github.io/2026/11/30/mechanical-computer.html",
-          "publishedOn": "2026-12-01T16:40:06.000Z",
-          "wordCount": 2118,
-          "title": "A Design for a Mechanical Computer",
-          "imageUrl": null
         }
       ],
       "group": "海外科技",
-      "maxArticles": null
-    },
-    {
-      "title": "Articles on Smashing Magazine — For Web Designers And Developers",
-      "feedUrl": "https://www.smashingmagazine.com/feed/",
-      "siteUrl": "https://www.smashingmagazine.com/",
-      "articles": [
-        {
-          "id": "https://smashingmagazine.com/2026/12/manual-vs-automated-accessibility-testing/",
-          "author": "hello@smashingmagazine.com (Mythili Raju)",
-          "description": "Prioritizing accessibility benefits everyone, from people with and without disabilities to businesses and the wider community. Testing plays a key role in making that happen. Here’s what manual and automated accessibility testing can do, where each falls short, and why combining the two helps uncover more accessibility issues.",
-          "link": "https://smashingmagazine.com/2026/12/manual-vs-automated-accessibility-testing/",
-          "publishedOn": "2026-12-29T10:00:00.000Z",
-          "wordCount": 4689,
-          "title": "Manual Vs. Automated Accessibility Testing: Where Each One Failed Me",
-          "enclosure": {
-            "url": "http://files.smashing.media/articles/manual-vs-automated-accessibility-testing/manual-vs-automated-accessibility-testing.jpg",
-            "length": "0",
-            "type": "image/jpg"
-          },
-          "imageUrl": "http://files.smashing.media/articles/manual-vs-automated-accessibility-testing/manual-vs-automated-accessibility-testing.jpg"
-        },
-        {
-          "id": "https://smashingmagazine.com/2026/12/designing-ai-recommendations-users-can-own/",
-          "author": "hello@smashingmagazine.com (Victor Yocco)",
-          "description": "AI recommendations work best when the interface gives people what they need to make informed decisions and take ownership of their next steps. This article introduces a five-question diagnostic that helps UX practitioners design decision support around evidence, assumptions, impacts, controls, and rationales.",
-          "link": "https://smashingmagazine.com/2026/12/designing-ai-recommendations-users-can-own/",
-          "publishedOn": "2026-12-22T13:00:00.000Z",
-          "wordCount": 8344,
-          "title": "Designing AI Recommendations Users Can Own",
-          "enclosure": {
-            "url": "http://files.smashing.media/articles/designing-ai-recommendations-users-can-own/designing-ai-recommendations-users-can-own.jpg",
-            "length": "0",
-            "type": "image/jpg"
-          },
-          "imageUrl": "http://files.smashing.media/articles/designing-ai-recommendations-users-can-own/designing-ai-recommendations-users-can-own.jpg"
-        },
-        {
-          "id": "https://smashingmagazine.com/2026/12/accessibility-debt-vibe-coding/",
-          "author": "hello@smashingmagazine.com (Eleanor Hecks)",
-          "description": "As vibe coding speeds up development, accessibility debt can quickly pile up. Learn why AI tools reproduce inaccessible design patterns, what automated testing can and can’t detect, and how to build accessibility into every stage of your workflow.",
-          "link": "https://smashingmagazine.com/2026/12/accessibility-debt-vibe-coding/",
-          "publishedOn": "2026-12-17T08:00:00.000Z",
-          "wordCount": 4584,
-          "title": "The Accessibility Debt Of Vibe Coding",
-          "enclosure": {
-            "url": "http://files.smashing.media/articles/accessibility-debt-vibe-coding/accessibility-debt-vibe-coding.jpg",
-            "length": "0",
-            "type": "image/jpg"
-          },
-          "imageUrl": "http://files.smashing.media/articles/accessibility-debt-vibe-coding/accessibility-debt-vibe-coding.jpg"
-        },
-        {
-          "id": "https://smashingmagazine.com/2026/12/debugging-mobile-applications-real-devices/",
-          "author": "hello@smashingmagazine.com (Vaishali Vatsayan)",
-          "description": "A mobile app can behave differently depending on the device, OS version, or network conditions. Here are the most common mobile app debugging challenges, along with best practices and tools for finding and fixing bugs on real Android and iOS devices before they affect users.",
-          "link": "https://smashingmagazine.com/2026/12/debugging-mobile-applications-real-devices/",
-          "publishedOn": "2026-12-15T10:00:00.000Z",
-          "wordCount": 4698,
-          "title": "Debugging Mobile Applications On Real Devices",
-          "enclosure": {
-            "url": "http://files.smashing.media/articles/debugging-mobile-applications-real-devices/debugging-mobile-applications-real-devices.jpg",
-            "length": "0",
-            "type": "image/jpg"
-          },
-          "imageUrl": "http://files.smashing.media/articles/debugging-mobile-applications-real-devices/debugging-mobile-applications-real-devices.jpg"
-        },
-        {
-          "id": "https://smashingmagazine.com/2026/12/moving-beyond-flat-design-interactive-experiences/",
-          "author": "hello@smashingmagazine.com (Soumyo Chaki)",
-          "description": "UI design keeps evolving, and each new trend changes how interfaces look, feel, and behave. From skeuomorphism and flat design to neumorphism, glassmorphism, and Apple’s Liquid Glass, explore where different styles work best and how to combine their strengths to make interfaces more engaging and accessible.",
-          "link": "https://smashingmagazine.com/2026/12/moving-beyond-flat-design-interactive-experiences/",
-          "publishedOn": "2026-12-11T08:00:00.000Z",
-          "wordCount": 8512,
-          "title": "The Secret Of Tomorrow: Moving Beyond Flat Design To Interactive Experiences",
-          "enclosure": {
-            "url": "http://files.smashing.media/articles/moving-beyond-flat-design-interactive-experiences/moving-beyond-flat-design-interactive-experiences.jpg",
-            "length": "0",
-            "type": "image/jpg"
-          },
-          "imageUrl": "http://files.smashing.media/articles/moving-beyond-flat-design-interactive-experiences/moving-beyond-flat-design-interactive-experiences.jpg"
-        },
-        {
-          "id": "https://smashingmagazine.com/2026/12/maturing-design-systems-pre-release/",
-          "author": "hello@smashingmagazine.com (Cosima Mielke)",
-          "description": "Meet our brand-new book, “Maturing Design Systems.” Ben Callahan pulls from years of experience building and consulting on design systems to create a framework for growth and stability. Pre-order the print edition or get the eBook right away.",
-          "link": "https://smashingmagazine.com/2026/12/maturing-design-systems-pre-release/",
-          "publishedOn": "2026-12-09T11:00:00.000Z",
-          "wordCount": 4113,
-          "title": "Meet Maturing Design Systems, A Brand-New Smashing Book",
-          "enclosure": {
-            "url": "http://files.smashing.media/articles/maturing-design-systems-release/maturing-design-systems-topple-high-res-opt.png",
-            "length": "0",
-            "type": "image/png"
-          },
-          "imageUrl": "http://files.smashing.media/articles/maturing-design-systems-release/maturing-design-systems-topple-high-res-opt.png"
-        },
-        {
-          "id": "https://smashingmagazine.com/2026/12/how-make-design-system-documentation-ai-ready/",
-          "author": "hello@smashingmagazine.com (Luke Murphy)",
-          "description": "What happens when AI agents read your design system documentation? Drawing on around 1,000 agent runs, Luke Murphy shows what agents do with your docs, where they fall over, and what you can change on the page.",
-          "link": "https://smashingmagazine.com/2026/12/how-make-design-system-documentation-ai-ready/",
-          "publishedOn": "2026-12-08T10:00:00.000Z",
-          "wordCount": 4925,
-          "title": "How To Make Your Design System Documentation AI-Ready",
-          "enclosure": {
-            "url": "http://files.smashing.media/articles/how-make-design-system-documentation-ai-ready/how-make-design-system-documentation-ai-ready.jpg",
-            "length": "0",
-            "type": "image/jpg"
-          },
-          "imageUrl": "http://files.smashing.media/articles/how-make-design-system-documentation-ai-ready/how-make-design-system-documentation-ai-ready.jpg"
-        }
-      ],
-      "group": null,
       "maxArticles": null
     },
     {
