@@ -2,10 +2,143 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://egbert86cn-tom.github.io/News_feed-me/index.html</id>
     <title>osmos::feed</title>
-    <updated>2027-01-01T04:52:34.441Z</updated>
+    <updated>2027-01-01T06:04:42.456Z</updated>
     <generator>osmosfeed 1.18.1</generator>
     <link rel="alternate" href="https://egbert86cn-tom.github.io/News_feed-me/index.html"/>
     <link rel="self" href="https://egbert86cn-tom.github.io/News_feed-me/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[让写星链和星舰软件的人重写AI 技术栈，马斯克用C/C++ 跑通22万卡Grok5]]></title>
+        <id>https://www.huxiu.com/article/4919069.html</id>
+        <link href="https://www.huxiu.com/article/4919069.html"/>
+        <updated>2027-01-01T05:31:08.000Z</updated>
+        <summary type="html"><![CDATA[本文来自微信公众号： InfoQ ，作者：Tina，原文标题：《让写星链和星舰软件的人重写 AI 技术栈，马斯克用 C/C++ 跑通 22 万卡 Grok 5》
+北京时间2026年12月31日上午，埃隆·马斯克在X上宣布，由于新模型在特斯拉和SpaceX的多项真实工程基准测试中已经超过所有公开发布的前沿模型，原本准备以Grok 4.8名义发布的新模型，直接改名为Grok 5，并向部分受邀用户开放测试。
+
+随后，SpaceX旗下超级智能部门SpaceXSI（SpaceX Super Intelligence）正式公布了Grok 5的技术细节和测试成绩。在Artificial Analysis智能指数上，Grok 5从上一代Grok 4.7的34分跃升至60分，与Gemini 4 Neon处于同一水平，距离GPT-6.3 Astra仅差1分。在长程软件工程测试SWE-Marathon v1.2中，Grok 5则以85%的成绩超过了GPT-6.3 Astra的81.7%。
+
+如果只看榜单，Grok 5最大的新闻，或许就是掉队许久的马斯克终于追上了第一梯队。但结合马斯克此前在一次访谈中的披露，以及此次公开的技术细节，Grok 5背后还有一场颇为激进的软件工程改造。
+马斯克竟然找来了此前负责星链（Starlink）和星舰（Starship）软件的工程师，由他们牵头，从头重写了整套AI软件技术栈。
+过去大半年里，这支团队放弃了原有的JAX和SGLang，使用C/C++重写了大模型训练、强化学习和推理基础设施，甚至在推理的关键路径上彻底弃用了外部算子库和通信库，直接用CUDA和内联PTX编写底层代码。
+Grok 5是这套全新C++训练栈交出的第一份成绩单。在22万张英伟达GPU上，训练一个拥有1.8万亿参数、训练数据规模达100万亿Token的循环式Transformer模型，他们只用了…]]></summary>
+        <author>
+            <name>极客邦科技InfoQ</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[仅6年，从本科，到博士毕业]]></title>
+        <id>https://www.huxiu.com/article/4919067.html</id>
+        <link href="https://www.huxiu.com/article/4919067.html"/>
+        <updated>2027-01-01T05:30:30.000Z</updated>
+        <summary type="html"><![CDATA[本文来自微信公众号： 软科 ，作者：发现优质高等教育，原文标题：《仅6年！从本科，到博士毕业》
+从本科到博士，最短可以用几年完成？
+据《自然》报道，近日美国国家科学基金会（NSF）的一项新计划鼓励理工科学生在6年内取得本科和博士学位。这项名为“AccelPhD”的新试点计划，将向美国学术机构提供资金，帮助它们为STEM（科学、技术、工程和数学）学生教育提速。该机构称这将使毕业生更快地进入STEM就业市场，并指出美国教育体系“未能跟上STEM职业大势的变化”。
+在中国，也已经有大学开始尝试开辟更高效的博士培养路径，打通本科和博士阶段，培养年限最快缩短到6年-8年。12月初，中国科学技术大学决定推进本博贯通工程，并发布《本博贯通工程实施办法（试行）》，本博贯通工程通过整合本科、硕士、博士三个阶段的人才培养体系，构建连续贯通的全周期人才培养机制，为国家战略领域培育拔尖创新人才。
+据不完全统计，全国超20所知名高校大力推行本博贯通培养。天津大学试点最快6年完成本博连读，北京理工大学探索培养7年毕业的博士，福耀科技大学学生最快26岁获博士学位；哈尔滨工业大学顶尖创新人才班，探索6至7年内完成本博贯通人才培养的新路径……
+本博贯通模式推行下，拔尖人才培养再提速！
+直通博士的“快车”
+什么是本博贯通？通俗来说，它是一种“一体化长学制”培养模式，选拔有学术志向且有优秀潜质的本科生乃至高考生，在本科毕业后直接读博，跳过传统的硕士阶段，尽早开展尖子生培养。
+这一招生模式，原本只在临床医学等个别专业应用，近年来，本博贯通在越来越多高校和专业落地，成为高等教育领域的一大“热词”。
+目前，高校本博贯通试验班的选拔主要分为两种：一种是面向高考招生，一种是入学就读一段时间后再选拔。如武汉大学2024年开设的“雷军班”，首次招生计划选拔30人。其中，面向高考招生15人，在大一新生中选拔15人。
+那么，选拔…]]></summary>
+        <author>
+            <name>软科</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[肯尼亚2026年终总结：艰难]]></title>
+        <id>https://www.huxiu.com/article/4919065.html</id>
+        <link href="https://www.huxiu.com/article/4919065.html"/>
+        <updated>2027-01-01T05:23:50.000Z</updated>
+        <summary type="html"><![CDATA[本文来自微信公众号： 小聂说非洲 ，作者：聂少锐
+为了看窗外的烟花，我把灯关了。灯开着，玻璃窗上映着我自己的一张脸，很是妨碍我欣赏内罗毕的夜景。灯一关，我就不见了，满窗都是烟花。
+在内罗毕过年有个好处，一晚上可以跨两次年。五个小时以前，国内跨年，烟花璀璨。现在轮到自己了。远处的烟花被高楼挡了半截，升得高的，越过楼顶，才看得见一朵完整的。正可惜这一朵落了，那边又升起来一朵。看着看着，我竟也很有把握地觉得，过了今晚，日子总该好过一些了。今年，中国人开始从国内进口烟花，我想农历新年应该更热闹一些。
+人有时候很愿意拿一点希望麻醉自己。我也一样。可惜这麻药的药效，跟窗外璀璨的烟花一样短。这一年，在律所看了不少合同，深知“年底以前”这四个字的分量。多少人从年头盼到年尾，指望着年底以前收回一笔钱，好给另外一个同样等着这笔钱的人一个交代。如今，年底过去了。
+要我给肯尼亚的2026年做个总结，想来想去，只有两个字，艰难。
+我在东非待了十几年，斯瓦希里语学得很不像话，有个菜名倒是学了一次就记住了，叫Sukuma Wiki。内罗毕路边的菜摊上，卖菜的大姐把几片阔大的青菜叶子叠起来，卷得紧紧的，也不用砧板，一把小刀贴着手指头飞快地削，底下的盆子里就多了一堆细细的菜丝。买一点回去，拿洋葱、西红柿炒了，就着玉米面做的乌伽黎，一家人又对付了一顿。这个菜名，翻译得通俗一点，叫“把这个礼拜撑过去”。
+我翻了翻肯尼亚国家统计局2026年12月的物价表。跟一年前相比，物价涨了7.7%，食品和非酒精饮料涨了10.8%，交通涨了18.3%。再往下看，居然还有这把菜。连这把帮穷人撑过一个礼拜的青菜，也涨了19.9%。
+有些中国老板想不通，怎么刚发了工资没几天，肯尼亚员工又来预支工资了？2026年上调最低工资以后，内罗毕一个普通杂工的最低基本月薪，不含住房津贴，约一万八千先令。假如上下班各花五十先令，一个月上二十六天班…]]></summary>
+        <author>
+            <name>小聂说非洲©</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[给未来的自己]]></title>
+        <id>https://www.huxiu.com/article/4919063.html</id>
+        <link href="https://www.huxiu.com/article/4919063.html"/>
+        <updated>2027-01-01T05:14:38.000Z</updated>
+        <summary type="html"><![CDATA[本文来自微信公众号： 神经现实 ，作者：Shayla Love，编译：Birdie
+1969年2月的一个上午，约莫十点，年轻的豪尔赫·路易斯·博尔赫斯在美国马萨诸塞州剑桥市的查尔斯河畔坐了下来。长椅上，他的身旁坐着年老的博尔赫斯。
+至少，在博尔赫斯的短篇小说《另一个》中，事情是这样发生的。两个博尔赫斯谈论写作、家庭和历史，也困惑于过去的自己怎么会与未来的自己迎面相遇。谈话间，年轻的博尔赫斯问年老的那一个：“你的记忆力怎么样？”
+“我意识到，对于一个还不到二十岁的小伙子，一个七十多岁的人几乎已经是一具尸体了。”博尔赫斯写道。
+离开小说，过去和未来的自己不会这样直接碰面。他们被时间隔开，未来的你可能显得像一个遥远的陌生人。然而，你与这个未来自我的关系，可能深刻影响你今天作出的决定。
+你也许觉得，要说谁最能为你的利益着想、替你作决定，那一定是你自己。可人们常常作出让日后的自己受罪的选择，部分原因就是：未来感觉太遥远了。
+也许你有过这样的早晨：前一晚喝多了，醒来只想问自己：“我为什么要那样做？”星期六晚上的你，没有把星期日早晨的你放在心上。这类选择并非无关紧要，也不只是宿醉那么简单。它们还包括没有为退休存下足够的钱，或没有留出足够的时间运动、休息、好好吃饭、经营关系。今天发生的事，终究会落到日后的自己身上。奇怪的是，我们却很难一直记住这一点。
+未来的自己，可能更像一个陌生人
+仔细想想，觉得自己与未来的自己有些疏远，也不无道理。随着岁月流逝，生活和身体的许多方面都会改变：住在哪里、和谁来往、做什么工作、头发的颜色，甚至身体里的细胞，都不会始终如一。
+“我们可能与未来的自己感到疏离。”加州大学洛杉矶分校安德森管理学院的心理学家哈尔·赫什菲尔德（Hal Hershfield）说。他著有《终局思维：站在未来设计你的当下》（Your Future Self:How to Make Tomor…]]></summary>
+        <author>
+            <name>神经现实</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[未来靠版权吃一辈子，是中国音乐人长期以来的意淫]]></title>
+        <id>https://www.huxiu.com/article/4919061.html</id>
+        <link href="https://www.huxiu.com/article/4919061.html"/>
+        <updated>2027-01-01T05:07:52.000Z</updated>
+        <summary type="html"><![CDATA[本文来自微信公众号： 赵先生的事务所 ，作者：赵智功
+2014年5月28日，苹果宣布买下Beats，总价约30亿美元1。
+这是苹果当时历史上最大的一笔收购，此前的纪录是1990年代买下NeXT，约4亿美元19，顺便买回了乔布斯。
+这一次跟着Beats一起进苹果的，是传奇说唱制作人：Dr.Dre。
+Beats的耳机好不好听，发烧友吵了很多年。
+会计师才不关心这个，他们只管把30亿美元拆开入账，拆出来的结果比音质有意思得多。
+1
+26亿美元里，有22亿叫“商誉”
+30亿分两块：约26亿是收购价，另外约4亿随时间逐步兑现。苹果2014财年年报2是这样处理那26亿的：
+
+项目金额（亿美元）大白话
+商誉22多付的钱，说不清具体买了哪一样
+可辨认无形资产6.36能单独估价的无形之物，如商标、技术
+净负债-2.58其余家当抵掉欠账，还倒欠
+合计约26
+
+
+用当年知乎startup初期的热文包子铺举例（当年的小伙伴谁还记得？说多了都是泪啊）。
+商誉可以这样理解：你花100万盘下一家包子铺，蒸笼、桌椅、招牌加起来值40万，多付的60万记在账上，就叫商誉。
+你买的是老顾客、老师傅，以及“这条街的人早上会往这里走”这件事。
+所以商誉不等于“Dr.Dre的名气值22亿”，里面还有团队、渠道和苹果自己的盘算。但名气显然帮了大忙。
+2013年9月凯雷集团投资约5亿美元时，Beats的估值是“10亿美元以上”3，八个月后就涨到了30亿。
+Dr.Dre本人拿走多少，苹果的文件没有写。
+《福布斯》当年估计他的税前收入是6.2亿美元，这是媒体估算，不是公开账目。
+到这里还有个误区：Beats卖的是耳机和流媒体服务，不是歌曲版权。
+它证明了音乐影响力可以变成公司估值，还能变成实打实的现金。
+Dr.Dre还有另一笔交易。
+2023年初，多家媒体报道4他把一批音乐收益权和部分版权卖给环球音乐与投资机构Shamroc…]]></summary>
+        <author>
+            <name>赵先生的事务所©</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[新年贺词单独点名，为什么是乌兰察布？]]></title>
+        <id>https://www.huxiu.com/article/4919059.html</id>
+        <link href="https://www.huxiu.com/article/4919059.html"/>
+        <updated>2027-01-01T05:02:56.000Z</updated>
+        <summary type="html"><![CDATA[本文来自微信公众号： 城市进化论 ，作者：刘旭强
+新年前夕，总书记发表新年贺词，其中一句格外引人注目：“我到乌兰察布看了算力中心，塞外边城转型为草原‘云谷’。”在篇幅极为凝练的新年贺词中，一个边疆地区的产业地标被单独提及，分量不言而喻。
+在中国算力版图上，乌兰察布正快速崛起。字节跳动、DeepSeek、华为等头部企业都在此深度布局，2026年8月，全球最大AI算力超级单体在乌兰察布投产；几乎同一时间，高盛报告将乌兰察布列为亚太增长最快的人工智能算力集群之一，引发广泛关注。
+算力重塑中国经济地理格局，受益者不止乌兰察布。
+在北方算力版图中，呼和浩特和乌兰察布，两城相距不足150公里，合力支撑着内蒙古“全国算力规模第一”的体量——据当地披露，2026年上半年，内蒙古全区算力总规模达31.5万P，其中智算29.7万P，双双位居全国首位。
+但算力规模不等于综合能力。当前全国算力竞争群雄并起，比的不只是智算规模与绿电成本，还有产业生态、应用市场和算力质效……河北、甘肃、贵州、宁夏等“算力兄弟”，每一个都在用数据重新定义自己的位置。
+2026年，内蒙古出台18条具体举措，直指“全国高质量词元供给地”。从卖电力，到卖算力，再到卖词元，乌兰察布们，仍在寻找更陡峭的价值曲线。
+1
+崛起
+“算力的尽头是电力。”人工智能爆发式增长，带动用电量激增，也让“算电协同”进程加速。
+2026年，“算电协同”首次在政府工作报告中出现。作为“东数西算”工程的重点任务，“算电协同”是为了解决我国算力需求集中在东部，绿电资源却集中在西部的“算电错配”。
+某种意义上说，“算电协同”重新定义了电力大省的“区位优势”。作为我国八大算力枢纽节点之一的内蒙古枢纽，凭借风光绿电天然禀赋，在“算电协同”上率先探路。
+2025年5月，全国首个“点对点”数据中心集群绿电直供国家级示范项目在和林格尔投运，实现“源—荷”直连；仅时隔…]]></summary>
+        <author>
+            <name>城市进化论</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[I, Robot – part 10: The Avoidable Conflict (2012)]]></title>
         <id>http://philosophicalasides.blogspot.com/2012/12/i-robot-part-10-evitable-conflict.html</id>
@@ -743,6 +876,16 @@ Canvas 需要设置 content="drawable"，而每个需要单独绘制的元素都
         </author>
     </entry>
     <entry>
+        <title type="html"><![CDATA[Humans will walk on the moon again before HS2 is finished]]></title>
+        <id>https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished</id>
+        <link href="https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished"/>
+        <updated>2026-12-31T19:26:24.000Z</updated>
+        <summary type="html"><![CDATA[Comments]]></summary>
+        <author>
+            <name>Hacker News</name>
+        </author>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[What made California storms bad enough to postpone the Rose Parade]]></title>
         <id>https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year</id>
         <link href="https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year"/>
@@ -866,6 +1009,16 @@ Boris 甚至给 Claude 定下了一个具体的目标——哪怕过去的 Bug �
         </author>
     </entry>
     <entry>
+        <title type="html"><![CDATA[Home Assistant, beyond the light switch]]></title>
+        <id>https://dr-knz.net/ha/</id>
+        <link href="https://dr-knz.net/ha/"/>
+        <updated>2026-12-31T14:51:14.000Z</updated>
+        <summary type="html"><![CDATA[Comments]]></summary>
+        <author>
+            <name>Hacker News</name>
+        </author>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[一觉醒来被 CTO 灵魂拷问：Jira 创始人亲测无人软件工厂，揭秘行业烧掉十万美元 Token 却全盘搞砸的真相]]></title>
         <id>https://www.infoq.cn/article/dvlBk8Ef92u5bF5A4eAR</id>
         <link href="https://www.infoq.cn/article/dvlBk8Ef92u5bF5A4eAR"/>
@@ -944,6 +1097,16 @@ Dialed into its rear-wheel-drive Drift Mode, the Mercedes launches from a start 
 Moving from a handling course to the sprawling F1 circuit, I paddle through gearshifts, watching a digital tachometer ascend to a 7,200-rpm redline. Downshifts generate natural engine braking to slow the Mercedes into COTA’s 20 corners. Each shift bangs me against the leather-…]]></summary>
         <author>
             <name>Lawrence Ulrich</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Decline of beavers might be responsible for the link between Uralic languages]]></title>
+        <id>https://www.iflscience.com/the-decline-of-beavers-might-be-responsible-for-the-curious-link-between-finnish-estonian-and-hungarian-85554</id>
+        <link href="https://www.iflscience.com/the-decline-of-beavers-might-be-responsible-for-the-curious-link-between-finnish-estonian-and-hungarian-85554"/>
+        <updated>2026-12-31T11:20:51.000Z</updated>
+        <summary type="html"><![CDATA[Comments]]></summary>
+        <author>
+            <name>Hacker News</name>
         </author>
     </entry>
     <entry>
@@ -2354,6 +2517,16 @@ Dozens of health and environmental groups opposed plans to retire the archive, w
         </author>
     </entry>
     <entry>
+        <title type="html"><![CDATA[TinyGo on a Macintosh Plus]]></title>
+        <id>https://dave.cheney.net/tinygo-m68k/</id>
+        <link href="https://dave.cheney.net/tinygo-m68k/"/>
+        <updated>2026-12-30T20:44:14.000Z</updated>
+        <summary type="html"><![CDATA[Comments]]></summary>
+        <author>
+            <name>Hacker News</name>
+        </author>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[RSS is the modern web at a more sensible pace]]></title>
         <id>https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html</id>
         <link href="https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html"/>
@@ -2515,6 +2688,16 @@ In the absence of detailed information on what was stolen, speculation has sprea
 Not only was I struck by how much some of the artwork resembled actual prints, but I also had more fun than I expected experimenting with the display. I even enjoyed using some of SwitchBot’s gimmicky AI tools to turn my own doodles into artwork, which I was happy to put on display. Despite its shortcomings, the Art Frame 2 is a surprisingly versatile way to bring more art into your home without adding anot…]]></summary>
         <author>
             <name>Sheena Vasani</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Alain Carpentier Has Died. His Cardiac Surgery Innovations Saved Millions]]></title>
+        <id>https://www.nytimes.com/2026/12/28/science/alain-carpentier-dead.html</id>
+        <link href="https://www.nytimes.com/2026/12/28/science/alain-carpentier-dead.html"/>
+        <updated>2026-12-30T13:40:59.000Z</updated>
+        <summary type="html"><![CDATA[Comments]]></summary>
+        <author>
+            <name>Hacker News</name>
         </author>
     </entry>
     <entry>
