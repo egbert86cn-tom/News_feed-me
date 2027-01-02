@@ -2,10 +2,129 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://egbert86cn-tom.github.io/News_feed-me/index.html</id>
     <title>osmos::feed</title>
-    <updated>2027-01-02T04:23:49.494Z</updated>
+    <updated>2027-01-02T05:34:44.147Z</updated>
     <generator>osmosfeed 1.18.1</generator>
     <link rel="alternate" href="https://egbert86cn-tom.github.io/News_feed-me/index.html"/>
     <link rel="self" href="https://egbert86cn-tom.github.io/News_feed-me/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[CES2027，全球汽车产业正在重新下注]]></title>
+        <id>https://www.huxiu.com/article/4919224.html</id>
+        <link href="https://www.huxiu.com/article/4919224.html"/>
+        <updated>2027-01-02T05:12:59.000Z</updated>
+        <summary type="html"><![CDATA[本文来自微信公众号： 车云 ，作者：车云菌，原文标题：《车云观察｜CES 2027，全球汽车产业正在重新下注》
+过去十年，电动化和智能化催生了全球汽车工业新一轮大规模的技术投资。
+汽车制造商重新开发整车平台，零部件企业建设新的生产基地，半导体、消费电子和互联网企业也纷纷进入汽车行业。围绕电池、电机、芯片、传感器和软件，全球汽车产业建立起了一套规模庞大的研发和制造体系。
+在欧美市场，部分汽车制造商开始重新评估电动化转型的进度，调整未来几年的产品规划和投资方向。在中国，几年前还主要出现在中高端车型上的城市领航辅助驾驶，如今已经进入10万元级汽车市场。
+一边是市场需求的不确定性，一边是技术快速普及带来的成本压力。
+对于过去几年持续扩大研发投入和生产能力的汽车企业而言，即便拥有领先的技术，也未必能够获得理想的商业回报。
+人工智能的快速发展，正在给这个问题带来一些新的答案。
+在汽车行业内部，AI的应用已经从智能座舱和辅助驾驶，逐渐深入到整车设计、软件开发、仿真验证和生产制造。
+产业链企业希望借助AI开发出更加智能的产品，也希望借此缩短新车开发周期，降低研发成本。
+在汽车产业之外，从人形机器人、无人机到AI数据中心，一批快速成长的市场，恰好匹配汽车产业过去十年重点投资的技术。
+这给产业带来了一个新的机会。围绕汽车开发的技术，有可能在多个新兴产业中同时获得商业回报。
+即将于2027年1月6日在美国拉斯维加斯开幕的国际消费电子展（CES），为观察这些变化提供了一个窗口。
+CES官方展商名录的统计显示，截至12月30日，本届展会已经收录4536家展商。其中，中国大陆展商1166家，中国香港展商125家，中国台湾展商146家，合计1437家，较上届增加261家。
+
+技术类别CES 2026中国大陆展商CES 2027中国大陆展商增幅
+
+人工智能196家332家69.4%
+机器人137家243家…]]></summary>
+        <author>
+            <name>车云网</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[AI文案的“顺滑悖论”：为什么越丝滑的策划文案，越难换来一次有效转化]]></title>
+        <id>https://www.huxiu.com/article/4919223.html</id>
+        <link href="https://www.huxiu.com/article/4919223.html"/>
+        <updated>2027-01-02T05:04:24.000Z</updated>
+        <summary type="html"><![CDATA[本文来自微信公众号： 发宏商业 ，作者：发宏商业
+文｜作者：发宏商业（郎发宏）2027年1月2日消费者第一视角一致性营销
+AI写策划文案这件事，在2026年已经不值得再讨论“能不能写”。值得讨论的是另一件事：为什么AI写出来的东西越来越顺，品牌在受众那里留下的痕迹却越来越浅。
+一个做美妆品牌的朋友最近跟我复盘他们去年的投放。他们算了一笔很简单的账：全年AI辅助生成的详情页和种草文案超过400条，单条产出成本降了七成。但年底拉数据，品牌词搜索量几乎没动，复购率甚至微跌。他跟我说了一句很直白的话：“省下来的钱，全贴在越来越贵的曝光上了。”
+这不是他一家的问题。这篇文章想说的是：在存量市场里，AI文案的“顺滑”本身正在成为一种结构性成本。越顺滑，越容易被过滤；越完整，越难被记住。
+一、先看一组被忽略的对照：AI用得越多，结果反而越难量化
+贝恩咨询2026年面向1397名营销和财务高管的调研给出了一个刺眼的数字：95%的营销组织已经在使用AI工具，但只有6%报告了显著的业务成果。电通创意和普华永道的独立调查指向同一个缺口：70%的营销决策者表示尚未通过AI实现明显的成本效率，56%的首席执行官承认过去一年没有看到AI带来的收入增长或成本削减。
+这不等于AI没用。它意味着一个更具体的问题：AI在“生产端”的顺滑，并没有自动翻译成“接收端”的记忆或行动。策划文案这个工种，恰恰卡在这条断裂带上。
+策划文案的传统产能，大量集中在“整理已有表达”上：翻竞品、拆框架、套句式、把行业里已经被验证过的说法重新排列组合。这个工作路径本来就不以“创造”为核心，而以“交付”为核心。AI把这条路径的边际成本压到了接近于零，于是顺滑的文案开始以工业化速度堆积。问题在于：当所有品牌都在用同一批语料、同一套模型、同一种“安全表达”生产内容时，顺滑就从“不拖后腿”变成了“不构成差异”。
+二、创意的“多样性增长率”…]]></summary>
+        <author>
+            <name>发宏商业</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[停在跨年夜：江向荣的比亚迪人生]]></title>
+        <id>https://www.huxiu.com/article/4919221.html</id>
+        <link href="https://www.huxiu.com/article/4919221.html"/>
+        <updated>2027-01-02T04:49:28.000Z</updated>
+        <summary type="html"><![CDATA[本文来自微信公众号： 汽车商业评论 ，编辑：|黄大路，作者：推动新汽车向前进
+——执行董事突遭刑拘——
+互联网上谣传四起
+2026年最后一天晚上十点，王念强代表比亚迪电子董事会签发了一份公告。
+这家由比亚迪股份控股、年营业收入近1800亿元的上市公司，一共只有两名执行董事。一个是王念强，另一个是江向荣。
+公告说，董事会前一天获悉，江向荣被公安机关刑事拘留。董事会称，据当时掌握的资料，所涉事项与公司的经营和财务无关。
+
+比亚迪电子2026年12月31日公告节选。红框为来图标注。
+图源：比亚迪电子公告
+2027年第一天，网上流传着一张题为“比亚迪内部爆料”的图片。头一条说，比亚迪欠了1.2万亿元，账上只剩3.8亿元。第二条说，董事长王传福“失联72小时”。第三条才轮到江向荣，说他被刑拘了。
+三条消息里，只有江向荣被刑拘一事得到了上市公司公告的证实，只是公告没有披露案由。
+江向荣是比亚迪电子的首席运营官。他49岁，在比亚迪工作了27年。他进厂那年，比亚迪创办不过四年，王传福33岁，还没有造过一辆汽车。到他被停职这一年，比亚迪卖了460多万辆汽车。
+把二十七年前的一部手机翻过来，揭下后盖，就能看见这两个人各自做过的生意。露出来的那块电池，是王传福的起家本钱。留在手里的那片后盖，后来成了江向荣的看家本事。
+江向荣的这二十七年，也是比亚迪从一家深圳电池厂成长为全球汽车巨头的二十七年。
+“我想干这件事是坚定不移的”
+2003年2月14日，元宵节前一天，在深圳远郊龙岗的比亚迪总部，36岁的王传福接受了时任《环球企业家》高级记者贾可的长篇专访。
+“中国最后一块‘肥肉’就是汽车。”他说，“我想干这件事是坚定不移的。”
+当时，不到一个月前，比亚迪以2.54亿港币收购生产福莱尔微型轿车的西安秦川汽车77%的股权，正式进军汽车业。
+那一年，江向荣进比亚迪快四年了。
+1995年秋天，王传福在深圳的电池…]]></summary>
+        <author>
+            <name>汽车商业评论</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Fatal Runaway Reaction and Explosion at Givaudan Sense Colour [pdf]]]></title>
+        <id>https://www.csb.gov/assets/1/20/givaudan_investigation_report_publication.pdf</id>
+        <link href="https://www.csb.gov/assets/1/20/givaudan_investigation_report_publication.pdf"/>
+        <updated>2027-01-02T04:43:15.000Z</updated>
+        <summary type="html"><![CDATA[Comments]]></summary>
+        <author>
+            <name>Hacker News</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[How Many Units Should Be in the Metric System? Even NIST Experts Disagree]]></title>
+        <id>https://www.nist.gov/blogs/taking-measure/how-many-units-should-be-metric-system-even-nist-experts-disagree</id>
+        <link href="https://www.nist.gov/blogs/taking-measure/how-many-units-should-be-metric-system-even-nist-experts-disagree"/>
+        <updated>2027-01-02T04:43:06.000Z</updated>
+        <summary type="html"><![CDATA[Comments]]></summary>
+        <author>
+            <name>Hacker News</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[8年心血险被AI截胡，韦神提前交卷422页论文]]></title>
+        <id>https://www.huxiu.com/article/4919217.html</id>
+        <link href="https://www.huxiu.com/article/4919217.html"/>
+        <updated>2027-01-02T04:24:44.000Z</updated>
+        <summary type="html"><![CDATA[本文来自微信公众号： 机器之心 ，作者：关注数学的，原文标题：《8年心血险被AI截胡！韦神提前交卷422页论文》
+这年头，AI对数学的影响有多大？就连「韦神」都得防着AI抢发。
+事情是这样的，有网友注意到，2026年12月29日，一篇长达422页的数学论文悄然登上arXiv。作者一栏是流体力学偏微分方程（PDE）领域堪称豪华的阵容：浙江大学的陈琦、纽约大学的Nader Masmoudi，以及北京大学的韦东奕和章志飞。
+
+
+论文地址：https://arxiv.org/pdf/2612.46348
+
+可翻到论文的第416页，画风突然变了：上一页，四位数学家还在推导一连串公式，这一页，整张纸上只剩下一小段正文和一条脚注，讲起了他们为什么急着把这篇论文发出来……
+原来，为了证明管道泊肃叶流（pipe Poiseuille flow）的转捩阈值猜想，四位数学家从2019年就开始攻关，历时近8年，建立了一套全新的研究框架，光是研究笔记就积累了1000多页。
+在完成数学证明后，为了加快写作进度，他们将所有研究手稿上传到了ChatGPT，不到两个小时，ChatGPT就将这些手稿整理成了一篇完整的研究论文。
+本想着仔细打磨之后再公开发表，没想到AI却打乱了他们的计划：四位作者发现，12月28日，数学预印本平台Hexagon上出现了一篇由AI生成的论文，研究的同样是管道泊肃叶流的非线性稳定性。
+尽管在他们看来，对方的研究结果远弱于自己的最优结果，但四人还是决定提前公开论文。
+原文中，他们甚至用上了「forced（迫使）」一词：This forced us to upload our paper to arXiv first.「这迫使我们先把论文上传到arXiv。」
+
+有意思的是，尽管这篇AI论文打乱了他们原本的发表计划，四位数学家依然在新论文中正式引用了这项研究，甚至专门在正文中将双方的数学…]]></summary>
+        <author>
+            <name>机器之心</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[新势力2026年交卷：零跑破百万，小鹏小米理想争第二]]></title>
         <id>https://www.huxiu.com/article/4919215.html</id>
@@ -27,6 +146,16 @@
 与此同时，来自传统车企的竞争也在加剧。2026年，吉利银河销量达到134万辆，长安启源突破50万辆，方程豹（43.22万辆）和极氪（38.19万辆）的同比增速均超过70%，昊铂埃安BU的终端销量重回40万辆以上。此外，深蓝也卖出了近35万辆…]]></summary>
         <author>
             <name>定焦One</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[StarCraft Ghost Full Game Restored (Mostly)]]></title>
+        <id>https://ghost.hack.build/</id>
+        <link href="https://ghost.hack.build/"/>
+        <updated>2027-01-02T04:13:42.000Z</updated>
+        <summary type="html"><![CDATA[Comments]]></summary>
+        <author>
+            <name>Hacker News</name>
         </author>
     </entry>
     <entry>
@@ -3340,6 +3469,16 @@ Dozens of health and environmental groups opposed plans to retire the archive, w
         <id>https://twitter.com/Scott_Helme/status/2138230239595503641</id>
         <link href="https://twitter.com/Scott_Helme/status/2138230239595503641"/>
         <updated>2026-12-30T18:58:40.000Z</updated>
+        <summary type="html"><![CDATA[Comments]]></summary>
+        <author>
+            <name>Hacker News</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[3D printing: How we print our own server parts]]></title>
+        <id>https://www.hetzner.com/blog/3-d-printing-how-we-print-our-own-server-parts/</id>
+        <link href="https://www.hetzner.com/blog/3-d-printing-how-we-print-our-own-server-parts/"/>
+        <updated>2026-12-30T18:55:50.000Z</updated>
         <summary type="html"><![CDATA[Comments]]></summary>
         <author>
             <name>Hacker News</name>
@@ -41621,77 +41760,6 @@ B端营运车换电是一门重资产、偏低毛利、强运维的生意，继�
         <id>https://blog.con.rs/2026/12/02/capability-gap.html</id>
         <link href="https://blog.con.rs/2026/12/02/capability-gap.html"/>
         <updated>2026-12-03T18:14:30.000Z</updated>
-        <summary type="html"><![CDATA[Comments]]></summary>
-        <author>
-            <name>Hacker News</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Prelude 9B open European model]]></title>
-        <id>https://openeurollm.eu/blog/prelude-announcement</id>
-        <link href="https://openeurollm.eu/blog/prelude-announcement"/>
-        <updated>2026-12-03T17:32:51.000Z</updated>
-        <summary type="html"><![CDATA[Comments]]></summary>
-        <author>
-            <name>Hacker News</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Rex is now available to everyone]]></title>
-        <id>https://www.superlogical.com/updates/rex-available-to-everyone</id>
-        <link href="https://www.superlogical.com/updates/rex-available-to-everyone"/>
-        <updated>2026-12-03T17:20:53.000Z</updated>
-        <summary type="html"><![CDATA[Comments]]></summary>
-        <author>
-            <name>Hacker News</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[How to Deploy Genkit Apps on Cloudflare Workers]]></title>
-        <id>https://www.freecodecamp.org/news/deploy-genkit-apps-on-cloudflare-workers/</id>
-        <link href="https://www.freecodecamp.org/news/deploy-genkit-apps-on-cloudflare-workers/"/>
-        <updated>2026-12-03T16:59:35.000Z</updated>
-        <summary type="html"><![CDATA[Genkit is an open-source framework built by Google you can use to build AI-powered applications. The framework gives you structured output and tool calling, RAG, streaming, and generative UI. It also]]></summary>
-        <author>
-            <name>Orim Dominic Adah</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Laravel for COBOL]]></title>
-        <id>https://github.com/pihedy/laravel-cobol</id>
-        <link href="https://github.com/pihedy/laravel-cobol"/>
-        <updated>2026-12-03T16:37:44.000Z</updated>
-        <summary type="html"><![CDATA[Comments]]></summary>
-        <author>
-            <name>Hacker News</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[translate3d()]]></title>
-        <id>https://css-tricks.com/?page_id=394943</id>
-        <link href="https://css-tricks.com/almanac/functions/t/translate3d/"/>
-        <updated>2026-12-03T16:26:16.000Z</updated>
-        <summary type="html"><![CDATA[The translate3d() transform function moves an element in a three-dimensional space along the x, y, and z axes.
-translate3d() originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
-        <author>
-            <name>Gabriel Shoyombo</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[The Demise of Deno]]></title>
-        <id>https://kitsonkelly.com/posts/demise-of-deno</id>
-        <link href="https://kitsonkelly.com/posts/demise-of-deno"/>
-        <updated>2026-12-03T16:25:15.000Z</updated>
-        <summary type="html"><![CDATA[Comments]]></summary>
-        <author>
-            <name>Hacker News</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[How far behind are open-weight models?]]></title>
-        <id>https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html</id>
-        <link href="https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html"/>
-        <updated>2026-12-03T16:22:57.000Z</updated>
         <summary type="html"><![CDATA[Comments]]></summary>
         <author>
             <name>Hacker News</name>
